@@ -1,0 +1,198 @@
+[
+  { "big": "人物与家庭", "subs": [
+    { "name": "称呼、人名与人物", "words": [
+      "Herr","Mann","Mannes","Frau","Junge","Mensch","Leute","Leuten","Einwohner",
+      "Deutscher","Deutsche","Europäer","Franzose","Französin","Japanerin","Russe","Türke","Tourist",
+      "Name","Vorname","Familienname",
+      "Aleksandra","Janine","Erkan","Beethoven","Goethe","Schubert","Humboldt"
+    ]},
+    { "name": "家庭与亲友关系", "words": [
+      "Familie","Family","Eltern","Ehepaar","Paar","Single","Nachbar","Partner",
+      "Bruder","Schwester","Tochter","Heimat",
+      "Freund","Freundin","Freunde","Bekannte","Freundschaft"
+    ]}
+  ]},
+  { "big": "职业与社会角色", "subs": [
+    { "name": "教育、医疗与文艺职业", "words": [
+      "Lehrer","Lehrerin","Deutschlehrerin","Dozent","Professor",
+      "Arzt","Zahnarzt","Arzthelferin","Musikerin","Sängerin",
+      "Schauspieler","Schauspielerin","Regisseur","DJ"
+    ]},
+    { "name": "其他职业与社会角色", "words": [
+      "Ingenieur","Elektronikingenieurin","Koch","Köchin","Pilot","Schiffer","Polizist","Sekretärin",
+      "Assistent","Gelernte","Flüchtling","Opfer","Optimist","Pessimist"
+    ]}
+  ]},
+  { "big": "身体、衣物与随身物品", "subs": [
+    { "name": "身体与生理", "words": ["Hand","Rücken","Herz","Hunger","Durst"] },
+    { "name": "衣物首饰与箱包", "words": [
+      "Kleidung","Kleider","Schmuck","Brille",
+      "Tasche","Beutel","Rucksack","Koffer","Schlüssel"
+    ]}
+  ]},
+  { "big": "饮食", "subs": [
+    { "name": "餐点与主食", "words": [
+      "Frühstück","Mittagessen","Abendessen","Nahrung","Buffet",
+      "Brot","Brötchen","Pizza","Erdbeerkuchen","Spezialität"
+    ]},
+    { "name": "食材与甜品", "words": ["Zucker","Mehl","Marmelade","Honig","Schokolade","Obst","Erdbeeren","Kartoffeln"] },
+    { "name": "咖啡与热饮", "words": [
+      "Kaffee","Espresso","Cappuccino","Cappuccini","Milchkaffee","Eiskaffee","Mokka","Latte macchiato","Kakao","Tee","Eistee",
+      "Kaffeevariation","Kaffeevariationen","Kaffeetrinken"
+    ]},
+    { "name": "冷饮、果汁与酒精", "words": [
+      "Wasser","Mineralwasser","Tafelwasser","Getränk","Milch",
+      "Apfelsaft","Apfelsaftschorle","Bananensaft","Kirschsaft","Orangensaft","Tomatensaft",
+      "Cola","Fanta","Sprite","Spezi","Bier","Wein","Rotwein","Weißwein"
+    ]},
+    { "name": "咖啡馆与餐饮场所", "words": ["Café","Café-Kette","Kaffeehaus","Kaffeehaus-tradition","Restaurant"] }
+  ]},
+  { "big": "家居与居住", "subs": [
+    { "name": "住宅与建筑类型", "words": [
+      "Haus","Einfamilienhaus","Reihenhaus","Altbau","Wohnung","Altbauwohnung","Hochhaus",
+      "WG","Wohngemeinschaft","Wohnheim","Studentenwohnheim","Bauernhof","Hausboot","Garten",
+      "Umzug","Umzugskarton"
+    ]},
+    { "name": "房间与空间", "words": [
+      "Zimmer","Wohnzimmer","Schlafzimmer","Kinderzimmer","Arbeitszimmer","Esszimmer","Wohnküche",
+      "Küche","Bad","Badezimmer","Toilette","Waschbecken","Keller","Flur","Balkon","Tür","Stock"
+    ]},
+    { "name": "家具与家居物品", "words": [
+      "Bett","Tisch","Esstisch","Küchentisch","Schreibtisch","Stuhl","Bürostuhl","Küchenstuhl","Sessel","Sofa",
+      "Schrank","Küchenschrank","Wohnzimmerschrank","Bücherregal",
+      "Lampe","Küchenlampe","Stehlampe","Schreibtischlampe","Spiegel","Teppich","Uhr",
+      "Becher","Glas","Flasche"
+    ]},
+    { "name": "家电与电子设备", "words": [
+      "Kühlschrank","Herd","Spüle","Waschmaschine",
+      "Fernsehen","Fernseher","TV","Radio","Telefon","Apparat","Handy","Computer","iPod","CD","Video"
+    ]}
+  ]},
+  { "big": "城市与购物", "subs": [
+    { "name": "城市空间", "words": ["Stadt","Zentrum","Platz","Ecke","Nähe","Bergmannstraße","Kochstraße"] },
+    { "name": "商店与服务场所", "words": [
+      "Geschäft","Kaufhaus","Supermarkt","Gemüseladen","Basar","Kasse","Bank","Apotheke","Praxis","Bibliothek"
+    ]},
+    { "name": "著名地标建筑", "words": [
+      "Eiffelturm","Big Ben","Akropolis","Hofburg","Reichstag","Roter Platz","Schiefer Turm",
+      "Hagia Sophia","Blaue Moschee","Elbphilharmonie","Kapellbrücke","Markusplatz","Prater",
+      "Capali Çarşi","Zentrum Paul Klee"
+    ]}
+  ]},
+  { "big": "交通与出行", "subs": [
+    { "name": "交通工具", "words": ["Auto","Fahrrad","Rad","Motorrad","Airbus","Eurocity"] },
+    { "name": "交通设施与出行事件", "words": [
+      "Airport","Rhein-Main-Airport","Bahnhof","Hafen","Autobahn","Tankstelle","Benzin","Stau","Panne","Verspätung"
+    ]}
+  ]},
+  { "big": "时间", "subs": [
+    { "name": "一天中的时段", "words": ["Morgen","Vormittag","Mittag","Nachmittag","Abend","Nacht"] },
+    { "name": "星期与星期复合", "words": [
+      "Montag","Montagmorgen","Montagnachmittag","Dienstag","Dienstagvormittag",
+      "Mittwoch","Mittwochmittag","Mittwochnachmittag","Donnerstag","Donnerstagnachmittag",
+      "Freitag","Freitagabend","Samstag","Samstagabend","Sonntag"
+    ]},
+    { "name": "日期、时长与季节", "words": [
+      "Jahr","Woche","Wochenende","Stunde","Minute","Viertel","Moment","Sommer",
+      "Termin","Pause","Mittagspause","Sprechzeiten","Öffnungszeiten"
+    ]}
+  ]},
+  { "big": "语言学习", "subs": [
+    { "name": "学校与课程", "words": [
+      "Schule","Universität","Institut","Sprachinstitut","Volkshochschule","Tongji",
+      "Klasse","Klassenzimmer","Unterricht","Deutschunterricht","Deutschkurs","Kurs","Seminar","Phonetikvorkurs","Semester",
+      "Student","Studentin","Übung"
+    ]},
+    { "name": "教材与文具", "words": [
+      "Buch","Lehrbuch","Kursbuch","Wörterbuch","Heft","Journal","Magazin","Text","Tafel","Whiteboard",
+      "Lernplakat","Zeitungscollage","Städtediktat","Städtename","Landkarte","Papier",
+      "Bleistift","Kugelschreiber","Kuli","Füller","Radiergummi"
+    ]},
+    { "name": "语言与语法", "words": [
+      "Sprache","Wort","Satz","Dialog","Buchstabe","Alphabet","Komma","Punkt","Abkürzung","Stichwort",
+      "Artikel","Nominativ","Genitiv","Dativ","Akkusativ",
+      "Vokal","Konsonant","Diphthong","Fremdsprache","Nationalsprache","Seiten"
+    ]},
+    { "name": "各国语言", "words": [
+      "Deutsch","Chinesisch","Englisch","Französisch","Italienisch","Griechisch","Japanisch","Koreanisch",
+      "Dänisch","Estnisch","Friesisch","Luxemburgisch","Madagassisch","Niederländisch","Portugiesisch",
+      "Rätoromanisch","Slowenisch","Tschechisch","Türkisch","Yoruba"
+    ]},
+    { "name": "学科", "words": [
+      "Anglistik","Germanistik","Mathematik","Physik","Chemie","Biologie","Medizin","Medizintechnologie","Philosophie","Technik"
+    ]}
+  ]},
+  { "big": "工作与办公", "subs": [
+    { "name": "工作与职场", "words": [
+      "Arbeit","Arbeitsanweisung","Ausbildung","Beruf","Job","Praktikum","Projekt","Firma","Büro",
+      "Kollege","Kollegin","Marketingabteilung","Empfang"
+    ]},
+    { "name": "通讯与联系", "words": [
+      "Kommunikation","Kontakt","Kontakte","Brief","E-Mail","Anruf","Telefonnummer","Durchwahl","Vorwahl",
+      "Postleitzahl","Personalangaben","Internet",
+      "Begrüßung","Verabschiedung","Wiedersehen","Entschuldigung","Gespräch"
+    ]},
+    { "name": "钱与支付", "words": ["Euro","Euroschein","Münze","Zahlungsmittel"] }
+  ]},
+  { "big": "社会、政治与经济", "subs": [
+    { "name": "国家政治与规章", "words": [
+      "Parlament","Finanzamt","Republik","Volksrepublik","Bundesrepublik","Präsidenten",
+      "Europäische Union","Eurozone","Recht","Regel"
+    ]},
+    { "name": "企业与品牌", "words": ["Lufthansa","Telekom","Siemens","Verlag","Starbucks","McDonalds","Segafredo","Coffee Bean","Serviceteam"] }
+  ]},
+  { "big": "自然与地理", "subs": [
+    { "name": "自然现象与环境", "words": ["Sonne","Natur","Kälte","Regens","Atmosphäre"] },
+    { "name": "地形与水域", "words": ["Alpen","Donau","Main","Rhein","Indischer Ozean","Land"] },
+    { "name": "大洲、方位与区域", "words": [
+      "Afrika","Amerika","Asien","Europa","Südamerika","Westafrika","Norditalien",
+      "Mitteleuropa","Südeuropa","Norden","Süden","Osten","Westen","West","Nordwesten","Südosten","Südstadt","Nachbarland"
+    ]},
+    { "name": "欧洲国家", "words": [
+      "Deutschland","Österreich","Schweiz","Belgien","Niederlande","Luxemburg","Frankreich","England","Großbritannien","Irland",
+      "Spanien","Portugal","Italien","Griechenland","Dänemark","Finnland","Norwegen","Schweden","Estland","Lettland","Litauen",
+      "Polen","Tschechien","Slowakei","Slowenien","Kroatien","Ungarn","Rumänien","Bulgarien","Ukraine","Russland","Moldau",
+      "Kosovo","Türkei","Malta","Zypern"
+    ]},
+    { "name": "其他大洲国家", "words": [
+      "China","Japan","Südkorea","Vietnam","Indien","Kasachstan","Mongolei","Iran","Irak","Jemen","Oman","Libanon",
+      "Singapur","Malediven","Philippinen","Vereinigten Arabischen Emirate","Emirate",
+      "Kanada","Mexiko","Kuba","Kolumbien","Honduras","Ecuador","Argentinien","Brasilien","Dominikanische Republik","USA",
+      "Marokko","Tunesien","Kenia","Nigeria","Niger","Tschad","Sudan","Komoren","Kongo","Madagaskar","Salomonen",
+      "Australien","Bahamas","Zentralafrikanische Republik"
+    ]},
+    { "name": "德语区城市与地区", "words": [
+      "Berlin","Hamburg","München","Köln","Frankfurt","Dresden","Leipzig","Düsseldorf","Duisburg","Weimar","Jena",
+      "Kronberg","Erding","Steinbach","Bad Homburg","Lüdenscheid","Friedrichshain","Thüringen",
+      "Wien","Graz","Innsbruck","Zürich","Bern","Luzern"
+    ]},
+    { "name": "欧洲其他城市", "words": [
+      "Athen","Paris","London","Madrid","Barcelona","Rom","Neapel","Venedig","Mailand","Brüssel","Budapest","Krakau","Poznań",
+      "Nitra","Sofia","Stockholm","Moskau","St. Petersburg","Istanbul"
+    ]},
+    { "name": "世界其他城市", "words": [
+      "Beijing","Shanghai","Nanjing","Harbin","Guangzhou","Hongkong","Henan","Seoul","Ankara","Toronto","New York","Melbourne","Brasilia","Tamatave"
+    ]}
+  ]},
+  { "big": "动植物", "subs": [
+    { "name": "动物与植物", "words": ["Hund","Katze","Schwanz","Fell"] }
+  ]},
+  { "big": "文艺、娱乐与体育", "subs": [
+    { "name": "文艺场所与文化", "words": ["Theater","Oper","Staatsoper","Konzert","Musical","Kunsthaus","Bauhaus-Museum","Kultur","Tradition"] },
+    { "name": "音乐与影视", "words": ["Musik","Ensemble","Band","Gitarre","Violine","Film","Foto","Serie","Star","Biografie","Geschichte","Lindenstraße"] },
+    { "name": "体育与休闲", "words": [
+      "Fußball","Fußballspielerin","Nationalmannschaft","Weltmeister","Weltmeisterin","Tor","Tennisball","Spieler",
+      "Judo","Ski","Snowboard","Mountainbiking","Radfahren","Schwimmbad","Fitness","Studio","Grand Prix","Grand","Prix",
+      "Spiel","Spielzeug","Hobby","Party","Kursparty","Oktoberfest","Lotto-Zahl","Top-Favorit","Top-Favoriten"
+    ]}
+  ]},
+  { "big": "情感与抽象概念", "subs": [
+    { "name": "情感与态度", "words": ["Angst","Freude","Glück","Spaß","Traum","Geduld","Zweifel","Meinung","Rücksicht"] },
+    { "name": "通用抽象概念", "words": [
+      "Alltag","Anfang","Start","Leben","Sache","Ding","Problem","Frage","Hilfe","Chance","Chaos","Inhalt","Formel","Variante","Sorte","Farbe","Symbol","Ton","Beispiel"
+    ]},
+    { "name": "单位与数量", "words": [
+      "Gramm","Liter","Milliliter","Pfund","Quadratmeter","Million","Millionen","Milliarde","Nummer","Stück","Packung","Dose"
+    ]}
+  ]}
+]

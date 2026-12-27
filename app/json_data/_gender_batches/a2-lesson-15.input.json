@@ -1,0 +1,572 @@
+[
+  {
+    "word": "Action",
+    "gender": "die",
+    "zh": "行动;活动;动作",
+    "en": "action [ˈækʃən]; activity [ækˈtɪvəti]; action [ˈækʃən]"
+  },
+  {
+    "word": "Actionfilm",
+    "gender": "der",
+    "zh": "动作片",
+    "en": "action film [ˈækʃən fɪlm]"
+  },
+  {
+    "word": "Aggression",
+    "gender": "die",
+    "zh": "攻击;侵略",
+    "en": "aggression [əˈɡreʃən]"
+  },
+  {
+    "word": "Anrufer",
+    "gender": "der",
+    "zh": "来电者;打电话者",
+    "en": "caller [ˈkɔːlər]"
+  },
+  {
+    "word": "Anschluss",
+    "gender": "der",
+    "zh": "联系;接续;转乘",
+    "en": "connection [kəˈnekʃən]; continuation [kənˈtɪnjuˈeɪʃən]; transfer [ˈtrænsfɜːr]"
+  },
+  {
+    "word": "Antipathie",
+    "gender": "die",
+    "zh": "反感;厌恶",
+    "en": "antipathy [ænˈtɪpəθi]; dislike [dɪsˈlaɪk]"
+  },
+  {
+    "word": "Arbeitsalltag",
+    "gender": "der",
+    "zh": "日常工作;工作日常",
+    "en": "working day [ˈwɜːrkɪŋ deɪ]; everyday work [ˈevrideɪ wɜːrk]"
+  },
+  {
+    "word": "Autounfall",
+    "gender": "der",
+    "zh": "汽车事故;车祸",
+    "en": "car accident [kɑːr ˈæksɪdənt]"
+  },
+  {
+    "word": "Bauchtanz",
+    "gender": "der",
+    "zh": "肚皮舞",
+    "en": "belly dance [ˈbeli dæns]"
+  },
+  {
+    "word": "Bauchtanzkursen",
+    "gender": "die",
+    "zh": "肚皮舞课程",
+    "en": "belly dance courses [ˈbeli dæns ˈkɔːrsɪz]"
+  },
+  {
+    "word": "Behinderung",
+    "gender": "die",
+    "zh": "残疾;障碍",
+    "en": "disability [ˌdɪsəˈbɪləti]; impairment [ɪmˈpɪrmənt]"
+  },
+  {
+    "word": "Beitrag",
+    "gender": "der",
+    "zh": "投稿;贡献;节目段落",
+    "en": "contribution [ˌkɒntrɪˈbjuːʃən]; article [ˈɑːrtɪkl̩]; segment [ˈseɡmənt]"
+  },
+  {
+    "word": "Berlinale",
+    "gender": "die",
+    "zh": "柏林电影节",
+    "en": "berlin film festival [ˌbɜːrlɪn ˈfɪlm ˈfestɪvl̩]"
+  },
+  {
+    "word": "Beziehung",
+    "gender": "die",
+    "zh": "关系;恋爱关系",
+    "en": "relationship [rɪˈleɪʃənʃɪp]"
+  },
+  {
+    "word": "Blindenschrift",
+    "gender": "die",
+    "zh": "盲文;盲字",
+    "en": "braille [breɪl]"
+  },
+  {
+    "word": "Blindentrainer",
+    "gender": "der",
+    "zh": "盲人教练;盲人陪练",
+    "en": "blind trainer [blaɪnd ˈtreɪnər]"
+  },
+  {
+    "word": "Blindheit",
+    "gender": "die",
+    "zh": "失明;目盲",
+    "en": "blindness [ˈblaɪndnəs]"
+  },
+  {
+    "word": "Burgtheater",
+    "gender": "das",
+    "zh": "城堡剧院",
+    "en": "burg theater [bɜːrɡ ˈθiːətər]"
+  },
+  {
+    "word": "Bühne",
+    "gender": "die",
+    "zh": "舞台",
+    "en": "stage [steɪdʒ]"
+  },
+  {
+    "word": "Bühnen",
+    "gender": "die",
+    "zh": "舞台",
+    "en": "stages [steɪdʒɪz]"
+  },
+  {
+    "word": "Diktate",
+    "gender": "die",
+    "zh": "听写",
+    "en": "dictations [dɪkˈteɪʃənz]"
+  },
+  {
+    "word": "Dokumentation",
+    "gender": "die",
+    "zh": "纪录片;记录",
+    "en": "documentary [ˌdɑːkjuˈmentri]; documentation [ˌdɑːkjuˌmenˈteɪʃən]"
+  },
+  {
+    "word": "Dorfbewohnern",
+    "gender": "die",
+    "zh": "村民",
+    "en": "villagers [ˈvɪlədʒərz]"
+  },
+  {
+    "word": "Drehbuch",
+    "gender": "das",
+    "zh": "剧本;电影剧本",
+    "en": "screenplay [ˈskriːnpleɪ]; script [skrɪpt]"
+  },
+  {
+    "word": "Dunkeln",
+    "gender": "das",
+    "zh": "黑暗;暗处",
+    "en": "darkness [ˈdɑːrknəs]"
+  },
+  {
+    "word": "Ekel",
+    "gender": "der",
+    "zh": "厌恶;恶心",
+    "en": "disgust [dɪsˈɡʌst]"
+  },
+  {
+    "word": "Emotionen",
+    "gender": "die",
+    "zh": "情绪;情感",
+    "en": "emotions [ɪˈmoʊʃənz]"
+  },
+  {
+    "word": "Erbsen",
+    "gender": "die",
+    "zh": "豌豆",
+    "en": "peas [piːz]"
+  },
+  {
+    "word": "Filmfestival",
+    "gender": "das",
+    "zh": "电影节",
+    "en": "film festival [fɪlm ˈfestɪvl̩]"
+  },
+  {
+    "word": "Filmpreis",
+    "gender": "der",
+    "zh": "电影奖",
+    "en": "film award [fɪlm əˈwɔːrd]; film prize [fɪlm praɪz]"
+  },
+  {
+    "word": "Filmschauspieler",
+    "gender": "der",
+    "zh": "电影演员",
+    "en": "film actor [fɪlm ˈæktər]"
+  },
+  {
+    "word": "Forscher",
+    "gender": "der",
+    "zh": "研究者;研究人员",
+    "en": "researcher [rɪˈsɜːrtʃər]"
+  },
+  {
+    "word": "Freundlichkeit",
+    "gender": "die",
+    "zh": "友善;友好",
+    "en": "kindness [ˈkaɪndnəs]; friendliness [ˈfrendlinəs]"
+  },
+  {
+    "word": "Geburt",
+    "gender": "die",
+    "zh": "出生;诞生",
+    "en": "birth [bɜːrθ]"
+  },
+  {
+    "word": "Gebärdensprache",
+    "gender": "die",
+    "zh": "手语",
+    "en": "sign language [saɪn ˈlæŋɡwɪdʒ]"
+  },
+  {
+    "word": "Gehörlose",
+    "gender": "die",
+    "zh": "聋人;听障者",
+    "en": "deaf people [def ˈpiːpl̩]"
+  },
+  {
+    "word": "Gesicht",
+    "gender": "das",
+    "zh": "脸;面部",
+    "en": "face [feɪs]"
+  },
+  {
+    "word": "Gesichtsausdrücke",
+    "gender": "die",
+    "zh": "面部表情",
+    "en": "facial expressions [ˈfeɪʃəl ɪkˈspreʃənz]"
+  },
+  {
+    "word": "Gesten",
+    "gender": "die",
+    "zh": "手势;姿态",
+    "en": "gestures [ˈdʒestʃərz]"
+  },
+  {
+    "word": "Handlung",
+    "gender": "die",
+    "zh": "情节;行动",
+    "en": "plot [plɑːt]; action [ˈækʃən]"
+  },
+  {
+    "word": "Humor",
+    "gender": "der",
+    "zh": "幽默;幽默感",
+    "en": "humor [ˈhjuːmər]"
+  },
+  {
+    "word": "Hörtexten",
+    "gender": "die",
+    "zh": "听力文本",
+    "en": "listening texts [ˈlɪsnɪŋ teksts]"
+  },
+  {
+    "word": "Inception",
+    "gender": "das",
+    "zh": "盗梦空间",
+    "en": "inception [ɪnˈsɛpʃən]"
+  },
+  {
+    "word": "Interessen",
+    "gender": "die",
+    "zh": "兴趣;利益",
+    "en": "interests [ˈɪntrəsts]"
+  },
+  {
+    "word": "Islands",
+    "gender": "das",
+    "zh": "冰岛",
+    "en": "iceland [ˈaɪslənd]"
+  },
+  {
+    "word": "Kategorie",
+    "gender": "die",
+    "zh": "类别;范畴",
+    "en": "category [ˈkætəɡɔːri]"
+  },
+  {
+    "word": "Kinderkrankheit",
+    "gender": "die",
+    "zh": "儿童病;儿科疾病",
+    "en": "childhood illness [ˈtʃaɪldhʊd ˈɪlnəs]; childhood disease [ˈtʃaɪldhʊd dɪˈziːz]"
+  },
+  {
+    "word": "Komik",
+    "gender": "die",
+    "zh": "喜剧效果;幽默",
+    "en": "comedy [ˈkɒmədi]; humor [ˈhjuːmər]"
+  },
+  {
+    "word": "Komödie",
+    "gender": "die",
+    "zh": "喜剧;喜剧片",
+    "en": "comedy [ˈkɒmədi]"
+  },
+  {
+    "word": "Krimi",
+    "gender": "der",
+    "zh": "犯罪小说;侦探片",
+    "en": "crime story [ˈkraɪm ˈstɔːri]; detective story [dɪˈtektɪv ˈstɔːri]"
+  },
+  {
+    "word": "Leistung",
+    "gender": "die",
+    "zh": "表现;成绩;能力",
+    "en": "performance [pərˈfɔːrməns]; achievement [əˈtʃiːvmənt]; ability [əˈbɪləti]"
+  },
+  {
+    "word": "Liebesfilm",
+    "gender": "der",
+    "zh": "爱情片",
+    "en": "love film [lʌv fɪlm]; romance [roʊˈmæns]"
+  },
+  {
+    "word": "Lippenlese",
+    "gender": "die",
+    "zh": "读唇;唇读",
+    "en": "lip reading [ˈlɪp ˈriːdɪŋ]"
+  },
+  {
+    "word": "Methoden",
+    "gender": "die",
+    "zh": "方法",
+    "en": "methods [ˈmeθədz]"
+  },
+  {
+    "word": "Musikstücke",
+    "gender": "die",
+    "zh": "乐曲;音乐作品",
+    "en": "pieces of music [ˈpiːsɪz ʌv ˈmjuːzɪk]"
+  },
+  {
+    "word": "Nagel",
+    "gender": "der",
+    "zh": "钉子",
+    "en": "nail [neɪl]"
+  },
+  {
+    "word": "Nebenrolle",
+    "gender": "die",
+    "zh": "配角",
+    "en": "supporting role [səˈpɔːrtɪŋ roʊl]"
+  },
+  {
+    "word": "Noten",
+    "gender": "die",
+    "zh": "音符;分数",
+    "en": "notes [noʊts]; grades [ɡreɪdz]"
+  },
+  {
+    "word": "Ostberlin",
+    "gender": "das",
+    "zh": "东柏林",
+    "en": "east berlin [iːst ˈbɜːrlɪn]"
+  },
+  {
+    "word": "Osteuropa",
+    "gender": "das",
+    "zh": "东欧",
+    "en": "eastern europe [ˈiːstərn ˈjʊrəp]"
+  },
+  {
+    "word": "Premiere",
+    "gender": "die",
+    "zh": "首映;首演",
+    "en": "premiere [prɪˈmɪr]"
+  },
+  {
+    "word": "Prüfung",
+    "gender": "die",
+    "zh": "考试;检查",
+    "en": "exam [ɪɡˈzæm]; test [test]"
+  },
+  {
+    "word": "Punktschrift",
+    "gender": "die",
+    "zh": "点字;盲文",
+    "en": "braille [breɪl]; dot writing [dɑːt ˈraɪtɪŋ]"
+  },
+  {
+    "word": "Redakteurin",
+    "gender": "die",
+    "zh": "女编辑;女记者",
+    "en": "female editor [ˈfiːmeɪl ˈedɪtər]; female journalist [ˈfiːmeɪl ˈdʒɜːrnəlɪst]"
+  },
+  {
+    "word": "Regie",
+    "gender": "die",
+    "zh": "导演;执导",
+    "en": "direction [dəˈrektʃən]; directing [dəˈrektɪŋ]"
+  },
+  {
+    "word": "Rollstuhl",
+    "gender": "der",
+    "zh": "轮椅",
+    "en": "wheelchair [ˈwiːltʃeər]"
+  },
+  {
+    "word": "Schicksal",
+    "gender": "das",
+    "zh": "命运;天命",
+    "en": "fate [feɪt]; destiny [ˈdestəni]"
+  },
+  {
+    "word": "Sendungen",
+    "gender": "die",
+    "zh": "节目;播出",
+    "en": "programs [ˈproʊɡræmz]; broadcasts [ˈbrɔːdkæsts]"
+  },
+  {
+    "word": "Sinnen",
+    "gender": "die",
+    "zh": "感官;意义",
+    "en": "senses [ˈsensɪz]; meanings [ˈmiːnɪŋz]"
+  },
+  {
+    "word": "Situationen",
+    "gender": "die",
+    "zh": "情况;处境",
+    "en": "situations [ˌsɪtʃuˈeɪʃənz]"
+  },
+  {
+    "word": "Sternen",
+    "gender": "die",
+    "zh": "星星",
+    "en": "stars [stɑːrz]"
+  },
+  {
+    "word": "Streit",
+    "gender": "der",
+    "zh": "争吵;争执",
+    "en": "argument [ˈɑːrɡjumənt]; dispute [dɪˈspjuːt]"
+  },
+  {
+    "word": "Stummfilmen",
+    "gender": "die",
+    "zh": "默片;无声电影",
+    "en": "silent films [ˈsaɪlənt fɪlmz]"
+  },
+  {
+    "word": "Sympathie",
+    "gender": "die",
+    "zh": "好感;同情",
+    "en": "sympathy [ˈsɪmpəθi]; liking [ˈlaɪkɪŋ]"
+  },
+  {
+    "word": "Szenemagazin",
+    "gender": "das",
+    "zh": "场景杂志;文艺杂志",
+    "en": "scene magazine [siːn ˌmæɡəˈziːn]"
+  },
+  {
+    "word": "Theaterbühnen",
+    "gender": "die",
+    "zh": "剧场舞台",
+    "en": "theater stages [ˈθiːətər steɪdʒɪz]"
+  },
+  {
+    "word": "Theaterregisseur",
+    "gender": "der",
+    "zh": "戏剧导演",
+    "en": "theater director [ˈθiːətər dəˈrektər]"
+  },
+  {
+    "word": "Theaterrollen",
+    "gender": "die",
+    "zh": "戏剧角色",
+    "en": "theater roles [ˈθiːətər roʊlz]"
+  },
+  {
+    "word": "Thriller",
+    "gender": "der",
+    "zh": "惊悚片;惊悚小说",
+    "en": "thriller [ˈθrɪlər]"
+  },
+  {
+    "word": "Tragikomödie",
+    "gender": "die",
+    "zh": "悲喜剧",
+    "en": "tragicomedy [ˌtrædʒɪˈkɑːmədi]"
+  },
+  {
+    "word": "Trauer",
+    "gender": "die",
+    "zh": "悲伤;哀悼",
+    "en": "grief [ɡriːf]; mourning [ˈmɔːrnɪŋ]"
+  },
+  {
+    "word": "Traumwelten",
+    "gender": "die",
+    "zh": "梦境世界;幻想世界",
+    "en": "dream worlds [driːm wɜːrldz]"
+  },
+  {
+    "word": "Traurigkeit",
+    "gender": "die",
+    "zh": "悲伤;忧伤",
+    "en": "sadness [ˈsædnəs]"
+  },
+  {
+    "word": "Trick",
+    "gender": "der",
+    "zh": "技巧;花招",
+    "en": "trick [trɪk]; technique [tekˈniːk]"
+  },
+  {
+    "word": "Töne",
+    "gender": "die",
+    "zh": "声音;音调",
+    "en": "sounds [saʊndz]; tones [toʊnz]"
+  },
+  {
+    "word": "Unterstützung",
+    "gender": "die",
+    "zh": "支持;帮助",
+    "en": "support [səˈpɔːrt]; help [help]"
+  },
+  {
+    "word": "Untertitel",
+    "gender": "der",
+    "zh": "字幕;副标题",
+    "en": "subtitle [ˈsʌbtaɪtl]; caption [ˈkæpʃən]"
+  },
+  {
+    "word": "Untertiteln",
+    "gender": "die",
+    "zh": "字幕",
+    "en": "subtitles [ˈsʌbtaɪtlz]"
+  },
+  {
+    "word": "Verachtung",
+    "gender": "die",
+    "zh": "轻蔑;蔑视",
+    "en": "contempt [kənˈtempt]; disdain [dɪsˈdeɪn]"
+  },
+  {
+    "word": "Verfilmung",
+    "gender": "die",
+    "zh": "改编电影;影视化",
+    "en": "film adaptation [fɪlm ˌædæpˈteɪʃən]"
+  },
+  {
+    "word": "Wahnsinn",
+    "gender": "der",
+    "zh": "疯狂;荒唐",
+    "en": "madness [ˈmædnəs]; insanity [ɪnˈsænəti]"
+  },
+  {
+    "word": "Weise",
+    "gender": "die",
+    "zh": "方式;曲调",
+    "en": "way [weɪ]; melody [ˈmelədi]"
+  },
+  {
+    "word": "Workshops",
+    "gender": "die",
+    "zh": "工作坊;研习班",
+    "en": "workshops [ˈwɜːrkʃɑːps]"
+  },
+  {
+    "word": "Zehnjährige",
+    "gender": "die",
+    "zh": "十岁者",
+    "en": "ten year old [ten jɪr oʊld]"
+  },
+  {
+    "word": "Überraschung",
+    "gender": "die",
+    "zh": "惊喜;惊讶",
+    "en": "surprise [sərˈpraɪz]"
+  }
+]

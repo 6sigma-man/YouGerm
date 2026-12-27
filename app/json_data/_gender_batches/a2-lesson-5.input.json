@@ -1,0 +1,308 @@
+[
+  {
+    "word": "Arbeitsmarkt",
+    "gender": "der",
+    "zh": "就业市场",
+    "en": "labor market [ˈleɪbər ˈmɑːrkɪt]; job market [dʒɑːb ˈmɑːrkɪt]"
+  },
+  {
+    "word": "Arbeitssprache",
+    "gender": "die",
+    "zh": "工作语言",
+    "en": "working language [ˈwɜːrkɪŋ ˈlæŋɡwɪdʒ]"
+  },
+  {
+    "word": "Aristokratie",
+    "gender": "die",
+    "zh": "贵族;贵族统治",
+    "en": "aristocracy [ˌærɪˈstɑːkrəsi]"
+  },
+  {
+    "word": "Denglish",
+    "gender": "das",
+    "zh": "德式英语",
+    "en": "Denglisch [ˈdɛŋlɪʃ]"
+  },
+  {
+    "word": "Design",
+    "gender": "das",
+    "zh": "设计",
+    "en": "design [dɪˈzaɪn]"
+  },
+  {
+    "word": "Fachsprache",
+    "gender": "die",
+    "zh": "专业语言;术语",
+    "en": "technical language [ˈteknɪkl ˈlæŋɡwɪdʒ]; jargon [ˈdʒɑːrɡən]"
+  },
+  {
+    "word": "Feierabend",
+    "gender": "der",
+    "zh": "下班;收工",
+    "en": "end of the workday [ɛnd əv ðə ˈwɜːrkdeɪ]"
+  },
+  {
+    "word": "Geschäftsidee",
+    "gender": "die",
+    "zh": "商业构想",
+    "en": "business idea [ˈbɪznəs aɪˈdiːə]"
+  },
+  {
+    "word": "Haustausch",
+    "gender": "der",
+    "zh": "房屋交换",
+    "en": "house swap [haʊs swɑːp]"
+  },
+  {
+    "word": "Hochschule",
+    "gender": "die",
+    "zh": "高等院校",
+    "en": "university of applied sciences [ˌjuːnɪˈvɜːrsəti əv əˈplaɪd ˈsaɪənsɪz]; college [ˈkɑːlɪdʒ]"
+  },
+  {
+    "word": "Imbiss",
+    "gender": "der",
+    "zh": "小吃店;快餐店",
+    "en": "snack bar [snæk bɑːr]; fast food stand [fæst fuːd stænd]"
+  },
+  {
+    "word": "Informatikstudent",
+    "gender": "der",
+    "zh": "计算机专业学生",
+    "en": "computer science student [kəmˈpjuːtər ˈsaɪəns ˈstuːdnt]"
+  },
+  {
+    "word": "Informationsbroschüre",
+    "gender": "die",
+    "zh": "信息宣传册",
+    "en": "information brochure [ˌɪnfərˈmeɪʃn broʊˈʃʊr]"
+  },
+  {
+    "word": "Institutsleiter",
+    "gender": "der",
+    "zh": "学院院长;机构负责人",
+    "en": "institute director [ˈɪnstɪtuːt dəˈrektər]; head of the institute [hed əv ði ˈɪnstɪtuːt]"
+  },
+  {
+    "word": "Integrationskurs",
+    "gender": "der",
+    "zh": "融入课程",
+    "en": "integration course [ˌɪntɪˈɡreɪʃn kɔːrs]"
+  },
+  {
+    "word": "Katastrophe",
+    "gender": "die",
+    "zh": "灾难",
+    "en": "catastrophe [kəˈtæstrəfi]; disaster [dɪˈzæstər]"
+  },
+  {
+    "word": "Kolonialzeit",
+    "gender": "die",
+    "zh": "殖民时期",
+    "en": "colonial period [kəˈloʊniəl ˈpɪriəd]"
+  },
+  {
+    "word": "Kommentar",
+    "gender": "der",
+    "zh": "评论",
+    "en": "comment [ˈkɑːment]"
+  },
+  {
+    "word": "Kommission",
+    "gender": "die",
+    "zh": "委员会",
+    "en": "commission [kəˈmɪʃn]; committee [kəˈmɪti]"
+  },
+  {
+    "word": "Krankheit",
+    "gender": "die",
+    "zh": "疾病",
+    "en": "illness [ˈɪlnəs]; disease [dɪˈziːz]"
+  },
+  {
+    "word": "Kursteilnehmer",
+    "gender": "der",
+    "zh": "课程学员",
+    "en": "course participant [kɔːrs pɑːrˈtɪsɪpənt]"
+  },
+  {
+    "word": "Kursteilnehmerin",
+    "gender": "die",
+    "zh": "女课程学员",
+    "en": "female course participant [ˈfiːmeɪl kɔːrs pɑːrˈtɪsɪpənt]"
+  },
+  {
+    "word": "Lerner",
+    "gender": "der",
+    "zh": "学习者",
+    "en": "learner [ˈlɜːrnər]"
+  },
+  {
+    "word": "Lernhilfe",
+    "gender": "die",
+    "zh": "学习辅助",
+    "en": "learning aid [ˈlɜːrnɪŋ eɪd]"
+  },
+  {
+    "word": "Lettisch",
+    "gender": "das",
+    "zh": "拉脱维亚语",
+    "en": "Latvian [ˈlætviən]"
+  },
+  {
+    "word": "Lingua",
+    "gender": "die",
+    "zh": "语言",
+    "en": "language [ˈlæŋɡwɪdʒ]"
+  },
+  {
+    "word": "Masterarbeit",
+    "gender": "die",
+    "zh": "硕士论文",
+    "en": "master's thesis [ˈmæstərz ˈθiːsɪs]"
+  },
+  {
+    "word": "Masterstudium",
+    "gender": "das",
+    "zh": "硕士学业",
+    "en": "master's degree program [ˈmæstərz dɪˈɡriː ˈproʊɡræm]"
+  },
+  {
+    "word": "Migrant",
+    "gender": "der",
+    "zh": "移民",
+    "en": "migrant [ˈmaɪɡrənt]"
+  },
+  {
+    "word": "Ort",
+    "gender": "der",
+    "zh": "地方;地点",
+    "en": "place [pleɪs]; location [loʊˈkeɪʃn]"
+  },
+  {
+    "word": "Philosoph",
+    "gender": "der",
+    "zh": "哲学家",
+    "en": "philosopher [fəˈlɑːsəfər]"
+  },
+  {
+    "word": "Plattform",
+    "gender": "die",
+    "zh": "平台",
+    "en": "platform [ˈplætfɔːrm]"
+  },
+  {
+    "word": "Point",
+    "gender": "der",
+    "zh": "点;要点",
+    "en": "point [pɔɪnt]"
+  },
+  {
+    "word": "Rumänisch",
+    "gender": "das",
+    "zh": "罗马尼亚语",
+    "en": "Romanian [roʊˈmeɪniən]"
+  },
+  {
+    "word": "Schuster",
+    "gender": "der",
+    "zh": "鞋匠",
+    "en": "shoemaker [ˈʃuːmeɪkər]; cobbler [ˈkɑːblər]"
+  },
+  {
+    "word": "Schülerin",
+    "gender": "die",
+    "zh": "女学生",
+    "en": "female pupil [ˈfiːmeɪl ˈpjuːpl]; female student [ˈfiːmeɪl ˈstuːdnt]"
+  },
+  {
+    "word": "Simultanübersetzer",
+    "gender": "der",
+    "zh": "同声传译员",
+    "en": "simultaneous interpreter [ˌsaɪmlˈteɪniəs ɪnˈtɜːrprətər]"
+  },
+  {
+    "word": "Snack",
+    "gender": "der",
+    "zh": "小吃;点心",
+    "en": "snack [snæk]"
+  },
+  {
+    "word": "Sprachservice",
+    "gender": "der",
+    "zh": "语言服务",
+    "en": "language service [ˈlæŋɡwɪdʒ ˈsɜːrvɪs]"
+  },
+  {
+    "word": "Studierende",
+    "gender": "der",
+    "zh": "大学生",
+    "en": "student [ˈstuːdnt]"
+  },
+  {
+    "word": "Tausch",
+    "gender": "der",
+    "zh": "交换",
+    "en": "exchange [ɪksˈtʃeɪndʒ]; swap [swɑːp]"
+  },
+  {
+    "word": "Tauschpartner",
+    "gender": "der",
+    "zh": "交换伙伴",
+    "en": "exchange partner [ɪksˈtʃeɪndʒ ˈpɑːrtnər]"
+  },
+  {
+    "word": "Thema",
+    "gender": "das",
+    "zh": "主题;话题",
+    "en": "topic [ˈtɑːpɪk]; theme [θiːm]"
+  },
+  {
+    "word": "Theologe",
+    "gender": "der",
+    "zh": "神学家",
+    "en": "theologian [ˌθiːəˈloʊdʒən]"
+  },
+  {
+    "word": "Unterschied",
+    "gender": "der",
+    "zh": "区别;差异",
+    "en": "difference [ˈdɪfrəns]"
+  },
+  {
+    "word": "Vorteil",
+    "gender": "der",
+    "zh": "优势;好处",
+    "en": "advantage [ədˈvæntɪdʒ]; benefit [ˈbenɪfɪt]"
+  },
+  {
+    "word": "Westeuropa",
+    "gender": "das",
+    "zh": "西欧",
+    "en": "Western Europe [ˈwestərn ˈjʊrəp]"
+  },
+  {
+    "word": "Wissenschaft",
+    "gender": "die",
+    "zh": "科学;学术",
+    "en": "science [ˈsaɪəns]; scholarship [ˈskɑːlərʃɪp]"
+  },
+  {
+    "word": "Überschrift",
+    "gender": "die",
+    "zh": "标题",
+    "en": "headline [ˈhedlaɪn]; heading [ˈhedɪŋ]"
+  },
+  {
+    "word": "Übersetzen",
+    "gender": "das",
+    "zh": "翻译",
+    "en": "translating [ˈtrænsleɪtɪŋ]; translation [trænsˈleɪʃn]"
+  },
+  {
+    "word": "Übersetzung",
+    "gender": "die",
+    "zh": "翻译;译文",
+    "en": "translation [trænsˈleɪʃn]"
+  }
+]

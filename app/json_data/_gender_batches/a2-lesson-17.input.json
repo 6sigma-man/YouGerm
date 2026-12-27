@@ -1,0 +1,422 @@
+[
+  {
+    "word": "Abreise",
+    "gender": "die",
+    "zh": "出发;启程",
+    "en": "departure [dɪˈpɑːrtʃər]"
+  },
+  {
+    "word": "Advent",
+    "gender": "der",
+    "zh": "将临期;降临节",
+    "en": "Advent [ˈædvɛnt]"
+  },
+  {
+    "word": "Arbeiter",
+    "gender": "der",
+    "zh": "工人",
+    "en": "worker [ˈwɜːrkər]"
+  },
+  {
+    "word": "Arbeitsorte",
+    "gender": "die",
+    "zh": "工作地点",
+    "en": "workplaces [ˈwɜːrkpleɪsɪz]"
+  },
+  {
+    "word": "Aufgaben",
+    "gender": "die",
+    "zh": "任务",
+    "en": "tasks [tæsks]; exercises [ˈɛksərsaɪzɪz]"
+  },
+  {
+    "word": "Aufstiegschancen",
+    "gender": "die",
+    "zh": "晋升机会",
+    "en": "promotion opportunities [prəˈmoʊʃən ˌɒpərˈtuːnɪtiz]"
+  },
+  {
+    "word": "Bahnschienen",
+    "gender": "die",
+    "zh": "铁轨",
+    "en": "rails [reɪlz]; train tracks [treɪn træks]"
+  },
+  {
+    "word": "Betten",
+    "gender": "die",
+    "zh": "床",
+    "en": "beds [bɛdz]"
+  },
+  {
+    "word": "Boxen",
+    "gender": "das",
+    "zh": "拳击",
+    "en": "boxing [ˈbɒksɪŋ]"
+  },
+  {
+    "word": "Bratapfel",
+    "gender": "der",
+    "zh": "烤苹果",
+    "en": "baked apple [beɪkt ˈæpəl]"
+  },
+  {
+    "word": "Daten",
+    "gender": "die",
+    "zh": "数据",
+    "en": "data [ˈdeɪtə]"
+  },
+  {
+    "word": "Dessert",
+    "gender": "das",
+    "zh": "餐后甜点",
+    "en": "dessert [dɪˈzɜːrt]"
+  },
+  {
+    "word": "Einkaufszentren",
+    "gender": "die",
+    "zh": "购物中心",
+    "en": "shopping centers [ˈʃɒpɪŋ ˈsɛntərz]"
+  },
+  {
+    "word": "Eisenbahn",
+    "gender": "die",
+    "zh": "铁路;火车",
+    "en": "railway [ˈreɪlweɪ]; train [treɪn]"
+  },
+  {
+    "word": "Fehler",
+    "gender": "der",
+    "zh": "错误",
+    "en": "mistake [mɪˈsteɪk]; error [ˈɛrər]"
+  },
+  {
+    "word": "Ferienjob",
+    "gender": "der",
+    "zh": "假期工作",
+    "en": "holiday job [ˈhɒlɪdeɪ dʒɒb]"
+  },
+  {
+    "word": "Geburtstagsliedes",
+    "gender": "das",
+    "zh": "生日歌",
+    "en": "birthday song [ˈbɜːrθdeɪ sɔŋ]"
+  },
+  {
+    "word": "Gepäcktransport",
+    "gender": "der",
+    "zh": "行李运输",
+    "en": "luggage transport [ˈlʌɡɪdʒ ˈtrænspɔːrt]"
+  },
+  {
+    "word": "Glühwein",
+    "gender": "der",
+    "zh": "热红酒",
+    "en": "mulled wine [mʌld waɪn]"
+  },
+  {
+    "word": "Golf",
+    "gender": "das",
+    "zh": "高尔夫球",
+    "en": "golf [ɡɒlf]"
+  },
+  {
+    "word": "Hase",
+    "gender": "der",
+    "zh": "兔子;野兔",
+    "en": "hare [hɛr]; rabbit [ˈræbɪt]"
+  },
+  {
+    "word": "Hektik",
+    "gender": "die",
+    "zh": "忙乱;匆忙",
+    "en": "hectic rush [ˈhɛktɪk rʌʃ]; hustle [ˈhʌsəl]"
+  },
+  {
+    "word": "Hexe",
+    "gender": "die",
+    "zh": "女巫",
+    "en": "witch [wɪtʃ]"
+  },
+  {
+    "word": "Hotelbetrieb",
+    "gender": "der",
+    "zh": "酒店经营;酒店企业",
+    "en": "hotel business [hoʊˈtɛl ˈbɪznəs]; hotel operation [hoʊˈtɛl ˌɒpəˈreɪʃən]"
+  },
+  {
+    "word": "Hotelfachfrau",
+    "gender": "die",
+    "zh": "酒店专业女职员",
+    "en": "hotel specialist female [hoʊˈtɛl ˈspɛʃəlɪst ˈfiːmeɪl]"
+  },
+  {
+    "word": "Hotelfachleute",
+    "gender": "die",
+    "zh": "酒店专业人员",
+    "en": "hotel specialists [hoʊˈtɛl ˈspɛʃəlɪsts]"
+  },
+  {
+    "word": "Hotelkaufmann",
+    "gender": "der",
+    "zh": "酒店管理商人",
+    "en": "hotel management businessman [hoʊˈtɛl ˈmænɪdʒmənt ˈbɪznəsmæn]"
+  },
+  {
+    "word": "Hügel",
+    "gender": "der",
+    "zh": "小山;丘陵",
+    "en": "hill [hɪl]"
+  },
+  {
+    "word": "Kaltspeisen",
+    "gender": "die",
+    "zh": "冷盘",
+    "en": "cold dishes [koʊld ˈdɪʃɪz]"
+  },
+  {
+    "word": "Kaufrausch",
+    "gender": "der",
+    "zh": "购物狂潮;购买欲",
+    "en": "spending spree [ˈspɛndɪŋ spriː]"
+  },
+  {
+    "word": "Kinderlied",
+    "gender": "das",
+    "zh": "儿童歌曲",
+    "en": "children's song [ˈtʃɪldrənz sɔŋ]"
+  },
+  {
+    "word": "Knabe",
+    "gender": "der",
+    "zh": "男孩",
+    "en": "boy [bɔɪ]"
+  },
+  {
+    "word": "Küchenchef",
+    "gender": "der",
+    "zh": "厨师长",
+    "en": "head chef [hɛd ʃɛf]"
+  },
+  {
+    "word": "Küchenteam",
+    "gender": "das",
+    "zh": "厨房团队",
+    "en": "kitchen team [ˈkɪtʃən tiːm]"
+  },
+  {
+    "word": "Lichtlein",
+    "gender": "das",
+    "zh": "小灯;小光",
+    "en": "little light [ˈlɪtl laɪt]"
+  },
+  {
+    "word": "Lieblingsrestaurant",
+    "gender": "das",
+    "zh": "最喜欢的餐厅",
+    "en": "favorite restaurant [ˈfeɪvərɪt ˈrɛstərɒnt]"
+  },
+  {
+    "word": "Luft",
+    "gender": "die",
+    "zh": "空气",
+    "en": "air [ɛr]"
+  },
+  {
+    "word": "Marzipan",
+    "gender": "das",
+    "zh": "杏仁糖膏",
+    "en": "marzipan [ˈmɑːrzɪpæn]"
+  },
+  {
+    "word": "Melodie",
+    "gender": "die",
+    "zh": "旋律;曲调",
+    "en": "melody [ˈmɛlədi]; tune [tuːn]"
+  },
+  {
+    "word": "Mittelpunkt",
+    "gender": "der",
+    "zh": "中心;焦点",
+    "en": "center [ˈsɛntər]; focus [ˈfoʊkəs]"
+  },
+  {
+    "word": "Museen",
+    "gender": "die",
+    "zh": "博物馆",
+    "en": "museums [mjuˈziːəmz]"
+  },
+  {
+    "word": "Ofen",
+    "gender": "der",
+    "zh": "烤箱;炉子",
+    "en": "oven [ˈʌvən]; stove [stoʊv]"
+  },
+  {
+    "word": "Plätzchen",
+    "gender": "das",
+    "zh": "小饼干;曲奇",
+    "en": "cookie [ˈkʊki]; biscuit [ˈbɪskɪt]"
+  },
+  {
+    "word": "Priester",
+    "gender": "der",
+    "zh": "神父;牧师",
+    "en": "priest [priːst]"
+  },
+  {
+    "word": "Restaurantfachfrau",
+    "gender": "die",
+    "zh": "餐饮专业女职员",
+    "en": "restaurant specialist female [ˈrɛstərɒnt ˈspɛʃəlɪst ˈfiːmeɪl]"
+  },
+  {
+    "word": "Ruh",
+    "gender": "die",
+    "zh": "安静;休息",
+    "en": "rest [rɛst]; quiet [ˈkwaɪət]"
+  },
+  {
+    "word": "Saucen",
+    "gender": "die",
+    "zh": "酱汁",
+    "en": "sauces [ˈsɔːsɪz]"
+  },
+  {
+    "word": "Schiffspropeller",
+    "gender": "der",
+    "zh": "船用螺旋桨",
+    "en": "ship propeller [ʃɪp prəˈpelə]"
+  },
+  {
+    "word": "Schildkröte",
+    "gender": "die",
+    "zh": "乌龟",
+    "en": "turtle [ˈtɜːrtəl]; tortoise [ˈtɔːrtəs]"
+  },
+  {
+    "word": "Schneeschuhe",
+    "gender": "die",
+    "zh": "雪鞋",
+    "en": "snowshoes [ˈsnoʊʃuːz]"
+  },
+  {
+    "word": "Skifahren",
+    "gender": "das",
+    "zh": "滑雪",
+    "en": "skiing [ˈskiːɪŋ]"
+  },
+  {
+    "word": "Skischule",
+    "gender": "die",
+    "zh": "滑雪学校",
+    "en": "ski school [skiː skuːl]"
+  },
+  {
+    "word": "Speisen",
+    "gender": "die",
+    "zh": "菜肴",
+    "en": "dishes [ˈdɪʃɪz]; foods [fuːdz]"
+  },
+  {
+    "word": "Speiseplan",
+    "gender": "der",
+    "zh": "菜单;食谱",
+    "en": "menu [ˈmɛnjuː]"
+  },
+  {
+    "word": "Stille",
+    "gender": "die",
+    "zh": "安静;寂静",
+    "en": "silence [ˈsaɪləns]; stillness [ˈstɪlnəs]"
+  },
+  {
+    "word": "Streichholzkästchen",
+    "gender": "das",
+    "zh": "火柴盒",
+    "en": "matchbox [ˈmætʃbɒks]"
+  },
+  {
+    "word": "Süßspeisen",
+    "gender": "die",
+    "zh": "甜点",
+    "en": "sweet dishes [swiːt ˈdɪʃɪz]; desserts [dɪˈzɜːrts]"
+  },
+  {
+    "word": "Tourismus",
+    "gender": "der",
+    "zh": "旅游业",
+    "en": "tourism [ˈtʊrɪzəm]"
+  },
+  {
+    "word": "Tätigkeiten",
+    "gender": "die",
+    "zh": "活动",
+    "en": "activities [ækˈtɪvɪtiz]"
+  },
+  {
+    "word": "Verkleidung",
+    "gender": "die",
+    "zh": "化装;伪装",
+    "en": "costume [ˈkɒstjuːm]; disguise [dɪsˈɡaɪz]"
+  },
+  {
+    "word": "Viertaktmotor",
+    "gender": "der",
+    "zh": "四冲程发动机",
+    "en": "four stroke engine [fɔːr stroʊk ˈɛndʒɪn]"
+  },
+  {
+    "word": "Vorweihnachtszeit",
+    "gender": "die",
+    "zh": "圣诞节前的时间",
+    "en": "pre Christmas season [priː ˈkrɪsməs ˈsiːzən]"
+  },
+  {
+    "word": "Weihnachtsgebäck",
+    "gender": "das",
+    "zh": "圣诞糕点",
+    "en": "Christmas cookies [ˈkrɪsməs ˈkʊkiz]; Christmas pastries [ˈkrɪsməs ˈpeɪstriz]"
+  },
+  {
+    "word": "Weihnachtsmärkte",
+    "gender": "die",
+    "zh": "圣诞市场",
+    "en": "Christmas markets [ˈkrɪsməs ˈmɑːrkɪts]"
+  },
+  {
+    "word": "Weihnachtsvorbereitungen",
+    "gender": "die",
+    "zh": "圣诞准备",
+    "en": "Christmas preparations [ˈkrɪsməs ˌprɛpəˈreɪʃənz]"
+  },
+  {
+    "word": "Werdegang",
+    "gender": "der",
+    "zh": "职业经历;发展历程",
+    "en": "career path [kəˈrɪr pæθ]; professional history [prəˈfɛʃənl ˈhɪstəri]"
+  },
+  {
+    "word": "Wortfamilie",
+    "gender": "die",
+    "zh": "词族",
+    "en": "word family [wɜːrd ˈfæməli]"
+  },
+  {
+    "word": "Wörter",
+    "gender": "die",
+    "zh": "词",
+    "en": "words [wɜːrdz]"
+  },
+  {
+    "word": "Zaun",
+    "gender": "der",
+    "zh": "篱笆;栅栏",
+    "en": "fence [fɛns]"
+  },
+  {
+    "word": "Zutaten",
+    "gender": "die",
+    "zh": "原料",
+    "en": "ingredients [ɪnˈɡriːdiənts]"
+  }
+]

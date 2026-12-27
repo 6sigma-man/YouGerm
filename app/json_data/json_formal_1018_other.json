@@ -1,0 +1,807 @@
+[
+  {
+    "german_word": "und",
+    "word_class": "conjunction",
+    "module": "a1-start-in-german",
+    "phonetic": "[ʊnt]",
+    "meaning_zh": "和",
+    "meaning_en": "and [ænd]",
+    "single_format": "und [ʊnt]",
+    "example": {
+      "de": "Ich habe einen Bruder und eine Schwester.",
+      "phonetic": "[ɪç ˈhaːbə ˈaɪ̯nən ˈbʁuːdɐ ʊnt ˈaɪ̯nə ˈʃvɛstɐ]",
+      "zh": "我有一个兄弟和一个姐妹。",
+      "en": "I have a brother and a sister."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "并列连词，连接并列成分。",
+      "note_en": "Coordinating conjunction; connects parallel elements."
+    }
+  },
+  {
+    "german_word": "zuerst",
+    "word_class": "adverb",
+    "module": "a1-start-in-german",
+    "phonetic": "[t͡suˈʔeːɐ̯st]",
+    "meaning_zh": "首先",
+    "meaning_en": "first [fɜːst]; at first [ət fɜːst]",
+    "single_format": "zuerst [t͡suˈʔeːɐ̯st]",
+    "example": {
+      "de": "Zuerst lerne ich die Vokabeln, dann mache ich die Übungen.",
+      "phonetic": "[t͡suˈʔeːɐ̯st ˈlɛʁnə ɪç diː voˈkaːbl̩n dan ˈmaxə ɪç diː ˈyːbʊŋən]",
+      "zh": "我先背单词，然后做练习。",
+      "en": "First I learn the vocabulary, then I do the exercises."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "不可分级副词。",
+      "note_en": "Non-gradable adverb."
+    }
+  },
+  {
+    "german_word": "dann",
+    "word_class": "adverb",
+    "module": "a1-start-in-german",
+    "phonetic": "[dan]",
+    "meaning_zh": "然后",
+    "meaning_en": "then [ðen]",
+    "single_format": "dann [dan]",
+    "example": {
+      "de": "Zuerst lesen wir den Text, dann beantworten wir die Fragen.",
+      "phonetic": "[t͡suˈʔeːɐ̯st ˈleːzn̩ viːɐ̯ deːn tɛkst dan bəˈʔantvɔʁtn̩ viːɐ̯ diː ˈfʁaːɡn̩]",
+      "zh": "我们先读课文，然后回答问题。",
+      "en": "First we read the text, then we answer the questions."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "不可分级副词。",
+      "note_en": "Non-gradable adverb."
+    }
+  },
+  {
+    "german_word": "zu",
+    "word_class": "preposition",
+    "module": "a1-start-in-german",
+    "phonetic": "[t͡suː]",
+    "meaning_zh": "到；在；太",
+    "meaning_en": "to [tuː]; at [æt]; too [tuː]",
+    "single_format": "zu [t͡suː]",
+    "example": {
+      "de": "Ich gehe zu Fuß zur Schule.",
+      "phonetic": "[ɪç ˈɡeːə t͡suː fuːs t͡suːɐ̯ ˈʃuːlə]",
+      "zh": "我步行去学校。",
+      "en": "I walk to school."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "介词/副词；常见搭配 zu Hause、zu Fuß。",
+      "note_en": "Preposition/adverb; common phrases zu Hause, zu Fuß."
+    }
+  },
+  {
+    "german_word": "auf",
+    "word_class": "preposition",
+    "module": "a1-start-in-german",
+    "phonetic": "[aʊ̯f]",
+    "meaning_zh": "在……上面；到……上面；用",
+    "meaning_en": "on [ɒn]; onto [ˈɒntuː]; in [ɪn]",
+    "single_format": "auf [aʊ̯f]",
+    "example": {
+      "de": "Sprechen Sie bitte auf Deutsch.",
+      "phonetic": "[ˈʃpʁɛçn̩ ziː ˈbɪtə aʊ̯f dɔɪ̯tʃ]",
+      "zh": "请用德语说。",
+      "en": "Please speak in German."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "介词/副词；常见搭配 auf Deutsch、auf dem Tisch。",
+      "note_en": "Preposition/adverb; common phrases auf Deutsch, auf dem Tisch."
+    }
+  },
+  {
+    "german_word": "hier",
+    "word_class": "adverb",
+    "module": "a1-start-in-german",
+    "phonetic": "[hiːɐ̯]",
+    "meaning_zh": "这里",
+    "meaning_en": "here [hɪə]",
+    "single_format": "hier [hiːɐ̯]",
+    "example": {
+      "de": "Hier ist mein Arbeitsplatz.",
+      "phonetic": "[hiːɐ̯ ɪst maɪ̯n ˈaʁbaɪ̯tsplat͡s]",
+      "zh": "这里是我的工作位置。",
+      "en": "Here is my workplace."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "不可分级副词。",
+      "note_en": "Non-gradable adverb."
+    }
+  },
+  {
+    "german_word": "sich",
+    "word_class": "pronoun",
+    "module": "a1-start-in-german",
+    "phonetic": "[zɪç]",
+    "meaning_zh": "自己",
+    "meaning_en": "oneself [wʌnˈself]",
+    "single_format": "sich [zɪç]",
+    "example": {
+      "de": "Darf ich mich vorstellen?",
+      "phonetic": "[daʁf ɪç mɪç ˈfoːɐ̯ʃtɛlən]",
+      "zh": "我可以自我介绍一下吗？",
+      "en": "May I introduce myself?"
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "反身代词；变格形式 mich/mir/dich/dir/uns/euch/sich。",
+      "note_en": "Reflexive pronoun; inflected forms mich/mir/dich/dir/uns/euch/sich."
+    }
+  },
+  {
+    "german_word": "im",
+    "word_class": "preposition",
+    "module": "a1-start-in-german",
+    "phonetic": "[ɪm]",
+    "meaning_zh": "在……里",
+    "meaning_en": "in the [ɪn ðə]",
+    "single_format": "im [ɪm]",
+    "example": {
+      "de": "Im Kurs sind zwölf Teilnehmer.",
+      "phonetic": "[ɪm kʊʁs zɪnt t͡svœlf ˈtaɪ̯lneːmɐ]",
+      "zh": "课程里有十二名学员。",
+      "en": "There are twelve participants in the course."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "in + dem 的缩合形式",
+      "note_zh": "介词 in 与定冠词 dem 的缩合。",
+      "note_en": "Contraction of the preposition in and the definite article dem."
+    }
+  },
+  {
+    "german_word": "oder",
+    "word_class": "conjunction",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈoːdɐ]",
+    "meaning_zh": "或者",
+    "meaning_en": "or [ɔː]",
+    "single_format": "oder [ˈoːdɐ]",
+    "example": {
+      "de": "Möchtest du Tee oder Kaffee?",
+      "phonetic": "[ˈmœçtəst duː teː ˈoːdɐ ˈkafe]",
+      "zh": "你想喝茶还是咖啡？",
+      "en": "Would you like tea or coffee?"
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "并列连词。",
+      "note_en": "Coordinating conjunction."
+    }
+  },
+  {
+    "german_word": "mit",
+    "word_class": "preposition",
+    "module": "a1-start-in-german",
+    "phonetic": "[mɪt]",
+    "meaning_zh": "和；用",
+    "meaning_en": "with [wɪð]",
+    "single_format": "mit [mɪt]",
+    "example": {
+      "de": "Üben Sie mit Ihrem Partner.",
+      "phonetic": "[ˈyːbn̩ ziː mɪt ˈiːʁəm ˈpaʁtnɐ]",
+      "zh": "和您的搭档一起练习。",
+      "en": "Practise with your partner."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "介词，支配第三格（Dativ）。",
+      "note_en": "Preposition governing the dative case."
+    }
+  },
+  {
+    "german_word": "welchen",
+    "word_class": "pronoun",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈvɛlçn̩]",
+    "meaning_zh": "哪一个",
+    "meaning_en": "which [wɪtʃ]",
+    "single_format": "welchen [ˈvɛlçn̩]",
+    "example": {
+      "de": "Welchen Kurs besuchst du?",
+      "phonetic": "[ˈvɛlçn̩ kʊʁs bəˈzuːxst duː]",
+      "zh": "你上哪个课程？",
+      "en": "Which course are you taking?"
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "疑问词 welch- 的变格形式（阳性第四格）。",
+      "note_en": "Inflected form of the interrogative welch- (masculine accusative)."
+    }
+  },
+  {
+    "german_word": "meinem",
+    "word_class": "pronoun",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈmaɪ̯nəm]",
+    "meaning_zh": "我的",
+    "meaning_en": "my [maɪ]",
+    "single_format": "meinem [ˈmaɪ̯nəm]",
+    "example": {
+      "de": "In meinem Alltag lerne ich jeden Tag Deutsch.",
+      "phonetic": "[ɪn ˈmaɪ̯nəm ˈaltaːk ˈlɛʁnə ɪç ˈjeːdən taːk dɔɪ̯tʃ]",
+      "zh": "在我的日常生活中，我每天学德语。",
+      "en": "In my everyday life, I learn German every day."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "物主代词 mein 的第三格形式（阳性/中性）。",
+      "note_en": "Dative form of the possessive pronoun mein (masculine/neuter)."
+    }
+  },
+  {
+    "german_word": "der",
+    "word_class": "article",
+    "module": "a1-start-in-german",
+    "phonetic": "[deːɐ̯]",
+    "meaning_zh": "这；那（定冠词，阳性第一格）",
+    "meaning_en": "the [ðə] (definite article, masculine nominative)",
+    "single_format": "der [deːɐ̯]",
+    "example": {
+      "de": "Der Mann ist mein Lehrer.",
+      "phonetic": "[deːɐ̯ man ɪst maɪ̯n ˈleːʁɐ]",
+      "zh": "这个男人是我的老师。",
+      "en": "The man is my teacher."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "定冠词；变格形式 der/die/das/den/dem/des。",
+      "note_en": "Definite article; inflected forms der/die/das/den/dem/des."
+    }
+  },
+  {
+    "german_word": "die",
+    "word_class": "article",
+    "module": "a1-start-in-german",
+    "phonetic": "[diː]",
+    "meaning_zh": "这；那（定冠词，阴性/复数第一格）",
+    "meaning_en": "the [ðə] (definite article, feminine/plural nominative)",
+    "single_format": "die [diː]",
+    "example": {
+      "de": "Die Frau wohnt in Berlin.",
+      "phonetic": "[diː fʁaʊ̯ voːnt ɪn bɛʁˈliːn]",
+      "zh": "这个女人住在柏林。",
+      "en": "The woman lives in Berlin."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "定冠词；阴性单数及复数第一格/第四格。",
+      "note_en": "Definite article; feminine singular and plural nominative/accusative."
+    }
+  },
+  {
+    "german_word": "das",
+    "word_class": "article",
+    "module": "a1-start-in-german",
+    "phonetic": "[das]",
+    "meaning_zh": "这；那（定冠词，中性第一格/第四格）",
+    "meaning_en": "the [ðə] (definite article, neuter nominative/accusative)",
+    "single_format": "das [das]",
+    "example": {
+      "de": "Das Kind spielt im Garten.",
+      "phonetic": "[das kɪnt ʃpiːlt ɪm ˈɡaʁtn̩]",
+      "zh": "这个孩子在花园里玩。",
+      "en": "The child is playing in the garden."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "定冠词；中性单数第一格/第四格。",
+      "note_en": "Definite article; neuter singular nominative/accusative."
+    }
+  },
+  {
+    "german_word": "wann",
+    "word_class": "adverb",
+    "module": "a1-start-in-german",
+    "phonetic": "[van]",
+    "meaning_zh": "什么时候；何时",
+    "meaning_en": "when [wen]",
+    "single_format": "wann [van]",
+    "example": {
+      "de": "Wann gehen Sie nach Hause?",
+      "phonetic": "[van ˈɡeːən ziː naːx ˈhaʊzə]",
+      "zh": "您什么时候回家？",
+      "en": "When are you going home?"
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "疑问副词，不可分级。",
+      "note_en": "Interrogative adverb; non-gradable."
+    }
+  },
+  {
+    "german_word": "wo",
+    "word_class": "adverb",
+    "module": "a1-start-in-german",
+    "phonetic": "[voː]",
+    "meaning_zh": "哪里；在何处",
+    "meaning_en": "where [weə]",
+    "single_format": "wo [voː]",
+    "example": {
+      "de": "Wo wohnen Sie?",
+      "phonetic": "[voː ˈvoːnən ziː]",
+      "zh": "您住在哪里？",
+      "en": "Where do you live?"
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "疑问副词，不可分级。",
+      "note_en": "Interrogative adverb; non-gradable."
+    }
+  },
+  {
+    "german_word": "Wie",
+    "word_class": "adverb",
+    "module": "a1-start-in-german",
+    "phonetic": "[viː]",
+    "meaning_zh": "怎样；如何；多么",
+    "meaning_en": "how [haʊ]",
+    "single_format": "Wie [viː]",
+    "example": {
+      "de": "Wie geht es Ihnen?",
+      "phonetic": "[viː ɡeːt ɛs ˈiːnən]",
+      "zh": "您好吗？",
+      "en": "How are you?"
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "疑问副词，不可分级。",
+      "note_en": "Interrogative adverb; non-gradable."
+    }
+  },
+  {
+    "german_word": "Woher",
+    "word_class": "adverb",
+    "module": "a1-start-in-german",
+    "phonetic": "[voˈheːɐ̯]",
+    "meaning_zh": "从哪里；从何处",
+    "meaning_en": "where from [weə frɒm]",
+    "single_format": "Woher [voˈheːɐ̯]",
+    "example": {
+      "de": "Woher kommen Sie?",
+      "phonetic": "[voˈheːɐ̯ ˈkɔmən ziː]",
+      "zh": "您来自哪里？",
+      "en": "Where do you come from?"
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "疑问副词，不可分级。",
+      "note_en": "Interrogative adverb; non-gradable."
+    }
+  },
+  {
+    "german_word": "Wohin",
+    "word_class": "adverb",
+    "module": "a1-start-in-german",
+    "phonetic": "[voˈhɪn]",
+    "meaning_zh": "去哪里；往何处",
+    "meaning_en": "where to [weə tuː]",
+    "single_format": "Wohin [voˈhɪn]",
+    "example": {
+      "de": "Wohin geht ihr?",
+      "phonetic": "[voˈhɪn ɡeːt iːɐ̯]",
+      "zh": "你们去哪里？",
+      "en": "Where are you going?"
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "疑问副词，不可分级。",
+      "note_en": "Interrogative adverb; non-gradable."
+    }
+  },
+  {
+    "german_word": "Wer",
+    "word_class": "pronoun",
+    "module": "a1-start-in-german",
+    "phonetic": "[veːɐ̯]",
+    "meaning_zh": "谁",
+    "meaning_en": "who [huː]",
+    "single_format": "Wer [veːɐ̯]",
+    "example": {
+      "de": "Wer ist Ihre Deutschlehrerin?",
+      "phonetic": "[veːɐ̯ ɪst ˈiːʁə ˈdɔɪ̯tʃleːʁəʁɪn]",
+      "zh": "谁是您的德语老师？",
+      "en": "Who is your German teacher?"
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "疑问代词；变格 Wer/Wen/Wem/Wessen。",
+      "note_en": "Interrogative pronoun; inflected Wer/Wen/Wem/Wessen."
+    }
+  },
+  {
+    "german_word": "Was",
+    "word_class": "pronoun",
+    "module": "a1-start-in-german",
+    "phonetic": "[vas]",
+    "meaning_zh": "什么",
+    "meaning_en": "what [wɒt]",
+    "single_format": "Was [vas]",
+    "example": {
+      "de": "Was machen Sie hier?",
+      "phonetic": "[vas ˈmaxn̩ ziː hiːɐ̯]",
+      "zh": "您在这里做什么？",
+      "en": "What are you doing here?"
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "疑问代词，无变格。",
+      "note_en": "Interrogative pronoun; no inflection."
+    }
+  },
+  {
+    "german_word": "ein",
+    "word_class": "article",
+    "module": "a1-start-in-german",
+    "phonetic": "[aɪ̯n]",
+    "meaning_zh": "一个（不定冠词，阳性/中性第一格）",
+    "meaning_en": "a [ə]; an [ən] (indefinite article, masculine/neuter nominative)",
+    "single_format": "ein [aɪ̯n]",
+    "example": {
+      "de": "Das ist ein Buch.",
+      "phonetic": "[das ɪst aɪ̯n buːx]",
+      "zh": "这是一本书。",
+      "en": "This is a book."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "不定冠词；变格形式 ein/eine/einen/einem/einer。",
+      "note_en": "Indefinite article; inflected forms ein/eine/einen/einem/einer."
+    }
+  },
+  {
+    "german_word": "eine",
+    "word_class": "article",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈaɪ̯nə]",
+    "meaning_zh": "一个（不定冠词，阴性第一格/第四格）",
+    "meaning_en": "a [ə]; an [ən] (indefinite article, feminine nominative/accusative)",
+    "single_format": "eine [ˈaɪ̯nə]",
+    "example": {
+      "de": "Das ist eine Tasche.",
+      "phonetic": "[das ɪst ˈaɪ̯nə ˈtaʃə]",
+      "zh": "这是一个包。",
+      "en": "This is a bag."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "不定冠词；阴性单数第一格/第四格。",
+      "note_en": "Indefinite article; feminine singular nominative/accusative."
+    }
+  },
+  {
+    "german_word": "danke",
+    "word_class": "interjection",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈdaŋkə]",
+    "meaning_zh": "谢谢",
+    "meaning_en": "thanks [θæŋks]",
+    "single_format": "danke [ˈdaŋkə]",
+    "example": {
+      "de": "Danke für deine Hilfe!",
+      "phonetic": "[ˈdaŋkə fyːɐ̯ ˈdaɪ̯nə ˈhɪlfə]",
+      "zh": "谢谢你的帮助！",
+      "en": "Thanks for your help!"
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "感叹词；也作 danken 的第一人称单数现在时。",
+      "note_en": "Interjection; also first person singular present of danken."
+    }
+  },
+  {
+    "german_word": "nicht",
+    "word_class": "adverb",
+    "module": "a1-start-in-german",
+    "phonetic": "[nɪçt]",
+    "meaning_zh": "不；没有",
+    "meaning_en": "not [nɒt]",
+    "single_format": "nicht [nɪçt]",
+    "example": {
+      "de": "Ich komme nicht.",
+      "phonetic": "[ɪç ˈkɔmə nɪçt]",
+      "zh": "我不来。",
+      "en": "I am not coming."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "否定副词，不可分级。",
+      "note_en": "Negating adverb; non-gradable."
+    }
+  },
+  {
+    "german_word": "bei",
+    "word_class": "preposition",
+    "module": "a1-start-in-german",
+    "phonetic": "[baɪ̯]",
+    "meaning_zh": "在……旁；在……处",
+    "meaning_en": "at [æt]; by [baɪ]; with [wɪð]",
+    "single_format": "bei [baɪ̯]",
+    "example": {
+      "de": "Ich arbeite bei Lufthansa.",
+      "phonetic": "[ɪç ˈaʁbaɪ̯tə baɪ̯ ˈlʊfthanza]",
+      "zh": "我在汉莎航空工作。",
+      "en": "I work at Lufthansa."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "介词，支配第三格（Dativ）。",
+      "note_en": "Preposition governing the dative case."
+    }
+  },
+  {
+    "german_word": "zurück",
+    "word_class": "adverb",
+    "module": "a1-start-in-german",
+    "phonetic": "[t͡suˈʁʏk]",
+    "meaning_zh": "回来；向后",
+    "meaning_en": "back [bæk]",
+    "single_format": "zurück [t͡suˈʁʏk]",
+    "example": {
+      "de": "Ich komme gleich zurück.",
+      "phonetic": "[ɪç ˈkɔmə ɡlaɪ̯ç t͡suˈʁʏk]",
+      "zh": "我马上回来。",
+      "en": "I will be right back."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "方向副词，不可分级。",
+      "note_en": "Directional adverb; non-gradable."
+    }
+  },
+  {
+    "german_word": "sechsundzwanzig",
+    "word_class": "numeral",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈzɛksʊntˌt͡svant͡sɪç]",
+    "meaning_zh": "二十六",
+    "meaning_en": "twenty-six [ˌtwenti ˈsɪks]",
+    "single_format": "sechsundzwanzig [ˈzɛksʊntˌt͡svant͡sɪç]",
+    "example": {
+      "de": "Sie ist sechsundzwanzig Jahre alt.",
+      "phonetic": "[ziː ɪst ˈzɛksʊntˌt͡svant͡sɪç ˈjaːʁə alt]",
+      "zh": "她二十六岁。",
+      "en": "She is twenty-six years old."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "基数词。",
+      "note_en": "Cardinal number."
+    }
+  },
+  {
+    "german_word": "dreiundzwanzig",
+    "word_class": "numeral",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈdʁaɪ̯ʊntˌt͡svant͡sɪç]",
+    "meaning_zh": "二十三",
+    "meaning_en": "twenty-three [ˌtwenti ˈθriː]",
+    "single_format": "dreiundzwanzig [ˈdʁaɪ̯ʊntˌt͡svant͡sɪç]",
+    "example": {
+      "de": "Er ist dreiundzwanzig.",
+      "phonetic": "[eːɐ̯ ɪst ˈdʁaɪ̯ʊntˌt͡svant͡sɪç]",
+      "zh": "他二十三岁。",
+      "en": "He is twenty-three."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "基数词。",
+      "note_en": "Cardinal number."
+    }
+  },
+  {
+    "german_word": "bisschen",
+    "word_class": "pronoun",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈbɪsçən]",
+    "meaning_zh": "一点",
+    "meaning_en": "a little [ə ˈlɪtl]",
+    "single_format": "bisschen [ˈbɪsçən]",
+    "example": {
+      "de": "Ich spreche ein bisschen Deutsch.",
+      "phonetic": "[ɪç ˈʃpʁɛçə aɪ̯n ˈbɪsçən dɔɪ̯tʃ]",
+      "zh": "我会说一点德语。",
+      "en": "I speak a little German."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "不定代词/数量词，常与 ein 连用：ein bisschen。",
+      "note_en": "Indefinite pronoun/quantifier, often used with ein: ein bisschen."
+    }
+  },
+  {
+    "german_word": "neunundzwanzig",
+    "word_class": "numeral",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈnɔɪ̯nʊntˌt͡svant͡sɪç]",
+    "meaning_zh": "二十九",
+    "meaning_en": "twenty-nine [ˌtwenti ˈnaɪn]",
+    "single_format": "neunundzwanzig [ˈnɔɪ̯nʊntˌt͡svant͡sɪç]",
+    "example": {
+      "de": "Er ist neunundzwanzig Jahre alt.",
+      "phonetic": "[eːɐ̯ ɪst ˈnɔɪ̯nʊntˌt͡svant͡sɪç ˈjaːʁə alt]",
+      "zh": "他二十九岁。",
+      "en": "He is twenty-nine years old."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "基数词。",
+      "note_en": "Cardinal number."
+    }
+  },
+  {
+    "german_word": "Um",
+    "word_class": "preposition",
+    "module": "a1-start-in-german",
+    "phonetic": "[ʊm]",
+    "meaning_zh": "在……点；围绕",
+    "meaning_en": "at [æt]; around [əˈraʊnd]",
+    "single_format": "Um [ʊm]",
+    "example": {
+      "de": "Um zwanzig Uhr esse ich.",
+      "phonetic": "[ʊm ˈt͡svant͡sɪç uːɐ̯ ˈɛsə ɪç]",
+      "zh": "我八点吃饭。",
+      "en": "I eat at eight o'clock."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "介词，支配第四格（Akkusativ）；用于时间点。",
+      "note_en": "Preposition governing the accusative; used for points in time."
+    }
+  },
+  {
+    "german_word": "zwanzig",
+    "word_class": "numeral",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈt͡svant͡sɪç]",
+    "meaning_zh": "二十",
+    "meaning_en": "twenty [ˈtwenti]",
+    "single_format": "zwanzig [ˈt͡svant͡sɪç]",
+    "example": {
+      "de": "Es ist zwanzig Uhr.",
+      "phonetic": "[ɛs ɪst ˈt͡svant͡sɪç uːɐ̯]",
+      "zh": "现在是二十点。",
+      "en": "It is eight o'clock in the evening."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "基数词。",
+      "note_en": "Cardinal number."
+    }
+  },
+  {
+    "german_word": "Vielleicht",
+    "word_class": "adverb",
+    "module": "a1-start-in-german",
+    "phonetic": "[fiˈlaɪ̯çt]",
+    "meaning_zh": "也许",
+    "meaning_en": "perhaps [pəˈhæps]; maybe [ˈmeɪbi]",
+    "single_format": "Vielleicht [fiˈlaɪ̯çt]",
+    "example": {
+      "de": "Vielleicht komme ich morgen.",
+      "phonetic": "[fiˈlaɪ̯çt ˈkɔmə ɪç ˈmɔʁɡn̩]",
+      "zh": "也许我明天来。",
+      "en": "Maybe I will come tomorrow."
+    },
+    "special_detail": {
+      "original": "-",
+      "comparative": "-",
+      "superlative": "-",
+      "origin": "-",
+      "note_zh": "情态副词，不可分级。",
+      "note_en": "Modal adverb; non-gradable."
+    }
+  }
+]

@@ -1,0 +1,494 @@
+[
+  {
+    "word": "Abzug",
+    "gender": "der",
+    "zh": "扳机;扣除",
+    "en": "trigger [ˈtrɪɡər]; deduction [dɪˈdʌkʃn]"
+  },
+  {
+    "word": "Apfelfans",
+    "gender": "die",
+    "zh": "苹果粉丝",
+    "en": "apple fans [ˈæpl fænz]"
+  },
+  {
+    "word": "Aquarium",
+    "gender": "das",
+    "zh": "水族箱;水族馆",
+    "en": "aquarium [əˈkweəriəm]"
+  },
+  {
+    "word": "Arztpraxis",
+    "gender": "die",
+    "zh": "诊所",
+    "en": "medical practice [ˈmedɪkl ˈpræktɪs]"
+  },
+  {
+    "word": "Ausbildungsjahr",
+    "gender": "das",
+    "zh": "培训年",
+    "en": "training year [ˈtreɪnɪŋ jɪər]"
+  },
+  {
+    "word": "Aussehen",
+    "gender": "das",
+    "zh": "外貌",
+    "en": "appearance [əˈpɪərəns]"
+  },
+  {
+    "word": "Basteln",
+    "gender": "das",
+    "zh": "手工制作",
+    "en": "crafting [ˈkrɑːftɪŋ]"
+  },
+  {
+    "word": "Berichte",
+    "gender": "die",
+    "zh": "报告",
+    "en": "reports [rɪˈpɔːts]"
+  },
+  {
+    "word": "Berufsalltag",
+    "gender": "der",
+    "zh": "职业日常",
+    "en": "professional daily routine [prəˈfeʃnəl ˈdeɪli ruːˈtiːn]"
+  },
+  {
+    "word": "Berufsfachschule",
+    "gender": "die",
+    "zh": "职业专业学校",
+    "en": "vocational professional school [vəʊˈkeɪʃnəl prəˈfeʃnəl skuːl]"
+  },
+  {
+    "word": "Besitzer",
+    "gender": "der",
+    "zh": "所有者;主人",
+    "en": "owner [ˈəʊnər]"
+  },
+  {
+    "word": "Boden",
+    "gender": "der",
+    "zh": "地面;土地;底部",
+    "en": "floor [flɔːr]; ground [ɡraʊnd]; soil [sɔɪl]"
+  },
+  {
+    "word": "Box",
+    "gender": "die",
+    "zh": "盒子;拳击",
+    "en": "box [bɒks]; boxing [ˈbɒksɪŋ]"
+  },
+  {
+    "word": "Bürgermeister",
+    "gender": "der",
+    "zh": "市长",
+    "en": "mayor [ˈmeɪər]"
+  },
+  {
+    "word": "Bürgern",
+    "gender": "der",
+    "zh": "公民",
+    "en": "citizens [ˈsɪtɪznz]"
+  },
+  {
+    "word": "Dozentin",
+    "gender": "die",
+    "zh": "女讲师",
+    "en": "female lecturer [ˈfiːmeɪl ˈlektʃərər]"
+  },
+  {
+    "word": "Eichhörnchen",
+    "gender": "das",
+    "zh": "松鼠",
+    "en": "squirrel [ˈskwɪrəl]"
+  },
+  {
+    "word": "Eintrittskarten",
+    "gender": "die",
+    "zh": "门票",
+    "en": "tickets [ˈtɪkɪts]; admission tickets [ədˈmɪʃn ˈtɪkɪts]"
+  },
+  {
+    "word": "Elche",
+    "gender": "die",
+    "zh": "驼鹿",
+    "en": "moose [muːs]; elk [elk]"
+  },
+  {
+    "word": "Elchen",
+    "gender": "die",
+    "zh": "驼鹿",
+    "en": "moose [muːs]; elk [elk]"
+  },
+  {
+    "word": "Ergotherapeuten",
+    "gender": "die",
+    "zh": "作业治疗师",
+    "en": "occupational therapists [ˌɒkjəˈpeɪʃnəl ˈθerəpɪsts]"
+  },
+  {
+    "word": "Erkennen",
+    "gender": "das",
+    "zh": "识别;认识",
+    "en": "recognition [ˌrekəɡˈnɪʃn]"
+  },
+  {
+    "word": "Europameisterschaft",
+    "gender": "die",
+    "zh": "欧洲锦标赛",
+    "en": "European championship [ˌjʊərəˈpiːən ˈtʃæmpiənʃɪp]"
+  },
+  {
+    "word": "Fachhochschule",
+    "gender": "die",
+    "zh": "应用科学大学",
+    "en": "university of applied sciences [ˌjuːnɪˈvɜːsəti əv əˈplaɪd ˈsaɪənsɪz]"
+  },
+  {
+    "word": "Fachschulunterricht",
+    "gender": "der",
+    "zh": "专科学校课程",
+    "en": "vocational school lessons [vəʊˈkeɪʃnəl skuːl ˈlesnz]"
+  },
+  {
+    "word": "Familienwochenende",
+    "gender": "das",
+    "zh": "家庭周末",
+    "en": "family weekend [ˈfæməli ˌwiːkˈend]"
+  },
+  {
+    "word": "Figur",
+    "gender": "die",
+    "zh": "身材;人物;图形",
+    "en": "figure [ˈfɪɡər]; shape [ʃeɪp]; character [ˈkærəktər]"
+  },
+  {
+    "word": "Finale",
+    "gender": "das",
+    "zh": "决赛",
+    "en": "final [ˈfaɪnl]; final round [ˈfaɪnl raʊnd]"
+  },
+  {
+    "word": "Frauchen",
+    "gender": "das",
+    "zh": "女主人",
+    "en": "female owner [ˈfiːmeɪl ˈəʊnər]"
+  },
+  {
+    "word": "Frommen",
+    "gender": "die",
+    "zh": "虔诚的人;信徒",
+    "en": "pious people [ˈpaɪəs ˈpiːpl]; believer [bɪˈliːvər]"
+  },
+  {
+    "word": "Gewehr",
+    "gender": "das",
+    "zh": "枪;步枪",
+    "en": "gun [ɡʌn]; rifle [ˈraɪfl]"
+  },
+  {
+    "word": "Grauhörnchen",
+    "gender": "das",
+    "zh": "灰松鼠",
+    "en": "gray squirrel [ɡreɪ ˈskwɪrəl]"
+  },
+  {
+    "word": "Halbzeit",
+    "gender": "die",
+    "zh": "半场;半时",
+    "en": "halftime [ˈhɑːftaɪm]"
+  },
+  {
+    "word": "Herrchen",
+    "gender": "das",
+    "zh": "男主人",
+    "en": "male owner [meɪl ˈəʊnər]"
+  },
+  {
+    "word": "Homeoffice",
+    "gender": "das",
+    "zh": "家庭办公室;居家办公",
+    "en": "home office [həʊm ˈɒfɪs]"
+  },
+  {
+    "word": "Hostel",
+    "gender": "das",
+    "zh": "青年旅舍",
+    "en": "hostel [ˈhɒstl]"
+  },
+  {
+    "word": "Husky",
+    "gender": "der",
+    "zh": "哈士奇",
+    "en": "husky [ˈhʌski]"
+  },
+  {
+    "word": "Hyperaktive",
+    "gender": "der",
+    "zh": "过度活跃的人",
+    "en": "hyperactive people [ˌhaɪpərˈæktɪv ˈpiːpl]"
+  },
+  {
+    "word": "Hündin",
+    "gender": "die",
+    "zh": "母狗",
+    "en": "female dog [ˈfiːmeɪl dɒɡ]"
+  },
+  {
+    "word": "Jagd",
+    "gender": "die",
+    "zh": "狩猎;追捕",
+    "en": "hunt [hʌnt]; chase [tʃeɪs]"
+  },
+  {
+    "word": "Jahrhunderten",
+    "gender": "das",
+    "zh": "世纪",
+    "en": "centuries [ˈsentʃəriz]"
+  },
+  {
+    "word": "Jugendlichen",
+    "gender": "die",
+    "zh": "青少年",
+    "en": "young people [jʌŋ ˈpiːpl]; teenagers [ˈtiːneɪdʒəz]"
+  },
+  {
+    "word": "Jury",
+    "gender": "die",
+    "zh": "评审团",
+    "en": "jury [ˈdʒʊəri]"
+  },
+  {
+    "word": "Jäger",
+    "gender": "der",
+    "zh": "猎人",
+    "en": "hunter [ˈhʌntər]"
+  },
+  {
+    "word": "Keeper",
+    "gender": "der",
+    "zh": "守门员",
+    "en": "goalkeeper [ˈɡəʊlkiːpər]"
+  },
+  {
+    "word": "Konkurrentinnen",
+    "gender": "die",
+    "zh": "女竞争者",
+    "en": "female competitors [ˈfiːmeɪl kəmˈpetɪtəz]"
+  },
+  {
+    "word": "Konto",
+    "gender": "das",
+    "zh": "账户",
+    "en": "account [əˈkaʊnt]"
+  },
+  {
+    "word": "Krake",
+    "gender": "die",
+    "zh": "章鱼",
+    "en": "octopus [ˈɒktəpəs]"
+  },
+  {
+    "word": "Lager",
+    "gender": "das",
+    "zh": "仓库;营地",
+    "en": "warehouse [ˈweəhaʊs]; camp [kæmp]"
+  },
+  {
+    "word": "Maschinen",
+    "gender": "die",
+    "zh": "机器",
+    "en": "machines [məˈʃiːnz]"
+  },
+  {
+    "word": "Medienstar",
+    "gender": "der",
+    "zh": "媒体明星",
+    "en": "media star [ˈmiːdiə stɑːr]"
+  },
+  {
+    "word": "Mitten",
+    "gender": "die",
+    "zh": "中心;中点",
+    "en": "center [ˈsentər]; midpoint [ˈmɪdpɔɪnt]"
+  },
+  {
+    "word": "Nachbauen",
+    "gender": "das",
+    "zh": "仿建;复制",
+    "en": "reconstruction [ˌriːkənˈstrʌkʃn]"
+  },
+  {
+    "word": "Nationalflaggen",
+    "gender": "die",
+    "zh": "国旗",
+    "en": "national flags [ˈnæʃnəl flæɡz]"
+  },
+  {
+    "word": "Notizen",
+    "gender": "die",
+    "zh": "笔记",
+    "en": "notes [nəʊts]"
+  },
+  {
+    "word": "Orakel",
+    "gender": "das",
+    "zh": "神谕;预言",
+    "en": "oracle [ˈɒrəkl]; prophecy [ˈprɒfəsi]"
+  },
+  {
+    "word": "Polizeikommando",
+    "gender": "das",
+    "zh": "警察指挥部",
+    "en": "police command [pəˈliːs kəˈmɑːnd]"
+  },
+  {
+    "word": "Polizeisprecher",
+    "gender": "der",
+    "zh": "警方发言人",
+    "en": "police spokesman [pəˈliːs ˈspəʊkmæn]"
+  },
+  {
+    "word": "Praktika",
+    "gender": "das",
+    "zh": "实习",
+    "en": "internships [ˈɪntɜːnʃɪps]"
+  },
+  {
+    "word": "Rettung",
+    "gender": "die",
+    "zh": "救援;拯救",
+    "en": "rescue [ˈreskjuː]; salvation [sælˈveɪʃn]"
+  },
+  {
+    "word": "Rezeption",
+    "gender": "die",
+    "zh": "前台;接待处",
+    "en": "reception [rɪˈsepʃn]; front desk [frʌnt desk]"
+  },
+  {
+    "word": "Schuss",
+    "gender": "der",
+    "zh": "射击;射门;枪声",
+    "en": "shot [ʃɒt]; shot on goal [ʃɒt ɒn ɡoʊl]; gunshot [ˈɡʌnʃɒt]"
+  },
+  {
+    "word": "Schönheitswettbewerb",
+    "gender": "der",
+    "zh": "选美比赛",
+    "en": "beauty contest [ˈbjuːti ˈkɒntest]"
+  },
+  {
+    "word": "Seniorenheim",
+    "gender": "das",
+    "zh": "养老院",
+    "en": "retirement home [rɪˈtaɪəmənt həʊm]"
+  },
+  {
+    "word": "Socken",
+    "gender": "die",
+    "zh": "袜子",
+    "en": "socks [sɒks]"
+  },
+  {
+    "word": "Spenden",
+    "gender": "die",
+    "zh": "捐款",
+    "en": "donations [dəʊˈneɪʃnz]"
+  },
+  {
+    "word": "Stall",
+    "gender": "der",
+    "zh": "马厩;畜栏",
+    "en": "stable [ˈsteɪbl]; stall [stɔːl]"
+  },
+  {
+    "word": "Strafraum",
+    "gender": "der",
+    "zh": "禁区",
+    "en": "penalty area [ˈpenəlti ˈeəriə]"
+  },
+  {
+    "word": "Strukturen",
+    "gender": "die",
+    "zh": "结构",
+    "en": "structures [ˈstrʌktʃəz]"
+  },
+  {
+    "word": "Theorie",
+    "gender": "die",
+    "zh": "理论",
+    "en": "theory [ˈθɪəri]"
+  },
+  {
+    "word": "Therapien",
+    "gender": "die",
+    "zh": "治疗;疗法",
+    "en": "therapies [ˈθerəpiz]"
+  },
+  {
+    "word": "Tierheim",
+    "gender": "das",
+    "zh": "动物收容所",
+    "en": "animal shelter [ˈænɪml ˈʃeltər]"
+  },
+  {
+    "word": "Unglück",
+    "gender": "das",
+    "zh": "事故;不幸",
+    "en": "accident [ˈæksɪdənt]; misfortune [mɪsˈfɔːtʃuːn]"
+  },
+  {
+    "word": "Verfügung",
+    "gender": "die",
+    "zh": "支配;命令",
+    "en": "disposal [dɪˈspəʊzl]; order [ˈɔːdər]"
+  },
+  {
+    "word": "Versicherung",
+    "gender": "die",
+    "zh": "保险;保险公司",
+    "en": "insurance [ɪnˈʃʊərəns]; insurance company [ɪnˈʃʊərəns ˈkʌmpəni]"
+  },
+  {
+    "word": "Waldesrand",
+    "gender": "der",
+    "zh": "森林边缘",
+    "en": "edge of the forest [edʒ əv ðə ˈfɒrɪst]"
+  },
+  {
+    "word": "Weltmeisterschaft",
+    "gender": "die",
+    "zh": "世界锦标赛",
+    "en": "world championship [ˌwɜːld ˈtʃæmpiənʃɪp]"
+  },
+  {
+    "word": "Zeitungsartikeln",
+    "gender": "der",
+    "zh": "报纸文章",
+    "en": "newspaper articles [ˈnjuːzpeɪpər ˈɑːtɪklz]"
+  },
+  {
+    "word": "Zuhause",
+    "gender": "das",
+    "zh": "家",
+    "en": "home [həʊm]"
+  },
+  {
+    "word": "Zuschauer",
+    "gender": "der",
+    "zh": "观众",
+    "en": "spectator [spekˈteɪtə]"
+  },
+  {
+    "word": "Zuschauern",
+    "gender": "der",
+    "zh": "观众",
+    "en": "spectator [spekˈteɪtə]; audience [ˈɔːdiəns]"
+  },
+  {
+    "word": "Überschriften",
+    "gender": "die",
+    "zh": "标题",
+    "en": "headings [ˈhedɪŋz]; headlines [ˈhedlaɪnz]"
+  }
+]

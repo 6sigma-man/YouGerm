@@ -1,0 +1,686 @@
+[
+  {
+    "word": "Adventskranz",
+    "gender": "der",
+    "zh": "降临节花环",
+    "en": "Advent wreath [ˈædvent riːθ]"
+  },
+  {
+    "word": "Almabtrieb",
+    "gender": "der",
+    "zh": "阿尔卑斯牧牛下山",
+    "en": "alpine cattle drive [ˈælpaɪn ˈkætəl draɪv]"
+  },
+  {
+    "word": "Ausflug",
+    "gender": "der",
+    "zh": "短途旅行",
+    "en": "excursion [ɪkˈskɜːrʒən]"
+  },
+  {
+    "word": "Auswanderer",
+    "gender": "der",
+    "zh": "移民",
+    "en": "emigrant [ˈemɪɡrənt]"
+  },
+  {
+    "word": "Badeschaum",
+    "gender": "der",
+    "zh": "沐浴泡沫;泡泡浴",
+    "en": "bath foam [bæθ foʊm]; bubble bath [ˈbʌbəl bæθ]"
+  },
+  {
+    "word": "Beinen",
+    "gender": "die",
+    "zh": "腿",
+    "en": "leg [leɡ]"
+  },
+  {
+    "word": "Bergwiesen",
+    "gender": "die",
+    "zh": "山坡草地",
+    "en": "mountain meadow [ˈmaʊntən ˈmedoʊ]"
+  },
+  {
+    "word": "Blasmusik",
+    "gender": "die",
+    "zh": "管乐",
+    "en": "brass music [bræs ˈmjuːzɪk]"
+  },
+  {
+    "word": "Bonbons",
+    "gender": "die",
+    "zh": "糖果",
+    "en": "candy [ˈkændi]"
+  },
+  {
+    "word": "Brauch",
+    "gender": "der",
+    "zh": "习俗",
+    "en": "custom [ˈkʌstəm]"
+  },
+  {
+    "word": "Brezel",
+    "gender": "die",
+    "zh": "椒盐卷饼",
+    "en": "pretzel [ˈpretzəl]"
+  },
+  {
+    "word": "Brezeln",
+    "gender": "die",
+    "zh": "椒盐卷饼",
+    "en": "pretzel [ˈpretzəl]"
+  },
+  {
+    "word": "Bumerang",
+    "gender": "der",
+    "zh": "回旋镖",
+    "en": "boomerang [ˈbuːməræŋ]"
+  },
+  {
+    "word": "Christkind",
+    "gender": "das",
+    "zh": "圣婴",
+    "en": "Christ child [kraɪst tʃaɪld]"
+  },
+  {
+    "word": "Chronik",
+    "gender": "die",
+    "zh": "编年史",
+    "en": "chronicle [ˈkrɒnɪkəl]"
+  },
+  {
+    "word": "Clown",
+    "gender": "der",
+    "zh": "小丑",
+    "en": "clown [klaʊn]"
+  },
+  {
+    "word": "Cowboy",
+    "gender": "der",
+    "zh": "牛仔",
+    "en": "cowboy [ˈkaʊbɔɪ]"
+  },
+  {
+    "word": "Dirndl",
+    "gender": "das",
+    "zh": "传统连衣裙",
+    "en": "traditional dress [trəˈdɪʃənəl dres]"
+  },
+  {
+    "word": "Diätbücher",
+    "gender": "die",
+    "zh": "减肥书",
+    "en": "diet book [ˈdaɪət bʊk]"
+  },
+  {
+    "word": "Dorfeste",
+    "gender": "die",
+    "zh": "乡村节日",
+    "en": "village festival [ˈvɪlɪdʒ ˈfestɪvəl]"
+  },
+  {
+    "word": "Eierklopfen",
+    "gender": "das",
+    "zh": "敲蛋",
+    "en": "egg tapping [eɡ ˈtæpɪŋ]"
+  },
+  {
+    "word": "Eiern",
+    "gender": "die",
+    "zh": "鸡蛋",
+    "en": "egg [eɡ]"
+  },
+  {
+    "word": "Eierwerfen",
+    "gender": "das",
+    "zh": "扔蛋",
+    "en": "egg throwing [eɡ ˈθroʊɪŋ]"
+  },
+  {
+    "word": "Eimer",
+    "gender": "der",
+    "zh": "桶",
+    "en": "bucket [ˈbʌkɪt]"
+  },
+  {
+    "word": "Erfahrungen",
+    "gender": "die",
+    "zh": "经验",
+    "en": "experience [ɪkˈspɪriəns]"
+  },
+  {
+    "word": "Ernte",
+    "gender": "die",
+    "zh": "收成",
+    "en": "harvest [ˈhɑːrvɪst]"
+  },
+  {
+    "word": "Erntefeste",
+    "gender": "die",
+    "zh": "丰收节",
+    "en": "harvest festival [ˈhɑːrvɪst ˈfestɪvəl]"
+  },
+  {
+    "word": "Erwachsenen",
+    "gender": "die",
+    "zh": "成年人",
+    "en": "adult [əˈdʌlt]"
+  },
+  {
+    "word": "Exporthit",
+    "gender": "der",
+    "zh": "出口热门产品",
+    "en": "export hit [ˈekspɔːrt hɪt]"
+  },
+  {
+    "word": "Fakten",
+    "gender": "die",
+    "zh": "事实",
+    "en": "fact [fækt]"
+  },
+  {
+    "word": "Familienfeier",
+    "gender": "die",
+    "zh": "家庭庆典",
+    "en": "family celebration [ˈfæməli ˌselɪˈbreɪʃən]"
+  },
+  {
+    "word": "Familienfest",
+    "gender": "das",
+    "zh": "家庭节日",
+    "en": "family festival [ˈfæməli ˈfestɪvəl]"
+  },
+  {
+    "word": "Feuerwerk",
+    "gender": "das",
+    "zh": "烟花",
+    "en": "fireworks [ˈfaɪərwɜːrks]"
+  },
+  {
+    "word": "Frust",
+    "gender": "der",
+    "zh": "沮丧",
+    "en": "frustration [frʌˈstreɪʃən]"
+  },
+  {
+    "word": "Gardine",
+    "gender": "die",
+    "zh": "窗帘",
+    "en": "curtain [ˈkɜːrtən]"
+  },
+  {
+    "word": "Gase",
+    "gender": "die",
+    "zh": "气体",
+    "en": "gas [ɡæs]"
+  },
+  {
+    "word": "Gasteltern",
+    "gender": "die",
+    "zh": "寄宿家庭父母",
+    "en": "host parent [hoʊst ˈpɛrənt]"
+  },
+  {
+    "word": "Geister",
+    "gender": "die",
+    "zh": "鬼魂",
+    "en": "ghost [ɡoʊst]"
+  },
+  {
+    "word": "Geldschein",
+    "gender": "der",
+    "zh": "纸币",
+    "en": "banknote [ˈbæŋknoʊt]"
+  },
+  {
+    "word": "Geräte",
+    "gender": "die",
+    "zh": "器具",
+    "en": "device [dɪˈvaɪs]"
+  },
+  {
+    "word": "Geschirr",
+    "gender": "das",
+    "zh": "餐具",
+    "en": "dishes [ˈdɪʃɪz]"
+  },
+  {
+    "word": "Globus",
+    "gender": "der",
+    "zh": "地球仪",
+    "en": "globe [ɡloʊb]"
+  },
+  {
+    "word": "Glühbirnen",
+    "gender": "die",
+    "zh": "灯泡",
+    "en": "light bulb [laɪt bʌlb]"
+  },
+  {
+    "word": "Gummibaum",
+    "gender": "der",
+    "zh": "橡胶树",
+    "en": "rubber tree [ˈrʌbər triː]"
+  },
+  {
+    "word": "Gutschein",
+    "gender": "der",
+    "zh": "代金券;礼品券",
+    "en": "voucher [ˈvaʊtʃər]; gift certificate [ɡɪft sərˈtɪfɪkət]"
+  },
+  {
+    "word": "Halloween",
+    "gender": "das",
+    "zh": "万圣节",
+    "en": "Halloween [ˌhæloʊˈiːn]"
+  },
+  {
+    "word": "Heiligabend",
+    "gender": "der",
+    "zh": "平安夜",
+    "en": "Christmas Eve [ˈkrɪsməs iːv]"
+  },
+  {
+    "word": "Heiligen",
+    "gender": "die",
+    "zh": "圣人",
+    "en": "saint [seɪnt]"
+  },
+  {
+    "word": "Jahresende",
+    "gender": "das",
+    "zh": "年末",
+    "en": "end of the year [end ʌv ðə jɪr]"
+  },
+  {
+    "word": "Karnevalskostüm",
+    "gender": "das",
+    "zh": "嘉年华服装",
+    "en": "carnival costume [ˈkɑːrnɪvəl ˈkɒstjuːm]"
+  },
+  {
+    "word": "Kerzen",
+    "gender": "die",
+    "zh": "蜡烛",
+    "en": "candle [ˈkændəl]"
+  },
+  {
+    "word": "Kirche",
+    "gender": "die",
+    "zh": "教堂",
+    "en": "church [tʃɜːrtʃ]"
+  },
+  {
+    "word": "Konzertkarten",
+    "gender": "die",
+    "zh": "音乐会门票",
+    "en": "concert ticket [ˈkɒnsərt ˈtɪkɪt]"
+  },
+  {
+    "word": "Kostüme",
+    "gender": "die",
+    "zh": "服装",
+    "en": "costume [ˈkɒstjuːm]"
+  },
+  {
+    "word": "Krawatte",
+    "gender": "die",
+    "zh": "领带",
+    "en": "tie [taɪ]"
+  },
+  {
+    "word": "Kuss",
+    "gender": "der",
+    "zh": "吻",
+    "en": "kiss [kɪs]"
+  },
+  {
+    "word": "Kutschfleck",
+    "gender": "der",
+    "zh": "污渍",
+    "en": "stain [steɪn]"
+  },
+  {
+    "word": "Kürbis",
+    "gender": "der",
+    "zh": "南瓜",
+    "en": "pumpkin [ˈpʌmpkɪn]"
+  },
+  {
+    "word": "Küsschen",
+    "gender": "das",
+    "zh": "小吻",
+    "en": "little kiss [ˈlɪtəl kɪs]"
+  },
+  {
+    "word": "Lamm",
+    "gender": "das",
+    "zh": "羊羔",
+    "en": "lamb [læm]"
+  },
+  {
+    "word": "Leckereien",
+    "gender": "die",
+    "zh": "美味",
+    "en": "delicacy [ˈdelɪkəsi]"
+  },
+  {
+    "word": "Liedern",
+    "gender": "die",
+    "zh": "歌曲",
+    "en": "song [sɔːŋ]"
+  },
+  {
+    "word": "Luftmatratze",
+    "gender": "die",
+    "zh": "充气床垫",
+    "en": "air mattress [er ˈmætrəs]"
+  },
+  {
+    "word": "Maske",
+    "gender": "die",
+    "zh": "面具",
+    "en": "mask [mæsk]"
+  },
+  {
+    "word": "Matratze",
+    "gender": "die",
+    "zh": "床垫",
+    "en": "mattress [ˈmætrəs]"
+  },
+  {
+    "word": "Modus",
+    "gender": "der",
+    "zh": "模式",
+    "en": "mode [moʊd]"
+  },
+  {
+    "word": "Mülleimer",
+    "gender": "der",
+    "zh": "垃圾桶",
+    "en": "trash can [ˈtræʃ kæn]"
+  },
+  {
+    "word": "Müllheimer",
+    "gender": "der",
+    "zh": "居民",
+    "en": "resident [ˈrezɪdənt]"
+  },
+  {
+    "word": "Nachbarin",
+    "gender": "die",
+    "zh": "女邻居",
+    "en": "female neighbor [ˈfiːmeɪl ˈneɪbər]"
+  },
+  {
+    "word": "Neujahr",
+    "gender": "das",
+    "zh": "新年",
+    "en": "New Year [njuː jɪr]"
+  },
+  {
+    "word": "Ostereier",
+    "gender": "die",
+    "zh": "复活节彩蛋",
+    "en": "Easter egg [ˈiːstɐ eɡ]"
+  },
+  {
+    "word": "Osterhase",
+    "gender": "der",
+    "zh": "复活节兔子",
+    "en": "Easter bunny [ˈiːstɐ ˈbʌni]"
+  },
+  {
+    "word": "Osterlieder",
+    "gender": "die",
+    "zh": "复活节歌曲",
+    "en": "Easter song [ˈiːstɐ sɔːŋ]"
+  },
+  {
+    "word": "Ostern",
+    "gender": "das",
+    "zh": "复活节",
+    "en": "Easter [ˈiːstər]"
+  },
+  {
+    "word": "Ostersonntag",
+    "gender": "der",
+    "zh": "复活节星期日",
+    "en": "Easter Sunday [ˈiːstɐ ˈsʌndeɪ]"
+  },
+  {
+    "word": "Ostertorte",
+    "gender": "die",
+    "zh": "复活节蛋糕",
+    "en": "Easter cake [ˈiːstɐ keɪk]"
+  },
+  {
+    "word": "Paket",
+    "gender": "das",
+    "zh": "包裹",
+    "en": "package [ˈpækɪdʒ]"
+  },
+  {
+    "word": "Papierblumen",
+    "gender": "die",
+    "zh": "纸花",
+    "en": "paper flower [ˈpeɪpər ˈflaʊər]"
+  },
+  {
+    "word": "Parfüm",
+    "gender": "das",
+    "zh": "香水",
+    "en": "perfume [pərˈfjuːm]"
+  },
+  {
+    "word": "Portal",
+    "gender": "das",
+    "zh": "门户",
+    "en": "portal [ˈpɔːrtəl]"
+  },
+  {
+    "word": "Prinzessin",
+    "gender": "die",
+    "zh": "公主",
+    "en": "princess [ˈprɪnsɪs]"
+  },
+  {
+    "word": "Prozessionen",
+    "gender": "die",
+    "zh": "游行",
+    "en": "procession [prəˈseʃən]"
+  },
+  {
+    "word": "Putzmittel",
+    "gender": "das",
+    "zh": "清洁剂",
+    "en": "cleaner [ˈkliːnər]"
+  },
+  {
+    "word": "Rauch",
+    "gender": "der",
+    "zh": "烟",
+    "en": "smoke [smoʊk]"
+  },
+  {
+    "word": "Raum",
+    "gender": "der",
+    "zh": "房间",
+    "en": "room [ruːm]"
+  },
+  {
+    "word": "Redakteur",
+    "gender": "der",
+    "zh": "编辑",
+    "en": "editor [ˈedɪtər]"
+  },
+  {
+    "word": "Rheingebiet",
+    "gender": "das",
+    "zh": "莱茵地区",
+    "en": "Rhine region [raɪn ˈriːdʒən]"
+  },
+  {
+    "word": "Rosenmontag",
+    "gender": "der",
+    "zh": "玫瑰星期一",
+    "en": "Rose Monday [roʊz ˈmʌndeɪ]"
+  },
+  {
+    "word": "Rätselfreunde",
+    "gender": "die",
+    "zh": "谜题爱好者",
+    "en": "puzzle fan [ˈpʌzəl fæn]"
+  },
+  {
+    "word": "Rätselspaß",
+    "gender": "der",
+    "zh": "解谜乐趣",
+    "en": "puzzle fun [ˈpʌzəl fʌn]"
+  },
+  {
+    "word": "Sekt",
+    "gender": "der",
+    "zh": "香槟酒",
+    "en": "sparkling wine [ˈspɑːrkəlɪŋ waɪn]"
+  },
+  {
+    "word": "Silvester",
+    "gender": "das",
+    "zh": "跨年夜",
+    "en": "New Years Eve [njuː jɪrz iːv]"
+  },
+  {
+    "word": "Silvesterpartys",
+    "gender": "die",
+    "zh": "跨年派对",
+    "en": "New Year party [njuː jɪr ˈpɑːrti]"
+  },
+  {
+    "word": "Sommerfest",
+    "gender": "das",
+    "zh": "夏季节日",
+    "en": "summer festival [ˈsʌmər ˈfestɪvəl]"
+  },
+  {
+    "word": "Sommerfeste",
+    "gender": "die",
+    "zh": "夏季节日",
+    "en": "summer festival [ˈsʌmər ˈfestɪvəl]"
+  },
+  {
+    "word": "Sparbuch",
+    "gender": "das",
+    "zh": "存折",
+    "en": "savings book [ˈseɪvɪŋz bʊk]"
+  },
+  {
+    "word": "Stadtfest",
+    "gender": "das",
+    "zh": "城市节",
+    "en": "city festival [ˈsɪti ˈfestɪvəl]"
+  },
+  {
+    "word": "Stoff",
+    "gender": "der",
+    "zh": "布料",
+    "en": "fabric [ˈfæbrɪk]"
+  },
+  {
+    "word": "Straßenfeste",
+    "gender": "die",
+    "zh": "街道节日",
+    "en": "street festival [striːt ˈfestɪvəl]"
+  },
+  {
+    "word": "Süßigkeiten",
+    "gender": "die",
+    "zh": "糖果",
+    "en": "candy [ˈkændi]"
+  },
+  {
+    "word": "Tannenbaum",
+    "gender": "der",
+    "zh": "冷杉树",
+    "en": "fir tree [fɜːr triː]"
+  },
+  {
+    "word": "Tuch",
+    "gender": "das",
+    "zh": "布",
+    "en": "cloth [klɔːθ]"
+  },
+  {
+    "word": "Valentinstag",
+    "gender": "der",
+    "zh": "情人节",
+    "en": "Valentines Day [ˈvæləntaɪnz deɪ]"
+  },
+  {
+    "word": "Valentinstagskarte",
+    "gender": "die",
+    "zh": "情人节贺卡",
+    "en": "Valentine card [ˈvæləntaɪn kɑːrd]"
+  },
+  {
+    "word": "Verliebte",
+    "gender": "die",
+    "zh": "恋爱中的女子",
+    "en": "woman in love [ˈwʊmən ɪn lʌv]"
+  },
+  {
+    "word": "Verwandten",
+    "gender": "die",
+    "zh": "亲戚",
+    "en": "relative [ˈrelətɪv]"
+  },
+  {
+    "word": "Videospiel",
+    "gender": "das",
+    "zh": "电子游戏",
+    "en": "video game [ˈvɪdioʊ ɡeɪm]"
+  },
+  {
+    "word": "Weihnachten",
+    "gender": "das",
+    "zh": "圣诞节",
+    "en": "Christmas [ˈkrɪsməs]"
+  },
+  {
+    "word": "Weihnachtsbaum",
+    "gender": "der",
+    "zh": "圣诞树",
+    "en": "Christmas tree [ˈkrɪsməs triː]"
+  },
+  {
+    "word": "Weihnachtsbräuche",
+    "gender": "die",
+    "zh": "圣诞习俗",
+    "en": "Christmas custom [ˈkrɪsməs ˈkʌstəm]"
+  },
+  {
+    "word": "Weihnachtsmann",
+    "gender": "der",
+    "zh": "圣诞老人",
+    "en": "Santa Claus [ˈsæntə klɔːz]"
+  },
+  {
+    "word": "Weinfeste",
+    "gender": "die",
+    "zh": "葡萄酒节",
+    "en": "wine festival [waɪn ˈfestɪvəl]"
+  },
+  {
+    "word": "Werbegeschenke",
+    "gender": "die",
+    "zh": "广告礼品",
+    "en": "advertising gift [ˈædvərtaɪzɪŋ ɡɪft]"
+  },
+  {
+    "word": "Wintersemester",
+    "gender": "das",
+    "zh": "冬季学期",
+    "en": "winter semester [ˈwɪntər səˈmestər]"
+  }
+]

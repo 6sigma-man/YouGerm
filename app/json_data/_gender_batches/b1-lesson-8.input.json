@@ -1,0 +1,722 @@
+[
+  {
+    "word": "Anzeichen",
+    "gender": "das",
+    "zh": "迹象;征兆",
+    "en": "sign [saɪn]; indication [ˌɪndɪˈkeɪʃn]"
+  },
+  {
+    "word": "Archivfoto",
+    "gender": "das",
+    "zh": "资料照片;档案照片",
+    "en": "archive photo [ˈɑːkaɪv ˈfəʊtəʊ]"
+  },
+  {
+    "word": "Autoverkehr",
+    "gender": "der",
+    "zh": "汽车交通",
+    "en": "car traffic [kɑːr ˈtræfɪk]"
+  },
+  {
+    "word": "Bahnchef",
+    "gender": "der",
+    "zh": "铁路负责人",
+    "en": "railway manager [ˈreɪlweɪ ˈmænɪdʒə]"
+  },
+  {
+    "word": "Bahnreisender",
+    "gender": "der",
+    "zh": "火车乘客",
+    "en": "rail passenger [reɪl ˈpæsɪndʒər]"
+  },
+  {
+    "word": "Bahnverkehr",
+    "gender": "der",
+    "zh": "铁路交通",
+    "en": "rail traffic [reɪl ˈtræfɪk]"
+  },
+  {
+    "word": "Behörde",
+    "gender": "die",
+    "zh": "机关;政府部门",
+    "en": "authority [ɔːˈθɒrəti]; agency [ˈeɪdʒənsi]"
+  },
+  {
+    "word": "Brauchwasser",
+    "gender": "das",
+    "zh": "非饮用水;生活用水",
+    "en": "non potable water [nɒn ˈpəʊtəbl ˈwɔːtə]"
+  },
+  {
+    "word": "Camper",
+    "gender": "der",
+    "zh": "露营者;露营车",
+    "en": "camper [ˈkæmpə]"
+  },
+  {
+    "word": "Dürre",
+    "gender": "die",
+    "zh": "干旱",
+    "en": "drought [draʊt]"
+  },
+  {
+    "word": "Düsseldorfer",
+    "gender": "der",
+    "zh": "杜塞尔多夫人",
+    "en": "Dusseldorf resident [ˈdjuːsəldɔːf ˈrezɪdənt]"
+  },
+  {
+    "word": "Elbe",
+    "gender": "die",
+    "zh": "易北河",
+    "en": "Elbe [ˈɛlbə]"
+  },
+  {
+    "word": "Energieproduktion",
+    "gender": "die",
+    "zh": "能源生产",
+    "en": "energy production [ˈenərdʒi prəˈdʌkʃn]"
+  },
+  {
+    "word": "Energieverbrauch",
+    "gender": "der",
+    "zh": "能源消耗",
+    "en": "energy consumption [ˈenərdʒi kənˈsʌmpʃn]"
+  },
+  {
+    "word": "Erdbeben",
+    "gender": "das",
+    "zh": "地震",
+    "en": "earthquake [ˈɜːθkweɪk]"
+  },
+  {
+    "word": "Erwärmung",
+    "gender": "die",
+    "zh": "变暖;升温",
+    "en": "warming [ˈwɔːrmɪŋ]"
+  },
+  {
+    "word": "Fahrverkehr",
+    "gender": "der",
+    "zh": "车辆交通",
+    "en": "vehicle traffic [ˈviːəkl̩ ˈtræfɪk]"
+  },
+  {
+    "word": "Ferienregion",
+    "gender": "die",
+    "zh": "度假地区",
+    "en": "holiday region [ˈhɒlədeɪ ˈriːdʒən]"
+  },
+  {
+    "word": "Fleischproduktion",
+    "gender": "die",
+    "zh": "肉类生产",
+    "en": "meat production [miːt prəˈdʌkʃn]"
+  },
+  {
+    "word": "Flughafen",
+    "gender": "der",
+    "zh": "机场",
+    "en": "airport [ˈeəpɔːt]"
+  },
+  {
+    "word": "Folge",
+    "gender": "die",
+    "zh": "后果;结果",
+    "en": "consequence [ˈkɑːnsəkwens]; result [rɪˈzʌlt]"
+  },
+  {
+    "word": "Freie",
+    "gender": "das",
+    "zh": "户外;空旷处",
+    "en": "outdoors [ˌaʊtˈdɔːz]; open air [ˌəʊpən eə]"
+  },
+  {
+    "word": "Fähre",
+    "gender": "die",
+    "zh": "渡轮",
+    "en": "ferry [ˈferi]"
+  },
+  {
+    "word": "Gas",
+    "gender": "das",
+    "zh": "气体;燃气",
+    "en": "gas [ɡæs]"
+  },
+  {
+    "word": "Gebäck",
+    "gender": "das",
+    "zh": "糕点;饼干",
+    "en": "pastry [ˈpeɪstri]; biscuits [ˈbɪskɪts]"
+  },
+  {
+    "word": "Gewitter",
+    "gender": "das",
+    "zh": "雷暴",
+    "en": "thunderstorm [ˈθʌndəstɔːm]"
+  },
+  {
+    "word": "Gletscher",
+    "gender": "der",
+    "zh": "冰川",
+    "en": "glacier [ˈɡleɪʃə]"
+  },
+  {
+    "word": "Hagelsturm",
+    "gender": "der",
+    "zh": "雹暴",
+    "en": "hailstorm [ˈheɪlstɔːm]"
+  },
+  {
+    "word": "Herbstwind",
+    "gender": "der",
+    "zh": "秋风",
+    "en": "autumn wind [ˈɔːtəm wɪnd]"
+  },
+  {
+    "word": "Hitzewelle",
+    "gender": "die",
+    "zh": "热浪",
+    "en": "heat wave [hiːt weɪv]"
+  },
+  {
+    "word": "Hurrikan",
+    "gender": "der",
+    "zh": "飓风",
+    "en": "hurricane [ˈhʌrɪkən]"
+  },
+  {
+    "word": "Höhenlage",
+    "gender": "die",
+    "zh": "海拔;地势高度",
+    "en": "altitude [ˈæltɪtjuːd]; elevation [ˌelɪˈveɪʃn]"
+  },
+  {
+    "word": "Kiwi",
+    "gender": "die",
+    "zh": "猕猴桃;奇异果",
+    "en": "kiwi [ˈkiːwiː]; kiwi fruit [ˈkiːwiː fruːt]"
+  },
+  {
+    "word": "Klima",
+    "gender": "das",
+    "zh": "气候",
+    "en": "climate [ˈklaɪmət]"
+  },
+  {
+    "word": "Klimaforscher",
+    "gender": "der",
+    "zh": "气候研究人员",
+    "en": "climate researcher [ˈklaɪmət rɪˈsɜːtʃə]"
+  },
+  {
+    "word": "Klimakatastrophe",
+    "gender": "die",
+    "zh": "气候灾难",
+    "en": "climate catastrophe [ˈklaɪmət kəˈtæstrəfi]"
+  },
+  {
+    "word": "Klimakiller",
+    "gender": "der",
+    "zh": "气候杀手",
+    "en": "climate killer [ˈklaɪmət ˈkɪlər]"
+  },
+  {
+    "word": "Klimaproblem",
+    "gender": "das",
+    "zh": "气候问题",
+    "en": "climate problem [ˈklaɪmət ˈprɑːbləm]"
+  },
+  {
+    "word": "Klimaprognose",
+    "gender": "die",
+    "zh": "气候预测",
+    "en": "climate forecast [ˈklaɪmət ˈfɔːkɑːst]"
+  },
+  {
+    "word": "Klimareport",
+    "gender": "der",
+    "zh": "气候报告",
+    "en": "climate report [ˈklaɪmət rɪˈpɔːt]"
+  },
+  {
+    "word": "Klimaschutz",
+    "gender": "der",
+    "zh": "气候保护",
+    "en": "climate protection [ˈklaɪmət prəˈtekʃn]"
+  },
+  {
+    "word": "Klimaschützer",
+    "gender": "der",
+    "zh": "气候保护者",
+    "en": "climate protector [ˈklaɪmət prəˈtektər]"
+  },
+  {
+    "word": "Klimaveränderung",
+    "gender": "die",
+    "zh": "气候变化",
+    "en": "climate change [ˈklaɪmət tʃeɪndʒ]"
+  },
+  {
+    "word": "Klimawandel",
+    "gender": "der",
+    "zh": "气候变化",
+    "en": "climate change [ˈklaɪmət tʃeɪndʒ]"
+  },
+  {
+    "word": "Kohlendioxid",
+    "gender": "das",
+    "zh": "二氧化碳",
+    "en": "carbon dioxide [ˈkɑːrbən daɪˈɑːksaɪd]"
+  },
+  {
+    "word": "Kraftwerk",
+    "gender": "das",
+    "zh": "发电厂",
+    "en": "power plant [ˈpaʊər plænt]"
+  },
+  {
+    "word": "Kubikmeter",
+    "gender": "der",
+    "zh": "立方米",
+    "en": "cubic meter [ˈkjuːbɪk ˈmiːtər]"
+  },
+  {
+    "word": "Küstenregion",
+    "gender": "die",
+    "zh": "沿海地区",
+    "en": "coastal region [ˈkəʊstl ˈriːdʒən]"
+  },
+  {
+    "word": "Landwirtschaft",
+    "gender": "die",
+    "zh": "农业",
+    "en": "agriculture [ˈæɡrɪkʌltʃər]"
+  },
+  {
+    "word": "Lawine",
+    "gender": "die",
+    "zh": "雪崩",
+    "en": "avalanche [ˈævəlɑːnʃ]"
+  },
+  {
+    "word": "Lebensmitteltransport",
+    "gender": "der",
+    "zh": "食品运输",
+    "en": "food transport [fuːd ˈtrænspɔːrt]"
+  },
+  {
+    "word": "Meeresspiegel",
+    "gender": "der",
+    "zh": "海平面",
+    "en": "sea level [siː ˈlevl]"
+  },
+  {
+    "word": "Merkmal",
+    "gender": "das",
+    "zh": "特征;标志",
+    "en": "feature [ˈfiːtʃə]; characteristic [ˌkærəktəˈrɪstɪk]"
+  },
+  {
+    "word": "Meteorologe",
+    "gender": "der",
+    "zh": "气象学家",
+    "en": "meteorologist [ˌmiːtiəˈrɒlədʒɪst]"
+  },
+  {
+    "word": "Methangas",
+    "gender": "das",
+    "zh": "甲烷气体",
+    "en": "methane gas [ˈmeθeɪn ɡæs]"
+  },
+  {
+    "word": "Monstersturm",
+    "gender": "der",
+    "zh": "特大风暴;强风暴",
+    "en": "monster storm [ˈmɒnstə stɔːm]"
+  },
+  {
+    "word": "Morteratschgletscher",
+    "gender": "der",
+    "zh": "莫特拉奇冰川",
+    "en": "Morteratsch Glacier [ˈmɔːrtərætʃ ˈɡleɪʃər]"
+  },
+  {
+    "word": "Naturereignis",
+    "gender": "das",
+    "zh": "自然事件;自然灾害",
+    "en": "natural event [ˈnætʃrəl ɪˈvent]; natural disaster [ˈnætʃrəl dɪˈzɑːstə]"
+  },
+  {
+    "word": "Neuseeland",
+    "gender": "das",
+    "zh": "新西兰",
+    "en": "New Zealand [njuː ˈziːlənd]"
+  },
+  {
+    "word": "Nordpol",
+    "gender": "der",
+    "zh": "北极",
+    "en": "North Pole [nɔːθ pəʊl]"
+  },
+  {
+    "word": "Nordseeküste",
+    "gender": "die",
+    "zh": "北海海岸",
+    "en": "North Sea coast [nɔːθ siː kəʊst]"
+  },
+  {
+    "word": "Notdienst",
+    "gender": "der",
+    "zh": "急诊服务;紧急服务",
+    "en": "emergency service [ɪˈmɜːrdʒənsi ˈsɜːrvɪs]"
+  },
+  {
+    "word": "Oberleitung",
+    "gender": "die",
+    "zh": "接触网;架空线",
+    "en": "overhead line [ˌoʊvərˈhed laɪn]"
+  },
+  {
+    "word": "Orkan",
+    "gender": "der",
+    "zh": "强风暴;飓风",
+    "en": "storm [stɔːm]; hurricane [ˈhʌrɪkən]"
+  },
+  {
+    "word": "Ostseeküste",
+    "gender": "die",
+    "zh": "波罗的海海岸",
+    "en": "Baltic Sea coast [ˈbɔːltɪk siː koʊst]"
+  },
+  {
+    "word": "Ostseeregion",
+    "gender": "die",
+    "zh": "波罗的海地区",
+    "en": "Baltic Sea region [ˈbɔːltɪk siː ˈriːdʒən]"
+  },
+  {
+    "word": "Passagier",
+    "gender": "der",
+    "zh": "乘客",
+    "en": "passenger [ˈpæsɪndʒər]"
+  },
+  {
+    "word": "Periode",
+    "gender": "die",
+    "zh": "时期;周期",
+    "en": "period [ˈpɪriəd]"
+  },
+  {
+    "word": "Politiker",
+    "gender": "der",
+    "zh": "政治家",
+    "en": "politician [ˌpɒləˈtɪʃn]"
+  },
+  {
+    "word": "Prognose",
+    "gender": "die",
+    "zh": "预测;预报",
+    "en": "forecast [ˈfɔːkɑːst]; prognosis [prɒɡˈnəʊsɪs]"
+  },
+  {
+    "word": "Reiseplan",
+    "gender": "der",
+    "zh": "旅行计划",
+    "en": "travel plan [ˈtrævl plæn]"
+  },
+  {
+    "word": "Rind",
+    "gender": "das",
+    "zh": "牛;牛肉",
+    "en": "cattle [ˈkætl]; beef [biːf]"
+  },
+  {
+    "word": "Risiko",
+    "gender": "das",
+    "zh": "风险",
+    "en": "risk [rɪsk]"
+  },
+  {
+    "word": "Rotterdam",
+    "gender": "das",
+    "zh": "鹿特丹",
+    "en": "Rotterdam [ˈrɒtərdæm]"
+  },
+  {
+    "word": "Schadstoffbelastung",
+    "gender": "die",
+    "zh": "污染物负荷",
+    "en": "pollutant load [pəˈluːtənt loʊd]"
+  },
+  {
+    "word": "Schneeproblem",
+    "gender": "das",
+    "zh": "积雪问题",
+    "en": "snow problem [snəʊ ˈprɒbləm]"
+  },
+  {
+    "word": "Schneesturm",
+    "gender": "der",
+    "zh": "暴风雪",
+    "en": "snowstorm [ˈsnəʊstɔːm]"
+  },
+  {
+    "word": "Skigebiet",
+    "gender": "das",
+    "zh": "滑雪区",
+    "en": "ski area [skiː ˈeəriə]"
+  },
+  {
+    "word": "Sonnenkollektor",
+    "gender": "der",
+    "zh": "太阳能集热器",
+    "en": "solar collector [ˈsəʊlə kəˈlektə]"
+  },
+  {
+    "word": "Spitzengeschwindigkeit",
+    "gender": "die",
+    "zh": "最高速度",
+    "en": "top speed [tɒp spiːd]"
+  },
+  {
+    "word": "Spur",
+    "gender": "die",
+    "zh": "痕迹;车道",
+    "en": "trace [treɪs]; lane [leɪn]"
+  },
+  {
+    "word": "Straßenabschnitt",
+    "gender": "der",
+    "zh": "路段",
+    "en": "road section [rəʊd ˈsekʃn]"
+  },
+  {
+    "word": "Straßenkilometer",
+    "gender": "der",
+    "zh": "公路公里",
+    "en": "road kilometer [roʊd ˈkɪləmiːtər]"
+  },
+  {
+    "word": "Stromausfall",
+    "gender": "der",
+    "zh": "停电",
+    "en": "power outage [ˈpaʊər ˈaʊtɪdʒ]; blackout [ˈblækaʊt]"
+  },
+  {
+    "word": "Sturm",
+    "gender": "der",
+    "zh": "风暴",
+    "en": "storm [stɔːm]"
+  },
+  {
+    "word": "Sturmflut",
+    "gender": "die",
+    "zh": "风暴潮",
+    "en": "storm surge [stɔːm sɜːdʒ]"
+  },
+  {
+    "word": "Sturmflutwarnung",
+    "gender": "die",
+    "zh": "风暴潮警报",
+    "en": "storm surge warning [stɔːm sɜːdʒ ˈwɔːnɪŋ]"
+  },
+  {
+    "word": "Sturmtief",
+    "gender": "das",
+    "zh": "风暴低压",
+    "en": "storm low [stɔːm ləʊ]"
+  },
+  {
+    "word": "Südpol",
+    "gender": "der",
+    "zh": "南极",
+    "en": "South Pole [saʊθ pəʊl]"
+  },
+  {
+    "word": "Südspanien",
+    "gender": "das",
+    "zh": "西班牙南部",
+    "en": "southern Spain [ˈsʌðərn speɪn]"
+  },
+  {
+    "word": "Todesopfer",
+    "gender": "das",
+    "zh": "死亡者;遇难者",
+    "en": "fatality [fəˈtæləti]; death toll [deθ toʊl]"
+  },
+  {
+    "word": "Transportcontainer",
+    "gender": "der",
+    "zh": "运输集装箱",
+    "en": "transport container [ˈtrænspɔːt kənˈteɪnə]"
+  },
+  {
+    "word": "Transportkosten",
+    "gender": "die",
+    "zh": "运输费用",
+    "en": "transport costs [ˈtrænspɔːrt kɒsts]"
+  },
+  {
+    "word": "Trockenheit",
+    "gender": "die",
+    "zh": "干燥;干旱",
+    "en": "dryness [ˈdraɪnəs]; drought [draʊt]"
+  },
+  {
+    "word": "Tropensturm",
+    "gender": "der",
+    "zh": "热带风暴",
+    "en": "tropical storm [ˈtrɒpɪkl stɔːm]"
+  },
+  {
+    "word": "Umwelt",
+    "gender": "die",
+    "zh": "环境",
+    "en": "environment [ɪnˈvaɪrənmənt]"
+  },
+  {
+    "word": "Unwetter",
+    "gender": "das",
+    "zh": "恶劣天气",
+    "en": "severe weather [sɪˈvɪə ˈweðə]"
+  },
+  {
+    "word": "Vergleich",
+    "gender": "der",
+    "zh": "比较;对比",
+    "en": "comparison [kəmˈpærɪsn}"
+  },
+  {
+    "word": "Verkehrsbehinderung",
+    "gender": "die",
+    "zh": "交通阻碍",
+    "en": "traffic obstruction [ˈtræfɪk əbˈstrʌkʃn]"
+  },
+  {
+    "word": "Verletzte",
+    "gender": "der",
+    "zh": "伤者",
+    "en": "injured person [ˈɪndʒəd ˈpɜːsn]"
+  },
+  {
+    "word": "Vorsatz",
+    "gender": "der",
+    "zh": "意图;决心",
+    "en": "intention [ɪnˈtenʃn]; resolution [ˌrezəˈluːʃn]"
+  },
+  {
+    "word": "Waldbrand",
+    "gender": "der",
+    "zh": "森林火灾",
+    "en": "forest fire [ˈfɒrɪst ˈfaɪə]"
+  },
+  {
+    "word": "Wasserverbrauch",
+    "gender": "der",
+    "zh": "用水量",
+    "en": "water consumption [ˈwɔːtər kənˈsʌmpʃn]"
+  },
+  {
+    "word": "Weltklimakonferenz",
+    "gender": "die",
+    "zh": "世界气候会议",
+    "en": "world climate conference [wɜːld ˈklaɪmət ˈkɒnfərəns]"
+  },
+  {
+    "word": "Wetterbeobachtung",
+    "gender": "die",
+    "zh": "天气观测",
+    "en": "weather observation [ˈweðə ˌɒbzəˈveɪʃn]"
+  },
+  {
+    "word": "Wetterdienst",
+    "gender": "der",
+    "zh": "气象局;气象服务",
+    "en": "weather service [ˈweðə ˈsɜːvɪs]"
+  },
+  {
+    "word": "Wetterextrem",
+    "gender": "das",
+    "zh": "极端天气",
+    "en": "extreme weather [ɪkˈstriːm ˈweðə]"
+  },
+  {
+    "word": "Wetterlage",
+    "gender": "die",
+    "zh": "天气形势",
+    "en": "weather situation [ˈweðə ˌsɪtʃuˈeɪʃn]"
+  },
+  {
+    "word": "Wetterphänomen",
+    "gender": "das",
+    "zh": "天气现象",
+    "en": "weather phenomenon [ˈweðə fəˈnɒmɪnən]"
+  },
+  {
+    "word": "Windgeschwindigkeit",
+    "gender": "die",
+    "zh": "风速",
+    "en": "wind speed [wɪnd spiːd]"
+  },
+  {
+    "word": "Wintersportgebiet",
+    "gender": "das",
+    "zh": "冬季运动区",
+    "en": "winter sports area [ˈwɪntə spɔːts ˈeəriə]"
+  },
+  {
+    "word": "Wintersportort",
+    "gender": "der",
+    "zh": "冬季运动胜地",
+    "en": "winter sports resort [ˈwɪntə spɔːts rɪˈzɔːt]"
+  },
+  {
+    "word": "Wintersporttourist",
+    "gender": "der",
+    "zh": "冬季运动游客",
+    "en": "winter sports tourist [ˈwɪntə spɔːts ˈtʊərɪst]"
+  },
+  {
+    "word": "Wucht",
+    "gender": "die",
+    "zh": "威力;冲击力",
+    "en": "force [fɔːs]; impact [ˈɪmpækt]"
+  },
+  {
+    "word": "Zirkus",
+    "gender": "der",
+    "zh": "马戏团",
+    "en": "circus [ˈsɜːkəs]"
+  },
+  {
+    "word": "Zufall",
+    "gender": "der",
+    "zh": "偶然;巧合",
+    "en": "chance [tʃɑːns]; coincidence [kəʊˈɪnsɪdəns]"
+  },
+  {
+    "word": "Zugverbindung",
+    "gender": "die",
+    "zh": "铁路连接;列车班次",
+    "en": "train connection [treɪn kəˈnekʃn]"
+  },
+  {
+    "word": "Zweitwagen",
+    "gender": "der",
+    "zh": "第二辆车",
+    "en": "second car [ˈsekənd kɑː]"
+  },
+  {
+    "word": "Ökonom",
+    "gender": "der",
+    "zh": "经济学家",
+    "en": "economist [ˈiːkənɔmɪst]"
+  },
+  {
+    "word": "Ölleitung",
+    "gender": "die",
+    "zh": "输油管道",
+    "en": "oil pipeline [ɔɪl ˈpaɪplaɪn]"
+  }
+]

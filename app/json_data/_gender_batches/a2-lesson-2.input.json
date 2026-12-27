@@ -1,0 +1,488 @@
+[
+  {
+    "word": "Akademiker",
+    "gender": "der",
+    "zh": "学者;受过高等教育的人",
+    "en": "academic [ˌækəˈdɛmɪk]"
+  },
+  {
+    "word": "Auslandssemester",
+    "gender": "das",
+    "zh": "海外学期",
+    "en": "semester abroad [sɪˈmɛstər əˈbrɔːd]"
+  },
+  {
+    "word": "Berlinreise",
+    "gender": "die",
+    "zh": "柏林之旅",
+    "en": "trip to Berlin [trɪp tuː bərˈlɪn]"
+  },
+  {
+    "word": "Berufsziel",
+    "gender": "das",
+    "zh": "职业目标",
+    "en": "career goal [kəˈrɪr ɡoʊl]"
+  },
+  {
+    "word": "Blauwal",
+    "gender": "der",
+    "zh": "蓝鲸",
+    "en": "blue whale [bluː weɪl]"
+  },
+  {
+    "word": "Buckinghamshire",
+    "gender": "das",
+    "zh": "白金汉郡",
+    "en": "Buckinghamshire [ˈbʌkɪŋəmʃər]"
+  },
+  {
+    "word": "Chemiekonzern",
+    "gender": "der",
+    "zh": "化学集团",
+    "en": "chemical company [ˈkɛmɪkl ˈkʌmpəni]"
+  },
+  {
+    "word": "Deutschlernen",
+    "gender": "das",
+    "zh": "德语学习",
+    "en": "learning German [ˈlɜːrnɪŋ ˈdʒɜːrmən]"
+  },
+  {
+    "word": "Dialekt",
+    "gender": "der",
+    "zh": "方言",
+    "en": "dialect [ˈdaɪəlɛkt]"
+  },
+  {
+    "word": "Elektrotechnik",
+    "gender": "die",
+    "zh": "电气工程",
+    "en": "electrical engineering [ɪˈlɛktrɪkl ˌɛndʒɪˈnɪrɪŋ]"
+  },
+  {
+    "word": "Englischlehrerin",
+    "gender": "die",
+    "zh": "英语女教师",
+    "en": "English teacher [ˈɪŋɡlɪʃ ˈtiːtʃər]"
+  },
+  {
+    "word": "Erfolg",
+    "gender": "der",
+    "zh": "成功",
+    "en": "success [səkˈsɛs]"
+  },
+  {
+    "word": "Examen",
+    "gender": "das",
+    "zh": "考试",
+    "en": "exam [ɪɡˈzæm]"
+  },
+  {
+    "word": "Experte",
+    "gender": "der",
+    "zh": "专家",
+    "en": "expert [ˈɛkspɜːrt]"
+  },
+  {
+    "word": "Filmakademie",
+    "gender": "die",
+    "zh": "电影学院",
+    "en": "film academy [fɪlm əˈkædəmi]"
+  },
+  {
+    "word": "Gastarbeiter",
+    "gender": "der",
+    "zh": "外籍劳工",
+    "en": "guest worker [ɡɛst ˈwɜːrkər]"
+  },
+  {
+    "word": "Gefühl",
+    "gender": "das",
+    "zh": "感觉;情感",
+    "en": "feeling [ˈfiːlɪŋ]"
+  },
+  {
+    "word": "Genuesisch",
+    "gender": "das",
+    "zh": "热那亚方言",
+    "en": "Genoese [ˌdʒɛnoʊˈiːz]"
+  },
+  {
+    "word": "Gepard",
+    "gender": "der",
+    "zh": "猎豹",
+    "en": "cheetah [ˈtʃiːtə]"
+  },
+  {
+    "word": "Giraffe",
+    "gender": "die",
+    "zh": "长颈鹿",
+    "en": "giraffe [dʒəˈræf]"
+  },
+  {
+    "word": "Grieche",
+    "gender": "der",
+    "zh": "希腊人",
+    "en": "Greek [ɡriːk]"
+  },
+  {
+    "word": "Großvater",
+    "gender": "der",
+    "zh": "祖父;外祖父",
+    "en": "grandfather [ˈɡrænfɑːðər]"
+  },
+  {
+    "word": "Grund",
+    "gender": "der",
+    "zh": "原因;基础",
+    "en": "reason [ˈriːzən]; ground [ɡraʊnd]"
+  },
+  {
+    "word": "Gymnasium",
+    "gender": "das",
+    "zh": "文理中学",
+    "en": "grammar school [ˈɡræmər skuːl]"
+  },
+  {
+    "word": "Hannover",
+    "gender": "das",
+    "zh": "汉诺威",
+    "en": "Hanover [ˈhænoʊvər]"
+  },
+  {
+    "word": "Heiratsagentur",
+    "gender": "die",
+    "zh": "婚姻介绍所",
+    "en": "marriage agency [ˈmærɪdʒ ˈeɪdʒənsi]"
+  },
+  {
+    "word": "Herausforderung",
+    "gender": "die",
+    "zh": "挑战",
+    "en": "challenge [ˈtʃælɪndʒ]"
+  },
+  {
+    "word": "High School",
+    "gender": "die",
+    "zh": "高中",
+    "en": "high school [haɪ skuːl]"
+  },
+  {
+    "word": "Intensivkurs",
+    "gender": "der",
+    "zh": "强化班",
+    "en": "intensive course [ɪnˈtɛnsɪv kɔːrs]"
+  },
+  {
+    "word": "Interview",
+    "gender": "das",
+    "zh": "采访;访谈",
+    "en": "interview [ˈɪntərvjuː]"
+  },
+  {
+    "word": "Italiener",
+    "gender": "der",
+    "zh": "意大利人",
+    "en": "Italian [ɪˈtæliən]"
+  },
+  {
+    "word": "Italienerin",
+    "gender": "die",
+    "zh": "意大利女人",
+    "en": "Italian woman [ɪˈtæliən ˈwʊmən]"
+  },
+  {
+    "word": "Journalistin",
+    "gender": "die",
+    "zh": "女记者",
+    "en": "journalist [ˈdʒɜːrnəlɪst]"
+  },
+  {
+    "word": "Kichererbse",
+    "gender": "die",
+    "zh": "鹰嘴豆",
+    "en": "chickpea [ˈtʃɪkpiː]"
+  },
+  {
+    "word": "Klassik",
+    "gender": "die",
+    "zh": "古典音乐;古典主义",
+    "en": "classical music [ˈklæsɪkl ˈmjuːzɪk]"
+  },
+  {
+    "word": "Konzern",
+    "gender": "der",
+    "zh": "集团;康采恩",
+    "en": "corporation [ˌkɔːrpəˈreɪʃn]; group [ɡruːp]"
+  },
+  {
+    "word": "Kooperationspartner",
+    "gender": "der",
+    "zh": "合作伙伴",
+    "en": "cooperation partner [koʊˌɑːpəˈreɪʃn ˈpɑːrtnər]"
+  },
+  {
+    "word": "Krise",
+    "gender": "die",
+    "zh": "危机",
+    "en": "crisis [ˈkraɪsɪs]"
+  },
+  {
+    "word": "Krisenzeit",
+    "gender": "die",
+    "zh": "危机时期",
+    "en": "time of crisis [taɪm əv ˈkraɪsɪs]"
+  },
+  {
+    "word": "Kuh",
+    "gender": "die",
+    "zh": "母牛;奶牛",
+    "en": "cow [kaʊ]"
+  },
+  {
+    "word": "König",
+    "gender": "der",
+    "zh": "国王",
+    "en": "king [kɪŋ]"
+  },
+  {
+    "word": "Latein",
+    "gender": "das",
+    "zh": "拉丁语",
+    "en": "Latin [ˈlætɪn]"
+  },
+  {
+    "word": "Laufvogel",
+    "gender": "der",
+    "zh": "走禽",
+    "en": "ratite [ˈrætaɪt]; flightless bird [ˈflaɪtləs bɜːrd]"
+  },
+  {
+    "word": "Lebenspartner",
+    "gender": "der",
+    "zh": "生活伴侣",
+    "en": "life partner [laɪf ˈpɑːrtnər]"
+  },
+  {
+    "word": "Leiterin",
+    "gender": "die",
+    "zh": "女负责人;女校长",
+    "en": "female director [ˈfiːmeɪl dəˈrɛktər]; headmistress [ˌhɛdˈmɪstrəs]"
+  },
+  {
+    "word": "Lissabon",
+    "gender": "das",
+    "zh": "里斯本",
+    "en": "Lisbon [ˈlɪzbən]"
+  },
+  {
+    "word": "Literatur",
+    "gender": "die",
+    "zh": "文学;文献",
+    "en": "literature [ˈlɪtərətʃər]"
+  },
+  {
+    "word": "Mandarin",
+    "gender": "das",
+    "zh": "普通话",
+    "en": "Mandarin [ˈmændərɪn]"
+  },
+  {
+    "word": "Marketing",
+    "gender": "das",
+    "zh": "市场营销",
+    "en": "marketing [ˈmɑːrkɪtɪŋ]"
+  },
+  {
+    "word": "Maschinenbau",
+    "gender": "der",
+    "zh": "机械制造;机械工程",
+    "en": "mechanical engineering [məˈkænɪkl ˌɛndʒɪˈnɪrɪŋ]"
+  },
+  {
+    "word": "Michigan",
+    "gender": "das",
+    "zh": "密歇根",
+    "en": "Michigan [ˈmɪʃɪɡən]"
+  },
+  {
+    "word": "Minnesota",
+    "gender": "das",
+    "zh": "明尼苏达",
+    "en": "Minnesota [ˌmɪnəˈsoʊtə]"
+  },
+  {
+    "word": "Muttersprache",
+    "gender": "die",
+    "zh": "母语",
+    "en": "native language [ˈneɪtɪv ˈlæŋɡwɪdʒ]"
+  },
+  {
+    "word": "Nachrichtenmagazin",
+    "gender": "das",
+    "zh": "新闻杂志",
+    "en": "news magazine [nuːz ˈmæɡəziːn]"
+  },
+  {
+    "word": "Newsletter",
+    "gender": "der",
+    "zh": "时事通讯;电子报",
+    "en": "newsletter [ˈnuːzlɛtər]"
+  },
+  {
+    "word": "Nudelküche",
+    "gender": "die",
+    "zh": "面条厨房",
+    "en": "noodle kitchen [ˈnuːdl ˈkɪtʃən]"
+  },
+  {
+    "word": "Portion",
+    "gender": "die",
+    "zh": "份",
+    "en": "portion [ˈpɔːrʃn]"
+  },
+  {
+    "word": "Portugiesin",
+    "gender": "die",
+    "zh": "葡萄牙女人",
+    "en": "Portuguese woman [ˌpɔːrtʃuˈɡiːz ˈwʊmən]"
+  },
+  {
+    "word": "Präsidentenwahl",
+    "gender": "die",
+    "zh": "总统选举",
+    "en": "presidential election [ˌprɛzɪˈdɛnʃl ɪˈlɛkʃn]"
+  },
+  {
+    "word": "Pusteblume",
+    "gender": "die",
+    "zh": "蒲公英",
+    "en": "dandelion [ˈdændɪlaɪən]"
+  },
+  {
+    "word": "Quatsch",
+    "gender": "der",
+    "zh": "胡说八道;废话",
+    "en": "nonsense [ˈnɑːnsɛns]"
+  },
+  {
+    "word": "Reiseführer",
+    "gender": "der",
+    "zh": "旅行指南;导游",
+    "en": "travel guide [ˈtrævl ɡaɪd]"
+  },
+  {
+    "word": "Rekord",
+    "gender": "der",
+    "zh": "纪录",
+    "en": "record [ˈrɛkərd]"
+  },
+  {
+    "word": "Rhabarbermarmelade",
+    "gender": "die",
+    "zh": "大黄果酱",
+    "en": "rhubarb jam [ˈruːbɑːrb dʒæm]"
+  },
+  {
+    "word": "Schiff",
+    "gender": "das",
+    "zh": "船;舰",
+    "en": "ship [ʃɪp]; boat [boʊt]"
+  },
+  {
+    "word": "Schriftsteller",
+    "gender": "der",
+    "zh": "作家",
+    "en": "writer [ˈraɪtər]; author [ˈɔːθər]"
+  },
+  {
+    "word": "Schwedisch",
+    "gender": "das",
+    "zh": "瑞典语",
+    "en": "Swedish [ˈswiːdɪʃ]"
+  },
+  {
+    "word": "Sommerferien",
+    "gender": "die",
+    "zh": "暑假",
+    "en": "summer holidays [ˈsʌmər ˈhɑːlədeɪz]"
+  },
+  {
+    "word": "Sommerregen",
+    "gender": "der",
+    "zh": "夏雨",
+    "en": "summer rain [ˈsʌmər reɪn]"
+  },
+  {
+    "word": "Spanier",
+    "gender": "der",
+    "zh": "西班牙人",
+    "en": "Spaniard [ˈspænjərd]"
+  },
+  {
+    "word": "Sprachenexpertin",
+    "gender": "die",
+    "zh": "语言专家（女）",
+    "en": "language expert [ˈlæŋɡwɪdʒ ˈɛkspɜːrt]"
+  },
+  {
+    "word": "Steak",
+    "gender": "das",
+    "zh": "牛排",
+    "en": "steak [steɪk]"
+  },
+  {
+    "word": "Sternschnuppe",
+    "gender": "die",
+    "zh": "流星",
+    "en": "shooting star [ˈʃuːtɪŋ stɑːr]"
+  },
+  {
+    "word": "Strauß",
+    "gender": "der",
+    "zh": "鸵鸟;花束",
+    "en": "ostrich [ˈɑːstrɪtʃ]; bouquet [buˈkeɪ]"
+  },
+  {
+    "word": "Studienplatz",
+    "gender": "der",
+    "zh": "大学录取名额",
+    "en": "university place [ˌjuːnɪˈvɜːrsəti pleɪs]"
+  },
+  {
+    "word": "Tatsache",
+    "gender": "die",
+    "zh": "事实",
+    "en": "fact [fækt]"
+  },
+  {
+    "word": "Umgangssprache",
+    "gender": "die",
+    "zh": "日常用语;口语",
+    "en": "colloquial language [kəˈloʊkwiəl ˈlæŋɡwɪdʒ]"
+  },
+  {
+    "word": "Walhai",
+    "gender": "der",
+    "zh": "鲸鲨",
+    "en": "whale shark [weɪl ʃɑːrk]"
+  },
+  {
+    "word": "Wanderfalke",
+    "gender": "der",
+    "zh": "游隼",
+    "en": "peregrine falcon [ˈpɛrəɡrɪn ˈfælkən]"
+  },
+  {
+    "word": "Winterferien",
+    "gender": "die",
+    "zh": "寒假",
+    "en": "winter holidays [ˈwɪntər ˈhɑːlədeɪz]"
+  },
+  {
+    "word": "Wirrwarr",
+    "gender": "der",
+    "zh": "混乱",
+    "en": "chaos [ˈkeɪɑːs]; confusion [kənˈfjuːʒn]"
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "word": "Ablauf",
+    "gender": "der",
+    "zh": "流程;过程",
+    "en": "process [ˈprəʊses]; procedure [prəˈsiːdʒə]"
+  },
+  {
+    "word": "Abonnement",
+    "gender": "das",
+    "zh": "订阅;订购",
+    "en": "subscription [səbˈskrɪpʃn]"
+  },
+  {
+    "word": "Bauernsalat",
+    "gender": "der",
+    "zh": "农夫沙拉;乡村沙拉",
+    "en": "country salad [ˈkʌntri ˈsæləd]; Greek salad [ɡriːk ˈsæləd]"
+  },
+  {
+    "word": "Bäckerei",
+    "gender": "die",
+    "zh": "面包店",
+    "en": "bakery [ˈbeɪkəri]"
+  },
+  {
+    "word": "Bäckerin",
+    "gender": "die",
+    "zh": "女面包师",
+    "en": "baker [ˈbeɪkə]"
+  },
+  {
+    "word": "Dating",
+    "gender": "das",
+    "zh": "约会",
+    "en": "dating [ˈdeɪtɪŋ]"
+  },
+  {
+    "word": "Ex-Frau",
+    "gender": "die",
+    "zh": "前妻",
+    "en": "ex-wife [ˌeks ˈwaɪf]"
+  },
+  {
+    "word": "Ex-Mann",
+    "gender": "der",
+    "zh": "前夫",
+    "en": "ex-husband [ˌeks ˈhʌzbənd]"
+  },
+  {
+    "word": "Fachmann",
+    "gender": "der",
+    "zh": "专业人士;专家",
+    "en": "specialist [ˈspeʃəlɪst]; expert [ˈekspɜːt]"
+  },
+  {
+    "word": "Flirter",
+    "gender": "der",
+    "zh": "调情者",
+    "en": "flirter [ˈflɜːtə]"
+  },
+  {
+    "word": "Flugzeug",
+    "gender": "das",
+    "zh": "飞机",
+    "en": "airplane [ˈeəpleɪn]; aircraft [ˈeəkrɑːft]"
+  },
+  {
+    "word": "Frühlingssuppe",
+    "gender": "die",
+    "zh": "春季汤",
+    "en": "spring soup [sprɪŋ suːp]"
+  },
+  {
+    "word": "Gabel",
+    "gender": "die",
+    "zh": "叉子",
+    "en": "fork [fɔːk]"
+  },
+  {
+    "word": "Gemüseauflauf",
+    "gender": "der",
+    "zh": "蔬菜焗菜",
+    "en": "vegetable casserole [ˈvedʒtəbl ˈkæsərəʊl]"
+  },
+  {
+    "word": "Gespritzter",
+    "gender": "der",
+    "zh": "葡萄酒兑苏打水",
+    "en": "spritzer [ˈsprɪtsə]"
+  },
+  {
+    "word": "Gesprächspartner",
+    "gender": "der",
+    "zh": "交谈对象;对话伙伴",
+    "en": "conversation partner [ˌkɒnvəˈseɪʃn ˈpɑːtnə]; interlocutor [ˌɪntəˈlɒkjʊtə]"
+  },
+  {
+    "word": "Grilltomate",
+    "gender": "die",
+    "zh": "烤西红柿",
+    "en": "grilled tomato [ɡrɪld təˈmɑːtəʊ]"
+  },
+  {
+    "word": "Gulaschsuppe",
+    "gender": "die",
+    "zh": "匈牙利牛肉汤",
+    "en": "goulash soup [ˈɡuːlæʃ suːp]"
+  },
+  {
+    "word": "Hip-Hop",
+    "gender": "der",
+    "zh": "嘻哈音乐",
+    "en": "hip-hop [ˈhɪp hɒp]"
+  },
+  {
+    "word": "Jazzfan",
+    "gender": "der",
+    "zh": "爵士乐迷",
+    "en": "jazz fan [dʒæz fæn]"
+  },
+  {
+    "word": "Kartenspiel",
+    "gender": "das",
+    "zh": "纸牌游戏",
+    "en": "card game [kɑːd ɡeɪm]"
+  },
+  {
+    "word": "Kartoffelkroketten",
+    "gender": "die",
+    "zh": "土豆可乐饼",
+    "en": "potato croquettes [pəˈteɪtəʊ krəʊˈkets]"
+  },
+  {
+    "word": "Kette",
+    "gender": "die",
+    "zh": "连锁店;链条",
+    "en": "chain [tʃeɪn]"
+  },
+  {
+    "word": "Kirsche",
+    "gender": "die",
+    "zh": "樱桃",
+    "en": "cherry [ˈtʃeri]"
+  },
+  {
+    "word": "Kneipe",
+    "gender": "die",
+    "zh": "小酒馆;酒吧",
+    "en": "pub [pʌb]; bar [bɑː]"
+  },
+  {
+    "word": "Kontaktbörse",
+    "gender": "die",
+    "zh": "交友平台;相亲网站",
+    "en": "dating site [ˈdeɪtɪŋ saɪt]; contact exchange [ˈkɒntækt ɪksˈtʃeɪndʒ]"
+  },
+  {
+    "word": "Käseplatte",
+    "gender": "die",
+    "zh": "奶酪拼盘",
+    "en": "cheese platter [tʃiːz ˈplætə]"
+  },
+  {
+    "word": "Lieblingscafé",
+    "gender": "das",
+    "zh": "最喜爱的咖啡馆",
+    "en": "favorite cafe [ˈfeɪvərɪt kæˈfeɪ]"
+  },
+  {
+    "word": "Löffel",
+    "gender": "der",
+    "zh": "勺子",
+    "en": "spoon [spuːn]"
+  },
+  {
+    "word": "Menge",
+    "gender": "die",
+    "zh": "数量;人群",
+    "en": "quantity [ˈkwɒntəti]; crowd [kraʊd]"
+  },
+  {
+    "word": "Messer",
+    "gender": "das",
+    "zh": "刀",
+    "en": "knife [naɪf]"
+  },
+  {
+    "word": "Nuss",
+    "gender": "die",
+    "zh": "坚果",
+    "en": "nut [nʌt]"
+  },
+  {
+    "word": "Ober",
+    "gender": "der",
+    "zh": "服务员",
+    "en": "waiter [ˈweɪtə]"
+  },
+  {
+    "word": "Partnerprofil",
+    "gender": "das",
+    "zh": "伴侣资料",
+    "en": "partner profile [ˈpɑːtnə ˈprəʊfaɪl]"
+  },
+  {
+    "word": "Pilotin",
+    "gender": "die",
+    "zh": "女飞行员",
+    "en": "pilot [ˈpaɪlət]"
+  },
+  {
+    "word": "Planung",
+    "gender": "die",
+    "zh": "计划;规划",
+    "en": "planning [ˈplænɪŋ]"
+  },
+  {
+    "word": "Profil",
+    "gender": "das",
+    "zh": "资料;简介;个人档案",
+    "en": "profile [ˈprəʊfaɪl]"
+  },
+  {
+    "word": "Restaurantkritiker",
+    "gender": "der",
+    "zh": "餐厅评论家",
+    "en": "restaurant critic [ˈrestrɒnt ˈkrɪtɪk]"
+  },
+  {
+    "word": "Restaurantmanager",
+    "gender": "der",
+    "zh": "餐厅经理",
+    "en": "restaurant manager [ˈrestrɒnt ˈmænɪdʒə]"
+  },
+  {
+    "word": "Restaurantmanagerin",
+    "gender": "die",
+    "zh": "女餐厅经理",
+    "en": "restaurant manager [ˈrestrɒnt ˈmænɪdʒə]"
+  },
+  {
+    "word": "Rucola",
+    "gender": "der",
+    "zh": "芝麻菜",
+    "en": "arugula [əˈruːɡələ]; rocket [ˈrɒkɪt]"
+  },
+  {
+    "word": "Rumpsteak",
+    "gender": "das",
+    "zh": "臀肉牛排",
+    "en": "rump steak [rʌmp steɪk]"
+  },
+  {
+    "word": "Singlebörse",
+    "gender": "die",
+    "zh": "单身交友平台",
+    "en": "singles dating site [ˈsɪŋɡlz ˈdeɪtɪŋ saɪt]"
+  },
+  {
+    "word": "Skat",
+    "gender": "der",
+    "zh": "斯卡特牌戏",
+    "en": "skat [skæt]"
+  },
+  {
+    "word": "Speed",
+    "gender": "das",
+    "zh": "快速约会",
+    "en": "speed dating [spiːd ˈdeɪtɪŋ]"
+  },
+  {
+    "word": "Stammtisch",
+    "gender": "der",
+    "zh": "固定聚会桌;常客桌",
+    "en": "regulars table [ˈreɡjələz ˈteɪbl]"
+  },
+  {
+    "word": "Systemgastronomie",
+    "gender": "die",
+    "zh": "连锁餐饮业",
+    "en": "chain gastronomy [tʃeɪn ɡæˈstrɒnəmi]"
+  },
+  {
+    "word": "Tagesgericht",
+    "gender": "das",
+    "zh": "每日特餐",
+    "en": "dish of the day [dɪʃ əv ðə deɪ]; today's special [təˈdeɪz ˈspeʃl]"
+  },
+  {
+    "word": "Teilnehmer",
+    "gender": "der",
+    "zh": "参加者;参与者",
+    "en": "participant [pɑːˈtɪsɪpənt]"
+  },
+  {
+    "word": "Toast",
+    "gender": "der",
+    "zh": "吐司;烤面包片",
+    "en": "toast [təʊst]"
+  },
+  {
+    "word": "Traube",
+    "gender": "die",
+    "zh": "葡萄;一串",
+    "en": "grape [ɡreɪp]; bunch [bʌntʃ]"
+  },
+  {
+    "word": "Traumpartner",
+    "gender": "der",
+    "zh": "梦中情人;理想伴侣",
+    "en": "dream partner [driːm ˈpɑːtnə]"
+  },
+  {
+    "word": "Wunder",
+    "gender": "das",
+    "zh": "奇迹",
+    "en": "miracle [ˈmɪrəkl]; wonder [ˈwʌndə]"
+  },
+  {
+    "word": "Wurstplatte",
+    "gender": "die",
+    "zh": "香肠拼盘",
+    "en": "sausage platter [ˈsɒsɪdʒ ˈplætə]"
+  }
+]

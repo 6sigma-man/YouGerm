@@ -1,0 +1,1234 @@
+[
+  {
+    "german_word": "Deutschland",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈdɔɪtʃlant]",
+    "meaning_zh": "德国",
+    "meaning_en": "Germany [ˈdʒɜːməni]",
+    "single_format": "das Deutschland [ˈdɔɪtʃlant]",
+    "plural_format": "-",
+    "example": {
+      "de": "Ich möchte in Deutschland leben.",
+      "phonetic": "[ɪç ˈmœçtə ɪn ˈdɔɪtʃlant ˈleːbn̩]",
+      "zh": "我想在德国生活。",
+      "en": "I would like to live in Germany."
+    }
+  },
+  {
+    "german_word": "München",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈmʏnçn̩]",
+    "meaning_zh": "慕尼黑",
+    "meaning_en": "Munich [ˈmjuːnɪk]",
+    "single_format": "das München [ˈmʏnçn̩]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir fahren nach München.",
+      "phonetic": "[viːɐ̯ ˈfaːʁən naːx ˈmʏnçn̩]",
+      "zh": "我们开车去慕尼黑。",
+      "en": "We are going to Munich."
+    }
+  },
+  {
+    "german_word": "Österreich",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈøːstɐʁaɪ̯ç]",
+    "meaning_zh": "奥地利",
+    "meaning_en": "Austria [ˈɒstriə]",
+    "single_format": "das Österreich [ˈøːstɐʁaɪ̯ç]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie kommt aus Österreich.",
+      "phonetic": "[ziː kɔmt aʊs ˈøːstɐʁaɪ̯ç]",
+      "zh": "她来自奥地利。",
+      "en": "She comes from Austria."
+    }
+  },
+  {
+    "german_word": "Wien",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[viːn]",
+    "meaning_zh": "维也纳",
+    "meaning_en": "Vienna [viˈenə]",
+    "single_format": "das Wien [viːn]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er wohnt in Wien.",
+      "phonetic": "[eːɐ̯ voːnt ɪn viːn]",
+      "zh": "他住在维也纳。",
+      "en": "He lives in Vienna."
+    }
+  },
+  {
+    "german_word": "Russland",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈʁʊslant]",
+    "meaning_zh": "俄罗斯",
+    "meaning_en": "Russia [ˈrʌʃə]",
+    "single_format": "das Russland [ˈʁʊslant]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er arbeitet in Russland.",
+      "phonetic": "[eːɐ̯ ˈaʁbaɪ̯tət ɪn ˈʁʊslant]",
+      "zh": "他在俄罗斯工作。",
+      "en": "He works in Russia."
+    }
+  },
+  {
+    "german_word": "Moskau",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈmɔskaʊ̯]",
+    "meaning_zh": "莫斯科",
+    "meaning_en": "Moscow [ˈmɒskəʊ]",
+    "single_format": "das Moskau [ˈmɔskaʊ̯]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie fliegt nach Moskau.",
+      "phonetic": "[ziː fliːkt naːx ˈmɔskaʊ̯]",
+      "zh": "她飞往莫斯科。",
+      "en": "She is flying to Moscow."
+    }
+  },
+  {
+    "german_word": "Italien",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[iˈtaːli̯ən]",
+    "meaning_zh": "意大利",
+    "meaning_en": "Italy [ˈɪtəli]",
+    "single_format": "das Italien [iˈtaːli̯ən]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir reisen nach Italien.",
+      "phonetic": "[viːɐ̯ ˈʁaɪ̯zn̩ naːx iˈtaːli̯ən]",
+      "zh": "我们去意大利旅行。",
+      "en": "We are travelling to Italy."
+    }
+  },
+  {
+    "german_word": "Rom",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ʁoːm]",
+    "meaning_zh": "罗马",
+    "meaning_en": "Rome [rəʊm]",
+    "single_format": "das Rom [ʁoːm]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir besuchen Rom.",
+      "phonetic": "[viːɐ̯ bəˈzuːxn̩ ʁoːm]",
+      "zh": "我们参观罗马。",
+      "en": "We are visiting Rome."
+    }
+  },
+  {
+    "german_word": "Frankreich",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈfʁaŋkʁaɪ̯ç]",
+    "meaning_zh": "法国",
+    "meaning_en": "France [frɑːns]",
+    "single_format": "das Frankreich [ˈfʁaŋkʁaɪ̯ç]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie studiert in Frankreich.",
+      "phonetic": "[ziː ˈʃtuːdiːɐ̯t ɪn ˈfʁaŋkʁaɪ̯ç]",
+      "zh": "她在法国留学。",
+      "en": "She studies in France."
+    }
+  },
+  {
+    "german_word": "Paris",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[paˈʁiːs]",
+    "meaning_zh": "巴黎",
+    "meaning_en": "Paris [ˈpærɪs]",
+    "single_format": "das Paris [paˈʁiːs]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir fahren nach Paris.",
+      "phonetic": "[viːɐ̯ ˈfaːʁən naːx paˈʁiːs]",
+      "zh": "我们去巴黎。",
+      "en": "We are going to Paris."
+    }
+  },
+  {
+    "german_word": "Schweden",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈʃveːdn̩]",
+    "meaning_zh": "瑞典",
+    "meaning_en": "Sweden [ˈswiːdn̩]",
+    "single_format": "das Schweden [ˈʃveːdn̩]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er stammt aus Schweden.",
+      "phonetic": "[eːɐ̯ ʃtamt aʊs ˈʃveːdn̩]",
+      "zh": "他来自瑞典。",
+      "en": "He comes from Sweden."
+    }
+  },
+  {
+    "german_word": "Stockholm",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈʃtɔkhɔlm]",
+    "meaning_zh": "斯德哥尔摩",
+    "meaning_en": "Stockholm [ˈstɒkhəʊm]",
+    "single_format": "das Stockholm [ˈʃtɔkhɔlm]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie arbeitet in Stockholm.",
+      "phonetic": "[ziː ˈaʁbaɪ̯tət ɪn ˈʃtɔkhɔlm]",
+      "zh": "她在斯德哥尔摩工作。",
+      "en": "She works in Stockholm."
+    }
+  },
+  {
+    "german_word": "China",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈçiːna]",
+    "meaning_zh": "中国",
+    "meaning_en": "China [ˈtʃaɪnə]",
+    "single_format": "das China [ˈçiːna]",
+    "plural_format": "-",
+    "example": {
+      "de": "Ich reise nach China.",
+      "phonetic": "[ɪç ˈʁaɪ̯zə naːx ˈçiːna]",
+      "zh": "我去中国旅行。",
+      "en": "I am travelling to China."
+    }
+  },
+  {
+    "german_word": "Griechenland",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈɡʁiːçn̩lant]",
+    "meaning_zh": "希腊",
+    "meaning_en": "Greece [ɡriːs]",
+    "single_format": "das Griechenland [ˈɡʁiːçn̩lant]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir machen in Griechenland Urlaub.",
+      "phonetic": "[viːɐ̯ ˈmaxn̩ ɪn ˈɡʁiːçn̩lant ˈuːɐ̯laʊ̯p]",
+      "zh": "我们在希腊度假。",
+      "en": "We are on holiday in Greece."
+    }
+  },
+  {
+    "german_word": "Athen",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[aˈteːn]",
+    "meaning_zh": "雅典",
+    "meaning_en": "Athens [ˈæθɪnz]",
+    "single_format": "das Athen [aˈteːn]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie besichtigen Athen.",
+      "phonetic": "[ziː bəˈzɪçtɪɡn̩ aˈteːn]",
+      "zh": "他们游览雅典。",
+      "en": "They are sightseeing in Athens."
+    }
+  },
+  {
+    "german_word": "Kronberg",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈkʁoːnbɛʁk]",
+    "meaning_zh": "克罗嫩贝格",
+    "meaning_en": "Kronberg [ˈkrɒnbɜːɡ]",
+    "single_format": "das Kronberg [ˈkʁoːnbɛʁk]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er wohnt in Kronberg.",
+      "phonetic": "[eːɐ̯ voːnt ɪn ˈkʁoːnbɛʁk]",
+      "zh": "他住在克罗嫩贝格。",
+      "en": "He lives in Kronberg."
+    }
+  },
+  {
+    "german_word": "Frankfurt",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈfʁaŋkfʊʁt]",
+    "meaning_zh": "法兰克福",
+    "meaning_en": "Frankfurt [ˈfræŋkfət]",
+    "single_format": "das Frankfurt [ˈfʁaŋkfʊʁt]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir kommen am Frankfurter Flughafen an.",
+      "phonetic": "[viːɐ̯ ˈkɔmən am ˈfʁaŋkfʊʁtɐ ˈfluːkhaːfn̩ an]",
+      "zh": "我们抵达法兰克福机场。",
+      "en": "We arrive at Frankfurt Airport."
+    }
+  },
+  {
+    "german_word": "Madrid",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[maˈdʁɪt]",
+    "meaning_zh": "马德里",
+    "meaning_en": "Madrid [məˈdrɪd]",
+    "single_format": "das Madrid [maˈdʁɪt]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie fliegen nach Madrid.",
+      "phonetic": "[ziː ˈfliːɡn̩ naːx maˈdʁɪt]",
+      "zh": "他们飞往马德里。",
+      "en": "They are flying to Madrid."
+    }
+  },
+  {
+    "german_word": "Budapest",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈbuːdaˌpɛst]",
+    "meaning_zh": "布达佩斯",
+    "meaning_en": "Budapest [ˈbuːdəpest]",
+    "single_format": "das Budapest [ˈbuːdaˌpɛst]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir übernachten in Budapest.",
+      "phonetic": "[viːɐ̯ ʔyːbɐˈnaxtn̩ ɪn ˈbuːdaˌpɛst]",
+      "zh": "我们在布达佩斯过夜。",
+      "en": "We are staying overnight in Budapest."
+    }
+  },
+  {
+    "german_word": "Jena",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈjeːna]",
+    "meaning_zh": "耶拿",
+    "meaning_en": "Jena [ˈjeɪnə]",
+    "single_format": "das Jena [ˈjeːna]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie studiert in Jena.",
+      "phonetic": "[ziː ˈʃtuːdiːɐ̯t ɪn ˈjeːna]",
+      "zh": "她在耶拿学习。",
+      "en": "She studies in Jena."
+    }
+  },
+  {
+    "german_word": "Thüringen",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈtyːʁɪŋən]",
+    "meaning_zh": "图林根",
+    "meaning_en": "Thuringia [θʊˈrɪndʒiə]",
+    "single_format": "das Thüringen [ˈtyːʁɪŋən]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir fahren durch Thüringen.",
+      "phonetic": "[viːɐ̯ ˈfaːʁən dʊʁç ˈtyːʁɪŋən]",
+      "zh": "我们穿越图林根。",
+      "en": "We are driving through Thuringia."
+    }
+  },
+  {
+    "german_word": "Polen",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈpoːlən]",
+    "meaning_zh": "波兰",
+    "meaning_en": "Poland [ˈpəʊlənd]",
+    "single_format": "das Polen [ˈpoːlən]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie fahren nach Polen.",
+      "phonetic": "[ziː ˈfaːʁən naːx ˈpoːlən]",
+      "zh": "他们去波兰。",
+      "en": "They are going to Poland."
+    }
+  },
+  {
+    "german_word": "Krakau",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈkʁaːkaʊ̯]",
+    "meaning_zh": "克拉科夫",
+    "meaning_en": "Kraków [ˈkrækaʊ]",
+    "single_format": "das Krakau [ˈkʁaːkaʊ̯]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir besuchen Krakau.",
+      "phonetic": "[viːɐ̯ bəˈzuːxn̩ ˈkʁaːkaʊ̯]",
+      "zh": "我们参观克拉科夫。",
+      "en": "We are visiting Kraków."
+    }
+  },
+  {
+    "german_word": "Bern",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[bɛʁn]",
+    "meaning_zh": "伯尔尼",
+    "meaning_en": "Bern [bɜːn]",
+    "single_format": "das Bern [bɛʁn]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er arbeitet in Bern.",
+      "phonetic": "[eːɐ̯ ˈaʁbaɪ̯tət ɪn bɛʁn]",
+      "zh": "他在伯尔尼工作。",
+      "en": "He works in Bern."
+    }
+  },
+  {
+    "german_word": "Siemens",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈziːmɛns]",
+    "meaning_zh": "西门子",
+    "meaning_en": "Siemens [ˈziːmənz]",
+    "single_format": "das Siemens [ˈziːmɛns]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie arbeitet bei Siemens.",
+      "phonetic": "[ziː ˈaʁbaɪ̯tət baɪ̯ ˈziːmɛns]",
+      "zh": "她在西门子工作。",
+      "en": "She works at Siemens."
+    }
+  },
+  {
+    "german_word": "Singapur",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈzɪŋɡapuːɐ̯]",
+    "meaning_zh": "新加坡",
+    "meaning_en": "Singapore [ˈsɪŋəpɔː]",
+    "single_format": "das Singapur [ˈzɪŋɡapuːɐ̯]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er lebt in Singapur.",
+      "phonetic": "[eːɐ̯ leːpt ɪn ˈzɪŋɡapuːɐ̯]",
+      "zh": "他在新加坡生活。",
+      "en": "He lives in Singapore."
+    }
+  },
+  {
+    "german_word": "Erding",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈɛʁdɪŋ]",
+    "meaning_zh": "埃尔丁",
+    "meaning_en": "Erding [ˈɜːdɪŋ]",
+    "single_format": "das Erding [ˈɛʁdɪŋ]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir fahren nach Erding.",
+      "phonetic": "[viːɐ̯ ˈfaːʁən naːx ˈɛʁdɪŋ]",
+      "zh": "我们去埃尔丁。",
+      "en": "We are going to Erding."
+    }
+  },
+  {
+    "german_word": "Nitra",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈnɪtʁa]",
+    "meaning_zh": "尼特拉",
+    "meaning_en": "Nitra [ˈniːtrə]",
+    "single_format": "das Nitra [ˈnɪtʁa]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie besichtigen Nitra.",
+      "phonetic": "[ziː bəˈzɪçtɪɡn̩ ˈnɪtʁa]",
+      "zh": "他们游览尼特拉。",
+      "en": "They are sightseeing in Nitra."
+    }
+  },
+  {
+    "german_word": "Alpen",
+    "gender": "die",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈalpn̩]",
+    "meaning_zh": "阿尔卑斯山",
+    "meaning_en": "Alps [ælps]",
+    "single_format": "-",
+    "plural_format": "die Alpen [diː ˈalpn̩]",
+    "example": {
+      "de": "Wir wandern in den Alpen.",
+      "phonetic": "[viːɐ̯ ˈvandɐn ɪn deːn ˈalpn̩]",
+      "zh": "我们在阿尔卑斯山徒步。",
+      "en": "We are hiking in the Alps."
+    }
+  },
+  {
+    "german_word": "Slowakei",
+    "gender": "die",
+    "module": "a1-start-in-german",
+    "phonetic": "[sloˈvaːkaɪ̯]",
+    "meaning_zh": "斯洛伐克",
+    "meaning_en": "Slovakia [sləʊˈvækiə]",
+    "single_format": "die Slowakei [diː sloˈvaːkaɪ̯]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie kommt aus der Slowakei.",
+      "phonetic": "[ziː kɔmt aʊs deːɐ sloˈvaːkaɪ̯]",
+      "zh": "她来自斯洛伐克。",
+      "en": "She comes from Slovakia."
+    }
+  },
+  {
+    "german_word": "Donau",
+    "gender": "die",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈdoːnaʊ̯]",
+    "meaning_zh": "多瑙河",
+    "meaning_en": "Danube [ˈdænjuːb]",
+    "single_format": "die Donau [diː ˈdoːnaʊ̯]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir sitzen an der Donau.",
+      "phonetic": "[viːɐ̯ ˈzɪt͡sn̩ an deːɐ ˈdoːnaʊ̯]",
+      "zh": "我们坐在多瑙河畔。",
+      "en": "We are sitting by the Danube."
+    }
+  },
+  {
+    "german_word": "Türkei",
+    "gender": "die",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈtʏʁkaɪ̯]",
+    "meaning_zh": "土耳其",
+    "meaning_en": "Turkey [ˈtɜːki]",
+    "single_format": "die Türkei [diː ˈtʏʁkaɪ̯]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie reisen in die Türkei.",
+      "phonetic": "[ziː ˈʁaɪ̯zn̩ ɪn diː ˈtʏʁkaɪ̯]",
+      "zh": "他们去土耳其旅行。",
+      "en": "They are travelling to Turkey."
+    }
+  },
+  {
+    "german_word": "Steinbach",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈʃtaɪnˌbax]",
+    "meaning_zh": "施泰因巴赫",
+    "meaning_en": "Steinbach [ˈstaɪnbæk]",
+    "single_format": "das Steinbach [ˈʃtaɪnˌbax]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er wohnt in Steinbach.",
+      "phonetic": "[eːɐ̯ voːnt ɪn ˈʃtaɪnˌbax]",
+      "zh": "他住在施泰因巴赫。",
+      "en": "He lives in Steinbach."
+    }
+  },
+  {
+    "german_word": "Bad Homburg",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[baːt ˈhɔmbʊʁk]",
+    "meaning_zh": "巴特洪堡",
+    "meaning_en": "Bad Homburg [bæd ˈhɒmbɜːɡ]",
+    "single_format": "das Bad Homburg [baːt ˈhɔmbʊʁk]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir fahren nach Bad Homburg.",
+      "phonetic": "[viːɐ̯ ˈfaːʁən naːx baːt ˈhɔmbʊʁk]",
+      "zh": "我们去巴特洪堡。",
+      "en": "We are going to Bad Homburg."
+    }
+  },
+  {
+    "german_word": "Brasilien",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[bʁaˈziːli̯ən]",
+    "meaning_zh": "巴西",
+    "meaning_en": "Brazil [brəˈzɪl]",
+    "single_format": "das Brasilien [bʁaˈziːli̯ən]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er lebt in Brasilien.",
+      "phonetic": "[eːɐ̯ leːpt ɪn bʁaˈziːli̯ən]",
+      "zh": "他在巴西生活。",
+      "en": "He lives in Brazil."
+    }
+  },
+  {
+    "german_word": "Kasachstan",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[kaˈzaxstan]",
+    "meaning_zh": "哈萨克斯坦",
+    "meaning_en": "Kazakhstan [ˈkæzəkstæn]",
+    "single_format": "das Kasachstan [kaˈzaxstan]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie kommt aus Kasachstan.",
+      "phonetic": "[ziː kɔmt aʊs kaˈzaxstan]",
+      "zh": "她来自哈萨克斯坦。",
+      "en": "She comes from Kazakhstan."
+    }
+  },
+  {
+    "german_word": "Europa",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ɔʏ̯ˈʁoːpa]",
+    "meaning_zh": "欧洲",
+    "meaning_en": "Europe [ˈjʊərəp]",
+    "single_format": "das Europa [ɔʏ̯ˈʁoːpa]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir reisen durch Europa.",
+      "phonetic": "[viːɐ̯ ˈʁaɪ̯zn̩ dʊʁç ɔʏ̯ˈʁoːpa]",
+      "zh": "我们在欧洲旅行。",
+      "en": "We are travelling through Europe."
+    }
+  },
+  {
+    "german_word": "Amerika",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[aˈmeːʁika]",
+    "meaning_zh": "美洲; 美国",
+    "meaning_en": "America [əˈmerɪkə]",
+    "single_format": "das Amerika [aˈmeːʁika]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie fahren nach Amerika.",
+      "phonetic": "[ziː ˈfaːʁən naːx aˈmeːʁika]",
+      "zh": "他们去美洲/美国。",
+      "en": "They are going to America."
+    }
+  },
+  {
+    "german_word": "Asien",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈaːziən]",
+    "meaning_zh": "亚洲",
+    "meaning_en": "Asia [ˈeɪʒə]",
+    "single_format": "das Asien [ˈaːziən]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er arbeitet in Asien.",
+      "phonetic": "[eːɐ̯ ˈaʁbaɪ̯tət ɪn ˈaːziən]",
+      "zh": "他在亚洲工作。",
+      "en": "He works in Asia."
+    }
+  },
+  {
+    "german_word": "Japan",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈjaːpan]",
+    "meaning_zh": "日本",
+    "meaning_en": "Japan [dʒəˈpæn]",
+    "single_format": "das Japan [ˈjaːpan]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie fliegen nach Japan.",
+      "phonetic": "[ziː ˈfliːɡn̩ naːx ˈjaːpan]",
+      "zh": "他们飞往日本。",
+      "en": "They are flying to Japan."
+    }
+  },
+  {
+    "german_word": "Kanada",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈkanada]",
+    "meaning_zh": "加拿大",
+    "meaning_en": "Canada [ˈkænədə]",
+    "single_format": "das Kanada [ˈkanada]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er studiert in Kanada.",
+      "phonetic": "[eːɐ̯ ˈʃtuːdiːɐ̯t ɪn ˈkanada]",
+      "zh": "他在加拿大留学。",
+      "en": "He studies in Canada."
+    }
+  },
+  {
+    "german_word": "Afrika",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈaːfʁika]",
+    "meaning_zh": "非洲",
+    "meaning_en": "Africa [ˈæfrɪkə]",
+    "single_format": "das Afrika [ˈaːfʁika]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie lebt in Afrika.",
+      "phonetic": "[ziː leːpt ɪn ˈaːfʁika]",
+      "zh": "她在非洲生活。",
+      "en": "She lives in Africa."
+    }
+  },
+  {
+    "german_word": "Kuba",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈkuːba]",
+    "meaning_zh": "古巴",
+    "meaning_en": "Cuba [ˈkjuːbə]",
+    "single_format": "das Kuba [ˈkuːba]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir reisen nach Kuba.",
+      "phonetic": "[viːɐ̯ ˈʁaɪ̯zn̩ naːx ˈkuːba]",
+      "zh": "我们去古巴旅行。",
+      "en": "We are travelling to Cuba."
+    }
+  },
+  {
+    "german_word": "Australien",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[aʊ̯sˈtʁaːliən]",
+    "meaning_zh": "澳大利亚; 大洋洲",
+    "meaning_en": "Australia [ɒˈstreɪliə]; Oceania [ˌəʊʃiˈɑːniə]",
+    "single_format": "das Australien [aʊ̯sˈtʁaːliən]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er arbeitet in Australien.",
+      "phonetic": "[eːɐ̯ ˈaʁbaɪ̯tət ɪn aʊ̯sˈtʁaːliən]",
+      "zh": "他在澳大利亚工作。",
+      "en": "He works in Australia."
+    }
+  },
+  {
+    "german_word": "Argentinien",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[aʁɡɛnˈtiːniən]",
+    "meaning_zh": "阿根廷",
+    "meaning_en": "Argentina [ˌɑːdʒənˈtiːnə]",
+    "single_format": "das Argentinien [aʁɡɛnˈtiːniən]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie kommt aus Argentinien.",
+      "phonetic": "[ziː kɔmt aʊs aʁɡɛnˈtiːniən]",
+      "zh": "她来自阿根廷。",
+      "en": "She comes from Argentina."
+    }
+  },
+  {
+    "german_word": "Belgien",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈbɛlɡiən]",
+    "meaning_zh": "比利时",
+    "meaning_en": "Belgium [ˈbeldʒəm]",
+    "single_format": "das Belgien [ˈbɛlɡiən]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er wohnt in Belgien.",
+      "phonetic": "[eːɐ̯ voːnt ɪn ˈbɛlɡiən]",
+      "zh": "他住在比利时。",
+      "en": "He lives in Belgium."
+    }
+  },
+  {
+    "german_word": "Dänemark",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈdɛːnəmaʁk]",
+    "meaning_zh": "丹麦",
+    "meaning_en": "Denmark [ˈdenmɑːk]",
+    "single_format": "das Dänemark [ˈdɛːnəmaʁk]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir fahren nach Dänemark.",
+      "phonetic": "[viːɐ̯ ˈfaːʁən naːx ˈdɛːnəmaʁk]",
+      "zh": "我们去丹麦。",
+      "en": "We are going to Denmark."
+    }
+  },
+  {
+    "german_word": "Ecuador",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈɛkvadoːɐ̯]",
+    "meaning_zh": "厄瓜多尔",
+    "meaning_en": "Ecuador [ˈekwədɔː]",
+    "single_format": "das Ecuador [ˈɛkvadoːɐ̯]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie lebt in Ecuador.",
+      "phonetic": "[ziː leːpt ɪn ˈɛkvadoːɐ̯]",
+      "zh": "她在厄瓜多尔生活。",
+      "en": "She lives in Ecuador."
+    }
+  },
+  {
+    "german_word": "Großbritannien",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˌɡʁoːsbʁiˈtaniən]",
+    "meaning_zh": "英国",
+    "meaning_en": "Great Britain [ˌɡreɪt ˈbrɪtn̩]",
+    "single_format": "das Großbritannien [ˌɡʁoːsbʁiˈtaniən]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie kommen aus Großbritannien.",
+      "phonetic": "[ziː ˈkɔmən aʊs ˌɡʁoːsbʁiˈtaniən]",
+      "zh": "他们来自英国。",
+      "en": "They come from Great Britain."
+    }
+  },
+  {
+    "german_word": "Honduras",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[hɔnˈduːʁas]",
+    "meaning_zh": "洪都拉斯",
+    "meaning_en": "Honduras [hɒnˈdjʊərəs]",
+    "single_format": "das Honduras [hɔnˈduːʁas]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er arbeitet in Honduras.",
+      "phonetic": "[eːɐ̯ ˈaʁbaɪ̯tət ɪn hɔnˈduːʁas]",
+      "zh": "他在洪都拉斯工作。",
+      "en": "He works in Honduras."
+    }
+  },
+  {
+    "german_word": "Indien",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈɪndiən]",
+    "meaning_zh": "印度",
+    "meaning_en": "India [ˈɪndiə]",
+    "single_format": "das Indien [ˈɪndiən]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir reisen nach Indien.",
+      "phonetic": "[viːɐ̯ ˈʁaɪ̯zn̩ naːx ˈɪndiən]",
+      "zh": "我们去印度旅行。",
+      "en": "We are travelling to India."
+    }
+  },
+  {
+    "german_word": "Kenia",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈkeːni̯a]",
+    "meaning_zh": "肯尼亚",
+    "meaning_en": "Kenya [ˈkenjə]",
+    "single_format": "das Kenia [ˈkeːni̯a]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie lebt in Kenia.",
+      "phonetic": "[ziː leːpt ɪn ˈkeːni̯a]",
+      "zh": "她在肯尼亚生活。",
+      "en": "She lives in Kenya."
+    }
+  },
+  {
+    "german_word": "Luxemburg",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈlʊksəmbʊʁk]",
+    "meaning_zh": "卢森堡",
+    "meaning_en": "Luxembourg [ˈlʌksəmbɜːɡ]",
+    "single_format": "das Luxemburg [ˈlʊksəmbʊʁk]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir fahren nach Luxemburg.",
+      "phonetic": "[viːɐ̯ ˈfaːʁən naːx ˈlʊksəmbʊʁk]",
+      "zh": "我们去卢森堡。",
+      "en": "We are going to Luxembourg."
+    }
+  },
+  {
+    "german_word": "Marokko",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[maˈʁɔko]",
+    "meaning_zh": "摩洛哥",
+    "meaning_en": "Morocco [məˈrɒkəʊ]",
+    "single_format": "das Marokko [maˈʁɔko]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie stammt aus Marokko.",
+      "phonetic": "[ziː ʃtamt aʊs maˈʁɔko]",
+      "zh": "她来自摩洛哥。",
+      "en": "She comes from Morocco."
+    }
+  },
+  {
+    "german_word": "Norwegen",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈnoːɐ̯veːɡn̩]",
+    "meaning_zh": "挪威",
+    "meaning_en": "Norway [ˈnɔːweɪ]",
+    "single_format": "das Norwegen [ˈnoːɐ̯veːɡn̩]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir angeln in Norwegen.",
+      "phonetic": "[viːɐ̯ ˈaŋl̩n ɪn ˈnoːɐ̯veːɡn̩]",
+      "zh": "我们在挪威钓鱼。",
+      "en": "We are fishing in Norway."
+    }
+  },
+  {
+    "german_word": "Oman",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈoːman]",
+    "meaning_zh": "阿曼",
+    "meaning_en": "Oman [əʊˈmɑːn]",
+    "single_format": "das Oman [ˈoːman]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie fliegen nach Oman.",
+      "phonetic": "[ziː ˈfliːɡn̩ naːx ˈoːman]",
+      "zh": "他们飞往阿曼。",
+      "en": "They are flying to Oman."
+    }
+  },
+  {
+    "german_word": "Spanien",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈʃpaːniən]",
+    "meaning_zh": "西班牙",
+    "meaning_en": "Spain [speɪn]",
+    "single_format": "das Spanien [ˈʃpaːniən]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir machen in Spanien Urlaub.",
+      "phonetic": "[viːɐ̯ ˈmaxn̩ ɪn ˈʃpaːniən ˈuːɐ̯laʊ̯p]",
+      "zh": "我们在西班牙度假。",
+      "en": "We are on holiday in Spain."
+    }
+  },
+  {
+    "german_word": "Tunesien",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[tuˈneːziən]",
+    "meaning_zh": "突尼斯",
+    "meaning_en": "Tunisia [tjuːˈnɪziə]",
+    "single_format": "das Tunesien [tuˈneːziən]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie reisen nach Tunesien.",
+      "phonetic": "[ziː ˈʁaɪ̯zn̩ naːx tuˈneːziən]",
+      "zh": "他们去突尼斯旅行。",
+      "en": "They are travelling to Tunisia."
+    }
+  },
+  {
+    "german_word": "Ungarn",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈʊŋɡaʁn]",
+    "meaning_zh": "匈牙利",
+    "meaning_en": "Hungary [ˈhʌŋɡəri]",
+    "single_format": "das Ungarn [ˈʊŋɡaʁn]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie kommen aus Ungarn.",
+      "phonetic": "[ziː ˈkɔmən aʊs ˈʊŋɡaʁn]",
+      "zh": "他们来自匈牙利。",
+      "en": "They come from Hungary."
+    }
+  },
+  {
+    "german_word": "Vietnam",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˌviɛtˈnaːm]",
+    "meaning_zh": "越南",
+    "meaning_en": "Vietnam [ˌvjetˈnæm]",
+    "single_format": "das Vietnam [ˌviɛtˈnaːm]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er arbeitet in Vietnam.",
+      "phonetic": "[eːɐ̯ ˈaʁbaɪ̯tət ɪn ˌviɛtˈnaːm]",
+      "zh": "他在越南工作。",
+      "en": "He works in Vietnam."
+    }
+  },
+  {
+    "german_word": "Zypern",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈtsyːpɐn]",
+    "meaning_zh": "塞浦路斯",
+    "meaning_en": "Cyprus [ˈsaɪprəs]",
+    "single_format": "das Zypern [ˈtsyːpɐn]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir fahren nach Zypern.",
+      "phonetic": "[viːɐ̯ ˈfaːʁən naːx ˈtsyːpɐn]",
+      "zh": "我们去塞浦路斯。",
+      "en": "We are going to Cyprus."
+    }
+  },
+  {
+    "german_word": "Shanghai",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈʃaŋhaɪ̯]",
+    "meaning_zh": "上海",
+    "meaning_en": "Shanghai [ʃæŋˈhaɪ]",
+    "single_format": "das Shanghai [ˈʃaŋhaɪ̯]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er arbeitet in Shanghai.",
+      "phonetic": "[eːɐ̯ ˈaʁbaɪ̯tət ɪn ˈʃaŋhaɪ̯]",
+      "zh": "他在上海工作。",
+      "en": "He works in Shanghai."
+    }
+  },
+  {
+    "german_word": "Beijing",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈbeɪ̯dʒɪŋ]",
+    "meaning_zh": "北京",
+    "meaning_en": "Beijing [ˌbeɪˈdʒɪŋ]",
+    "single_format": "das Beijing [ˈbeɪ̯dʒɪŋ]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie fliegen nach Beijing.",
+      "phonetic": "[ziː ˈfliːɡn̩ naːx ˈbeɪ̯dʒɪŋ]",
+      "zh": "他们飞往北京。",
+      "en": "They are flying to Beijing."
+    }
+  },
+  {
+    "german_word": "Guangzhou",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈɡu̯aŋdʒoʊ̯]",
+    "meaning_zh": "广州",
+    "meaning_en": "Guangzhou [ˈɡwæŋˈdʒəʊ]",
+    "single_format": "das Guangzhou [ˈɡu̯aŋdʒoʊ̯]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie kommt aus Guangzhou.",
+      "phonetic": "[ziː kɔmt aʊs ˈɡu̯aŋdʒoʊ̯]",
+      "zh": "她来自广州。",
+      "en": "She comes from Guangzhou."
+    }
+  },
+  {
+    "german_word": "London",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈlɔndɔn]",
+    "meaning_zh": "伦敦",
+    "meaning_en": "London [ˈlʌndən]",
+    "single_format": "das London [ˈlɔndɔn]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie studiert in London.",
+      "phonetic": "[ziː ˈʃtuːdiːɐ̯t ɪn ˈlɔndɔn]",
+      "zh": "她在伦敦留学。",
+      "en": "She studies in London."
+    }
+  },
+  {
+    "german_word": "Toronto",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[toˈʁɔnto]",
+    "meaning_zh": "多伦多",
+    "meaning_en": "Toronto [təˈrɒntəʊ]",
+    "single_format": "das Toronto [toˈʁɔnto]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er wohnt in Toronto.",
+      "phonetic": "[eːɐ̯ voːnt ɪn toˈʁɔnto]",
+      "zh": "他住在多伦多。",
+      "en": "He lives in Toronto."
+    }
+  },
+  {
+    "german_word": "Köln",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[kœln]",
+    "meaning_zh": "科隆",
+    "meaning_en": "Cologne [kəˈləʊn]",
+    "single_format": "das Köln [kœln]",
+    "plural_format": "-",
+    "example": {
+      "de": "Wir fahren nach Köln.",
+      "phonetic": "[viːɐ̯ ˈfaːʁən naːx kœln]",
+      "zh": "我们去科隆。",
+      "en": "We are going to Cologne."
+    }
+  },
+  {
+    "german_word": "Nanjing",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[nanˈdʒɪŋ]",
+    "meaning_zh": "南京",
+    "meaning_en": "Nanjing [ˌnænˈdʒɪŋ]",
+    "single_format": "das Nanjing [nanˈdʒɪŋ]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie lebt in Nanjing.",
+      "phonetic": "[ziː leːpt ɪn nanˈdʒɪŋ]",
+      "zh": "她住在南京。",
+      "en": "She lives in Nanjing."
+    }
+  },
+  {
+    "german_word": "Harbin",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[haʁˈbiːn]",
+    "meaning_zh": "哈尔滨",
+    "meaning_en": "Harbin [hɑːˈbiːn]",
+    "single_format": "das Harbin [haʁˈbiːn]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er arbeitet in Harbin.",
+      "phonetic": "[eːɐ̯ ˈaʁbaɪ̯tət ɪn haʁˈbiːn]",
+      "zh": "他在哈尔滨工作。",
+      "en": "He works in Harbin."
+    }
+  },
+  {
+    "german_word": "Henan",
+    "gender": "das",
+    "module": "a1-start-in-german",
+    "phonetic": "[həˈnan]",
+    "meaning_zh": "河南",
+    "meaning_en": "Henan [həˈnæn]",
+    "single_format": "das Henan [həˈnan]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie wohnt in Henan.",
+      "phonetic": "[ziː voːnt ɪn həˈnan]",
+      "zh": "她住在河南。",
+      "en": "She lives in Henan."
+    }
+  },
+  {
+    "german_word": "Schweiz",
+    "gender": "die",
+    "module": "a1-start-in-german",
+    "phonetic": "[ʃvaɪ̯ts]",
+    "meaning_zh": "瑞士",
+    "meaning_en": "Switzerland [ˈswɪtsələnd]",
+    "single_format": "die Schweiz [diː ʃvaɪ̯ts]",
+    "plural_format": "-",
+    "example": {
+      "de": "Er wohnt in der Schweiz.",
+      "phonetic": "[eːɐ̯ voːnt ɪn deːɐ ʃvaɪ̯ts]",
+      "zh": "他住在瑞士。",
+      "en": "He lives in Switzerland."
+    }
+  },
+  {
+    "german_word": "USA",
+    "gender": "die",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˌuːʔɛsˈʔaː]",
+    "meaning_zh": "美国",
+    "meaning_en": "USA [ˌjuː es ˈeɪ]",
+    "single_format": "-",
+    "plural_format": "die USA [diː ˌuːʔɛsˈʔaː]",
+    "example": {
+      "de": "Sie fliegen in die USA.",
+      "phonetic": "[ziː ˈfliːɡn̩ ɪn diː ˌuːʔɛsˈʔaː]",
+      "zh": "他们飞往美国。",
+      "en": "They are flying to the USA."
+    }
+  },
+  {
+    "german_word": "Ukraine",
+    "gender": "die",
+    "module": "a1-start-in-german",
+    "phonetic": "[diː ʔuˈkʁaɪ̯nə]",
+    "meaning_zh": "乌克兰",
+    "meaning_en": "Ukraine [juːˈkreɪn]",
+    "single_format": "die Ukraine [diː ʔuˈkʁaɪ̯nə]",
+    "plural_format": "-",
+    "example": {
+      "de": "Sie lebt in der Ukraine.",
+      "phonetic": "[ziː leːpt ɪn deːɐ ʔuˈkʁaɪ̯nə]",
+      "zh": "她在乌克兰生活。",
+      "en": "She lives in Ukraine."
+    }
+  },
+  {
+    "german_word": "Norden",
+    "gender": "der",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈnɔʁdn̩]",
+    "meaning_zh": "北方",
+    "meaning_en": "north [nɔːθ]",
+    "single_format": "der Norden [deːɐ ˈnɔʁdn̩]",
+    "plural_format": "-",
+    "example": {
+      "de": "Hamburg liegt im Norden Deutschlands.",
+      "phonetic": "[ˈhambʊʁk liːkt ɪm ˈnɔʁdn̩ ˈdɔɪtʃlants]",
+      "zh": "汉堡位于德国北部。",
+      "en": "Hamburg is in the north of Germany."
+    }
+  },
+  {
+    "german_word": "Süden",
+    "gender": "der",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈzyːdn̩]",
+    "meaning_zh": "南方",
+    "meaning_en": "south [saʊθ]",
+    "single_format": "der Süden [deːɐ ˈzyːdn̩]",
+    "plural_format": "-",
+    "example": {
+      "de": "Nizza liegt im Süden Frankreichs.",
+      "phonetic": "[ˈnɪtsa liːkt ɪm ˈzyːdn̩ ˈfʁaŋkʁaɪ̯çs]",
+      "zh": "尼斯位于法国南部。",
+      "en": "Nice is in the south of France."
+    }
+  },
+  {
+    "german_word": "Osten",
+    "gender": "der",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈɔstn̩]",
+    "meaning_zh": "东方",
+    "meaning_en": "east [iːst]",
+    "single_format": "der Osten [deːɐ ˈɔstn̩]",
+    "plural_format": "-",
+    "example": {
+      "de": "Der Osten der Stadt ist sehr lebendig.",
+      "phonetic": "[deːɐ ˈɔstn̩ deːɐ ʃtat ɪst zeːɐ leˈbɛndɪç]",
+      "zh": "城市东部非常热闹。",
+      "en": "The east of the city is very lively."
+    }
+  },
+  {
+    "german_word": "Westen",
+    "gender": "der",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈvɛstn̩]",
+    "meaning_zh": "西方",
+    "meaning_en": "west [west]",
+    "single_format": "der Westen [deːɐ ˈvɛstn̩]",
+    "plural_format": "-",
+    "example": {
+      "de": "Der Westen des Landes ist sehr trocken.",
+      "phonetic": "[deːɐ ˈvɛstn̩ dɛs landəs ɪst zeːɐ ˈtʁɔkn̩]",
+      "zh": "该国西部非常干燥。",
+      "en": "The west of the country is very dry."
+    }
+  }
+]

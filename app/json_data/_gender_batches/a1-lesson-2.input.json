@@ -1,0 +1,524 @@
+[
+  {
+    "word": "Akkusativ",
+    "gender": "der",
+    "zh": "第四格；宾格",
+    "en": "accusative [əˈkjuːzətɪv]"
+  },
+  {
+    "word": "Apfelsaft",
+    "gender": "der",
+    "zh": "苹果汁",
+    "en": "apple juice [ˈæpl dʒuːs]"
+  },
+  {
+    "word": "Apfelsaftschorle",
+    "gender": "die",
+    "zh": "苹果汁汽水",
+    "en": "apple juice spritzer [ˈæpl dʒuːs ˈsprɪtsə]"
+  },
+  {
+    "word": "Apparat",
+    "gender": "der",
+    "zh": "电话机；设备",
+    "en": "telephone [ˈtelɪfəʊn]; device [dɪˈvaɪs]"
+  },
+  {
+    "word": "Bananensaft",
+    "gender": "der",
+    "zh": "香蕉汁",
+    "en": "banana juice [bəˈnɑːnə dʒuːs]"
+  },
+  {
+    "word": "Berlin",
+    "gender": "das",
+    "zh": "柏林",
+    "en": "Berlin [bɜːˈlɪn]"
+  },
+  {
+    "word": "Café",
+    "gender": "das",
+    "zh": "咖啡馆",
+    "en": "café [ˈkæfeɪ]; coffee house [ˈkɒfi haʊs]"
+  },
+  {
+    "word": "Café-Kette",
+    "gender": "die",
+    "zh": "连锁咖啡馆",
+    "en": "café chain [ˈkæfeɪ tʃeɪn]"
+  },
+  {
+    "word": "Cappuccini",
+    "gender": "die",
+    "zh": "卡布奇诺（复数）",
+    "en": "cappuccinos [ˌkæpuˈtʃiːnəʊz]"
+  },
+  {
+    "word": "Cappuccino",
+    "gender": "der",
+    "zh": "卡布奇诺",
+    "en": "cappuccino [ˌkæpuˈtʃiːnəʊ]"
+  },
+  {
+    "word": "Coffee Bean",
+    "gender": "der",
+    "zh": "香啡缤",
+    "en": "Coffee Bean [ˈkɒfi biːn]"
+  },
+  {
+    "word": "Cola",
+    "gender": "die",
+    "zh": "可乐",
+    "en": "cola [ˈkəʊlə]; Coke [kəʊk]"
+  },
+  {
+    "word": "Dativ",
+    "gender": "der",
+    "zh": "第三格；与格",
+    "en": "dative [ˈdeɪtɪv]"
+  },
+  {
+    "word": "Deutschkurs",
+    "gender": "der",
+    "zh": "德语课",
+    "en": "German course [ˈdʒɜːmən kɔːs]"
+  },
+  {
+    "word": "Deutschlehrerin",
+    "gender": "die",
+    "zh": "德语女老师",
+    "en": "German teacher [ˈdʒɜːmən ˈtiːtʃə]"
+  },
+  {
+    "word": "Dresden",
+    "gender": "das",
+    "zh": "德累斯顿",
+    "en": "Dresden [ˈdrezdn̩]"
+  },
+  {
+    "word": "Durchwahl",
+    "gender": "die",
+    "zh": "分机号",
+    "en": "extension [ɪkˈstenʃn]"
+  },
+  {
+    "word": "Eiskaffee",
+    "gender": "der",
+    "zh": "冰咖啡",
+    "en": "iced coffee [aɪst ˈkɒfi]"
+  },
+  {
+    "word": "Eistee",
+    "gender": "der",
+    "zh": "冰茶",
+    "en": "iced tea [aɪst tiː]"
+  },
+  {
+    "word": "Empfang",
+    "gender": "der",
+    "zh": "前台；接待",
+    "en": "reception [rɪˈsepʃn]"
+  },
+  {
+    "word": "Entschuldigung",
+    "gender": "die",
+    "zh": "道歉；抱歉",
+    "en": "apology [əˈpɒlədʒi]; excuse me [ɪkˈskjuːz miː]"
+  },
+  {
+    "word": "Espresso",
+    "gender": "der",
+    "zh": "浓缩咖啡",
+    "en": "espresso [eˈspresəʊ]"
+  },
+  {
+    "word": "Estland",
+    "gender": "das",
+    "zh": "爱沙尼亚",
+    "en": "Estonia [eˈstəʊniə]"
+  },
+  {
+    "word": "Europäische Union",
+    "gender": "die",
+    "zh": "欧盟",
+    "en": "European Union [ˌjʊərəˈpiːən ˈjuːniən]"
+  },
+  {
+    "word": "Euroschein",
+    "gender": "der",
+    "zh": "欧元纸币",
+    "en": "euro banknote [ˈjʊərəʊ ˈbæŋknəʊt]"
+  },
+  {
+    "word": "Eurozone",
+    "gender": "die",
+    "zh": "欧元区",
+    "en": "eurozone [ˈjʊərəʊzəʊn]"
+  },
+  {
+    "word": "Fanta",
+    "gender": "die",
+    "zh": "芬达",
+    "en": "Fanta [ˈfæntə]"
+  },
+  {
+    "word": "Finnland",
+    "gender": "das",
+    "zh": "芬兰",
+    "en": "Finland [ˈfɪnlənd]"
+  },
+  {
+    "word": "Genitiv",
+    "gender": "der",
+    "zh": "第二格；属格",
+    "en": "genitive [ˈdʒenətɪv]"
+  },
+  {
+    "word": "Gespräch",
+    "gender": "das",
+    "zh": "对话；谈话",
+    "en": "conversation [ˌkɒnvəˈseɪʃn]; talk [tɔːk]"
+  },
+  {
+    "word": "Getränk",
+    "gender": "das",
+    "zh": "饮料",
+    "en": "drink [drɪŋk]; beverage [ˈbevərɪdʒ]"
+  },
+  {
+    "word": "Hongkong",
+    "gender": "das",
+    "zh": "香港",
+    "en": "Hong Kong [ˌhɒŋ ˈkɒŋ]"
+  },
+  {
+    "word": "Irland",
+    "gender": "das",
+    "zh": "爱尔兰",
+    "en": "Ireland [ˈaɪələnd]"
+  },
+  {
+    "word": "Kaffee",
+    "gender": "der",
+    "zh": "咖啡",
+    "en": "coffee [ˈkɒfi]"
+  },
+  {
+    "word": "Kaffeehaus",
+    "gender": "das",
+    "zh": "咖啡馆",
+    "en": "coffee house [ˈkɒfi haʊs]"
+  },
+  {
+    "word": "Kaffeehaus-tradition",
+    "gender": "die",
+    "zh": "咖啡馆传统",
+    "en": "coffee house tradition [ˈkɒfi haʊs trəˈdɪʃn]"
+  },
+  {
+    "word": "Kaffeetrinken",
+    "gender": "das",
+    "zh": "喝咖啡",
+    "en": "coffee drinking [ˈkɒfi ˈdrɪŋkɪŋ]"
+  },
+  {
+    "word": "Kaffeevariation",
+    "gender": "die",
+    "zh": "咖啡变种",
+    "en": "coffee variation [ˈkɒfi ˌveəriˈeɪʃn]"
+  },
+  {
+    "word": "Kaffeevariationen",
+    "gender": "die",
+    "zh": "咖啡变种（复数）",
+    "en": "coffee variations [ˈkɒfi ˌveəriˈeɪʃnz]"
+  },
+  {
+    "word": "Kakao",
+    "gender": "der",
+    "zh": "可可（饮品）",
+    "en": "cocoa [ˈkəʊkəʊ]; hot chocolate [hɒt ˈtʃɒklət]"
+  },
+  {
+    "word": "Kirschsaft",
+    "gender": "der",
+    "zh": "樱桃汁",
+    "en": "cherry juice [ˈtʃeri dʒuːs]"
+  },
+  {
+    "word": "Kolumbien",
+    "gender": "das",
+    "zh": "哥伦比亚",
+    "en": "Colombia [kəˈlɒmbiə]"
+  },
+  {
+    "word": "Kontakt",
+    "gender": "der",
+    "zh": "接触；联系",
+    "en": "contact [ˈkɒntækt]"
+  },
+  {
+    "word": "Kontakte",
+    "gender": "die",
+    "zh": "接触；社交（复数）",
+    "en": "contacts [ˈkɒntækts]"
+  },
+  {
+    "word": "Kroatien",
+    "gender": "das",
+    "zh": "克罗地亚",
+    "en": "Croatia [krəʊˈeɪʃə]"
+  },
+  {
+    "word": "Land",
+    "gender": "das",
+    "zh": "国家；联邦州；乡村",
+    "en": "country [ˈkʌntri]; state [steɪt]; countryside [ˈkʌntrisaɪd]"
+  },
+  {
+    "word": "Latte macchiato",
+    "gender": "der",
+    "zh": "拿铁玛奇朵",
+    "en": "latte macchiato [ˈlɑːteɪ ˌmækiˈɑːtəʊ]"
+  },
+  {
+    "word": "Lettland",
+    "gender": "das",
+    "zh": "拉脱维亚",
+    "en": "Latvia [ˈlætviə]"
+  },
+  {
+    "word": "Litauen",
+    "gender": "das",
+    "zh": "立陶宛",
+    "en": "Lithuania [ˌlɪθjuˈeɪniə]"
+  },
+  {
+    "word": "Malta",
+    "gender": "das",
+    "zh": "马耳他",
+    "en": "Malta [ˈmɔːltə]"
+  },
+  {
+    "word": "Marketingabteilung",
+    "gender": "die",
+    "zh": "市场部",
+    "en": "marketing department [ˈmɑːkɪtɪŋ dɪˈpɑːtmənt]"
+  },
+  {
+    "word": "McDonalds",
+    "gender": "der",
+    "zh": "麦当劳",
+    "en": "McDonald's [məkˈdɒnəldz]"
+  },
+  {
+    "word": "Milch",
+    "gender": "die",
+    "zh": "牛奶",
+    "en": "milk [mɪlk]"
+  },
+  {
+    "word": "Milchkaffee",
+    "gender": "der",
+    "zh": "牛奶咖啡",
+    "en": "milk coffee [mɪlk ˈkɒfi]; latte [ˈlɑːteɪ]"
+  },
+  {
+    "word": "Million",
+    "gender": "die",
+    "zh": "百万",
+    "en": "million [ˈmɪljən]"
+  },
+  {
+    "word": "Mineralwasser",
+    "gender": "das",
+    "zh": "矿泉水",
+    "en": "mineral water [ˈmɪnərəl ˈwɔːtə]"
+  },
+  {
+    "word": "Mokka",
+    "gender": "der",
+    "zh": "摩卡",
+    "en": "mocha [ˈməʊkə]"
+  },
+  {
+    "word": "Münze",
+    "gender": "die",
+    "zh": "硬币",
+    "en": "coin [kɔɪn]"
+  },
+  {
+    "word": "New York",
+    "gender": "das",
+    "zh": "纽约",
+    "en": "New York [njuː jɔːk]"
+  },
+  {
+    "word": "Nominativ",
+    "gender": "der",
+    "zh": "第一格；主格",
+    "en": "nominative [ˈnɒmɪnətɪv]"
+  },
+  {
+    "word": "Orangensaft",
+    "gender": "der",
+    "zh": "橙汁",
+    "en": "orange juice [ˈɒrɪndʒ dʒuːs]"
+  },
+  {
+    "word": "Portugal",
+    "gender": "das",
+    "zh": "葡萄牙",
+    "en": "Portugal [ˈpɔːtʃʊɡl]"
+  },
+  {
+    "word": "Rotwein",
+    "gender": "der",
+    "zh": "红葡萄酒",
+    "en": "red wine [red waɪn]"
+  },
+  {
+    "word": "Segafredo",
+    "gender": "der",
+    "zh": "世家兰铎",
+    "en": "Segafredo [zeɡaˈfreɪdəʊ]"
+  },
+  {
+    "word": "Serviceteam",
+    "gender": "das",
+    "zh": "服务团队",
+    "en": "service team [ˈsɜːvɪs tiːm]"
+  },
+  {
+    "word": "Slowenien",
+    "gender": "das",
+    "zh": "斯洛文尼亚",
+    "en": "Slovenia [sləʊˈviːniə]"
+  },
+  {
+    "word": "Sorte",
+    "gender": "die",
+    "zh": "种类；品种",
+    "en": "kind [kaɪnd]; sort [sɔːt]"
+  },
+  {
+    "word": "Spezi",
+    "gender": "das",
+    "zh": "可乐芬达混合饮料",
+    "en": "Spezi (cola-orange mix) [ˈʃpeːtsi]"
+  },
+  {
+    "word": "Sprite",
+    "gender": "die",
+    "zh": "雪碧",
+    "en": "Sprite [spraɪt]"
+  },
+  {
+    "word": "St. Petersburg",
+    "gender": "das",
+    "zh": "圣彼得堡",
+    "en": "St Petersburg [sənt ˈpiːtəzbɜːɡ]"
+  },
+  {
+    "word": "Starbucks",
+    "gender": "der",
+    "zh": "星巴克",
+    "en": "Starbucks [ˈstɑːbʌks]"
+  },
+  {
+    "word": "Symbol",
+    "gender": "das",
+    "zh": "象征；符号",
+    "en": "symbol [ˈsɪmbl]"
+  },
+  {
+    "word": "Tafelwasser",
+    "gender": "das",
+    "zh": "饮用水；佐餐水",
+    "en": "table water [ˈteɪbl ˈwɔːtə]"
+  },
+  {
+    "word": "Tee",
+    "gender": "der",
+    "zh": "茶",
+    "en": "tea [tiː]"
+  },
+  {
+    "word": "Telefonnummer",
+    "gender": "die",
+    "zh": "电话号码",
+    "en": "telephone number [ˈtelɪfəʊn ˈnʌmbə]"
+  },
+  {
+    "word": "Tomatensaft",
+    "gender": "der",
+    "zh": "番茄汁",
+    "en": "tomato juice [təˈmɑːtəʊ dʒuːs]"
+  },
+  {
+    "word": "Top-Favorit",
+    "gender": "der",
+    "zh": "顶级最爱",
+    "en": "top favourite [tɒp ˈfeɪvərɪt]"
+  },
+  {
+    "word": "Top-Favoriten",
+    "gender": "die",
+    "zh": "顶级最爱（复数）",
+    "en": "top favourites [tɒp ˈfeɪvərɪts]"
+  },
+  {
+    "word": "Tradition",
+    "gender": "die",
+    "zh": "传统",
+    "en": "tradition [trəˈdɪʃn]"
+  },
+  {
+    "word": "Türke",
+    "gender": "der",
+    "zh": "土耳其人",
+    "en": "Turk [tɜːk]"
+  },
+  {
+    "word": "Vorwahl",
+    "gender": "die",
+    "zh": "区号",
+    "en": "area code [ˈeəriə kəʊd]"
+  },
+  {
+    "word": "Wasser",
+    "gender": "das",
+    "zh": "水",
+    "en": "water [ˈwɔːtə]"
+  },
+  {
+    "word": "Wein",
+    "gender": "der",
+    "zh": "葡萄酒",
+    "en": "wine [waɪn]"
+  },
+  {
+    "word": "Weißwein",
+    "gender": "der",
+    "zh": "白葡萄酒",
+    "en": "white wine [waɪt waɪn]"
+  },
+  {
+    "word": "Wiedersehen",
+    "gender": "das",
+    "zh": "再见；重逢",
+    "en": "goodbye [ˌɡʊdˈbaɪ]; reunion [riːˈjuːniən]"
+  },
+  {
+    "word": "Zahlungsmittel",
+    "gender": "das",
+    "zh": "支付手段",
+    "en": "means of payment [miːnz ɒv ˈpeɪmənt]"
+  },
+  {
+    "word": "Zucker",
+    "gender": "der",
+    "zh": "糖",
+    "en": "sugar [ˈʃʊɡə]"
+  }
+]

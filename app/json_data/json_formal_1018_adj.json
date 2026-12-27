@@ -1,0 +1,223 @@
+[
+  {
+    "german_word": "deutsche",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈdɔɪ̯tʃə]",
+    "meaning_zh": "德国的；德语的（deutsch 的变格形式）",
+    "meaning_en": "German [ˈdʒɜːmən] (inflected form of deutsch)",
+    "adjective_type": "regular",
+    "comparative": "deutscher [ˈdɔɪ̯tʃɐ]",
+    "superlative": "am deutschesten [am ˈdɔɪ̯tʃəstn̩]",
+    "original_format": "deutsch [dɔɪ̯tʃ]",
+    "example": {
+      "de": "Er arbeitet bei einer deutschen Firma in Shanghai.",
+      "phonetic": "[eːɐ̯ ˈaʁbaɪ̯tət baɪ̯ ˈaɪ̯nɐ ˈdɔɪ̯tʃn̩ ˈfɪʁma ɪn ˈʃaŋhaɪ̯]",
+      "zh": "他在上海的一家德国公司工作。",
+      "en": "He works at a German company in Shanghai."
+    }
+  },
+  {
+    "german_word": "lange",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈlaŋə]",
+    "meaning_zh": "久的；长的（lang 的变格形式）",
+    "meaning_en": "long [lɒŋ] (inflected form of lang)",
+    "adjective_type": "regular_umlaut",
+    "comparative": "länger [ˈlɛŋɐ]",
+    "superlative": "am längsten [am ˈlɛŋstn̩]",
+    "original_format": "lang [laŋ]",
+    "example": {
+      "de": "Ich muss lange warten.",
+      "phonetic": "[ɪç mʊs ˈlaŋə ˈvaʁtn̩]",
+      "zh": "我得等很久。",
+      "en": "I have to wait a long time."
+    }
+  },
+  {
+    "german_word": "kurze",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈkʊʁtsə]",
+    "meaning_zh": "短的（kurz 的变格形式）",
+    "meaning_en": "short [ʃɔːt] (inflected form of kurz)",
+    "adjective_type": "regular_umlaut",
+    "comparative": "kürzer [ˈkʏʁtsɐ]",
+    "superlative": "am kürzesten [am ˈkʏʁtsəstn̩]",
+    "original_format": "kurz [kʊʁts]",
+    "example": {
+      "de": "Nach einer kurzen Pause setzte die Vorlesung fort.",
+      "phonetic": "[naːx ˈaɪ̯nɐ ˈkʊʁtsn̩ ˈpaʊ̯zə ˈzɛtstə diː ˈfoːɐ̯leːzʊŋ fɔʁt]",
+      "zh": "短暂休息后，讲座继续进行。",
+      "en": "After a short break, the lecture continued."
+    }
+  },
+  {
+    "german_word": "verschiedenen",
+    "module": "a1-start-in-german",
+    "phonetic": "[fɛɐ̯ˈʃiːdənən]",
+    "meaning_zh": "不同的（verschieden 的变格形式）",
+    "meaning_en": "different [ˈdɪfrənt] (inflected form of verschieden)",
+    "adjective_type": "regular",
+    "comparative": "verschiedener [fɛɐ̯ˈʃiːdənɐ]",
+    "superlative": "am verschiedensten [am fɛɐ̯ˈʃiːdənstn̩]",
+    "original_format": "verschieden [fɛɐ̯ˈʃiːdən]",
+    "example": {
+      "de": "Arbeiten Sie mit verschiedenen Partnern.",
+      "phonetic": "[ˈaʁbaɪ̯tn̩ ziː mɪt fɛɐ̯ˈʃiːdənən ˈpaʁtnɐn]",
+      "zh": "和不同的搭档一起练习。",
+      "en": "Work with different partners."
+    }
+  },
+  {
+    "german_word": "internationale",
+    "module": "a1-start-in-german",
+    "phonetic": "[ɪntɐnaˈt͡si̯oːnələ]",
+    "meaning_zh": "国际的（international 的变格形式）",
+    "meaning_en": "international [ˌɪntəˈnæʃnəl] (inflected form of international)",
+    "adjective_type": "regular",
+    "comparative": "internationaler [ɪntɐnaˈt͡si̯oːnəlɐ]",
+    "superlative": "am internationalsten [am ɪntɐnaˈt͡si̯oːnəlstn̩]",
+    "original_format": "international [ɪntɐnaˈt͡si̯oːnaːl]",
+    "example": {
+      "de": "Internationale Vornamen sind in Deutschland beliebt.",
+      "phonetic": "[ɪntɐnaˈt͡si̯oːnələ ˈfoːɐ̯naːmən zɪnt ɪn ˈdɔɪ̯tʃlant bəˈliːpt]",
+      "zh": "国际化的名字在德国很受欢迎。",
+      "en": "International first names are popular in Germany."
+    }
+  },
+  {
+    "german_word": "schlecht",
+    "module": "a1-start-in-german",
+    "phonetic": "[ʃlɛçt]",
+    "meaning_zh": "坏的；不好的",
+    "meaning_en": "bad [bæd]; poor [pʊə]",
+    "adjective_type": "regular",
+    "comparative": "schlechter [ˈʃlɛçtɐ]",
+    "superlative": "am schlechtesten [am ˈʃlɛçtəstn̩]",
+    "original_format": "schlecht [ʃlɛçt]",
+    "example": {
+      "de": "Das Wetter ist heute schlecht.",
+      "phonetic": "[das ˈvɛtɐ ɪst ˈhɔɪ̯tə ʃlɛçt]",
+      "zh": "今天天气不好。",
+      "en": "The weather is bad today."
+    }
+  },
+  {
+    "german_word": "Guten",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈɡuːtn̩]",
+    "meaning_zh": "好的（gut 的变格形式，用于问候）",
+    "meaning_en": "good [ɡʊd] (inflected form of gut, used in greetings)",
+    "adjective_type": "irregular",
+    "comparative": "besser [ˈbɛsɐ]",
+    "superlative": "am besten [am ˈbɛstn̩]",
+    "original_format": "gut [ɡuːt]",
+    "example": {
+      "de": "Guten Tag, Herr Müller!",
+      "phonetic": "[ˈɡuːtn̩ taːk hɛʁ ˈmʏlɐ]",
+      "zh": "您好，米勒先生！",
+      "en": "Good day, Mr Müller!"
+    }
+  },
+  {
+    "german_word": "alt",
+    "module": "a1-start-in-german",
+    "phonetic": "[alt]",
+    "meaning_zh": "老的；旧的",
+    "meaning_en": "old [əʊld]",
+    "adjective_type": "regular_umlaut",
+    "comparative": "älter [ˈɛltɐ]",
+    "superlative": "am ältesten [am ˈɛltəstn̩]",
+    "original_format": "alt [alt]",
+    "example": {
+      "de": "Wie alt bist du?",
+      "phonetic": "[viː alt bɪst duː]",
+      "zh": "你多大了？",
+      "en": "How old are you?"
+    }
+  },
+  {
+    "german_word": "Interkulturelle",
+    "module": "a1-start-in-german",
+    "phonetic": "[ɪntɐkʊltuˈʁɛlə]",
+    "meaning_zh": "跨文化的（interkulturell 的变格形式）",
+    "meaning_en": "intercultural [ˌɪntəˈkʌltʃərəl] (inflected form of interkulturell)",
+    "adjective_type": "regular",
+    "comparative": "interkultureller [ɪntɐkʊltuˈʁɛlɐ]",
+    "superlative": "am interkulturellsten [am ɪntɐkʊltuˈʁɛlstn̩]",
+    "original_format": "interkulturell [ɪntɐkʊltuˈʁɛl]",
+    "example": {
+      "de": "Interkulturelle Kommunikation ist wichtig.",
+      "phonetic": "[ɪntɐkʊltuˈʁɛlə kɔmunikaˈt͡si̯oːn ɪst ˈvɪçtɪç]",
+      "zh": "跨文化交际很重要。",
+      "en": "Intercultural communication is important."
+    }
+  },
+  {
+    "german_word": "achten",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈaxtn̩]",
+    "meaning_zh": "第八的（achte 的变格形式）",
+    "meaning_en": "eighth [eɪtθ] (inflected form of achte)",
+    "adjective_type": "absolute",
+    "comparative": "-",
+    "superlative": "-",
+    "original_format": "achte [ˈaxtə]",
+    "example": {
+      "de": "Im achten Semester schreibt er die Arbeit.",
+      "phonetic": "[ɪm ˈaxtn̩ zeˈmɛstɐ ʃʁaɪ̯pt eːɐ̯ diː ˈaʁbaɪ̯t]",
+      "zh": "他在第八学期写论文。",
+      "en": "He writes the paper in the eighth semester."
+    }
+  },
+  {
+    "german_word": "vierten",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈfiːɐ̯tn̩]",
+    "meaning_zh": "第四的（vierte 的变格形式）",
+    "meaning_en": "fourth [fɔːθ] (inflected form of vierte)",
+    "adjective_type": "absolute",
+    "comparative": "-",
+    "superlative": "-",
+    "original_format": "vierte [ˈfiːɐ̯tə]",
+    "example": {
+      "de": "Im vierten Stock wohnt er.",
+      "phonetic": "[ɪm ˈfiːɐ̯tn̩ ʃtɔk voːnt eːɐ̯]",
+      "zh": "他住在四楼。",
+      "en": "He lives on the fourth floor."
+    }
+  },
+  {
+    "german_word": "Wiener",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈviːnɐ]",
+    "meaning_zh": "维也纳的",
+    "meaning_en": "Viennese [viˈniːz]",
+    "adjective_type": "absolute",
+    "comparative": "-",
+    "superlative": "-",
+    "original_format": "Wiener [ˈviːnɐ]",
+    "example": {
+      "de": "Die Wiener Staatsoper ist berühmt.",
+      "phonetic": "[diː ˈviːnɐ ˈʃtaːt͡sʔoːpɐ ɪst bəˈʁyːmt]",
+      "zh": "维也纳国家歌剧院很有名。",
+      "en": "The Vienna State Opera is famous."
+    }
+  },
+  {
+    "german_word": "fantastisch",
+    "module": "a1-start-in-german",
+    "phonetic": "[fanˈtastɪʃ]",
+    "meaning_zh": "极好的；奇妙的",
+    "meaning_en": "fantastic [fænˈtæstɪk]",
+    "adjective_type": "regular",
+    "comparative": "fantastischer [fanˈtastɪʃɐ]",
+    "superlative": "am fantastischsten [am fanˈtastɪʃstn̩]",
+    "original_format": "fantastisch [fanˈtastɪʃ]",
+    "example": {
+      "de": "Das Essen ist fantastisch.",
+      "phonetic": "[das ˈɛsn̩ ɪst fanˈtastɪʃ]",
+      "zh": "食物很棒。",
+      "en": "The food is fantastic."
+    }
+  }
+]

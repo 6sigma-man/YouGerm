@@ -1,0 +1,374 @@
+[
+  {
+    "word": "Anzeige",
+    "gender": "die",
+    "zh": "广告;通知",
+    "en": "advertisement [ədˈvɜːrtɪsmənt]; notice [ˈnoʊtɪs]"
+  },
+  {
+    "word": "Arbeitsstelle",
+    "gender": "die",
+    "zh": "工作地点",
+    "en": "job [dʒɑːb]; position [pəˈzɪʃən]"
+  },
+  {
+    "word": "Ballett",
+    "gender": "das",
+    "zh": "芭蕾舞",
+    "en": "ballet [bæˈleɪ]"
+  },
+  {
+    "word": "Benz",
+    "gender": "der",
+    "zh": "奔驰车;汽车",
+    "en": "Mercedes [mɑːrˈseɪdiz]; car [kɑːr]"
+  },
+  {
+    "word": "Bewohner",
+    "gender": "der",
+    "zh": "居民",
+    "en": "resident [ˈrezɪdənt]"
+  },
+  {
+    "word": "Bundesland",
+    "gender": "das",
+    "zh": "联邦州",
+    "en": "federal state [ˈfedərəl steɪt]"
+  },
+  {
+    "word": "Chart",
+    "gender": "der",
+    "zh": "排行榜;榜单",
+    "en": "chart [tʃɑːrt]; ranking [ˈræŋkɪŋ]"
+  },
+  {
+    "word": "Dachgeschoss",
+    "gender": "das",
+    "zh": "屋顶层;阁楼",
+    "en": "roof storey [roʊf ˈstɔːri]; attic [ˈætɪk]"
+  },
+  {
+    "word": "Dorfkind",
+    "gender": "das",
+    "zh": "乡村孩子",
+    "en": "village child [ˈvɪlɪdʒ tʃaɪld]"
+  },
+  {
+    "word": "Dorfrocker",
+    "gender": "der",
+    "zh": "乡村摇滚乐手",
+    "en": "village rockers [ˈvɪlɪdʒ ˈrɑːkərz]"
+  },
+  {
+    "word": "Dreck",
+    "gender": "der",
+    "zh": "污垢",
+    "en": "dirt [dɜːrt]; filth [fɪlθ]"
+  },
+  {
+    "word": "Einkaufsmöglichkeiten",
+    "gender": "die",
+    "zh": "购物机会",
+    "en": "shopping opportunities [ˈʃɑːpɪŋ ˌɑːpərˈtuːnətiz]"
+  },
+  {
+    "word": "Einkaufszentrum",
+    "gender": "das",
+    "zh": "购物中心",
+    "en": "shopping center [ˈʃɑːpɪŋ sentər]"
+  },
+  {
+    "word": "Freizeitmöglichkeiten",
+    "gender": "die",
+    "zh": "休闲机会",
+    "en": "leisure opportunities [ˈleʒər ˌɑːpərˈtuːnətiz]"
+  },
+  {
+    "word": "Grenze",
+    "gender": "die",
+    "zh": "边界;国界",
+    "en": "border [ˈbɔːrdər]; frontier [frʌnˈtɪr]"
+  },
+  {
+    "word": "Hausapotheke",
+    "gender": "die",
+    "zh": "家庭药箱",
+    "en": "household pharmacy [ˈhaʊshoʊld ˈfɑːməsi]"
+  },
+  {
+    "word": "Hausrat",
+    "gender": "der",
+    "zh": "家当",
+    "en": "household goods [ˈhaʊshoʊld ɡʊdz]"
+  },
+  {
+    "word": "Haustier",
+    "gender": "das",
+    "zh": "宠物",
+    "en": "pet [pet]"
+  },
+  {
+    "word": "Häuslein",
+    "gender": "das",
+    "zh": "小房子",
+    "en": "little house [ˈlɪtl haʊs]"
+  },
+  {
+    "word": "Kaution",
+    "gender": "die",
+    "zh": "押金;保证金",
+    "en": "deposit [dɪˈpɑːzɪt]; security [sɪˈkjʊrəti]"
+  },
+  {
+    "word": "Klavier",
+    "gender": "das",
+    "zh": "钢琴",
+    "en": "piano [piˈænoʊ]"
+  },
+  {
+    "word": "Kleinstadt",
+    "gender": "die",
+    "zh": "小城市",
+    "en": "small city [smɔːl ˈsɪti]"
+  },
+  {
+    "word": "Kompromiss",
+    "gender": "der",
+    "zh": "妥协;折中",
+    "en": "compromise [ˈkɑːmprəmaɪz]"
+  },
+  {
+    "word": "Kulturangebote",
+    "gender": "die",
+    "zh": "文化项目;文化服务",
+    "en": "cultural offerings [ˈkʌltʃərəl ˈɔːfərɪŋz]"
+  },
+  {
+    "word": "Landeshauptstadt",
+    "gender": "die",
+    "zh": "州首府",
+    "en": "state capital [steɪt ˈkæpɪtəl]"
+  },
+  {
+    "word": "Landfrauenverein",
+    "gender": "der",
+    "zh": "乡村妇女协会",
+    "en": "country women club [ˈkʌntri wɪmɪn klʌb]"
+  },
+  {
+    "word": "Luftverschmutzung",
+    "gender": "die",
+    "zh": "空气污染",
+    "en": "air pollution [er pəˈluːʃən]"
+  },
+  {
+    "word": "Mercedes",
+    "gender": "der",
+    "zh": "梅赛德斯;奔驰车",
+    "en": "Mercedes [mɑːrˈseɪdiz]; Benz [benz]"
+  },
+  {
+    "word": "Miete",
+    "gender": "die",
+    "zh": "租金",
+    "en": "rent [rent]"
+  },
+  {
+    "word": "Mieten",
+    "gender": "die",
+    "zh": "租金",
+    "en": "rents [rents]"
+  },
+  {
+    "word": "Mietshaus",
+    "gender": "das",
+    "zh": "出租屋;公寓楼",
+    "en": "rental house [ˈrentl haʊs]; apartment building [əˈpɑːrtmənt ˈbɪldɪŋ]"
+  },
+  {
+    "word": "Mischung",
+    "gender": "die",
+    "zh": "混合;混合物",
+    "en": "mixture [ˈmɪkstʃər]; blend [blend]"
+  },
+  {
+    "word": "Musikvereine",
+    "gender": "die",
+    "zh": "音乐协会",
+    "en": "music clubs [ˈmjuːzɪk klʌbz]"
+  },
+  {
+    "word": "Nachteil",
+    "gender": "der",
+    "zh": "缺点",
+    "en": "disadvantage [ˌdɪsədˈvæntɪdʒ]"
+  },
+  {
+    "word": "Nasenspray",
+    "gender": "das",
+    "zh": "鼻喷剂",
+    "en": "nasal spray [ˈneɪzəl spreɪ]"
+  },
+  {
+    "word": "Nebenkosten",
+    "gender": "die",
+    "zh": "附加费用",
+    "en": "additional costs [əˈdɪʃənəl kɔːsts]"
+  },
+  {
+    "word": "Neubau",
+    "gender": "der",
+    "zh": "新建建筑",
+    "en": "new building [nuː ˈbɪldɪŋ]"
+  },
+  {
+    "word": "Notarzt",
+    "gender": "der",
+    "zh": "急救医生",
+    "en": "emergency doctor [ɪˈmɜːdʒənsi ˈdɑːktər]"
+  },
+  {
+    "word": "Parkplatz",
+    "gender": "der",
+    "zh": "停车场",
+    "en": "parking lot [ˈpɑːrkɪŋ lɑːt]"
+  },
+  {
+    "word": "Partyschlager",
+    "gender": "der",
+    "zh": "派对流行歌曲",
+    "en": "party hits [ˈpɑːrti hɪts]"
+  },
+  {
+    "word": "Pflaster",
+    "gender": "das",
+    "zh": "创可贴;绷带",
+    "en": "bandage [ˈbændɪdʒ]; plaster [ˈplæstər]"
+  },
+  {
+    "word": "Pluspunkt",
+    "gender": "der",
+    "zh": "优点",
+    "en": "plus point [plʌs pɔɪnt]; advantage [ədˈvæntɪdʒ]"
+  },
+  {
+    "word": "Refrain",
+    "gender": "der",
+    "zh": "副歌",
+    "en": "refrain [rɪˈfreɪn]"
+  },
+  {
+    "word": "Salbe",
+    "gender": "die",
+    "zh": "药膏",
+    "en": "ointment [ˈɔɪntmənt]"
+  },
+  {
+    "word": "Schachclubs",
+    "gender": "die",
+    "zh": "国际象棋俱乐部",
+    "en": "chess clubs [ˈtʃes klʌbz]"
+  },
+  {
+    "word": "Songs",
+    "gender": "die",
+    "zh": "歌曲",
+    "en": "songs [sɔːŋz]"
+  },
+  {
+    "word": "Sonnenschein",
+    "gender": "der",
+    "zh": "阳光",
+    "en": "sunshine [ˈsʌnʃaɪn]"
+  },
+  {
+    "word": "Sportangebot",
+    "gender": "das",
+    "zh": "体育项目",
+    "en": "sports offering [spɔːrts ˈɔːfərɪŋ]"
+  },
+  {
+    "word": "Staatsorchester",
+    "gender": "das",
+    "zh": "国家管弦乐团",
+    "en": "state orchestra [steɪt ˈɔːkestrə]"
+  },
+  {
+    "word": "Tanzkurs",
+    "gender": "der",
+    "zh": "舞蹈班",
+    "en": "dance course [dæns kɔːrs]"
+  },
+  {
+    "word": "Traktor",
+    "gender": "der",
+    "zh": "拖拉机",
+    "en": "tractor [ˈtræktər]"
+  },
+  {
+    "word": "Verband",
+    "gender": "der",
+    "zh": "绷带;包扎",
+    "en": "bandage [ˈbændɪdʒ]; dressing [ˈdresɪŋ]"
+  },
+  {
+    "word": "Verkehrsknotenpunkt",
+    "gender": "der",
+    "zh": "交通枢纽",
+    "en": "transport hub [ˈtrænspɔːrt hʌb]"
+  },
+  {
+    "word": "Verkehrsstau",
+    "gender": "der",
+    "zh": "交通堵塞",
+    "en": "traffic jam [ˈtræfɪk dʒæm]"
+  },
+  {
+    "word": "Volksmusik",
+    "gender": "die",
+    "zh": "民间音乐",
+    "en": "folk music [foʊk ˈmjuːzɪk]"
+  },
+  {
+    "word": "Volksmusiksendungen",
+    "gender": "die",
+    "zh": "民间音乐节目",
+    "en": "folk music broadcasts [foʊk ˈmjuːzɪk ˈbrɔːdkæsts]"
+  },
+  {
+    "word": "Waldweg",
+    "gender": "der",
+    "zh": "林间小路",
+    "en": "forest path [ˈfɔːrɪst pæθ]"
+  },
+  {
+    "word": "Wohnfläche",
+    "gender": "die",
+    "zh": "居住面积",
+    "en": "living area [ˈlɪvɪŋ ˈeriə]"
+  },
+  {
+    "word": "Wohnort",
+    "gender": "der",
+    "zh": "居住地",
+    "en": "place of residence [pleɪs əv ˈrezɪdəns]"
+  },
+  {
+    "word": "Wunde",
+    "gender": "die",
+    "zh": "伤口",
+    "en": "wound [wuːnd]"
+  },
+  {
+    "word": "Wände",
+    "gender": "die",
+    "zh": "墙壁",
+    "en": "walls [wɔːlz]"
+  },
+  {
+    "word": "Zahlen",
+    "gender": "die",
+    "zh": "数字;号码",
+    "en": "figures [ˈfɪɡjərz]; numbers [ˈnʌmbərz]"
+  }
+]

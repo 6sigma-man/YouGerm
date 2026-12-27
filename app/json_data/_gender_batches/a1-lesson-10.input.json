@@ -1,0 +1,464 @@
+[
+  {
+    "word": "Abfahrt",
+    "gender": "die",
+    "zh": "出发; 发车; 启程",
+    "en": "departure [dɪˈpɑːtʃə]; leaving [ˈliːvɪŋ]"
+  },
+  {
+    "word": "Ahnung",
+    "gender": "die",
+    "zh": "想法; 概念; 预感",
+    "en": "idea [aɪˈdɪə]; clue [kluː]"
+  },
+  {
+    "word": "Alexanderplatz",
+    "gender": "der",
+    "zh": "亚历山大广场; 柏林市中心的广场",
+    "en": "Alexanderplatz [ˌælɪɡˈzɑːndəplæts]; Alexander Square [ˌælɪɡˈzɑːndə ˈskweə]"
+  },
+  {
+    "word": "Ampel",
+    "gender": "die",
+    "zh": "红绿灯; 交通信号灯",
+    "en": "traffic light [ˈtræfɪk laɪt]"
+  },
+  {
+    "word": "Ankunft",
+    "gender": "die",
+    "zh": "到达; 抵达",
+    "en": "arrival [əˈraɪvl]"
+  },
+  {
+    "word": "Architektur",
+    "gender": "die",
+    "zh": "建筑; 建筑学; 建筑风格",
+    "en": "architecture [ˈɑːkɪtektʃə]"
+  },
+  {
+    "word": "Ausländer",
+    "gender": "der",
+    "zh": "外国人",
+    "en": "foreigner [ˈfɒrənə]"
+  },
+  {
+    "word": "Bar",
+    "gender": "die",
+    "zh": "酒吧",
+    "en": "bar [bɑː]"
+  },
+  {
+    "word": "Botschaft",
+    "gender": "die",
+    "zh": "大使馆; 消息; 口信",
+    "en": "embassy [ˈembəsi]; message [ˈmesɪdʒ]"
+  },
+  {
+    "word": "Bundeskanzler",
+    "gender": "der",
+    "zh": "联邦总理",
+    "en": "Federal Chancellor [ˈfedərəl ˈtʃænsələ]"
+  },
+  {
+    "word": "Bundeskanzleramt",
+    "gender": "das",
+    "zh": "联邦总理府",
+    "en": "Federal Chancellery [ˈfedərəl ˈtʃænsələri]"
+  },
+  {
+    "word": "Bundeskanzlerin",
+    "gender": "die",
+    "zh": "女联邦总理",
+    "en": "female Federal Chancellor [ˈfiːmeɪl ˈfedərəl ˈtʃænsələ]"
+  },
+  {
+    "word": "Bus",
+    "gender": "der",
+    "zh": "公共汽车; 大巴",
+    "en": "bus [bʌs]"
+  },
+  {
+    "word": "Busbahnhof",
+    "gender": "der",
+    "zh": "长途汽车站; 公交总站",
+    "en": "bus station [bʌs ˈsteɪʃən]; central bus terminal [ˈsentrəl bʌs ˈtɜːmɪnl]"
+  },
+  {
+    "word": "Bär",
+    "gender": "der",
+    "zh": "熊",
+    "en": "bear [beə]"
+  },
+  {
+    "word": "Club",
+    "gender": "der",
+    "zh": "俱乐部; 夜店; 社团",
+    "en": "club [klʌb]; nightclub [ˈnaɪtklʌb]"
+  },
+  {
+    "word": "Disko",
+    "gender": "die",
+    "zh": "迪斯科舞厅; 迪厅",
+    "en": "disco [ˈdɪskəʊ]; discotheque [ˈdɪskətek]"
+  },
+  {
+    "word": "Dom",
+    "gender": "der",
+    "zh": "大教堂",
+    "en": "cathedral [kəˈθiːdrəl]"
+  },
+  {
+    "word": "Einkaufsstraße",
+    "gender": "die",
+    "zh": "购物街; 商业街",
+    "en": "shopping street [ˈʃɒpɪŋ striːt]"
+  },
+  {
+    "word": "Exkursion",
+    "gender": "die",
+    "zh": "远足; 游学; 实地考察",
+    "en": "excursion [ɪkˈskɜːʃən]; field trip [fiːld trɪp]"
+  },
+  {
+    "word": "Fernsehturm",
+    "gender": "der",
+    "zh": "电视塔",
+    "en": "television tower [ˈtelɪvɪʒən ˈtaʊə]; TV tower [ˌtiːˈviː ˈtaʊə]"
+  },
+  {
+    "word": "Flohmarkt",
+    "gender": "der",
+    "zh": "跳蚤市场; 旧货市场",
+    "en": "flea market [fliː ˈmɑːkɪt]"
+  },
+  {
+    "word": "Freizeit",
+    "gender": "die",
+    "zh": "空闲时间; 业余时间",
+    "en": "free time [friː taɪm]; leisure time [ˈleʒə taɪm]"
+  },
+  {
+    "word": "Friedrichstraße",
+    "gender": "die",
+    "zh": "弗里德里希大街; 柏林的著名街道",
+    "en": "Friedrichstraße [ˈfriːdrɪçʃtraːsə]; street in Berlin [striːt ɪn bɜːˈlɪn]"
+  },
+  {
+    "word": "Fußgängerzone",
+    "gender": "die",
+    "zh": "步行街; 行人区",
+    "en": "pedestrian zone [pəˈdestriən zəʊn]"
+  },
+  {
+    "word": "Galerie",
+    "gender": "die",
+    "zh": "画廊; 美术馆",
+    "en": "gallery [ˈɡæləri]; art gallery [ɑːt ˈɡæləri]"
+  },
+  {
+    "word": "Gebäude",
+    "gender": "das",
+    "zh": "建筑物; 大楼; 房屋",
+    "en": "building [ˈbɪldɪŋ]; edifice [ˈedɪfɪs]"
+  },
+  {
+    "word": "Gruppe",
+    "gender": "die",
+    "zh": "小组; 团体; 群",
+    "en": "group [ɡruːp]"
+  },
+  {
+    "word": "Hermannplatz",
+    "gender": "der",
+    "zh": "赫尔曼广场; 柏林的一个广场",
+    "en": "Hermannplatz [ˈhɜːmənplæts]; square in Berlin [skweə ɪn bɜːˈlɪn]"
+  },
+  {
+    "word": "Hit",
+    "gender": "der",
+    "zh": "热门歌曲; 风行作品",
+    "en": "hit [hɪt]; hit song [hɪt sɒŋ]"
+  },
+  {
+    "word": "Hotel",
+    "gender": "das",
+    "zh": "酒店; 宾馆; 旅馆",
+    "en": "hotel [həʊˈtel]"
+  },
+  {
+    "word": "Humboldt-Universität",
+    "gender": "die",
+    "zh": "洪堡大学; 柏林的著名大学",
+    "en": "Humboldt University [ˈhʌmbəʊlt ˌjuːnɪˈvɜːsəti]"
+  },
+  {
+    "word": "Kaiserhof",
+    "gender": "der",
+    "zh": "皇家宫廷; 皇家庭院; 常作地名",
+    "en": "imperial court [ɪmˈpɪəriəl kɔːt]; imperial palace [ɪmˈpɪəriəl pəˈlɑːs]"
+  },
+  {
+    "word": "Kaiserstraße",
+    "gender": "die",
+    "zh": "凯撒大街; 皇帝大街",
+    "en": "Kaiserstraße [ˈkaɪzəʃtraːsə]; emperor street [ˈempərə striːt]"
+  },
+  {
+    "word": "Kreuzberg",
+    "gender": "der",
+    "zh": "克罗伊茨贝格; 柏林的城区",
+    "en": "Kreuzberg [ˈkrɔɪtsbɜːɡ]; district of Berlin [ˈdɪstrɪkt əv bɜːˈlɪn]"
+  },
+  {
+    "word": "Kreuzung",
+    "gender": "die",
+    "zh": "十字路口; 交叉处",
+    "en": "crossroads [ˈkrɒsrəʊdz]; intersection [ˌɪntəˈsekʃən]"
+  },
+  {
+    "word": "Kurfürstendamm",
+    "gender": "der",
+    "zh": "选帝侯大街; 柏林的著名大街",
+    "en": "Kurfürstendamm [ˈkʊəfɜːstendæm]; famous street in Berlin [ˈfeɪməs striːt ɪn bɜːˈlɪn]"
+  },
+  {
+    "word": "Lichtung",
+    "gender": "die",
+    "zh": "林中空地",
+    "en": "clearing [ˈklɪərɪŋ]; glade [ɡleɪd]"
+  },
+  {
+    "word": "Linde",
+    "gender": "die",
+    "zh": "菩提树; 椴树",
+    "en": "linden tree [ˈlɪndən triː]; lime tree [laɪm triː]"
+  },
+  {
+    "word": "Linie",
+    "gender": "die",
+    "zh": "线路; 线",
+    "en": "line [laɪn]; route [ruːt]"
+  },
+  {
+    "word": "Mauer",
+    "gender": "die",
+    "zh": "墙; 城墙; 柏林墙",
+    "en": "wall [wɔːl]; Berlin Wall [ˌbɜːˈlɪn wɔːl]"
+  },
+  {
+    "word": "Mitte",
+    "gender": "die",
+    "zh": "中央; 中心; 柏林米特区",
+    "en": "middle [ˈmɪdl]; center [ˈsentə]; district of Berlin [ˈdɪstrɪkt əv bɜːˈlɪn]"
+  },
+  {
+    "word": "Museumsinsel",
+    "gender": "die",
+    "zh": "博物馆岛; 柏林的著名景区",
+    "en": "Museum Island [mjuˈziːəm ˈaɪlənd]"
+  },
+  {
+    "word": "Musiker",
+    "gender": "der",
+    "zh": "音乐家; 乐手",
+    "en": "musician [mjuˈzɪʃən]"
+  },
+  {
+    "word": "Musikstil",
+    "gender": "der",
+    "zh": "音乐风格; 音乐流派",
+    "en": "music style [ˈmjuːzɪk staɪl]; music genre [ˈmjuːzɪk ˈʒɑːnrə]"
+  },
+  {
+    "word": "Nationalgalerie",
+    "gender": "die",
+    "zh": "国家美术馆",
+    "en": "National Gallery [ˈnæʃənəl ˈɡæləri]"
+  },
+  {
+    "word": "Neugasse",
+    "gender": "die",
+    "zh": "新巷; 新的小街",
+    "en": "new lane [njuː leɪn]; new alley [njuː ˈæli]"
+  },
+  {
+    "word": "Parade",
+    "gender": "die",
+    "zh": "游行; 阅兵式",
+    "en": "parade [pəˈreɪd]; procession [prəˈseʃən]"
+  },
+  {
+    "word": "Park",
+    "gender": "der",
+    "zh": "公园",
+    "en": "park [pɑːk]"
+  },
+  {
+    "word": "Pergamonmuseum",
+    "gender": "das",
+    "zh": "佩加蒙博物馆; 柏林的著名博物馆",
+    "en": "Pergamon Museum [ˈpɜːɡəmən mjuˈziːəm]"
+  },
+  {
+    "word": "Person",
+    "gender": "die",
+    "zh": "人; 人物; 人员",
+    "en": "person [ˈpɜːsən]"
+  },
+  {
+    "word": "Politik",
+    "gender": "die",
+    "zh": "政治; 政策",
+    "en": "politics [ˈpɒlətɪks]; policy [ˈpɒləsi]"
+  },
+  {
+    "word": "Querstraße",
+    "gender": "die",
+    "zh": "横街; 交叉的街道",
+    "en": "cross street [krɒs striːt]; side street [saɪd striːt]"
+  },
+  {
+    "word": "Regierungsviertel",
+    "gender": "das",
+    "zh": "政府区",
+    "en": "government district [ˈɡʌvənmənt ˈdɪstrɪkt]"
+  },
+  {
+    "word": "Reihe",
+    "gender": "die",
+    "zh": "排; 行; 系列",
+    "en": "row [rəʊ]; line [laɪn]; series [ˈsɪəriːz]"
+  },
+  {
+    "word": "Rückfahrt",
+    "gender": "die",
+    "zh": "返程; 回程",
+    "en": "return trip [rɪˈtɜːn trɪp]; return journey [rɪˈtɜːn ˈdʒɜːni]"
+  },
+  {
+    "word": "Schloss",
+    "gender": "das",
+    "zh": "宫殿; 城堡; 锁",
+    "en": "palace [ˈpæləs]; castle [ˈkɑːsəl]; lock [lɒk]"
+  },
+  {
+    "word": "Schlossbrücke",
+    "gender": "die",
+    "zh": "宫殿桥",
+    "en": "palace bridge [ˈpæləs brɪdʒ]"
+  },
+  {
+    "word": "Schluss",
+    "gender": "der",
+    "zh": "结束; 末尾; 结论",
+    "en": "end [end]; conclusion [kənˈkluːʒən]"
+  },
+  {
+    "word": "Sehenswürdigkeit",
+    "gender": "die",
+    "zh": "名胜; 景点",
+    "en": "sight [saɪt]; attraction [əˈtrækʃən]"
+  },
+  {
+    "word": "Seite",
+    "gender": "die",
+    "zh": "边; 侧面; 页",
+    "en": "side [saɪd]; page [peɪdʒ]"
+  },
+  {
+    "word": "Spaziergang",
+    "gender": "der",
+    "zh": "散步; 漫步",
+    "en": "walk [wɔːk]; stroll [strəʊl]"
+  },
+  {
+    "word": "Spree",
+    "gender": "die",
+    "zh": "施普雷河; 流经柏林的河",
+    "en": "Spree [ʃpreɪ]; river in Berlin [ˈrɪvə ɪn bɜːˈlɪn]"
+  },
+  {
+    "word": "Staatsbibliothek",
+    "gender": "die",
+    "zh": "国家图书馆; 州立图书馆",
+    "en": "State Library [steɪt ˈlaɪbrəri]"
+  },
+  {
+    "word": "Stadion",
+    "gender": "das",
+    "zh": "体育场; 球场",
+    "en": "stadium [ˈsteɪdiəm]"
+  },
+  {
+    "word": "Stadtbummel",
+    "gender": "der",
+    "zh": "逛街; 城里闲逛",
+    "en": "stroll around town [strəʊl əˈraʊnd taʊn]; city stroll [ˈsɪti strəʊl]"
+  },
+  {
+    "word": "Stadtführung",
+    "gender": "die",
+    "zh": "城市导览; 导游讲解",
+    "en": "guided city tour [ˈɡaɪdɪd ˈsɪti ˈtʊə]; city walking tour [ˈsɪti ˈwɔːkɪŋ tʊə]"
+  },
+  {
+    "word": "Stadtrundfahrt",
+    "gender": "die",
+    "zh": "环城游览; 市容观光",
+    "en": "sightseeing tour [ˈsaɪˌsiːɪŋ ˈtʊə]; city bus tour [ˈsɪti bʌs tʊə]"
+  },
+  {
+    "word": "Stadttor",
+    "gender": "das",
+    "zh": "城门",
+    "en": "city gate [ˈsɪti ɡeɪt]; town gate [taʊn ɡeɪt]"
+  },
+  {
+    "word": "Studium",
+    "gender": "das",
+    "zh": "大学学业; 学习",
+    "en": "studies [ˈstʌdiz]; university studies [ˌjuːnɪˈvɜːsəti ˈstʌdiz]"
+  },
+  {
+    "word": "Techno",
+    "gender": "der",
+    "zh": "铁克诺; 电子舞曲",
+    "en": "techno [ˈteknoʊ]; techno music [ˈteknoʊ ˈmjuːzɪk]"
+  },
+  {
+    "word": "Ticket",
+    "gender": "das",
+    "zh": "票; 车票; 门票",
+    "en": "ticket [ˈtɪkɪt]"
+  },
+  {
+    "word": "Touristenführer",
+    "gender": "der",
+    "zh": "导游; 旅游指南",
+    "en": "tourist guide [ˈtʊərɪst ɡaɪd]; tour guide [ˈtʊə ɡaɪd]"
+  },
+  {
+    "word": "Touristeninformation",
+    "gender": "die",
+    "zh": "游客咨询处; 旅游信息中心",
+    "en": "tourist information [ˈtʊərɪst ˌɪnfəˈmeɪʃən]; visitor center [ˈvɪzɪtə ˈsentə]"
+  },
+  {
+    "word": "Zeile",
+    "gender": "die",
+    "zh": "行; 一行文字",
+    "en": "line [laɪn]; row of text [rəʊ əv tekst]"
+  },
+  {
+    "word": "Zoo",
+    "gender": "der",
+    "zh": "动物园",
+    "en": "zoo [zuː]"
+  },
+  {
+    "word": "Übernachtung",
+    "gender": "die",
+    "zh": "过夜; 住宿",
+    "en": "overnight stay [ˈəʊvənaɪt steɪ]; lodging [ˈlɒdʒɪŋ]"
+  }
+]

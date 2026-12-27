@@ -1,0 +1,476 @@
+[
+  {
+    "word": "Abendkasse",
+    "gender": "die",
+    "zh": "晚间售票处",
+    "en": "evening box office [ˈiːvnɪŋ bɑːks ˈɔːfɪs]"
+  },
+  {
+    "word": "Aktion",
+    "gender": "die",
+    "zh": "行动;活动",
+    "en": "action [ˈækʃən]; campaign [kæmˈpeɪn]"
+  },
+  {
+    "word": "Anwalt",
+    "gender": "der",
+    "zh": "律师",
+    "en": "lawyer [ˈlɔːjər]; attorney [əˈtɜːrni]"
+  },
+  {
+    "word": "Architekturbüro",
+    "gender": "das",
+    "zh": "建筑事务所",
+    "en": "architecture office [ˈɑːrkɪtektʃər ˈɔːfɪs]; architect firm [ˈɑːrkɪtekt fɜːrm]"
+  },
+  {
+    "word": "Archäologie",
+    "gender": "die",
+    "zh": "考古学",
+    "en": "archaeology [ˌɑːrkiˈɒlədʒi]"
+  },
+  {
+    "word": "Aufnahme",
+    "gender": "die",
+    "zh": "接待;录取;录音",
+    "en": "admission [ədˈmɪʃən]; recording [rɪˈkɔːrdɪŋ]; reception [rɪˈsepʃən]"
+  },
+  {
+    "word": "Ausstellung",
+    "gender": "die",
+    "zh": "展览",
+    "en": "exhibition [ˌeksɪˈbɪʃn̩]; show [ʃoʊ]"
+  },
+  {
+    "word": "Bauhaus",
+    "gender": "das",
+    "zh": "包豪斯;包豪斯风格",
+    "en": "Bauhaus [ˈbaʊhaʊs]; design school [dɪˈzaɪn skuːl]"
+  },
+  {
+    "word": "Bauhausmuseum",
+    "gender": "das",
+    "zh": "包豪斯博物馆",
+    "en": "Bauhaus museum [ˈbaʊhaʊs mjuˈziːəm]"
+  },
+  {
+    "word": "Bereich",
+    "gender": "der",
+    "zh": "领域;区域",
+    "en": "area [ˈeriə]; field [fiːld]"
+  },
+  {
+    "word": "Blumenladen",
+    "gender": "der",
+    "zh": "花店",
+    "en": "flower shop [ˈflaʊər ʃɑːp]; florist [ˈflɔːrɪst]"
+  },
+  {
+    "word": "Bäcker",
+    "gender": "der",
+    "zh": "面包师;烘焙师",
+    "en": "baker [ˈbeɪkər]; pastry chef [ˈpeɪstri ʃef]"
+  },
+  {
+    "word": "Denkmal",
+    "gender": "das",
+    "zh": "纪念碑;古迹",
+    "en": "monument [ˈmɑːnjəmənt]; historic site [hɪˈstɔːrɪk saɪt]"
+  },
+  {
+    "word": "Drama",
+    "gender": "das",
+    "zh": "戏剧;剧本",
+    "en": "drama [ˈdrɑːmə]; play [pleɪ]"
+  },
+  {
+    "word": "Elefant",
+    "gender": "der",
+    "zh": "大象",
+    "en": "elephant [ˈelɪfənt]"
+  },
+  {
+    "word": "Erlkönig",
+    "gender": "der",
+    "zh": "魔王;精灵王",
+    "en": "erlking [ˈɜːrlkɪŋ]; elf king [elf kɪŋ]"
+  },
+  {
+    "word": "Ermäßigung",
+    "gender": "die",
+    "zh": "优惠;折扣",
+    "en": "discount [ˈdɪskaʊnt]; reduction [rɪˈdʌkʃən]"
+  },
+  {
+    "word": "Exponat",
+    "gender": "das",
+    "zh": "展品",
+    "en": "exhibit [ɪɡˈzɪbɪt]; display item [dɪˈspleɪ ˈaɪtəm]"
+  },
+  {
+    "word": "Gartenhaus",
+    "gender": "das",
+    "zh": "花园小屋",
+    "en": "garden house [ˈɡɑːrdn̩ haʊs]; garden shed [ˈɡɑːrdn̩ ʃed]"
+  },
+  {
+    "word": "Geige",
+    "gender": "die",
+    "zh": "小提琴",
+    "en": "violin [ˌvaɪəˈlɪn]"
+  },
+  {
+    "word": "Gemäldeausstellung",
+    "gender": "die",
+    "zh": "绘画展;画展",
+    "en": "painting exhibition [ˈpeɪntɪŋ ˌeksɪˈbɪʃn̩]; art exhibition [ɑːrt ˌeksɪˈbɪʃn̩]"
+  },
+  {
+    "word": "Genie",
+    "gender": "das",
+    "zh": "天才",
+    "en": "genius [ˈdʒiːniəs]"
+  },
+  {
+    "word": "Gestein",
+    "gender": "das",
+    "zh": "岩石",
+    "en": "rock [rɑːk]; stone [stoʊn]"
+  },
+  {
+    "word": "Haltestelle",
+    "gender": "die",
+    "zh": "车站;停靠站",
+    "en": "stop [stɑːp]; bus stop [bʌs stɑːp]"
+  },
+  {
+    "word": "Hauslehrer",
+    "gender": "der",
+    "zh": "家庭教师",
+    "en": "private tutor [ˈpraɪvət ˈtuːtər]; home teacher [hoʊm ˈtiːtʃər]"
+  },
+  {
+    "word": "Herzogin",
+    "gender": "die",
+    "zh": "公爵夫人;女公爵",
+    "en": "duchess [ˈdʌtʃəs]"
+  },
+  {
+    "word": "Intendant",
+    "gender": "der",
+    "zh": "剧院经理;艺术总监",
+    "en": "theatre director [ˈθiːətər dəˈrektər]; artistic director [ɑːˈtɪstɪk dəˈrektər]"
+  },
+  {
+    "word": "Interesse",
+    "gender": "das",
+    "zh": "兴趣;利益",
+    "en": "interest [ˈɪntrəst]; concern [kənˈsɜːrn]"
+  },
+  {
+    "word": "Jahrmarkt",
+    "gender": "der",
+    "zh": "年市;游乐集市",
+    "en": "annual fair [ˈænjuəl fer]; funfair [ˈfʌnfer]"
+  },
+  {
+    "word": "Jura",
+    "gender": "das",
+    "zh": "法学;法律",
+    "en": "law [lɔː]; legal studies [ˈliːɡl̩ ˈstʌdiz]"
+  },
+  {
+    "word": "Kathedrale",
+    "gender": "die",
+    "zh": "大教堂",
+    "en": "cathedral [kəˈθiːdrəl]"
+  },
+  {
+    "word": "Kinocenter",
+    "gender": "das",
+    "zh": "电影中心;影院中心",
+    "en": "cinema center [ˈsɪnəmə ˈsentər]; movie center [ˈmuːvi ˈsentər]"
+  },
+  {
+    "word": "Kiosk",
+    "gender": "der",
+    "zh": "报刊亭;小卖部",
+    "en": "kiosk [ˈkiːɑːsk]; newsstand [ˈnuːzstænd]"
+  },
+  {
+    "word": "Kleinstadtidyll",
+    "gender": "das",
+    "zh": "小城田园风光;小镇情调",
+    "en": "small town idyll [smɔːl taʊn ɪˈdɪl]; quiet town charm [ˈkwaɪət taʊn tʃɑːrm]"
+  },
+  {
+    "word": "Konzept",
+    "gender": "das",
+    "zh": "概念;方案",
+    "en": "concept [ˈkɑːnsept]; plan [plæn]"
+  },
+  {
+    "word": "Kulturhauptstadt",
+    "gender": "die",
+    "zh": "文化之都",
+    "en": "cultural capital [ˈkʌltʃərəl ˈkæpɪtl̩]"
+  },
+  {
+    "word": "Kulturprojekt",
+    "gender": "das",
+    "zh": "文化项目",
+    "en": "cultural project [ˈkʌltʃərəl ˈprɑːdʒekt]"
+  },
+  {
+    "word": "Kulturstadt",
+    "gender": "die",
+    "zh": "文化城市",
+    "en": "cultural city [ˈkʌltʃərəl ˈsɪti]"
+  },
+  {
+    "word": "Kulturstadtjahr",
+    "gender": "das",
+    "zh": "文化城市年",
+    "en": "cultural city year [ˈkʌltʃərəl ˈsɪti jɪr]"
+  },
+  {
+    "word": "Kunstschule",
+    "gender": "die",
+    "zh": "艺术学校",
+    "en": "art school [ɑːrt skuːl]; academy of art [əˈkædəmi ʌv ɑːrt]"
+  },
+  {
+    "word": "Leiden",
+    "gender": "das",
+    "zh": "痛苦;苦难",
+    "en": "suffering [ˈsʌfərɪŋ]; pain [peɪn]"
+  },
+  {
+    "word": "Lieblingskomponist",
+    "gender": "der",
+    "zh": "最喜欢的作曲家",
+    "en": "favorite composer [ˈfeɪvərɪt kəmˈpoʊzər]"
+  },
+  {
+    "word": "Lösung",
+    "gender": "die",
+    "zh": "解决办法;答案",
+    "en": "solution [səˈluːʃən]; answer [ˈænsər]"
+  },
+  {
+    "word": "Mal",
+    "gender": "das",
+    "zh": "次数;记号",
+    "en": "time [taɪm]; mark [mɑːrk]"
+  },
+  {
+    "word": "Meisterkurs",
+    "gender": "der",
+    "zh": "大师课程",
+    "en": "master class [ˈmæstər klæs]"
+  },
+  {
+    "word": "Mineralogie",
+    "gender": "die",
+    "zh": "矿物学",
+    "en": "mineralogy [ˌmɪnərˈælədʒi]"
+  },
+  {
+    "word": "Nationaltheater",
+    "gender": "das",
+    "zh": "国家剧院",
+    "en": "national theatre [ˈnæʃənəl ˈθiːətər]; state theatre [steɪt ˈθiːətər]"
+  },
+  {
+    "word": "Obstladen",
+    "gender": "der",
+    "zh": "水果店",
+    "en": "fruit shop [fruːt ʃɑːp]; fruit store [fruːt stɔːr]"
+  },
+  {
+    "word": "Parkett",
+    "gender": "das",
+    "zh": "镶木地板;池座",
+    "en": "parquet [pɑːrˈkeɪ]; orchestra stalls [ˈɔːrkəstrə stɔːlz]"
+  },
+  {
+    "word": "Professorin",
+    "gender": "die",
+    "zh": "女教授",
+    "en": "female professor [ˈfiːmeɪl prəˈfesər]"
+  },
+  {
+    "word": "Profi",
+    "gender": "der",
+    "zh": "专业人士;高手",
+    "en": "professional [prəˈfeʃənl̩]; expert [ˈekspɜːrt]"
+  },
+  {
+    "word": "Publikum",
+    "gender": "das",
+    "zh": "观众;公众",
+    "en": "audience [ˈɔːdiəns]; public [ˈpʌblɪk]"
+  },
+  {
+    "word": "Reisetipp",
+    "gender": "der",
+    "zh": "旅行贴士;旅游建议",
+    "en": "travel tip [ˈtrævl̩ tɪp]; travel advice [ˈtrævl̩ ədˈvaɪs]"
+  },
+  {
+    "word": "Rentner",
+    "gender": "der",
+    "zh": "退休人员",
+    "en": "retiree [rɪˈtaɪəriː]; pensioner [ˈpenʃənər]"
+  },
+  {
+    "word": "Residenz",
+    "gender": "die",
+    "zh": "官邸;宅邸",
+    "en": "residence [ˈrezɪdəns]; official residence [əˈfɪʃl̩ ˈrezɪdəns]"
+  },
+  {
+    "word": "Rockmusik",
+    "gender": "die",
+    "zh": "摇滚乐",
+    "en": "rock music [rɑːk ˈmjuːzɪk]"
+  },
+  {
+    "word": "Roman",
+    "gender": "der",
+    "zh": "小说;长篇小说",
+    "en": "novel [ˈnɑːvl̩]; fiction [ˈfɪkʃən]"
+  },
+  {
+    "word": "Romanheld",
+    "gender": "der",
+    "zh": "小说主人公",
+    "en": "novel hero [ˈnɑːvl̩ ˈhɪroʊ]; fictional hero [ˈfɪkʃənl̩ ˈhɪroʊ]"
+  },
+  {
+    "word": "Ruhrgebiet",
+    "gender": "das",
+    "zh": "鲁尔区",
+    "en": "Ruhr region [rʊr ˈriːdʒən]"
+  },
+  {
+    "word": "Senior",
+    "gender": "der",
+    "zh": "老年人;长者",
+    "en": "senior [ˈsiːniər]; elderly person [ˈeldəli ˈpɜːrsn̩]"
+  },
+  {
+    "word": "Sitzplatz",
+    "gender": "der",
+    "zh": "座位;座席",
+    "en": "seat [siːt]; sitting place [ˈsɪtɪŋ pleɪs]"
+  },
+  {
+    "word": "Sonderausstellung",
+    "gender": "die",
+    "zh": "特展;特别展览",
+    "en": "special exhibition [ˈspeʃl̩ ˌeksɪˈbɪʃn̩]; special show [ˈspeʃl̩ ʃoʊ]"
+  },
+  {
+    "word": "Startseite",
+    "gender": "die",
+    "zh": "首页",
+    "en": "homepage [ˈhoʊmpeɪdʒ]; start page [stɑːrt peɪdʒ]"
+  },
+  {
+    "word": "Stephansdom",
+    "gender": "der",
+    "zh": "圣斯德望主教座堂",
+    "en": "Saint Stephen Cathedral [seɪnt ˈstiːvən ˈkæθədrəl]"
+  },
+  {
+    "word": "Stimme",
+    "gender": "die",
+    "zh": "声音;嗓音",
+    "en": "voice [ˈvɔɪs]; sound [saʊnd]"
+  },
+  {
+    "word": "Suchfunktion",
+    "gender": "die",
+    "zh": "搜索功能",
+    "en": "search function [sɜːrtʃ ˈfʌŋkʃən]"
+  },
+  {
+    "word": "Szene",
+    "gender": "die",
+    "zh": "场景;现场;舞台",
+    "en": "scene [siːn]; setting [ˈsetɪŋ]; stage [steɪdʒ]"
+  },
+  {
+    "word": "Teufel",
+    "gender": "der",
+    "zh": "魔鬼",
+    "en": "devil [ˈdevl̩]"
+  },
+  {
+    "word": "Tod",
+    "gender": "der",
+    "zh": "死亡",
+    "en": "death [deθ]"
+  },
+  {
+    "word": "Universalgenie",
+    "gender": "das",
+    "zh": "全能天才;博学家",
+    "en": "universal genius [juːnɪˈvɜːrsəl ˈdʒiːniəs]; polymath [ˈpɑːliˌmæθ]"
+  },
+  {
+    "word": "Veranstaltung",
+    "gender": "die",
+    "zh": "活动;活动项目",
+    "en": "event [ɪˈvent]; function [ˈfʌŋkʃən]"
+  },
+  {
+    "word": "Verlobte",
+    "gender": "der",
+    "zh": "未婚夫;未婚妻",
+    "en": "fiance [fiˈɑːnseɪ]; fiancee [fiˈɑːnseɪ]"
+  },
+  {
+    "word": "Vertreter",
+    "gender": "der",
+    "zh": "代表;代理人",
+    "en": "representative [ˌreprɪˈzentətɪv]; agent [ˈeɪdʒənt]"
+  },
+  {
+    "word": "Vorstellung",
+    "gender": "die",
+    "zh": "演出;表演;想法",
+    "en": "performance [pərˈfɔːrməns]; show [ʃoʊ]; idea [aɪˈdiːə]"
+  },
+  {
+    "word": "Vortrag",
+    "gender": "der",
+    "zh": "讲座;报告",
+    "en": "lecture [ˈlektʃər]; talk [tɔːk]"
+  },
+  {
+    "word": "Weihnachtsmarkt",
+    "gender": "der",
+    "zh": "圣诞市场",
+    "en": "Christmas market [ˈkrɪsməs ˈmɑːrkɪt]"
+  },
+  {
+    "word": "Werk",
+    "gender": "das",
+    "zh": "作品;工厂",
+    "en": "work [wɜːrk]; factory [ˈfæktəri]"
+  },
+  {
+    "word": "Wettbewerb",
+    "gender": "der",
+    "zh": "比赛;竞赛",
+    "en": "competition [ˌkɑːmpɪˈtɪʃən]; contest [ˈkɑːntest]"
+  },
+  {
+    "word": "Wohnhaus",
+    "gender": "das",
+    "zh": "住宅;住房",
+    "en": "residential house [ˌrezɪˈdenʃl haʊs]; dwelling [ˈdwelɪŋ]"
+  }
+]

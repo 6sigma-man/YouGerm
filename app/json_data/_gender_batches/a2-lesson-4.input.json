@@ -1,0 +1,332 @@
+[
+  {
+    "word": "Abenteuerurlaub",
+    "gender": "der",
+    "zh": "冒险度假;探险旅行",
+    "en": "adventure holiday [ədˈvɛntʃə ˈhɒlədeɪ]; adventure vacation [ədˈvɛntʃə vəˈkeɪʃn]"
+  },
+  {
+    "word": "Ameisen",
+    "gender": "die",
+    "zh": "蚂蚁",
+    "en": "ants [ænts]"
+  },
+  {
+    "word": "Amsterdam",
+    "gender": "das",
+    "zh": "阿姆斯特丹",
+    "en": "Amsterdam [ˌæmstəˈdæm]"
+  },
+  {
+    "word": "Animateuren",
+    "gender": "die",
+    "zh": "娱乐人员;动画师",
+    "en": "entertainers [ˌɛntəˈteɪnəz]; animators [ˈænɪmeɪtəz]"
+  },
+  {
+    "word": "Autoschlüssel",
+    "gender": "der",
+    "zh": "汽车钥匙",
+    "en": "car key [kɑː kiː]"
+  },
+  {
+    "word": "BahnCard",
+    "gender": "die",
+    "zh": "德国铁路优惠卡",
+    "en": "railway discount card [ˈreɪlweɪ ˈdɪskaʊnt kɑːd]"
+  },
+  {
+    "word": "Bayrischzell",
+    "gender": "das",
+    "zh": "巴伐利亚采尔",
+    "en": "Bayrischzell [ˈbaɪ̯ʁɪʃˌt͡sɛl]"
+  },
+  {
+    "word": "Blick",
+    "gender": "der",
+    "zh": "目光;视线",
+    "en": "look [lʊk]; view [vjuː]"
+  },
+  {
+    "word": "Chaussee",
+    "gender": "die",
+    "zh": "公路;大道",
+    "en": "highway [ˈhaɪweɪ]; avenue [ˈævənjuː]"
+  },
+  {
+    "word": "Direktflug",
+    "gender": "der",
+    "zh": "直飞航班",
+    "en": "direct flight [dəˈrekt flaɪt]"
+  },
+  {
+    "word": "Entscheidung",
+    "gender": "die",
+    "zh": "决定;抉择",
+    "en": "decision [dɪˈsɪʒn]"
+  },
+  {
+    "word": "Erwachsene",
+    "gender": "der",
+    "zh": "成年人",
+    "en": "adult [ˈædʌlt]"
+  },
+  {
+    "word": "Fahrkarten",
+    "gender": "die",
+    "zh": "车票",
+    "en": "tickets [ˈtɪkɪts]"
+  },
+  {
+    "word": "Flyer",
+    "gender": "der",
+    "zh": "传单",
+    "en": "flyer [ˈflaɪə]; leaflet [ˈliːflət]"
+  },
+  {
+    "word": "Geld",
+    "gender": "das",
+    "zh": "钱",
+    "en": "money [ˈmʌni]"
+  },
+  {
+    "word": "Hinfahrt",
+    "gender": "die",
+    "zh": "去程",
+    "en": "outward journey [ˈaʊtwəd ˈdʒɜːni]"
+  },
+  {
+    "word": "Hundeschlitten",
+    "gender": "der",
+    "zh": "狗拉雪橇",
+    "en": "dog sled [dɒɡ slɛd]"
+  },
+  {
+    "word": "Kamera",
+    "gender": "die",
+    "zh": "相机",
+    "en": "camera [ˈkæmərə]"
+  },
+  {
+    "word": "Kaugummi",
+    "gender": "der",
+    "zh": "口香糖",
+    "en": "chewing gum [ˈtʃuːɪŋ ɡʌm]"
+  },
+  {
+    "word": "Maulwurf",
+    "gender": "der",
+    "zh": "鼹鼠",
+    "en": "mole [məʊl]"
+  },
+  {
+    "word": "Meisen",
+    "gender": "die",
+    "zh": "山雀",
+    "en": "tits [tɪts]; chickadees [ˈtʃɪkədiːz]"
+  },
+  {
+    "word": "Messeausweis",
+    "gender": "der",
+    "zh": "展会证件",
+    "en": "trade fair pass [treɪd feə pɑːs]"
+  },
+  {
+    "word": "Messekatalog",
+    "gender": "der",
+    "zh": "展会目录",
+    "en": "trade fair catalogue [treɪd feə ˈkætəlɒɡ]"
+  },
+  {
+    "word": "Minibar",
+    "gender": "die",
+    "zh": "迷你吧",
+    "en": "minibar [ˈmɪnibɑː]"
+  },
+  {
+    "word": "Museumskatalog",
+    "gender": "der",
+    "zh": "博物馆目录",
+    "en": "museum catalogue [mjuˈziːəm ˈkætəlɒɡ]"
+  },
+  {
+    "word": "Neubauten",
+    "gender": "der",
+    "zh": "新建建筑",
+    "en": "new buildings [njuː ˈbɪldɪŋz]"
+  },
+  {
+    "word": "Nürnberg",
+    "gender": "das",
+    "zh": "纽伦堡",
+    "en": "Nuremberg [ˈnjʊərəmbɜːɡ]"
+  },
+  {
+    "word": "Personen",
+    "gender": "die",
+    "zh": "人;人物",
+    "en": "persons [ˈpɜːsnz]; people [ˈpiːpl]"
+  },
+  {
+    "word": "Pool",
+    "gender": "der",
+    "zh": "游泳池",
+    "en": "pool [puːl]; swimming pool [ˈswɪmɪŋ puːl]"
+  },
+  {
+    "word": "Portemonnaie",
+    "gender": "das",
+    "zh": "钱包",
+    "en": "wallet [ˈwɒlɪt]; purse [pɜːs]"
+  },
+  {
+    "word": "Postkarte",
+    "gender": "die",
+    "zh": "明信片",
+    "en": "postcard [ˈpəʊstkɑːd]"
+  },
+  {
+    "word": "Quizshow",
+    "gender": "die",
+    "zh": "智力问答节目",
+    "en": "quiz show [kwɪz ʃəʊ]"
+  },
+  {
+    "word": "Redemittel",
+    "gender": "das",
+    "zh": "口语表达手段;常用语句",
+    "en": "phrases [ˈfreɪzɪz]; expressions [ɪkˈsprɛʃnz]"
+  },
+  {
+    "word": "Reisepass",
+    "gender": "der",
+    "zh": "护照",
+    "en": "passport [ˈpɑːspɔːt]"
+  },
+  {
+    "word": "Reservierung",
+    "gender": "die",
+    "zh": "预订",
+    "en": "reservation [ˌrezəˈveɪʃn]; booking [ˈbʊkɪŋ]"
+  },
+  {
+    "word": "Rückflug",
+    "gender": "der",
+    "zh": "返程航班",
+    "en": "return flight [rɪˈtɜːn flaɪt]"
+  },
+  {
+    "word": "Sitzplätze",
+    "gender": "der",
+    "zh": "座位",
+    "en": "seats [siːts]"
+  },
+  {
+    "word": "Smartphone",
+    "gender": "das",
+    "zh": "智能手机",
+    "en": "smartphone [ˈsmɑːtfəʊn]"
+  },
+  {
+    "word": "Spaziergänger",
+    "gender": "der",
+    "zh": "散步者",
+    "en": "stroller [ˈstrəʊlə]; walker [ˈwɔːkə]"
+  },
+  {
+    "word": "Stadtplan",
+    "gender": "der",
+    "zh": "城市地图",
+    "en": "city map [ˈsɪti mæp]"
+  },
+  {
+    "word": "Stillstand",
+    "gender": "der",
+    "zh": "静止;停顿",
+    "en": "standstill [ˈstændstɪl]; stagnation [stæɡˈneɪʃn]"
+  },
+  {
+    "word": "Stopp",
+    "gender": "der",
+    "zh": "停留;停止",
+    "en": "stop [stɒp]"
+  },
+  {
+    "word": "Strandurlaub",
+    "gender": "der",
+    "zh": "海滩度假",
+    "en": "beach holiday [biːtʃ ˈhɒlədeɪ]"
+  },
+  {
+    "word": "Süßstoff",
+    "gender": "der",
+    "zh": "甜味剂;代糖",
+    "en": "sweetener [ˈswiːtnə]"
+  },
+  {
+    "word": "Tablet",
+    "gender": "das",
+    "zh": "平板电脑",
+    "en": "tablet [ˈtæblət]"
+  },
+  {
+    "word": "Tasse",
+    "gender": "die",
+    "zh": "杯子",
+    "en": "cup [kʌp]"
+  },
+  {
+    "word": "Teil",
+    "gender": "der",
+    "zh": "部分;一段",
+    "en": "part [pɑːt]; piece [piːs]"
+  },
+  {
+    "word": "Tennisplätze",
+    "gender": "der",
+    "zh": "网球场",
+    "en": "tennis courts [ˈtenɪs kɔːts]"
+  },
+  {
+    "word": "Umsteigezeit",
+    "gender": "die",
+    "zh": "换乘时间",
+    "en": "transfer time [ˈtrænsfɜː taɪm]"
+  },
+  {
+    "word": "Verbindung",
+    "gender": "die",
+    "zh": "连接;交通路线",
+    "en": "connection [kəˈnekʃn]"
+  },
+  {
+    "word": "Verkehrsmittel",
+    "gender": "das",
+    "zh": "交通工具",
+    "en": "means of transport [miːnz əv ˈtrænspɔːt]"
+  },
+  {
+    "word": "Vermutungen",
+    "gender": "die",
+    "zh": "猜测;推测",
+    "en": "assumptions [əˈsʌmpʃnz]; guesses [ˈɡesɪz]"
+  },
+  {
+    "word": "Verwandte",
+    "gender": "der",
+    "zh": "亲戚;亲属",
+    "en": "relative [ˈrelətɪv]"
+  },
+  {
+    "word": "Visitenkarten",
+    "gender": "die",
+    "zh": "名片",
+    "en": "business cards [ˈbɪznəs kɑːdz]"
+  },
+  {
+    "word": "Zelten",
+    "gender": "das",
+    "zh": "露营",
+    "en": "camping [ˈkæmpɪŋ]"
+  }
+]

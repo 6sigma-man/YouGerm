@@ -1,0 +1,338 @@
+[
+  {
+    "word": "Alter",
+    "gender": "das",
+    "zh": "年龄;老年",
+    "en": "age [eɪdʒ]; old age [əʊld eɪdʒ]"
+  },
+  {
+    "word": "Amerikanisch",
+    "gender": "das",
+    "zh": "美式英语",
+    "en": "American English [əˈmɛrɪkən ˈɪŋɡlɪʃ]"
+  },
+  {
+    "word": "Antarktis",
+    "gender": "die",
+    "zh": "南极洲",
+    "en": "Antarctica [ænˈtɑːktɪkə]"
+  },
+  {
+    "word": "Austauschschüler",
+    "gender": "der",
+    "zh": "交换生",
+    "en": "exchange student [ɪksˈtʃeɪndʒ ˈstjuːdnt]"
+  },
+  {
+    "word": "Auswanderung",
+    "gender": "die",
+    "zh": "移居国外;迁出",
+    "en": "emigration [ˌɛmɪˈɡreɪʃən]"
+  },
+  {
+    "word": "Bauingenieur",
+    "gender": "der",
+    "zh": "土木工程师",
+    "en": "civil engineer [ˈsɪvəl ˌɛndʒɪˈnɪə]"
+  },
+  {
+    "word": "Beginn",
+    "gender": "der",
+    "zh": "开始",
+    "en": "beginning [bɪˈɡɪnɪŋ]; start [stɑːt]"
+  },
+  {
+    "word": "Dauerausstellung",
+    "gender": "die",
+    "zh": "常设展览",
+    "en": "permanent exhibition [ˈpɜːmənənt ˌɛksɪˈbɪʃən]"
+  },
+  {
+    "word": "Dokumentarfilm",
+    "gender": "der",
+    "zh": "纪录片",
+    "en": "documentary film [ˌdɒkjuˈmɛntəri fɪlm]"
+  },
+  {
+    "word": "Dreharbeit",
+    "gender": "die",
+    "zh": "拍摄工作",
+    "en": "filming [ˈfaɪlmɪŋ]; shooting [ˈʃuːtɪŋ]"
+  },
+  {
+    "word": "Ehe",
+    "gender": "die",
+    "zh": "婚姻",
+    "en": "marriage [ˈmærɪdʒ]"
+  },
+  {
+    "word": "Exil",
+    "gender": "das",
+    "zh": "流亡;流亡地",
+    "en": "exile [ˈɛksaɪl]"
+  },
+  {
+    "word": "Farsi",
+    "gender": "das",
+    "zh": "波斯语;法尔斯语",
+    "en": "Farsi [ˈfɑːsi]; Persian [ˈpɜːʒən]"
+  },
+  {
+    "word": "Filmcrew",
+    "gender": "die",
+    "zh": "电影摄制组",
+    "en": "film crew [fɪlm kruː]"
+  },
+  {
+    "word": "Freiheit",
+    "gender": "die",
+    "zh": "自由",
+    "en": "freedom [ˈfriːdəm]"
+  },
+  {
+    "word": "Gegenstand",
+    "gender": "der",
+    "zh": "物品;对象;科目",
+    "en": "object [ˈɒbdʒɪkt]; subject [ˈsʌbdʒɪkt]"
+  },
+  {
+    "word": "Gerd",
+    "gender": "der",
+    "zh": "男子名",
+    "en": "male given name [ˈmeɪl ˈɡɪvn neɪm]"
+  },
+  {
+    "word": "Hausfrau",
+    "gender": "die",
+    "zh": "家庭主妇",
+    "en": "housewife [ˈhaʊswaɪf]"
+  },
+  {
+    "word": "Hebräisch",
+    "gender": "das",
+    "zh": "希伯来语",
+    "en": "Hebrew [ˈhiːbruː]"
+  },
+  {
+    "word": "Holland",
+    "gender": "das",
+    "zh": "荷兰",
+    "en": "Holland [ˈhɒlənd]; Netherlands [ˈnɛðərləndz]"
+  },
+  {
+    "word": "Industrialisierung",
+    "gender": "die",
+    "zh": "工业化",
+    "en": "industrialization [ɪnˌdʌstriəlaɪˈzeɪʃən]"
+  },
+  {
+    "word": "Informatiker",
+    "gender": "der",
+    "zh": "计算机专业人员;信息技术人员",
+    "en": "computer specialist [kəmˈpjuːtə ˈspɛʃəlɪst]; computer scientist [kəmˈpjuːtə ˈsaɪəntɪst]"
+  },
+  {
+    "word": "Iranerin",
+    "gender": "die",
+    "zh": "伊朗女性",
+    "en": "Iranian woman [ɪˈreɪniən ˈwʊmən]"
+  },
+  {
+    "word": "Jude",
+    "gender": "der",
+    "zh": "犹太人;犹太男子",
+    "en": "Jew [dʒuː]; Jewish man [ˈdʒuːɪʃ mæn]"
+  },
+  {
+    "word": "Jüdin",
+    "gender": "die",
+    "zh": "犹太女性",
+    "en": "Jewish woman [ˈdʒuːɪʃ ˈwʊmən]"
+  },
+  {
+    "word": "Klo",
+    "gender": "das",
+    "zh": "厕所",
+    "en": "toilet [ˈtɔɪlət]; restroom [ˈrɛstruːm]"
+  },
+  {
+    "word": "Kommunist",
+    "gender": "der",
+    "zh": "共产主义者",
+    "en": "communist [ˈkɒmjənɪst]"
+  },
+  {
+    "word": "Kopfhörer",
+    "gender": "der",
+    "zh": "耳机",
+    "en": "headphones [ˈhɛdfəʊnz]"
+  },
+  {
+    "word": "Kultfilm",
+    "gender": "der",
+    "zh": "邪典电影",
+    "en": "cult film [kʌlt fɪlm]"
+  },
+  {
+    "word": "Landbesitz",
+    "gender": "der",
+    "zh": "土地占有;地产",
+    "en": "land ownership [lænd ˈəʊnəʃɪp]; estate [ɪˈsteɪt]"
+  },
+  {
+    "word": "Lebensbedingung",
+    "gender": "die",
+    "zh": "生活条件",
+    "en": "living condition [ˈlɪvɪŋ kənˈdɪʃən]"
+  },
+  {
+    "word": "Lebensweg",
+    "gender": "der",
+    "zh": "人生道路;生活道路",
+    "en": "life path [laɪf pɑːθ]"
+  },
+  {
+    "word": "Migrantenschicksal",
+    "gender": "das",
+    "zh": "移民命运",
+    "en": "migrant fate [ˈmaɪɡrənt feɪt]"
+  },
+  {
+    "word": "Migrantin",
+    "gender": "die",
+    "zh": "女性移民",
+    "en": "female migrant [ˈfiːmeɪl ˈmaɪɡrənt]"
+  },
+  {
+    "word": "Migration",
+    "gender": "die",
+    "zh": "迁移;移民",
+    "en": "migration [maɪˈɡreɪʃən]; immigration [ˌɪmɪˈɡreɪʃən]"
+  },
+  {
+    "word": "Nazi",
+    "gender": "der",
+    "zh": "纳粹分子",
+    "en": "Nazi [ˈnɑːtsi]"
+  },
+  {
+    "word": "Personalberater",
+    "gender": "der",
+    "zh": "人事顾问",
+    "en": "human resources consultant [ˈhjuːmən rɪˈzɔːsɪz kənˈsʌltənt]"
+  },
+  {
+    "word": "Pizzeria",
+    "gender": "die",
+    "zh": "比萨店",
+    "en": "pizzeria [ˌpiːtsəˈriːə]"
+  },
+  {
+    "word": "Produzent",
+    "gender": "der",
+    "zh": "制片人;生产者",
+    "en": "producer [prəˈdjuːsə]; manufacturer [ˌmænjuˈfæktʃər]"
+  },
+  {
+    "word": "Reihenfolge",
+    "gender": "die",
+    "zh": "顺序",
+    "en": "sequence [ˈsiːkwəns]; order [ˈɔːdə]"
+  },
+  {
+    "word": "Reporter",
+    "gender": "der",
+    "zh": "记者",
+    "en": "reporter [rɪˈpɔːtə]"
+  },
+  {
+    "word": "Schiebedach",
+    "gender": "das",
+    "zh": "汽车天窗",
+    "en": "sunroof [ˈsʌnruːf]"
+  },
+  {
+    "word": "Schlafstunde",
+    "gender": "die",
+    "zh": "睡眠时间",
+    "en": "sleep hour [sliːp ˈaʊə]"
+  },
+  {
+    "word": "Schriftstellerin",
+    "gender": "die",
+    "zh": "女作家",
+    "en": "female writer [ˈfiːmeɪl ˈraɪtə]"
+  },
+  {
+    "word": "Spätaussiedler",
+    "gender": "der",
+    "zh": "晚期归国德裔移民",
+    "en": "late resettler [leɪt ˈriːsɛtlə]"
+  },
+  {
+    "word": "Steigerungsform",
+    "gender": "die",
+    "zh": "比较级形式;升级形式",
+    "en": "comparative form [kəmˈpærətɪv fɔːm]"
+  },
+  {
+    "word": "Tagebuch",
+    "gender": "das",
+    "zh": "日记",
+    "en": "diary [ˈdaɪəri]"
+  },
+  {
+    "word": "Tischler",
+    "gender": "der",
+    "zh": "木匠",
+    "en": "carpenter [ˈkɑːpɪntə]"
+  },
+  {
+    "word": "Treppenhaus",
+    "gender": "das",
+    "zh": "楼梯间",
+    "en": "stairwell [ˈstɛərwɛl]"
+  },
+  {
+    "word": "Verfolgung",
+    "gender": "die",
+    "zh": "迫害;追捕",
+    "en": "persecution [ˌpɜːsɪˈkjuːʃən]; pursuit [pəˈsjuːt]"
+  },
+  {
+    "word": "Vorfahr",
+    "gender": "der",
+    "zh": "祖先",
+    "en": "ancestor [ˈænsɛstə]"
+  },
+  {
+    "word": "Wandererland",
+    "gender": "das",
+    "zh": "迁徙者之地;漫游者之地",
+    "en": "land of wanderers [lænd ɒv ˈwɒndərəz]"
+  },
+  {
+    "word": "Wirtschaftswunder",
+    "gender": "das",
+    "zh": "经济奇迹",
+    "en": "economic miracle [ˌiːkəˈnɒmɪk ˈmɪrəkl]"
+  },
+  {
+    "word": "Wortakzent",
+    "gender": "der",
+    "zh": "词重音",
+    "en": "word stress [wɜːd strɛs]"
+  },
+  {
+    "word": "Zukunftsperspektive",
+    "gender": "die",
+    "zh": "未来前景",
+    "en": "future prospect [ˈfjuːtʃə ˈprɒspɛkt]"
+  },
+  {
+    "word": "Übersee",
+    "gender": "die",
+    "zh": "海外",
+    "en": "overseas [ˌəʊvəˈsiːz]"
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "word": "Absender",
+    "gender": "der",
+    "zh": "寄件人",
+    "en": "sender [ˈsendər]"
+  },
+  {
+    "word": "Accessoire",
+    "gender": "das",
+    "zh": "配件",
+    "en": "accessory [əkˈsesəri]"
+  },
+  {
+    "word": "Anrufbeantworter",
+    "gender": "der",
+    "zh": "电话答录机",
+    "en": "answering machine [ˈænsərɪŋ məˈʃiːn]"
+  },
+  {
+    "word": "Briefkasten",
+    "gender": "der",
+    "zh": "信箱",
+    "en": "mailbox [ˈmeɪlbɑːks]"
+  },
+  {
+    "word": "Computernutzer",
+    "gender": "der",
+    "zh": "电脑用户",
+    "en": "computer user [kəmˈpjuːtər ˈjuːzər]"
+  },
+  {
+    "word": "Digitalkamera",
+    "gender": "die",
+    "zh": "数码相机",
+    "en": "digital camera [ˈdɪdʒɪtl ˈkæmərə]"
+  },
+  {
+    "word": "Fernsehprogramm",
+    "gender": "das",
+    "zh": "电视节目",
+    "en": "television program [ˈtelɪvɪʒn ˈproʊɡræm]"
+  },
+  {
+    "word": "Garantie",
+    "gender": "die",
+    "zh": "保修;保证",
+    "en": "guarantee [ˌɡærənˈtiː]; warranty [ˈwɔːrənti]"
+  },
+  {
+    "word": "Gehirn",
+    "gender": "das",
+    "zh": "大脑",
+    "en": "brain [breɪn]"
+  },
+  {
+    "word": "Grammophon",
+    "gender": "das",
+    "zh": "留声机",
+    "en": "gramophone [ˈɡræməfoʊn]"
+  },
+  {
+    "word": "Haushaltsgerät",
+    "gender": "das",
+    "zh": "家用电器",
+    "en": "household appliance [ˈhaʊshoʊld əˈplaɪəns]"
+  },
+  {
+    "word": "Hieroglyphe",
+    "gender": "die",
+    "zh": "象形文字",
+    "en": "hieroglyph [ˈhaɪərəɡlɪf]"
+  },
+  {
+    "word": "Hotelübernachtung",
+    "gender": "die",
+    "zh": "酒店住宿",
+    "en": "hotel stay [hoʊˈtel steɪ]"
+  },
+  {
+    "word": "Internetkäufer",
+    "gender": "der",
+    "zh": "网上购物者",
+    "en": "online shopper [ˈɑːnlaɪn ˈʃɑːpər]"
+  },
+  {
+    "word": "Jugendliche",
+    "gender": "der",
+    "zh": "青少年",
+    "en": "young person [jʌŋ ˈpɜːrsn]; teenager [ˈtiːneɪdʒər]"
+  },
+  {
+    "word": "Kassenzettel",
+    "gender": "der",
+    "zh": "收据",
+    "en": "receipt [rɪˈsiːt]"
+  },
+  {
+    "word": "Kochbuch",
+    "gender": "das",
+    "zh": "烹饪书",
+    "en": "cookbook [ˈkʊkbʊk]"
+  },
+  {
+    "word": "Kreditkartennummer",
+    "gender": "die",
+    "zh": "信用卡号",
+    "en": "credit card number [ˈkredɪt kɑːrd ˈnʌmbər]"
+  },
+  {
+    "word": "Kuckuck",
+    "gender": "der",
+    "zh": "杜鹃;布谷鸟",
+    "en": "cuckoo [ˈkʊkuː]"
+  },
+  {
+    "word": "Kuckucksuhr",
+    "gender": "die",
+    "zh": "布谷鸟钟",
+    "en": "cuckoo clock [ˈkʊkuː klɑːk]"
+  },
+  {
+    "word": "Kunst",
+    "gender": "die",
+    "zh": "艺术",
+    "en": "art [ɑːrt]"
+  },
+  {
+    "word": "Laden",
+    "gender": "der",
+    "zh": "商店",
+    "en": "shop [ʃɑːp]; store [stɔːr]"
+  },
+  {
+    "word": "Landeskundekasten",
+    "gender": "der",
+    "zh": "国情知识盒",
+    "en": "regional studies box [ˈriːdʒənl ˈstʌdiz bɑːks]"
+  },
+  {
+    "word": "Manteltasche",
+    "gender": "die",
+    "zh": "大衣口袋",
+    "en": "coat pocket [koʊt ˈpɑːkɪt]"
+  },
+  {
+    "word": "Marktplatz",
+    "gender": "der",
+    "zh": "市场;集市广场",
+    "en": "marketplace [ˈmɑːrkɪtpleɪs]"
+  },
+  {
+    "word": "Mist",
+    "gender": "der",
+    "zh": "垃圾;废话",
+    "en": "rubbish [ˈrʌbɪʃ]; crap [kræp]"
+  },
+  {
+    "word": "Mitteilung",
+    "gender": "die",
+    "zh": "通知;消息",
+    "en": "message [ˈmesɪdʒ]; notification [ˌnoʊtɪfɪˈkeɪʃn]"
+  },
+  {
+    "word": "Nachricht",
+    "gender": "die",
+    "zh": "消息;新闻",
+    "en": "news [nuːz]; message [ˈmesɪdʒ]"
+  },
+  {
+    "word": "Nationalsozialist",
+    "gender": "der",
+    "zh": "纳粹分子",
+    "en": "National Socialist [ˈnæʃənəl ˈsoʊʃəlɪst]"
+  },
+  {
+    "word": "Navigationssystem",
+    "gender": "das",
+    "zh": "导航系统",
+    "en": "navigation system [ˌnævɪˈɡeɪʃn ˈsɪstəm]"
+  },
+  {
+    "word": "Netz",
+    "gender": "das",
+    "zh": "网络",
+    "en": "network [ˈnetwɜːrk]; net [net]"
+  },
+  {
+    "word": "Notebook",
+    "gender": "das",
+    "zh": "笔记本电脑",
+    "en": "notebook [ˈnoʊtbʊk]; laptop [ˈlæptɑːp]"
+  },
+  {
+    "word": "Player",
+    "gender": "der",
+    "zh": "播放器",
+    "en": "player [ˈpleɪər]"
+  },
+  {
+    "word": "Podcast",
+    "gender": "der",
+    "zh": "播客",
+    "en": "podcast [ˈpɑːdkæst]"
+  },
+  {
+    "word": "Propaganda",
+    "gender": "die",
+    "zh": "宣传",
+    "en": "propaganda [ˌprɑːpəˈɡændə]"
+  },
+  {
+    "word": "Radioprogramm",
+    "gender": "das",
+    "zh": "广播节目",
+    "en": "radio program [ˈreɪdioʊ ˈproʊɡræm]"
+  },
+  {
+    "word": "Reiseangebot",
+    "gender": "das",
+    "zh": "旅游产品",
+    "en": "travel offer [ˈtrævl ˈɔːfər]"
+  },
+  {
+    "word": "Rundfunk",
+    "gender": "der",
+    "zh": "广播",
+    "en": "broadcasting [ˈbrɔːdkæstɪŋ]; radio [ˈreɪdioʊ]"
+  },
+  {
+    "word": "Schallplatte",
+    "gender": "die",
+    "zh": "唱片",
+    "en": "record [ˈrekərd]"
+  },
+  {
+    "word": "Schallplattenspieler",
+    "gender": "der",
+    "zh": "唱片机",
+    "en": "record player [ˈrekərd ˈpleɪər]"
+  },
+  {
+    "word": "Schnäppchen",
+    "gender": "das",
+    "zh": "便宜货",
+    "en": "bargain [ˈbɑːrɡən]"
+  },
+  {
+    "word": "Stelle",
+    "gender": "die",
+    "zh": "位置;职位",
+    "en": "place [pleɪs]; position [pəˈzɪʃn]"
+  },
+  {
+    "word": "Surfen",
+    "gender": "das",
+    "zh": "上网;冲浪",
+    "en": "surfing [ˈsɜːrfɪŋ]; browsing [ˈbraʊzɪŋ]"
+  },
+  {
+    "word": "Theaterkarte",
+    "gender": "die",
+    "zh": "戏票",
+    "en": "theater ticket [ˈθiːətər ˈtɪkɪt]"
+  },
+  {
+    "word": "Tierarzt",
+    "gender": "der",
+    "zh": "兽医",
+    "en": "veterinarian [ˌvetərɪˈneriən]"
+  },
+  {
+    "word": "Umschlag",
+    "gender": "der",
+    "zh": "信封",
+    "en": "envelope [ˈenvəloʊp]"
+  },
+  {
+    "word": "Unterhaltungselektronik",
+    "gender": "die",
+    "zh": "消费电子产品",
+    "en": "consumer electronics [kənˈsuːmər ɪˌlekˈtrɑːnɪks]"
+  },
+  {
+    "word": "Videokamera",
+    "gender": "die",
+    "zh": "摄像机",
+    "en": "video camera [ˈvɪdioʊ ˈkæmərə]"
+  },
+  {
+    "word": "Volksempfänger",
+    "gender": "der",
+    "zh": "国民收音机",
+    "en": "people's receiver [ˈpiːplz rɪˈsiːvər]"
+  },
+  {
+    "word": "Weckfunktion",
+    "gender": "die",
+    "zh": "闹钟功能",
+    "en": "alarm function [əˈlɑːrm ˈfʌŋkʃn]"
+  },
+  {
+    "word": "Welle",
+    "gender": "die",
+    "zh": "波;波浪",
+    "en": "wave [weɪv]"
+  },
+  {
+    "word": "Westdeutsche",
+    "gender": "der",
+    "zh": "西德人",
+    "en": "West German [west ˈdʒɜːrmən]"
+  }
+]

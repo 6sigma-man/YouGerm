@@ -1,0 +1,380 @@
+[
+  {
+    "word": "Anschlusszug",
+    "gender": "der",
+    "zh": "换乘列车",
+    "en": "connecting train [kəˈnektɪŋ treɪn]"
+  },
+  {
+    "word": "Arbeitsunterlage",
+    "gender": "die",
+    "zh": "工作资料",
+    "en": "work document [wɜːrk ˈdɒkjəmənt]"
+  },
+  {
+    "word": "Ausgleich",
+    "gender": "der",
+    "zh": "平衡;补偿",
+    "en": "balance [ˈbæləns]; compensation [ˌkɒmpenˈseɪʃən]"
+  },
+  {
+    "word": "Beratung",
+    "gender": "die",
+    "zh": "咨询",
+    "en": "consultation [ˌkɒnsəlˈteɪʃən]; advice [ədˈvaɪs]"
+  },
+  {
+    "word": "Beratungsservice",
+    "gender": "der",
+    "zh": "咨询服务",
+    "en": "consultation service [ˌkɒnsəlˈteɪʃən ˈsɜːrvɪs]"
+  },
+  {
+    "word": "Beweis",
+    "gender": "der",
+    "zh": "证据",
+    "en": "proof [pruːf]; evidence [ˈevɪdəns]"
+  },
+  {
+    "word": "Blut",
+    "gender": "das",
+    "zh": "血",
+    "en": "blood [blʌd]"
+  },
+  {
+    "word": "Chemikalie",
+    "gender": "die",
+    "zh": "化学品",
+    "en": "chemical [ˈkɛmɪkəl]"
+  },
+  {
+    "word": "Chirurgie",
+    "gender": "die",
+    "zh": "外科",
+    "en": "surgery [ˈsɜːrdʒəri]"
+  },
+  {
+    "word": "Dienstreise",
+    "gender": "die",
+    "zh": "出差",
+    "en": "business trip [ˈbɪznəs trɪp]"
+  },
+  {
+    "word": "Diät",
+    "gender": "die",
+    "zh": "饮食;节食",
+    "en": "diet [ˈdaɪət]"
+  },
+  {
+    "word": "Effekt",
+    "gender": "der",
+    "zh": "效果;效应",
+    "en": "effect [ɪˈfekt]"
+  },
+  {
+    "word": "Einspruch",
+    "gender": "der",
+    "zh": "异议;上诉",
+    "en": "objection [əbˈdʒekʃən]; appeal [əˈpiːl]"
+  },
+  {
+    "word": "Einzelverbindungsnachweis",
+    "gender": "der",
+    "zh": "通话详单",
+    "en": "itemised call record [ˈaɪtəmaɪzd kɔːl ˈrekərd]"
+  },
+  {
+    "word": "Familienstand",
+    "gender": "der",
+    "zh": "婚姻状况",
+    "en": "marital status [ˈmærɪtəl ˈsteɪtəs]"
+  },
+  {
+    "word": "Fluggesellschaft",
+    "gender": "die",
+    "zh": "航空公司",
+    "en": "airline [ˈerlaɪn]"
+  },
+  {
+    "word": "Gang",
+    "gender": "der",
+    "zh": "走廊;步伐;运转",
+    "en": "corridor [ˈkɒrɪdɔːr]; gear [ɡɪər]; course [kɔːrs]"
+  },
+  {
+    "word": "Geburtsort",
+    "gender": "der",
+    "zh": "出生地",
+    "en": "place of birth [pleɪs ɒv bɜːrθ]"
+  },
+  {
+    "word": "Geheimzahl",
+    "gender": "die",
+    "zh": "密码",
+    "en": "PIN [pɪn]; secret number [ˈsiːkrət ˈnʌmbər]"
+  },
+  {
+    "word": "Geldautomat",
+    "gender": "der",
+    "zh": "自动取款机",
+    "en": "ATM [ˌeɪ tiː ˈem]; cash machine [kæʃ məˈʃiːn]"
+  },
+  {
+    "word": "Geldstrafe",
+    "gender": "die",
+    "zh": "罚款",
+    "en": "fine [faɪn]; monetary penalty [ˈmʌnɪteri ˈpenəlti]"
+  },
+  {
+    "word": "Gewissen",
+    "gender": "das",
+    "zh": "良心",
+    "en": "conscience [ˈkɒnʃəns]"
+  },
+  {
+    "word": "Gleis",
+    "gender": "das",
+    "zh": "轨道;站台",
+    "en": "track [træk]; platform [ˈplætfɔːrm]"
+  },
+  {
+    "word": "Großstadtverkehr",
+    "gender": "der",
+    "zh": "大城市交通",
+    "en": "big city traffic [bɪɡ ˈsɪti ˈtræfɪk]"
+  },
+  {
+    "word": "Kinderballett",
+    "gender": "das",
+    "zh": "儿童芭蕾",
+    "en": "children's ballet [ˈtʃɪldrənz ˈbæleɪ]"
+  },
+  {
+    "word": "Krankenwagen",
+    "gender": "der",
+    "zh": "救护车",
+    "en": "ambulance [ˈæmbjələns]"
+  },
+  {
+    "word": "Kursangebot",
+    "gender": "das",
+    "zh": "课程安排;课程供应",
+    "en": "course offer [kɔːrs ˈɔːfər]; course program [kɔːrs ˈproʊɡræm]"
+  },
+  {
+    "word": "Mimik",
+    "gender": "die",
+    "zh": "面部表情",
+    "en": "facial expression [ˈfeɪʃəl ɪkˈspreʃən]; mimicry [ˈmɪmɪkri]"
+  },
+  {
+    "word": "Musterbrief",
+    "gender": "der",
+    "zh": "示范信",
+    "en": "model letter [ˈmɒdəl ˈletər]; sample letter [ˈsæmpəl ˈletər]"
+  },
+  {
+    "word": "Nationalität",
+    "gender": "die",
+    "zh": "国籍",
+    "en": "nationality [ˌnæʃəˈnæləti]"
+  },
+  {
+    "word": "Organismus",
+    "gender": "der",
+    "zh": "有机体",
+    "en": "organism [ˈɔːrɡənɪzəm]"
+  },
+  {
+    "word": "Partnerschaft",
+    "gender": "die",
+    "zh": "伙伴关系",
+    "en": "partnership [ˈpɑːrtnərʃɪp]"
+  },
+  {
+    "word": "Pelz",
+    "gender": "der",
+    "zh": "皮草;毛皮",
+    "en": "fur [fɜːr]"
+  },
+  {
+    "word": "Privatleben",
+    "gender": "das",
+    "zh": "私生活",
+    "en": "private life [ˈpraɪvət laɪf]"
+  },
+  {
+    "word": "Psyche",
+    "gender": "die",
+    "zh": "心理;心灵",
+    "en": "psyche [ˈsaɪki]"
+  },
+  {
+    "word": "Quittung",
+    "gender": "die",
+    "zh": "收据",
+    "en": "receipt [rɪˈsiːt]"
+  },
+  {
+    "word": "Ratschlag",
+    "gender": "der",
+    "zh": "建议",
+    "en": "advice [ədˈvaɪs]; suggestion [səɡˈdʒestʃən]"
+  },
+  {
+    "word": "Reinigung",
+    "gender": "die",
+    "zh": "清洁;干洗店",
+    "en": "cleaning [ˈkliːnɪŋ]; dry cleaner [draɪ ˈkliːnər]"
+  },
+  {
+    "word": "Schritt",
+    "gender": "der",
+    "zh": "步骤;步伐",
+    "en": "step [step]; pace [peɪs]"
+  },
+  {
+    "word": "Sitzung",
+    "gender": "die",
+    "zh": "会议",
+    "en": "meeting [ˈmiːtɪŋ]; session [ˈseʃən]"
+  },
+  {
+    "word": "Solist",
+    "gender": "der",
+    "zh": "独奏者;独唱者",
+    "en": "soloist [ˈsoʊloʊɪst]"
+  },
+  {
+    "word": "Strafzettel",
+    "gender": "der",
+    "zh": "罚单",
+    "en": "parking ticket [ˈpɑːrkɪŋ ˈtɪkɪt]; fine ticket [faɪn ˈtɪkɪt]"
+  },
+  {
+    "word": "Supermarktkasse",
+    "gender": "die",
+    "zh": "超市收银台",
+    "en": "supermarket checkout [ˈsuːpərmɑːrkɪt ˈtʃekaʊt]"
+  },
+  {
+    "word": "Teilnehmerzahl",
+    "gender": "die",
+    "zh": "参加人数",
+    "en": "number of participants [ˈnʌmbər ɒv pɑːrˈtɪsɪpənts]"
+  },
+  {
+    "word": "Telefongesellschaft",
+    "gender": "die",
+    "zh": "电话公司",
+    "en": "telephone company [ˈtelɪfoʊn ˈkʌmpəni]"
+  },
+  {
+    "word": "Telefonrechnung",
+    "gender": "die",
+    "zh": "电话账单",
+    "en": "phone bill [foʊn bɪl]"
+  },
+  {
+    "word": "Texterin",
+    "gender": "die",
+    "zh": "女文案",
+    "en": "copywriter [ˈkɒpiraɪtər]"
+  },
+  {
+    "word": "Unterschrift",
+    "gender": "die",
+    "zh": "签名",
+    "en": "signature [ˈsɪɡnətʃər]"
+  },
+  {
+    "word": "Verbraucher",
+    "gender": "der",
+    "zh": "消费者",
+    "en": "consumer [kənˈsuːmər]"
+  },
+  {
+    "word": "Verbraucherzentrale",
+    "gender": "die",
+    "zh": "消费者中心",
+    "en": "consumer advice centre [kənˈsuːmər ædˈvaɪs ˈsentər]"
+  },
+  {
+    "word": "Verkehrslärm",
+    "gender": "der",
+    "zh": "交通噪音",
+    "en": "traffic noise [ˈtræfɪk nɔɪz]"
+  },
+  {
+    "word": "Verkäuferin",
+    "gender": "die",
+    "zh": "女售货员",
+    "en": "saleswoman [ˈseɪlzwʊmən]; shop assistant [ʃɒp əˈsɪstənt]"
+  },
+  {
+    "word": "Vermutung",
+    "gender": "die",
+    "zh": "猜测",
+    "en": "assumption [əˈsʌmpʃən]; guess [ɡes]"
+  },
+  {
+    "word": "Vogelweg",
+    "gender": "der",
+    "zh": "鸟径;直线距离",
+    "en": "as the crow flies [æz ðə kroʊ flaɪz]; straight-line distance [streɪt laɪn ˈdɪstəns]"
+  },
+  {
+    "word": "Wolle",
+    "gender": "die",
+    "zh": "羊毛",
+    "en": "wool [wʊl]"
+  },
+  {
+    "word": "Wollsachen",
+    "gender": "die",
+    "zh": "毛料衣物",
+    "en": "woollens [ˈwʊlənz]"
+  },
+  {
+    "word": "Wäscherei",
+    "gender": "die",
+    "zh": "洗衣店",
+    "en": "laundry [ˈlɔːndri]"
+  },
+  {
+    "word": "Yogakurs",
+    "gender": "der",
+    "zh": "瑜伽课",
+    "en": "yoga course [ˈjoʊɡə kɔːrs]"
+  },
+  {
+    "word": "Zugbegleiter",
+    "gender": "der",
+    "zh": "列车员",
+    "en": "train attendant [treɪn əˈtendənt]"
+  },
+  {
+    "word": "Änderung",
+    "gender": "die",
+    "zh": "更改;变化",
+    "en": "change [tʃeɪndʒ]; alteration [ˌɔːltəˈreɪʃən]"
+  },
+  {
+    "word": "Änderungsschneiderei",
+    "gender": "die",
+    "zh": "改衣店",
+    "en": "alteration tailor [ˌɔːltəˈreɪʃən ˈteɪlər]"
+  },
+  {
+    "word": "Ärger",
+    "gender": "der",
+    "zh": "生气;麻烦",
+    "en": "anger [ˈæŋɡər]; trouble [ˈtrʌbəl]"
+  },
+  {
+    "word": "Überstunden",
+    "gender": "die",
+    "zh": "加班",
+    "en": "overtime [ˈoʊvərtaɪm]"
+  }
+]

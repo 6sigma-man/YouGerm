@@ -1,0 +1,590 @@
+[
+  {
+    "word": "Alkohol",
+    "gender": "der",
+    "zh": "酒精",
+    "en": "alcohol [ˈælkəhɔːl]"
+  },
+  {
+    "word": "Angina",
+    "gender": "die",
+    "zh": "扁桃体炎",
+    "en": "tonsillitis [ˌtɑːnsɪˈlaɪtɪs]"
+  },
+  {
+    "word": "Arbeitessen",
+    "gender": "das",
+    "zh": "工作餐",
+    "en": "working lunch [ˈwɜːrkɪŋ lʌntʃ]"
+  },
+  {
+    "word": "Arbeitgeber",
+    "gender": "der",
+    "zh": "雇主",
+    "en": "employer [ɪmˈplɔɪər]"
+  },
+  {
+    "word": "Arbeitnehmer",
+    "gender": "der",
+    "zh": "雇员",
+    "en": "employee [ɪmˈplɔɪiː]"
+  },
+  {
+    "word": "Arm",
+    "gender": "der",
+    "zh": "手臂",
+    "en": "arm [ɑːrm]"
+  },
+  {
+    "word": "Arme",
+    "gender": "die",
+    "zh": "手臂",
+    "en": "arms [ɑːrmz]"
+  },
+  {
+    "word": "Arztkosten",
+    "gender": "die",
+    "zh": "医疗费用",
+    "en": "medical costs [ˈmɛdɪkəl kɔsts]"
+  },
+  {
+    "word": "Auge",
+    "gender": "das",
+    "zh": "眼睛",
+    "en": "eye [aɪ]"
+  },
+  {
+    "word": "Augen",
+    "gender": "die",
+    "zh": "眼睛",
+    "en": "eyes [aɪz]"
+  },
+  {
+    "word": "Ausdauer",
+    "gender": "die",
+    "zh": "耐力",
+    "en": "endurance [ɪnˈdʊrəns]"
+  },
+  {
+    "word": "Ballsportarten",
+    "gender": "die",
+    "zh": "球类运动",
+    "en": "ball sports [bɔːl spɔːrts]"
+  },
+  {
+    "word": "Bein",
+    "gender": "das",
+    "zh": "腿",
+    "en": "leg [lɛɡ]"
+  },
+  {
+    "word": "Beine",
+    "gender": "die",
+    "zh": "腿",
+    "en": "legs [lɛɡz]"
+  },
+  {
+    "word": "Bergsport",
+    "gender": "der",
+    "zh": "山地运动",
+    "en": "mountain sports [ˈmaʊntɪn spɔːrts]"
+  },
+  {
+    "word": "Bergsteigen",
+    "gender": "das",
+    "zh": "登山",
+    "en": "mountaineering [ˌmaʊntɪˈnɪərɪŋ]"
+  },
+  {
+    "word": "Bergsteiger",
+    "gender": "der",
+    "zh": "登山者",
+    "en": "mountaineer [ˌmaʊntɪˈnɪr]"
+  },
+  {
+    "word": "Besserung",
+    "gender": "die",
+    "zh": "好转;康复",
+    "en": "recovery [rɪˈkʌvəri]; improvement [ɪmˈpruːvmənt]"
+  },
+  {
+    "word": "Bewegung",
+    "gender": "die",
+    "zh": "运动;活动",
+    "en": "movement [ˈmuːvmənt]; exercise [ˈɛksərsaɪz]"
+  },
+  {
+    "word": "Bewegungen",
+    "gender": "die",
+    "zh": "动作;运动",
+    "en": "movements [ˈmuːvmənts]"
+  },
+  {
+    "word": "Bodybuilding",
+    "gender": "das",
+    "zh": "健美",
+    "en": "bodybuilding [ˈbɑːdibɪldɪŋ]"
+  },
+  {
+    "word": "Chipkarte",
+    "gender": "die",
+    "zh": "芯片卡",
+    "en": "chip card [tʃɪp kɑːrd]"
+  },
+  {
+    "word": "Doktor",
+    "gender": "der",
+    "zh": "医生;博士",
+    "en": "doctor [ˈdɑːktər]"
+  },
+  {
+    "word": "Duschen",
+    "gender": "das",
+    "zh": "淋浴",
+    "en": "showering [ˈʃaʊərɪŋ]"
+  },
+  {
+    "word": "Entspannen",
+    "gender": "das",
+    "zh": "放松",
+    "en": "relaxation [ˌriːlækˈseɪʃən]"
+  },
+  {
+    "word": "Entspannung",
+    "gender": "die",
+    "zh": "放松",
+    "en": "relaxation [ˌriːlækˈseɪʃən]"
+  },
+  {
+    "word": "Erkältung",
+    "gender": "die",
+    "zh": "感冒",
+    "en": "cold [koʊld]"
+  },
+  {
+    "word": "Fall",
+    "gender": "der",
+    "zh": "情况;案例;决不",
+    "en": "case [keɪs]; no way [noʊ weɪ]"
+  },
+  {
+    "word": "Fans",
+    "gender": "die",
+    "zh": "粉丝;爱好者",
+    "en": "fans [fænz]"
+  },
+  {
+    "word": "Fieber",
+    "gender": "das",
+    "zh": "发烧",
+    "en": "fever [ˈfiːvər]"
+  },
+  {
+    "word": "Finger",
+    "gender": "der",
+    "zh": "手指",
+    "en": "finger [ˈfɪŋɡər]"
+  },
+  {
+    "word": "Füße",
+    "gender": "die",
+    "zh": "脚",
+    "en": "feet [fiːt]"
+  },
+  {
+    "word": "Geist",
+    "gender": "der",
+    "zh": "精神;头脑",
+    "en": "mind [maɪnd]; spirit [ˈspɪrɪt]"
+  },
+  {
+    "word": "Gesundheit",
+    "gender": "die",
+    "zh": "健康",
+    "en": "health [hɛlθ]"
+  },
+  {
+    "word": "Gymnastik",
+    "gender": "die",
+    "zh": "体操",
+    "en": "gymnastics [dʒɪmˈnæstɪks]"
+  },
+  {
+    "word": "Hals",
+    "gender": "der",
+    "zh": "脖子;喉咙",
+    "en": "neck [nɛk]; throat [θroʊt]"
+  },
+  {
+    "word": "Halsentzündung",
+    "gender": "die",
+    "zh": "咽喉炎",
+    "en": "sore throat [sɔːr θroʊt]"
+  },
+  {
+    "word": "Handball",
+    "gender": "der",
+    "zh": "手球",
+    "en": "handball [ˈhændbɔːl]"
+  },
+  {
+    "word": "Husten",
+    "gender": "der",
+    "zh": "咳嗽",
+    "en": "cough [kɔːf]"
+  },
+  {
+    "word": "Hustensaft",
+    "gender": "der",
+    "zh": "止咳糖浆",
+    "en": "cough syrup [kɔːf ˈsɪrəp]"
+  },
+  {
+    "word": "Hände",
+    "gender": "die",
+    "zh": "手",
+    "en": "hands [hændz]"
+  },
+  {
+    "word": "Ideen",
+    "gender": "die",
+    "zh": "主意;想法",
+    "en": "ideas [aɪˈdiːəz]"
+  },
+  {
+    "word": "Immunsystem",
+    "gender": "das",
+    "zh": "免疫系统",
+    "en": "immune system [ɪˈmjuːn ˈsɪstəm]"
+  },
+  {
+    "word": "Knie",
+    "gender": "das",
+    "zh": "膝盖",
+    "en": "knee [niː]"
+  },
+  {
+    "word": "Kobra",
+    "gender": "die",
+    "zh": "眼镜蛇",
+    "en": "cobra [ˈkoʊbrə]"
+  },
+  {
+    "word": "Kommentieren",
+    "gender": "das",
+    "zh": "评论",
+    "en": "commenting [ˈkɑːmɛntɪŋ]"
+  },
+  {
+    "word": "Konzentration",
+    "gender": "die",
+    "zh": "注意力;专注",
+    "en": "concentration [ˌkɑːnsnˈtreɪʃən]"
+  },
+  {
+    "word": "Kopf",
+    "gender": "der",
+    "zh": "头",
+    "en": "head [hɛd]"
+  },
+  {
+    "word": "Kopfschmerzen",
+    "gender": "die",
+    "zh": "头痛",
+    "en": "headache [ˈhɛdeɪk]"
+  },
+  {
+    "word": "Kraft",
+    "gender": "die",
+    "zh": "力量",
+    "en": "strength [strɛŋθ]"
+  },
+  {
+    "word": "Krankenversicherung",
+    "gender": "die",
+    "zh": "医疗保险",
+    "en": "health insurance [hɛlθ ɪnˈʃʊrəns]"
+  },
+  {
+    "word": "Krankmeldung",
+    "gender": "die",
+    "zh": "病假单",
+    "en": "sick note [sɪk noʊt]"
+  },
+  {
+    "word": "Körper",
+    "gender": "der",
+    "zh": "身体",
+    "en": "body [ˈbɑːdi]"
+  },
+  {
+    "word": "Lauf",
+    "gender": "der",
+    "zh": "跑步;赛跑",
+    "en": "run [rʌn]; race [reɪs]"
+  },
+  {
+    "word": "Laufen",
+    "gender": "das",
+    "zh": "跑步",
+    "en": "running [ˈrʌnɪŋ]"
+  },
+  {
+    "word": "Laune",
+    "gender": "die",
+    "zh": "心情;情绪",
+    "en": "mood [muːd]"
+  },
+  {
+    "word": "Lieblingshobby",
+    "gender": "das",
+    "zh": "最喜欢的爱好",
+    "en": "favorite hobby [ˈfeɪvərɪt ˈhɑːbi]"
+  },
+  {
+    "word": "Lunge",
+    "gender": "die",
+    "zh": "肺",
+    "en": "lung [lʌŋ]"
+  },
+  {
+    "word": "Magenschmerzen",
+    "gender": "die",
+    "zh": "胃痛",
+    "en": "stomach ache [ˈstʌmək eɪk]"
+  },
+  {
+    "word": "Medikamente",
+    "gender": "die",
+    "zh": "药物",
+    "en": "medications [ˌmɛdɪˈkeɪʃənz]"
+  },
+  {
+    "word": "Metern",
+    "gender": "die",
+    "zh": "米",
+    "en": "meters [ˈmiːtərz]"
+  },
+  {
+    "word": "Milchprodukte",
+    "gender": "die",
+    "zh": "奶制品",
+    "en": "dairy products [ˈdɛri ˈprɑːdəkts]"
+  },
+  {
+    "word": "Mund",
+    "gender": "der",
+    "zh": "嘴",
+    "en": "mouth [maʊθ]"
+  },
+  {
+    "word": "Muskeln",
+    "gender": "die",
+    "zh": "肌肉",
+    "en": "muscles [ˈmʌsəlz]"
+  },
+  {
+    "word": "Nachdenken",
+    "gender": "das",
+    "zh": "思考;沉思",
+    "en": "thinking [ˈθɪŋkɪŋ]; reflection [rɪˈflɛkʃən]"
+  },
+  {
+    "word": "Nase",
+    "gender": "die",
+    "zh": "鼻子",
+    "en": "nose [noʊz]"
+  },
+  {
+    "word": "Ohren",
+    "gender": "die",
+    "zh": "耳朵",
+    "en": "ears [ɪrz]"
+  },
+  {
+    "word": "Po",
+    "gender": "der",
+    "zh": "屁股",
+    "en": "bottom [ˈbɑːtəm]"
+  },
+  {
+    "word": "Quartal",
+    "gender": "das",
+    "zh": "季度",
+    "en": "quarter [ˈkwɔːrtər]"
+  },
+  {
+    "word": "Rezept",
+    "gender": "das",
+    "zh": "处方",
+    "en": "prescription [prɪˈskrɪpʃən]"
+  },
+  {
+    "word": "Ruf",
+    "gender": "der",
+    "zh": "喊叫;电话",
+    "en": "call [kɔːl]"
+  },
+  {
+    "word": "Ruhe",
+    "gender": "die",
+    "zh": "安静;平静",
+    "en": "calm [kɑːm]; quiet [ˈkwaɪət]"
+  },
+  {
+    "word": "Runde",
+    "gender": "die",
+    "zh": "一圈",
+    "en": "lap [læp]; round [raʊnd]"
+  },
+  {
+    "word": "Rückenschmerzen",
+    "gender": "die",
+    "zh": "背痛",
+    "en": "back pain [bæk peɪn]"
+  },
+  {
+    "word": "Sauna",
+    "gender": "die",
+    "zh": "桑拿",
+    "en": "sauna [ˈsɔːnə]"
+  },
+  {
+    "word": "Schmerzen",
+    "gender": "die",
+    "zh": "疼痛",
+    "en": "pain [peɪn]"
+  },
+  {
+    "word": "Schnupfen",
+    "gender": "der",
+    "zh": "流鼻涕;伤风",
+    "en": "runny nose [ˈrʌni noʊz]"
+  },
+  {
+    "word": "Schultern",
+    "gender": "die",
+    "zh": "肩膀",
+    "en": "shoulders [ˈʃoʊldərz]"
+  },
+  {
+    "word": "Senioren",
+    "gender": "die",
+    "zh": "老年人",
+    "en": "seniors [ˈsiːniərz]"
+  },
+  {
+    "word": "Sportarten",
+    "gender": "die",
+    "zh": "运动种类",
+    "en": "sports [spɔːrts]"
+  },
+  {
+    "word": "Sportler",
+    "gender": "der",
+    "zh": "运动员",
+    "en": "athlete [ˈæθliːt]"
+  },
+  {
+    "word": "Sportsalbe",
+    "gender": "die",
+    "zh": "运动药膏",
+    "en": "sports ointment [spɔːrts ˈɔɪntmənt]"
+  },
+  {
+    "word": "Stadtpark",
+    "gender": "der",
+    "zh": "城市公园",
+    "en": "city park [ˈsɪti pɑːrk]"
+  },
+  {
+    "word": "Stress",
+    "gender": "der",
+    "zh": "压力",
+    "en": "stress [strɛs]"
+  },
+  {
+    "word": "Stärken",
+    "gender": "die",
+    "zh": "优势;长处",
+    "en": "strengths [strɛŋθs]"
+  },
+  {
+    "word": "Tabletten",
+    "gender": "die",
+    "zh": "药片",
+    "en": "tablets [ˈtæbləts]"
+  },
+  {
+    "word": "Tipps",
+    "gender": "die",
+    "zh": "建议;提示",
+    "en": "tips [tɪps]"
+  },
+  {
+    "word": "Training",
+    "gender": "das",
+    "zh": "训练",
+    "en": "training [ˈtreɪnɪŋ]"
+  },
+  {
+    "word": "Traumfrau",
+    "gender": "die",
+    "zh": "梦中情人;理想的女人",
+    "en": "dream woman [driːm ˈwʊmən]"
+  },
+  {
+    "word": "Typ",
+    "gender": "der",
+    "zh": "家伙;类型",
+    "en": "guy [ɡaɪ]; type [taɪp]"
+  },
+  {
+    "word": "Vergessen",
+    "gender": "das",
+    "zh": "忘记",
+    "en": "forgetting [fərˈɡɛtɪŋ]"
+  },
+  {
+    "word": "Versicherten",
+    "gender": "der",
+    "zh": "参保人",
+    "en": "insured person [ɪnˈʃʊrd ˈpɜːrsn]"
+  },
+  {
+    "word": "Versichertenkarte",
+    "gender": "die",
+    "zh": "医保卡",
+    "en": "insurance card [ɪnˈʃʊrəns kɑːrd]"
+  },
+  {
+    "word": "Volkssport",
+    "gender": "der",
+    "zh": "全民运动",
+    "en": "popular sport [ˈpɑːpjələr spɔːrt]"
+  },
+  {
+    "word": "Wald",
+    "gender": "der",
+    "zh": "森林",
+    "en": "forest [ˈfɔːrɪst]"
+  },
+  {
+    "word": "Wartezimmer",
+    "gender": "das",
+    "zh": "候诊室",
+    "en": "waiting room [ˈweɪtɪŋ ruːm]"
+  },
+  {
+    "word": "Yoga",
+    "gender": "das",
+    "zh": "瑜伽",
+    "en": "yoga [ˈjoʊɡə]"
+  },
+  {
+    "word": "Zigaretten",
+    "gender": "die",
+    "zh": "香烟",
+    "en": "cigarettes [ˌsɪɡəˈrɛts]"
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "word": "Altbau",
+    "gender": "der",
+    "zh": "老建筑；旧楼",
+    "en": "old building [əʊld ˈbɪldɪŋ]"
+  },
+  {
+    "word": "Altbauwohnung",
+    "gender": "die",
+    "zh": "老楼公寓",
+    "en": "flat in an old building [flæt ɪn ən əʊld ˈbɪldɪŋ]"
+  },
+  {
+    "word": "Arbeitszimmer",
+    "gender": "das",
+    "zh": "书房；家庭办公室",
+    "en": "study [ˈstʌdi]; home office [həʊm ˈɒfɪs]"
+  },
+  {
+    "word": "Ausbildung",
+    "gender": "die",
+    "zh": "培训；职业教育",
+    "en": "training [ˈtreɪnɪŋ]; vocational training [vəʊˈkeɪʃənl ˈtreɪnɪŋ]"
+  },
+  {
+    "word": "Bad",
+    "gender": "das",
+    "zh": "浴室；卫生间",
+    "en": "bathroom [ˈbɑːθruːm]"
+  },
+  {
+    "word": "Badezimmer",
+    "gender": "das",
+    "zh": "浴室",
+    "en": "bathroom [ˈbɑːθruːm]"
+  },
+  {
+    "word": "Balkon",
+    "gender": "der",
+    "zh": "阳台",
+    "en": "balcony [ˈbælkəni]"
+  },
+  {
+    "word": "Bauernhof",
+    "gender": "der",
+    "zh": "农庄；农家院",
+    "en": "farm [fɑːm]"
+  },
+  {
+    "word": "Bett",
+    "gender": "das",
+    "zh": "床",
+    "en": "bed [bed]"
+  },
+  {
+    "word": "Bücherregal",
+    "gender": "das",
+    "zh": "书架",
+    "en": "bookshelf [ˈbʊkʃelf]"
+  },
+  {
+    "word": "Bürostuhl",
+    "gender": "der",
+    "zh": "办公椅",
+    "en": "office chair [ˈɒfɪs tʃeə]"
+  },
+  {
+    "word": "Chaos",
+    "gender": "das",
+    "zh": "混乱；一团糟",
+    "en": "chaos [ˈkeɪɒs]"
+  },
+  {
+    "word": "Einfamilienhaus",
+    "gender": "das",
+    "zh": "独栋住宅",
+    "en": "detached house [dɪˈtætʃt haʊs]; single-family house [ˈsɪŋɡl ˈfæməli haʊs]"
+  },
+  {
+    "word": "Esstisch",
+    "gender": "der",
+    "zh": "餐桌",
+    "en": "dining table [ˈdaɪnɪŋ ˈteɪbl]"
+  },
+  {
+    "word": "Esszimmer",
+    "gender": "das",
+    "zh": "餐厅",
+    "en": "dining room [ˈdaɪnɪŋ ruːm]"
+  },
+  {
+    "word": "Fernseher",
+    "gender": "der",
+    "zh": "电视机",
+    "en": "television [ˈtelɪvɪʒn]; TV [ˌtiː ˈviː]"
+  },
+  {
+    "word": "Flur",
+    "gender": "der",
+    "zh": "走廊；门厅",
+    "en": "hallway [ˈhɔːlweɪ]; corridor [ˈkɒrɪdɔː]"
+  },
+  {
+    "word": "Garten",
+    "gender": "der",
+    "zh": "花园",
+    "en": "garden [ˈɡɑːdn]"
+  },
+  {
+    "word": "Glück",
+    "gender": "das",
+    "zh": "幸运；幸福",
+    "en": "luck [lʌk]; happiness [ˈhæpinəs]"
+  },
+  {
+    "word": "Hausboot",
+    "gender": "das",
+    "zh": "船屋；水上住宅",
+    "en": "houseboat [ˈhaʊsbəʊt]"
+  },
+  {
+    "word": "Herd",
+    "gender": "der",
+    "zh": "（厨房）炉灶",
+    "en": "stove [stəʊv]; cooker [ˈkʊkə]"
+  },
+  {
+    "word": "Hilfe",
+    "gender": "die",
+    "zh": "帮助",
+    "en": "help [help]; assistance [əˈsɪstəns]"
+  },
+  {
+    "word": "Hochhaus",
+    "gender": "das",
+    "zh": "高层建筑；高楼",
+    "en": "high-rise building [ˈhaɪraɪz ˈbɪldɪŋ]"
+  },
+  {
+    "word": "Keller",
+    "gender": "der",
+    "zh": "地下室",
+    "en": "cellar [ˈselə]; basement [ˈbeɪsmənt]"
+  },
+  {
+    "word": "Kinderzimmer",
+    "gender": "das",
+    "zh": "儿童房",
+    "en": "children's room [ˈtʃɪldrənz ruːm]"
+  },
+  {
+    "word": "Küche",
+    "gender": "die",
+    "zh": "厨房",
+    "en": "kitchen [ˈkɪtʃɪn]"
+  },
+  {
+    "word": "Küchenlampe",
+    "gender": "die",
+    "zh": "厨房灯",
+    "en": "kitchen lamp [ˈkɪtʃɪn læmp]"
+  },
+  {
+    "word": "Küchenschrank",
+    "gender": "der",
+    "zh": "厨房柜；橱柜",
+    "en": "kitchen cupboard [ˈkɪtʃɪn ˈkʌbəd]"
+  },
+  {
+    "word": "Küchenstuhl",
+    "gender": "der",
+    "zh": "厨房椅",
+    "en": "kitchen chair [ˈkɪtʃɪn tʃeə]"
+  },
+  {
+    "word": "Küchentisch",
+    "gender": "der",
+    "zh": "厨房餐桌",
+    "en": "kitchen table [ˈkɪtʃɪn ˈteɪbl]"
+  },
+  {
+    "word": "Kühlschrank",
+    "gender": "der",
+    "zh": "冰箱",
+    "en": "fridge [frɪdʒ]; refrigerator [rɪˈfrɪdʒəreɪtə]"
+  },
+  {
+    "word": "Nachbar",
+    "gender": "der",
+    "zh": "邻居",
+    "en": "neighbour [ˈneɪbə]"
+  },
+  {
+    "word": "Nähe",
+    "gender": "die",
+    "zh": "附近；近距离",
+    "en": "proximity [prɒkˈsɪməti]; vicinity [vəˈsɪnəti]"
+  },
+  {
+    "word": "Platz",
+    "gender": "der",
+    "zh": "空间；地方；广场；座位",
+    "en": "space [speɪs]; place [pleɪs]; square [skweə]; seat [siːt]"
+  },
+  {
+    "word": "Postleitzahl",
+    "gender": "die",
+    "zh": "邮政编码",
+    "en": "postcode [ˈpəʊstkəʊd]; zip code [zɪp kəʊd]"
+  },
+  {
+    "word": "Quadratmeter",
+    "gender": "der",
+    "zh": "平方米",
+    "en": "square metre [skweə ˈmiːtə]"
+  },
+  {
+    "word": "Reihenhaus",
+    "gender": "das",
+    "zh": "联排别墅",
+    "en": "terraced house [ˈterəst haʊs]; townhouse [ˈtaʊnhaʊs]"
+  },
+  {
+    "word": "Rücken",
+    "gender": "der",
+    "zh": "背；背部",
+    "en": "back [bæk]"
+  },
+  {
+    "word": "Schlafzimmer",
+    "gender": "das",
+    "zh": "卧室",
+    "en": "bedroom [ˈbedruːm]"
+  },
+  {
+    "word": "Schlüssel",
+    "gender": "der",
+    "zh": "钥匙",
+    "en": "key [kiː]"
+  },
+  {
+    "word": "Schrank",
+    "gender": "der",
+    "zh": "柜子",
+    "en": "wardrobe [ˈwɔːdrəʊb]; cupboard [ˈkʌbəd]"
+  },
+  {
+    "word": "Schreibtisch",
+    "gender": "der",
+    "zh": "写字台；书桌",
+    "en": "desk [desk]"
+  },
+  {
+    "word": "Schreibtischlampe",
+    "gender": "die",
+    "zh": "书桌台灯",
+    "en": "desk lamp [desk læmp]"
+  },
+  {
+    "word": "Sessel",
+    "gender": "der",
+    "zh": "扶手椅；单人安乐椅",
+    "en": "armchair [ˈɑːmtʃeə]"
+  },
+  {
+    "word": "Sofa",
+    "gender": "das",
+    "zh": "沙发",
+    "en": "sofa [ˈsəʊfə]"
+  },
+  {
+    "word": "Spiegel",
+    "gender": "der",
+    "zh": "镜子",
+    "en": "mirror [ˈmɪrə]"
+  },
+  {
+    "word": "Spüle",
+    "gender": "die",
+    "zh": "（厨房）水槽；洗碗池",
+    "en": "sink [sɪŋk]"
+  },
+  {
+    "word": "Stehlampe",
+    "gender": "die",
+    "zh": "落地灯",
+    "en": "floor lamp [flɔː læmp]"
+  },
+  {
+    "word": "Stock",
+    "gender": "der",
+    "zh": "楼层",
+    "en": "floor [flɔː]; storey [ˈstɔːri]"
+  },
+  {
+    "word": "Studentenwohnheim",
+    "gender": "das",
+    "zh": "学生宿舍",
+    "en": "student hall of residence [ˈstjuːdnt hɔːl ɒv ˈrezɪdəns]"
+  },
+  {
+    "word": "Südstadt",
+    "gender": "die",
+    "zh": "南城；城市南部城区",
+    "en": "southern part of town [ˈsʌðən pɑːt ɒv taʊn]"
+  },
+  {
+    "word": "Teppich",
+    "gender": "der",
+    "zh": "地毯",
+    "en": "carpet [ˈkɑːpɪt]; rug [rʌɡ]"
+  },
+  {
+    "word": "Toilette",
+    "gender": "die",
+    "zh": "马桶；厕所",
+    "en": "toilet [ˈtɔɪlət]"
+  },
+  {
+    "word": "Traum",
+    "gender": "der",
+    "zh": "梦；梦想；理想",
+    "en": "dream [driːm]"
+  },
+  {
+    "word": "Umzug",
+    "gender": "der",
+    "zh": "搬家；搬迁",
+    "en": "move [muːv]; relocation [ˌriːləʊˈkeɪʃn]"
+  },
+  {
+    "word": "Umzugskarton",
+    "gender": "der",
+    "zh": "搬家纸箱",
+    "en": "moving box [ˈmuːvɪŋ bɒks]"
+  },
+  {
+    "word": "WG",
+    "gender": "die",
+    "zh": "合租公寓",
+    "en": "flat share [flæt ʃeə]"
+  },
+  {
+    "word": "Waschbecken",
+    "gender": "das",
+    "zh": "洗脸盆",
+    "en": "washbasin [ˈwɒʃbeɪsn]; sink [sɪŋk]"
+  },
+  {
+    "word": "Waschmaschine",
+    "gender": "die",
+    "zh": "洗衣机",
+    "en": "washing machine [ˈwɒʃɪŋ məˈʃiːn]"
+  },
+  {
+    "word": "Wohnheim",
+    "gender": "das",
+    "zh": "（集体）宿舍",
+    "en": "hall of residence [hɔːl ɒv ˈrezɪdəns]; hostel [ˈhɒstl]"
+  },
+  {
+    "word": "Wohnküche",
+    "gender": "die",
+    "zh": "起居室兼厨房",
+    "en": "kitchen-living room [ˈkɪtʃɪn ˈlɪvɪŋ ruːm]"
+  },
+  {
+    "word": "Wohnung",
+    "gender": "die",
+    "zh": "公寓；住宅",
+    "en": "flat [flæt]; apartment [əˈpɑːtmənt]"
+  },
+  {
+    "word": "Wohnzimmer",
+    "gender": "das",
+    "zh": "客厅；起居室",
+    "en": "living room [ˈlɪvɪŋ ruːm]"
+  },
+  {
+    "word": "Wohnzimmerschrank",
+    "gender": "der",
+    "zh": "客厅柜",
+    "en": "living room cabinet [ˈlɪvɪŋ ruːm ˈkæbɪnət]"
+  },
+  {
+    "word": "Zimmer",
+    "gender": "das",
+    "zh": "房间",
+    "en": "room [ruːm]"
+  }
+]

@@ -1,0 +1,530 @@
+[
+  {
+    "word": "Altenheim",
+    "gender": "das",
+    "zh": "养老院",
+    "en": "nursing home [ˈnɜːsɪŋ hoʊm]"
+  },
+  {
+    "word": "Altenpfleger",
+    "gender": "der",
+    "zh": "养老护理员",
+    "en": "elderly care nurse [ˈeldəli keə nɜːs]; care worker [keə ˈwɜːkə]"
+  },
+  {
+    "word": "Altenpflegerin",
+    "gender": "die",
+    "zh": "女养老护理员",
+    "en": "female elderly care nurse [ˈfiːmeɪl ˈeldəli keə nɜːs]"
+  },
+  {
+    "word": "Angestellte",
+    "gender": "die",
+    "zh": "女职员;雇员",
+    "en": "female employee [ˈfiːmeɪl ɛmˈplɔɪiː]; clerk [klɑːk]"
+  },
+  {
+    "word": "Anhang",
+    "gender": "der",
+    "zh": "附件;附录",
+    "en": "attachment [əˈtætʃmənt]; appendix [əˈpendɪks]"
+  },
+  {
+    "word": "Anmeldung",
+    "gender": "die",
+    "zh": "报名;登记",
+    "en": "registration [ˌredʒɪˈstreɪʃən]; application [ˌæplɪˈkeɪʃən]"
+  },
+  {
+    "word": "Ausbildungsabschluss",
+    "gender": "der",
+    "zh": "培训结业;职业教育毕业证书",
+    "en": "training qualification [ˈtreɪnɪŋ ˌkwɒlɪfɪˈkeɪʃən]; apprenticeship certificate [əˈprentɪʃɪp səˈtɪfɪkət]"
+  },
+  {
+    "word": "Ausbildungszeit",
+    "gender": "die",
+    "zh": "培训期;学徒期",
+    "en": "training period [ˈtreɪnɪŋ ˈpɪəriəd]; apprenticeship [əˈprentɪʃɪp]"
+  },
+  {
+    "word": "Auskunft",
+    "gender": "die",
+    "zh": "信息;问询处",
+    "en": "information [ˌɪnfəˈmeɪʃən]; inquiry [ɪnˈkwaɪəri]"
+  },
+  {
+    "word": "Auslandstätigkeit",
+    "gender": "die",
+    "zh": "海外工作;国外业务",
+    "en": "work abroad [wɜːk əˈbrɔːd]; overseas activity [ˌoʊvəˈsiːz ækˈtɪvəti]"
+  },
+  {
+    "word": "Außenhandel",
+    "gender": "der",
+    "zh": "对外贸易",
+    "en": "foreign trade [ˈfɒrən treɪd]; external trade [ɪkˈstɜːnəl treɪd]"
+  },
+  {
+    "word": "Außenhandelskauffrau",
+    "gender": "die",
+    "zh": "外贸业务员;外贸商人",
+    "en": "foreign trade saleswoman [ˈfɒrən treɪd ˈseɪlwʊmən]; export merchant [ˈɛkspɔːt ˈmɜːtʃənt]"
+  },
+  {
+    "word": "Außenhandelskaufmann",
+    "gender": "der",
+    "zh": "外贸业务员;外贸商人",
+    "en": "foreign trade salesman [ˈfɒrən treɪd ˈseɪlzmən]; export merchant [ˈɛkspɔːt ˈmɜːtʃənt]"
+  },
+  {
+    "word": "Ballerina",
+    "gender": "die",
+    "zh": "芭蕾舞女演员;女芭蕾舞者",
+    "en": "ballerina [ˌbæləˈriːnə]; female ballet dancer [ˈfiːmeɪl ˈbæleɪ ˈdænsə]"
+  },
+  {
+    "word": "Bauer",
+    "gender": "der",
+    "zh": "农民",
+    "en": "farmer [ˈfɑːmə]; peasant [ˈpezənt]"
+  },
+  {
+    "word": "Baustelle",
+    "gender": "die",
+    "zh": "建筑工地",
+    "en": "construction site [kənˈstrʌkʃən saɪt]"
+  },
+  {
+    "word": "Berufsanfänger",
+    "gender": "der",
+    "zh": "职场新人",
+    "en": "beginner [bɪˈɡɪnə]; newcomer [ˈnjuːkʌmə]"
+  },
+  {
+    "word": "Berufsanfängerin",
+    "gender": "die",
+    "zh": "女职场新人",
+    "en": "female beginner [ˈfiːmeɪl bɪˈɡɪnə]; female newcomer [ˈfiːmeɪl ˈnjuːkʌmə]"
+  },
+  {
+    "word": "Berufserfahrung",
+    "gender": "die",
+    "zh": "工作经验;职业经历",
+    "en": "work experience [wɜːk ɪkˈspɪəriəns]; professional experience [prəˈfeʃənəl ɪkˈspɪəriəns]"
+  },
+  {
+    "word": "Berufswunsch",
+    "gender": "der",
+    "zh": "职业愿望;理想职业",
+    "en": "career wish [kəˈrɪə wɪʃ]; desired job [dɪˈzaɪəd dʒɒb]"
+  },
+  {
+    "word": "Betrieb",
+    "gender": "der",
+    "zh": "企业;工厂;运营",
+    "en": "company [ˈkʌmpəni]; factory [ˈfæktəri]; operation [ˌɒpəˈreɪʃən]"
+  },
+  {
+    "word": "Bewerbung",
+    "gender": "die",
+    "zh": "求职申请;申请",
+    "en": "application [ˌæplɪˈkeɪʃən]; job application [dʒɒb ˌæplɪˈkeɪʃən]"
+  },
+  {
+    "word": "Buchhaltung",
+    "gender": "die",
+    "zh": "簿记;会计",
+    "en": "bookkeeping [ˈbʊkkiːpɪŋ]; accounting [əˈkaʊntɪŋ]"
+  },
+  {
+    "word": "Büroaufgabe",
+    "gender": "die",
+    "zh": "办公室任务;办公室工作",
+    "en": "office task [ˈɒfɪs tɑːsk]; office work [ˈɒfɪs wɜːk]"
+  },
+  {
+    "word": "Bürokauffrau",
+    "gender": "die",
+    "zh": "女办公室职员;办公室商务员",
+    "en": "female office clerk [ˈfiːmeɪl ˈɒfɪs klɑːk]; office worker [ˈɒfɪs ˈwɜːkə]"
+  },
+  {
+    "word": "Bürokaufmann",
+    "gender": "der",
+    "zh": "男办公室职员;办公室商务员",
+    "en": "office clerk [ˈɒfɪs klɑːk]; office worker [ˈɒfɪs ˈwɜːkə]"
+  },
+  {
+    "word": "Büromanagement",
+    "gender": "das",
+    "zh": "办公室管理",
+    "en": "office management [ˈɒfɪs ˈmænɪdʒmənt]"
+  },
+  {
+    "word": "Computerkenntnis",
+    "gender": "die",
+    "zh": "计算机知识;电脑技能",
+    "en": "computer knowledge [kəmˈpjuːtə ˈnɒlɪdʒ]; computer skill [kəmˈpjuːtə skɪl]"
+  },
+  {
+    "word": "Designerin",
+    "gender": "die",
+    "zh": "女设计师",
+    "en": "female designer [ˈfiːmeɪl dɪˈzaɪnə]; designer [dɪˈzaɪnə]"
+  },
+  {
+    "word": "Dialogpartner",
+    "gender": "der",
+    "zh": "对话伙伴;交谈对象",
+    "en": "dialogue partner [ˈdaɪəlɔːɡ ˈpɑːtnə]; conversation partner [ˌkɒnvəˈseɪʃən ˈpɑːtnə]"
+  },
+  {
+    "word": "Dienst",
+    "gender": "der",
+    "zh": "服务;职务;工作日",
+    "en": "service [ˈsɜːvɪs]; duty [ˈdjuːti]; workday [ˈwɜːkdeɪ]"
+  },
+  {
+    "word": "Dolmetscher",
+    "gender": "der",
+    "zh": "口译员;翻译员",
+    "en": "interpreter [ɪnˈtɜːprɪtə]; translator [trænsˈleɪtə]"
+  },
+  {
+    "word": "Einsatz",
+    "gender": "der",
+    "zh": "外勤;工作任务;出勤",
+    "en": "assignment [əˈsaɪnmənt]; deployment [dɪˈplɔɪmənt]; visit [ˈvɪzɪt]"
+  },
+  {
+    "word": "Englischkenntnis",
+    "gender": "die",
+    "zh": "英语知识;英语能力",
+    "en": "English knowledge [ˈɪŋɡlɪʃ ˈnɒlɪdʒ]; English skill [ˈɪŋɡlɪʃ skɪl]"
+  },
+  {
+    "word": "Facharbeiter",
+    "gender": "der",
+    "zh": "技术工人;熟练工",
+    "en": "skilled worker [skɪld ˈwɜːkə]; specialist worker [ˈspeʃəlɪst ˈwɜːkə]"
+  },
+  {
+    "word": "Feld",
+    "gender": "das",
+    "zh": "田野;领域",
+    "en": "field [fiːld]; area [ˈeəriə]"
+  },
+  {
+    "word": "Filmstar",
+    "gender": "der",
+    "zh": "电影明星",
+    "en": "film star [fɪlm stɑː]; movie star [ˈmuːvi stɑː]"
+  },
+  {
+    "word": "Fitnesstrainerin",
+    "gender": "die",
+    "zh": "女健身教练",
+    "en": "female fitness trainer [ˈfiːmeɪl ˈfɪtnəs ˈtreɪnə]"
+  },
+  {
+    "word": "Geburtsdatum",
+    "gender": "das",
+    "zh": "出生日期",
+    "en": "date of birth [deɪt ɒv bɜːθ]"
+  },
+  {
+    "word": "Gebäudetechnik",
+    "gender": "die",
+    "zh": "建筑技术",
+    "en": "building technology [ˈbɪldɪŋ tɛkˈnɒlədʒi]"
+  },
+  {
+    "word": "Gerät",
+    "gender": "das",
+    "zh": "设备;器具",
+    "en": "device [dɪˈvaɪs]; appliance [əˈplaɪəns]"
+  },
+  {
+    "word": "Girl",
+    "gender": "das",
+    "zh": "女孩",
+    "en": "girl [ɡɜːl]"
+  },
+  {
+    "word": "Großbäckerei",
+    "gender": "die",
+    "zh": "大型面包房",
+    "en": "large bakery [lɑːdʒ ˈbeɪkəri]"
+  },
+  {
+    "word": "Handel",
+    "gender": "der",
+    "zh": "贸易;商业",
+    "en": "trade [treɪd]; commerce [ˈkɒmɜːs]"
+  },
+  {
+    "word": "Handwerk",
+    "gender": "das",
+    "zh": "手工艺;手工业",
+    "en": "craft [krɑːft]; handicraft [ˈhændikrɑːft]"
+  },
+  {
+    "word": "Hauptsatz",
+    "gender": "der",
+    "zh": "主句",
+    "en": "main clause [meɪn klɔːz]"
+  },
+  {
+    "word": "Höflichkeit",
+    "gender": "die",
+    "zh": "礼貌;客气",
+    "en": "politeness [pəˈlaɪtnəs]; courtesy [ˈkɜːtəsi]"
+  },
+  {
+    "word": "Industrie",
+    "gender": "die",
+    "zh": "工业",
+    "en": "industry [ˈɪndəstri]"
+  },
+  {
+    "word": "Industriekauffrau",
+    "gender": "die",
+    "zh": "女工业商务员",
+    "en": "female industrial clerk [ˈfiːmeɪl ɪnˈdʌstriəl klɑːk]"
+  },
+  {
+    "word": "Intonation",
+    "gender": "die",
+    "zh": "语调;音调",
+    "en": "intonation [ˌɪntəˈneɪʃən]; tone [toʊn]"
+  },
+  {
+    "word": "Kapitän",
+    "gender": "der",
+    "zh": "船长;队长",
+    "en": "captain [ˈkæptɪn]; leader [ˈliːdə]"
+  },
+  {
+    "word": "Karteikarte",
+    "gender": "die",
+    "zh": "卡片;抽认卡",
+    "en": "card [kɑːd]; flashcard [ˈflæʃkɑːd]"
+  },
+  {
+    "word": "Kellnerin",
+    "gender": "die",
+    "zh": "女服务员",
+    "en": "female waiter [ˈfiːmeɪl ˈweɪtə]; waitress [ˈweɪtrəs]"
+  },
+  {
+    "word": "Kenntnis",
+    "gender": "die",
+    "zh": "知识;技能",
+    "en": "knowledge [ˈnɒlɪdʒ]; skill [skɪl]"
+  },
+  {
+    "word": "Kundenkontakt",
+    "gender": "der",
+    "zh": "客户联系;客户接触",
+    "en": "customer contact [ˈkʌstəmə ˈkɒntækt]; client contact [ˈklaɪənt ˈkɒntækt]"
+  },
+  {
+    "word": "Körpersprache",
+    "gender": "die",
+    "zh": "肢体语言",
+    "en": "body language [ˈbɒdi ˈlæŋɡwɪdʒ]"
+  },
+  {
+    "word": "Lebenslauf",
+    "gender": "der",
+    "zh": "简历;履历",
+    "en": "resume [ˈrezjumeɪ]; curriculum vitae [kəˈrɪkjələm ˈviːtaɪ]"
+  },
+  {
+    "word": "Material",
+    "gender": "das",
+    "zh": "材料;资料",
+    "en": "material [məˈtɪəriəl]; resource [rɪˈsɔːs]"
+  },
+  {
+    "word": "Maurer",
+    "gender": "der",
+    "zh": "泥瓦工;砌砖工",
+    "en": "mason [ˈmeɪsən]; bricklayer [ˈbrɪkleɪə]"
+  },
+  {
+    "word": "Maurerin",
+    "gender": "die",
+    "zh": "女泥瓦工",
+    "en": "female mason [ˈfiːmeɪl ˈmeɪsən]; female bricklayer [ˈfiːmeɪl ˈbrɪkleɪə]"
+  },
+  {
+    "word": "Mechanikerin",
+    "gender": "die",
+    "zh": "女机械师",
+    "en": "female mechanic [ˈfiːmeɪl məˈkænɪk]"
+  },
+  {
+    "word": "Mediendesignhochschule",
+    "gender": "die",
+    "zh": "媒体设计高等学校",
+    "en": "media design university [ˈmiːdiə dɪˈzaɪn ˌjuːnɪˈvɜːsɪti]"
+  },
+  {
+    "word": "Mobilität",
+    "gender": "die",
+    "zh": "流动性;机动性",
+    "en": "mobility [moʊˈbɪləti]; flexibility [ˌfleksəˈbɪləti]"
+  },
+  {
+    "word": "Nebensatz",
+    "gender": "der",
+    "zh": "从句",
+    "en": "subordinate clause [səˈbɔːdɪnət klɔːz]"
+  },
+  {
+    "word": "Passfoto",
+    "gender": "das",
+    "zh": "证件照",
+    "en": "passport photo [ˈpɑːspɔːt ˈfoʊtoʊ]"
+  },
+  {
+    "word": "Personalservice",
+    "gender": "der",
+    "zh": "人事服务",
+    "en": "personnel service [ˌpɜːsəˈnel ˈsɜːvɪs]; human resources service [ˈhjuːmən rɪˈsɔːsɪz ˈsɜːvɪs]"
+  },
+  {
+    "word": "Pflege",
+    "gender": "die",
+    "zh": "护理;照护",
+    "en": "care [keə]; nursing [ˈnɜːsɪŋ]"
+  },
+  {
+    "word": "Pflegedienst",
+    "gender": "der",
+    "zh": "护理服务;护理机构",
+    "en": "care service [keə ˈsɜːvɪs]; care agency [keə ˈeɪdʒənsi]"
+  },
+  {
+    "word": "Restaurantküche",
+    "gender": "die",
+    "zh": "餐厅厨房",
+    "en": "restaurant kitchen [ˈrestərɑːnt ˈkɪtʃɪn]"
+  },
+  {
+    "word": "Rückruf",
+    "gender": "der",
+    "zh": "回电话;召回",
+    "en": "callback [ˈkɔːlbæk]; recall [rɪˈkɔːl]"
+  },
+  {
+    "word": "Satzanfang",
+    "gender": "der",
+    "zh": "句首",
+    "en": "beginning of a sentence [bɪˈɡɪnɪŋ ɒv ə ˈsentəns]"
+  },
+  {
+    "word": "Schichtdienst",
+    "gender": "der",
+    "zh": "轮班工作;轮班制",
+    "en": "shift work [ʃɪft wɜːk]; shift service [ʃɪft ˈsɜːvɪs]"
+  },
+  {
+    "word": "Schulferien",
+    "gender": "die",
+    "zh": "学校假期",
+    "en": "school holiday [skuːl ˈhɒlədeɪ]"
+  },
+  {
+    "word": "Sozialleistung",
+    "gender": "die",
+    "zh": "社会福利;社会保障待遇",
+    "en": "social benefit [ˈsoʊʃəl ˈbenɪfɪt]; welfare benefit [ˈwelfeə ˈbenɪfɪt]"
+  },
+  {
+    "word": "Stellenanzeige",
+    "gender": "die",
+    "zh": "招聘广告",
+    "en": "job advertisement [dʒɒb ədˈvɜːtɪsmənt]"
+  },
+  {
+    "word": "Taschentuch",
+    "gender": "das",
+    "zh": "纸巾;手帕",
+    "en": "tissue [ˈtɪʃuː]; handkerchief [ˈhæŋkərtʃɪf]"
+  },
+  {
+    "word": "Teamfähigkeit",
+    "gender": "die",
+    "zh": "团队合作能力",
+    "en": "teamwork ability [ˈtiːmwɜːk əˈbɪləti]"
+  },
+  {
+    "word": "Textiltechnik",
+    "gender": "die",
+    "zh": "纺织技术",
+    "en": "textile technology [ˈtekstaɪl tɛkˈnɒlədʒi]"
+  },
+  {
+    "word": "Tänzerin",
+    "gender": "die",
+    "zh": "女舞者;舞蹈演员",
+    "en": "female dancer [ˈfiːmeɪl ˈdɑːnsə]; dancer [ˈdɑːnsə]"
+  },
+  {
+    "word": "Tätigkeit",
+    "gender": "die",
+    "zh": "活动;工作;事务",
+    "en": "activity [ækˈtɪvəti]; task [tɑːsk]; duty [ˈdjuːti]"
+  },
+  {
+    "word": "Umschulung",
+    "gender": "die",
+    "zh": "转岗培训;再培训",
+    "en": "retraining [ˌriːˈtreɪnɪŋ]; vocational retraining [voʊˈkeɪʃənəl ˌriːˈtreɪnɪŋ]"
+  },
+  {
+    "word": "Unterlage",
+    "gender": "die",
+    "zh": "资料;文件",
+    "en": "document [ˈdɒkjumənt]; material [məˈtɪəriəl]"
+  },
+  {
+    "word": "Vertrag",
+    "gender": "der",
+    "zh": "合同;契约",
+    "en": "contract [ˈkɒntrækt]; agreement [əˈɡriːmənt]"
+  },
+  {
+    "word": "Visum",
+    "gender": "das",
+    "zh": "签证",
+    "en": "visa [ˈviːzə]"
+  },
+  {
+    "word": "Vollzeitstelle",
+    "gender": "die",
+    "zh": "全职岗位",
+    "en": "full time position [fʊl taɪm pəˈzɪʃən]"
+  },
+  {
+    "word": "Wirtschaftswissenschaft",
+    "gender": "die",
+    "zh": "经济学;经济科学",
+    "en": "economics [ˌiːkəˈnɒmɪks]; economic science [ˌiːkəˈnɒmɪk ˈsaɪəns]"
+  },
+  {
+    "word": "Zukunft",
+    "gender": "die",
+    "zh": "未来;前途",
+    "en": "future [ˈfjuːtʃə]; prospect [ˈprɒspekt]"
+  },
+  {
+    "word": "Zukunftstag",
+    "gender": "der",
+    "zh": "未来日;职业体验日",
+    "en": "future day [ˈfjuːtʃə deɪ]; career day [kəˈrɪə deɪ]"
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "word": "Allgäu",
+    "gender": "das",
+    "zh": "阿尔高;德国南部地区",
+    "en": "Allgäu [ˈælɡɔɪ]; region [ˈriːdʒən] in Bavaria [bəˈveəriə]"
+  },
+  {
+    "word": "Altstadt",
+    "gender": "die",
+    "zh": "老城区;旧城",
+    "en": "old town [əʊld taʊn]; old city [əʊld ˈsɪti]"
+  },
+  {
+    "word": "Attraktion",
+    "gender": "die",
+    "zh": "景点;有吸引力的事物",
+    "en": "attraction [əˈtrækʃn]; sight [saɪt]"
+  },
+  {
+    "word": "Ausland",
+    "gender": "das",
+    "zh": "外国;国外",
+    "en": "foreign country [ˈfɒrən ˈkʌntri]; abroad [əˈbrɔːd]"
+  },
+  {
+    "word": "Autourlauber",
+    "gender": "der",
+    "zh": "自驾度假游客",
+    "en": "car vacationer [kɑː vəˈkeɪʃənə]; motoring tourist [məʊˈtəʊrɪŋ ˈtʊərɪst]"
+  },
+  {
+    "word": "Ball",
+    "gender": "der",
+    "zh": "球;舞会",
+    "en": "ball [bɔːl]; dance [dɑːns]"
+  },
+  {
+    "word": "Bauch",
+    "gender": "der",
+    "zh": "肚子;腹部",
+    "en": "belly [ˈbeli]; stomach [ˈstʌmək]"
+  },
+  {
+    "word": "Berg",
+    "gender": "der",
+    "zh": "山;山峰",
+    "en": "mountain [ˈmaʊntən]; hill [hɪl]"
+  },
+  {
+    "word": "Besichtigung",
+    "gender": "die",
+    "zh": "参观;游览",
+    "en": "sightseeing [ˈsaɪtsiːɪŋ]; viewing [ˈvjuːɪŋ]; tour [tʊə]"
+  },
+  {
+    "word": "Blume",
+    "gender": "die",
+    "zh": "花;花朵",
+    "en": "flower [ˈflaʊə]; blossom [ˈblɒsəm]"
+  },
+  {
+    "word": "Bluse",
+    "gender": "die",
+    "zh": "女衬衫;罩衫",
+    "en": "blouse [blaʊz]"
+  },
+  {
+    "word": "Bodensee",
+    "gender": "der",
+    "zh": "博登湖",
+    "en": "Lake Constance [leɪk ˈkɒnstəns]"
+  },
+  {
+    "word": "Bummel",
+    "gender": "der",
+    "zh": "漫步;闲逛",
+    "en": "stroll [strəʊl]; wander [ˈwɒndə]"
+  },
+  {
+    "word": "Dach",
+    "gender": "das",
+    "zh": "屋顶",
+    "en": "roof [ruːf]"
+  },
+  {
+    "word": "Datum",
+    "gender": "das",
+    "zh": "日期;数据",
+    "en": "date [deɪt]; data [ˈdeɪtə]"
+  },
+  {
+    "word": "Etappe",
+    "gender": "die",
+    "zh": "阶段;旅程的一段",
+    "en": "stage [steɪdʒ]; leg of a journey [ˌleɡ əv ə ˈdʒɜːni]"
+  },
+  {
+    "word": "Ferien",
+    "gender": "die",
+    "zh": "假期;假日",
+    "en": "holidays [ˈhɒlədeɪz]; school holidays [skuːl ˈhɒlədeɪz]"
+  },
+  {
+    "word": "Geschenk",
+    "gender": "das",
+    "zh": "礼物",
+    "en": "gift [ɡɪft]; present [ˈpreznt]"
+  },
+  {
+    "word": "Hemd",
+    "gender": "das",
+    "zh": "衬衫",
+    "en": "shirt [ʃɜːt]"
+  },
+  {
+    "word": "Hochwasser",
+    "gender": "das",
+    "zh": "洪水;高水位",
+    "en": "flood [flʌd]; high water [haɪ ˈwɔːtə]"
+  },
+  {
+    "word": "Hose",
+    "gender": "die",
+    "zh": "裤子;长裤",
+    "en": "trousers [ˈtraʊzəz]; pants [pænts]"
+  },
+  {
+    "word": "Hut",
+    "gender": "der",
+    "zh": "帽子",
+    "en": "hat [hæt]"
+  },
+  {
+    "word": "Insel",
+    "gender": "die",
+    "zh": "岛屿",
+    "en": "island [ˈaɪlənd]"
+  },
+  {
+    "word": "Kleidungsstück",
+    "gender": "das",
+    "zh": "衣服;衣物",
+    "en": "garment [ˈɡɑːmənt]; piece of clothing [piːs əv ˈkləʊðɪŋ]"
+  },
+  {
+    "word": "Kloster",
+    "gender": "das",
+    "zh": "修道院;寺院",
+    "en": "monastery [ˈmɒnəstri]; convent [ˈkɒnvənt]"
+  },
+  {
+    "word": "Mariendom",
+    "gender": "der",
+    "zh": "圣母大教堂",
+    "en": "St Mary Cathedral [st ˈmeəri kəˈθiːdrəl]; cathedral [kəˈθiːdrəl] in Linz [lɪnts]"
+  },
+  {
+    "word": "Marmelade",
+    "gender": "die",
+    "zh": "果酱",
+    "en": "jam [dʒæm]; marmalade [ˈmɑːməleɪd]"
+  },
+  {
+    "word": "Meer",
+    "gender": "das",
+    "zh": "海;大海",
+    "en": "sea [siː]; ocean [ˈəʊʃən]"
+  },
+  {
+    "word": "Mehl",
+    "gender": "das",
+    "zh": "面粉",
+    "en": "flour [ˈflaʊə]"
+  },
+  {
+    "word": "Milliarde",
+    "gender": "die",
+    "zh": "十亿",
+    "en": "billion [ˈbɪljən]"
+  },
+  {
+    "word": "Milliliter",
+    "gender": "der",
+    "zh": "毫升",
+    "en": "millilitre [ˈmɪliliːtə]; milliliter [ˈmɪliliːtə]"
+  },
+  {
+    "word": "Millionen",
+    "gender": "die",
+    "zh": "百万（复数）",
+    "en": "millions [ˈmɪljənz]"
+  },
+  {
+    "word": "Mädchen",
+    "gender": "das",
+    "zh": "女孩;姑娘",
+    "en": "girl [ɡɜːl]"
+  },
+  {
+    "word": "Nahrung",
+    "gender": "die",
+    "zh": "食物；营养",
+    "en": "food [fuːd]; nourishment [ˈnʌrɪʃmənt]"
+  },
+  {
+    "word": "Neckar",
+    "gender": "der",
+    "zh": "内卡河;河流名",
+    "en": "Neckar [ˈnekɑː]; river [ˈrɪvə] in Germany [ˈdʒɜːməni]"
+  },
+  {
+    "word": "Nordsee",
+    "gender": "die",
+    "zh": "北海",
+    "en": "North Sea [ˌnɔːθ ˈsiː]"
+  },
+  {
+    "word": "Nummer",
+    "gender": "die",
+    "zh": "号码；编号",
+    "en": "number [ˈnʌmbə]"
+  },
+  {
+    "word": "Obst",
+    "gender": "das",
+    "zh": "水果",
+    "en": "fruit [fruːt]"
+  },
+  {
+    "word": "Optimist",
+    "gender": "der",
+    "zh": "乐观主义者",
+    "en": "optimist [ˈɒptɪmɪst]"
+  },
+  {
+    "word": "Ostsee",
+    "gender": "die",
+    "zh": "波罗的海",
+    "en": "Baltic Sea [ˌbɔːltɪk ˈsiː]"
+  },
+  {
+    "word": "Packung",
+    "gender": "die",
+    "zh": "包装；一包",
+    "en": "pack [pæk]; packet [ˈpækɪt]"
+  },
+  {
+    "word": "Passantin",
+    "gender": "die",
+    "zh": "女行人;女路人",
+    "en": "female passerby [ˈfiːmeɪl ˌpɑːˈsaɪbaɪ]; female pedestrian [ˈfiːmeɪl pəˈdestriən]"
+  },
+  {
+    "word": "Pension",
+    "gender": "die",
+    "zh": "家庭旅馆;膳宿公寓;退休金",
+    "en": "guesthouse [ˈɡesthaʊs]; boarding house [ˈbɔːdɪŋ haʊs]; pension [ˈpenʃn]"
+  },
+  {
+    "word": "Pessimist",
+    "gender": "der",
+    "zh": "悲观主义者",
+    "en": "pessimist [ˈpesɪmɪst]"
+  },
+  {
+    "word": "Pfund",
+    "gender": "das",
+    "zh": "磅；半公斤",
+    "en": "pound [paʊnd]"
+  },
+  {
+    "word": "Picknick",
+    "gender": "das",
+    "zh": "野餐",
+    "en": "picnic [ˈpɪknɪk]"
+  },
+  {
+    "word": "Polizei",
+    "gender": "die",
+    "zh": "警察;警方",
+    "en": "police [pəˈliːs]; police force [pəˈliːs fɔːs]"
+  },
+  {
+    "word": "Polizist",
+    "gender": "der",
+    "zh": "警察",
+    "en": "policeman [pəˈliːsmən]; police officer [pəˈliːs ˈɒfɪsə]"
+  },
+  {
+    "word": "Präsidenten",
+    "gender": "die",
+    "zh": "总统（复数/与格）",
+    "en": "presidents [ˈprezɪdənts]"
+  },
+  {
+    "word": "Pullover",
+    "gender": "der",
+    "zh": "套头毛衣;毛线衣",
+    "en": "pullover [ˈpʊləʊvə]; sweater [ˈswetə]"
+  },
+  {
+    "word": "Radtour",
+    "gender": "die",
+    "zh": "骑行旅行;自行车之旅",
+    "en": "bike tour [baɪk tʊə]; cycling tour [ˈsaɪklɪŋ tʊə]"
+  },
+  {
+    "word": "Rathaus",
+    "gender": "das",
+    "zh": "市政厅",
+    "en": "town hall [taʊn hɔːl]; city hall [ˌsɪti ˈhɔːl]"
+  },
+  {
+    "word": "Recht",
+    "gender": "das",
+    "zh": "权利；法律；正确",
+    "en": "right [raɪt]; law [lɔː]"
+  },
+  {
+    "word": "Reetdach",
+    "gender": "das",
+    "zh": "芦苇屋顶;茅草屋顶",
+    "en": "thatched roof [ˈθætʃt ruːf]; reed roof [riːd ruːf]"
+  },
+  {
+    "word": "Region",
+    "gender": "die",
+    "zh": "地区;区域",
+    "en": "region [ˈriːdʒən]; area [ˈeəriə]"
+  },
+  {
+    "word": "Reiseziel",
+    "gender": "das",
+    "zh": "旅游目的地",
+    "en": "travel destination [ˈtrævl ˌdestɪˈneɪʃn]; holiday destination [ˈhɒlədeɪ ˌdestɪˈneɪʃn]"
+  },
+  {
+    "word": "Richtung",
+    "gender": "die",
+    "zh": "方向",
+    "en": "direction [dəˈrekʃn]"
+  },
+  {
+    "word": "Riesenrad",
+    "gender": "das",
+    "zh": "摩天轮",
+    "en": "Ferris wheel [ˈferɪs wiːl]"
+  },
+  {
+    "word": "Rock",
+    "gender": "der",
+    "zh": "裙子",
+    "en": "skirt [skɜːt]"
+  },
+  {
+    "word": "Rücksicht",
+    "gender": "die",
+    "zh": "体谅；顾及",
+    "en": "consideration [kənˌsɪdəˈreɪʃn]; regard [rɪˈɡɑːd]"
+  },
+  {
+    "word": "Salat",
+    "gender": "der",
+    "zh": "沙拉;生菜",
+    "en": "salad [ˈsæləd]; lettuce [ˈletɪs]"
+  },
+  {
+    "word": "Schiffer",
+    "gender": "der",
+    "zh": "船夫；船员",
+    "en": "boatman [ˈbəʊtmən]; sailor [ˈseɪlə]"
+  },
+  {
+    "word": "Schiffstour",
+    "gender": "die",
+    "zh": "乘船游览",
+    "en": "boat trip [bəʊt trɪp]; ship tour [ʃɪp tʊə]"
+  },
+  {
+    "word": "Schmuck",
+    "gender": "der",
+    "zh": "首饰；装饰品",
+    "en": "jewellery [ˈdʒuːəlri]; ornament [ˈɔːnəmənt]"
+  },
+  {
+    "word": "Schokolade",
+    "gender": "die",
+    "zh": "巧克力",
+    "en": "chocolate [ˈtʃɒklət]"
+  },
+  {
+    "word": "Schublade",
+    "gender": "die",
+    "zh": "抽屉",
+    "en": "drawer [drɔː]"
+  },
+  {
+    "word": "See",
+    "gender": "der",
+    "zh": "湖;湖泊",
+    "en": "lake [leɪk]"
+  },
+  {
+    "word": "Seenplatte",
+    "gender": "die",
+    "zh": "湖区;湖泊群高地",
+    "en": "lake district [leɪk ˈdɪstrɪkt]; lake plateau [leɪk ˈplætəʊ]"
+  },
+  {
+    "word": "Sekretärin",
+    "gender": "die",
+    "zh": "女秘书",
+    "en": "secretary [ˈsekrətri]"
+  },
+  {
+    "word": "Stadturlauber",
+    "gender": "der",
+    "zh": "城市度假游客",
+    "en": "city tourist [ˌsɪti ˈtʊərɪst]; city break tourist [ˌsɪti breɪk ˈtʊərɪst]"
+  },
+  {
+    "word": "Strand",
+    "gender": "der",
+    "zh": "海滩;沙滩",
+    "en": "beach [biːtʃ]; shore [ʃɔː]"
+  },
+  {
+    "word": "Strandkorb",
+    "gender": "der",
+    "zh": "沙滩遮阳椅",
+    "en": "beach chair [biːtʃ tʃeə]; wicker beach basket [ˈwɪkə biːtʃ ˈbɑːskɪt]"
+  },
+  {
+    "word": "Stroh",
+    "gender": "das",
+    "zh": "稻草;麦秆",
+    "en": "straw [strɔː]"
+  },
+  {
+    "word": "Städtereise",
+    "gender": "die",
+    "zh": "城市之旅",
+    "en": "city trip [ˈsɪti trɪp]; city break [ˈsɪti breɪk]"
+  },
+  {
+    "word": "Stück",
+    "gender": "das",
+    "zh": "块；片；件",
+    "en": "piece [piːs]"
+  },
+  {
+    "word": "Teller",
+    "gender": "der",
+    "zh": "盘子;碟子",
+    "en": "plate [pleɪt]; dish [dɪʃ]"
+  },
+  {
+    "word": "Tochter",
+    "gender": "die",
+    "zh": "女儿",
+    "en": "daughter [ˈdɔːtə]"
+  },
+  {
+    "word": "Topreiseziel",
+    "gender": "das",
+    "zh": "热门旅游目的地",
+    "en": "top travel destination [ˌtɒp ˈtrævl ˌdestɪˈneɪʃn]"
+  },
+  {
+    "word": "Torte",
+    "gender": "die",
+    "zh": "奶油蛋糕;大蛋糕",
+    "en": "cake [keɪk]; gateau [ˈɡætəʊ]"
+  },
+  {
+    "word": "Toskana",
+    "gender": "die",
+    "zh": "托斯卡纳;意大利地区",
+    "en": "Tuscany [ˈtʌskəni]; region [ˈriːdʒən] in Italy [ˈɪtəli]"
+  },
+  {
+    "word": "Touristenattraktion",
+    "gender": "die",
+    "zh": "旅游景点;游览胜地",
+    "en": "tourist attraction [ˌtʊərɪst əˈtrækʃn]"
+  },
+  {
+    "word": "Unfall",
+    "gender": "der",
+    "zh": "事故;意外",
+    "en": "accident [ˈæksɪdənt]; crash [kræʃ]"
+  },
+  {
+    "word": "Urlaub",
+    "gender": "der",
+    "zh": "假期;休假",
+    "en": "vacation [vəˈkeɪʃn]; holiday [ˈhɒlədeɪ]"
+  },
+  {
+    "word": "Urlauber",
+    "gender": "der",
+    "zh": "度假者",
+    "en": "vacationer [vəˈkeɪʃənə]; holidaymaker [ˈhɒlədeɪmeɪkə]"
+  },
+  {
+    "word": "Urlaubsreise",
+    "gender": "die",
+    "zh": "度假旅行",
+    "en": "holiday trip [ˈhɒlədeɪ trɪp]; vacation trip [vəˈkeɪʃn trɪp]"
+  },
+  {
+    "word": "Viertel",
+    "gender": "das",
+    "zh": "四分之一；一刻钟",
+    "en": "quarter [ˈkwɔːtə]"
+  },
+  {
+    "word": "Wanderung",
+    "gender": "die",
+    "zh": "徒步旅行;远足",
+    "en": "hike [haɪk]; walk [wɔːk]; ramble [ˈræmbl]"
+  },
+  {
+    "word": "Warteschlange",
+    "gender": "die",
+    "zh": "等待的队伍;长队",
+    "en": "queue [kjuː]; waiting line [ˈweɪtɪŋ laɪn]"
+  },
+  {
+    "word": "Weiterfahrt",
+    "gender": "die",
+    "zh": "继续行驶;继续旅程",
+    "en": "continued journey [kənˈtɪnjuːd ˈdʒɜːni]; onward departure [ˈɒnwəd dɪˈpɑːtʃə]"
+  },
+  {
+    "word": "Ziel",
+    "gender": "das",
+    "zh": "目标;目的地",
+    "en": "goal [ɡəʊl]; destination [ˌdestɪˈneɪʃn]; aim [eɪm]"
+  },
+  {
+    "word": "Zweifel",
+    "gender": "der",
+    "zh": "怀疑；疑问",
+    "en": "doubt [daʊt]"
+  }
+]

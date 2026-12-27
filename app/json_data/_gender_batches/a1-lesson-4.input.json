@@ -1,0 +1,500 @@
+[
+  {
+    "word": "Akropolis",
+    "gender": "die",
+    "zh": "雅典卫城",
+    "en": "Acropolis [əˈkrɒpəlɪs]"
+  },
+  {
+    "word": "Ankara",
+    "gender": "das",
+    "zh": "安卡拉",
+    "en": "Ankara [ˈæŋkərə]"
+  },
+  {
+    "word": "Basar",
+    "gender": "der",
+    "zh": "集市；巴扎",
+    "en": "bazaar [bəˈzɑː]"
+  },
+  {
+    "word": "Bauhaus-Museum",
+    "gender": "das",
+    "zh": "包豪斯博物馆",
+    "en": "Bauhaus Museum [ˈbaʊhaʊs mjuˈziːəm]"
+  },
+  {
+    "word": "Big Ben",
+    "gender": "der",
+    "zh": "大本钟",
+    "en": "Big Ben [bɪɡ ben]"
+  },
+  {
+    "word": "Blaue Moschee",
+    "gender": "die",
+    "zh": "蓝色清真寺",
+    "en": "Blue Mosque [bluː mɒsk]"
+  },
+  {
+    "word": "Brasilia",
+    "gender": "das",
+    "zh": "巴西利亚",
+    "en": "Brasília [brəˈzɪliə]"
+  },
+  {
+    "word": "Bulgarien",
+    "gender": "das",
+    "zh": "保加利亚",
+    "en": "Bulgaria [bʌlˈɡeəriə]"
+  },
+  {
+    "word": "Capali Çarşi",
+    "gender": "der",
+    "zh": "大巴扎",
+    "en": "Grand Bazaar [ɡrænd bəˈzɑː]"
+  },
+  {
+    "word": "Chinesisch",
+    "gender": "das",
+    "zh": "中文；汉语",
+    "en": "Chinese [ˌtʃaɪˈniːz]"
+  },
+  {
+    "word": "DJ",
+    "gender": "der",
+    "zh": "唱片骑师；打碟者",
+    "en": "DJ [ˈdiːdʒeɪ]"
+  },
+  {
+    "word": "Deutsche",
+    "gender": "die",
+    "zh": "德国人（女性）；德国女人",
+    "en": "German woman [ˈdʒɜːmən ˈwʊmən]"
+  },
+  {
+    "word": "Deutscher",
+    "gender": "der",
+    "zh": "德国人（男性）；德国男人",
+    "en": "German man [ˈdʒɜːmən mæn]"
+  },
+  {
+    "word": "Duisburg",
+    "gender": "das",
+    "zh": "杜伊斯堡",
+    "en": "Duisburg [ˈdjuːsbɜːɡ]"
+  },
+  {
+    "word": "Dänisch",
+    "gender": "das",
+    "zh": "丹麦语",
+    "en": "Danish [ˈdeɪnɪʃ]"
+  },
+  {
+    "word": "Düsseldorf",
+    "gender": "das",
+    "zh": "杜塞尔多夫",
+    "en": "Düsseldorf [ˈdʊsəldɔːf]"
+  },
+  {
+    "word": "Eiffelturm",
+    "gender": "der",
+    "zh": "埃菲尔铁塔",
+    "en": "Eiffel Tower [ˈaɪfl ˈtaʊə]"
+  },
+  {
+    "word": "Elbphilharmonie",
+    "gender": "die",
+    "zh": "易北爱乐音乐厅",
+    "en": "Elbphilharmonie [ˌɛlbfɪlhɑːməˈniː]"
+  },
+  {
+    "word": "Eltern",
+    "gender": "die",
+    "zh": "父母；双亲",
+    "en": "parents [ˈpeərənts]"
+  },
+  {
+    "word": "Estnisch",
+    "gender": "das",
+    "zh": "爱沙尼亚语",
+    "en": "Estonian [eˈstəʊniən]"
+  },
+  {
+    "word": "Film",
+    "gender": "der",
+    "zh": "电影；胶片",
+    "en": "film [fɪlm]; movie [ˈmuːvi]"
+  },
+  {
+    "word": "Französisch",
+    "gender": "das",
+    "zh": "法语",
+    "en": "French [frentʃ]"
+  },
+  {
+    "word": "Friesisch",
+    "gender": "das",
+    "zh": "弗里西语",
+    "en": "Frisian [ˈfrɪziən]"
+  },
+  {
+    "word": "Graz",
+    "gender": "das",
+    "zh": "格拉茨",
+    "en": "Graz [ɡrɑːts]"
+  },
+  {
+    "word": "Griechisch",
+    "gender": "das",
+    "zh": "希腊语",
+    "en": "Greek [ɡriːk]"
+  },
+  {
+    "word": "Hafen",
+    "gender": "der",
+    "zh": "港口；港湾",
+    "en": "harbour [ˈhɑːbə]; port [pɔːt]"
+  },
+  {
+    "word": "Hagia Sophia",
+    "gender": "die",
+    "zh": "圣索菲亚大教堂",
+    "en": "Hagia Sophia [ˈhɑːɡiə səˈfiːə]"
+  },
+  {
+    "word": "Hamburg",
+    "gender": "das",
+    "zh": "汉堡",
+    "en": "Hamburg [ˈhæmbɜːɡ]"
+  },
+  {
+    "word": "Hofburg",
+    "gender": "die",
+    "zh": "霍夫堡皇宫",
+    "en": "Hofburg [ˈhəʊfbɜːɡ]"
+  },
+  {
+    "word": "Innsbruck",
+    "gender": "das",
+    "zh": "因斯布鲁克",
+    "en": "Innsbruck [ˈɪnzbrʊk]"
+  },
+  {
+    "word": "Istanbul",
+    "gender": "das",
+    "zh": "伊斯坦布尔",
+    "en": "Istanbul [ˌɪstænˈbʊl]"
+  },
+  {
+    "word": "Italienisch",
+    "gender": "das",
+    "zh": "意大利语",
+    "en": "Italian [ɪˈtæliən]"
+  },
+  {
+    "word": "Japanisch",
+    "gender": "das",
+    "zh": "日语",
+    "en": "Japanese [ˌdʒæpəˈniːz]"
+  },
+  {
+    "word": "Kapellbrücke",
+    "gender": "die",
+    "zh": "卡佩尔廊桥",
+    "en": "Chapel Bridge [ˈtʃæpl brɪdʒ]"
+  },
+  {
+    "word": "Koreanisch",
+    "gender": "das",
+    "zh": "韩语",
+    "en": "Korean [kəˈriːən]"
+  },
+  {
+    "word": "Kultur",
+    "gender": "die",
+    "zh": "文化；文明",
+    "en": "culture [ˈkʌltʃə]"
+  },
+  {
+    "word": "Kunsthaus",
+    "gender": "das",
+    "zh": "艺术馆；美术馆",
+    "en": "art museum [ɑːt mjuˈziːəm]; art gallery [ɑːt ˈɡæləri]"
+  },
+  {
+    "word": "Leipzig",
+    "gender": "das",
+    "zh": "莱比锡",
+    "en": "Leipzig [ˈlaɪpsɪɡ]"
+  },
+  {
+    "word": "Lindenstraße",
+    "gender": "die",
+    "zh": "《林登大街》（德国长寿肥皂剧）",
+    "en": "Lindenstrasse [ˈlɪndənʃtrɑːsə]"
+  },
+  {
+    "word": "Luxemburgisch",
+    "gender": "das",
+    "zh": "卢森堡语",
+    "en": "Luxembourgish [ˈlʌksəmbɜːɡɪʃ]"
+  },
+  {
+    "word": "Luzern",
+    "gender": "das",
+    "zh": "卢塞恩",
+    "en": "Lucerne [luːˈsɜːn]"
+  },
+  {
+    "word": "Lüdenscheid",
+    "gender": "das",
+    "zh": "吕登沙伊德",
+    "en": "Lüdenscheid [ˈlyːdənʃaɪt]"
+  },
+  {
+    "word": "Mailand",
+    "gender": "das",
+    "zh": "米兰",
+    "en": "Milan [mɪˈlæn]"
+  },
+  {
+    "word": "Mann",
+    "gender": "der",
+    "zh": "男人；丈夫",
+    "en": "man [mæn]; husband [ˈhʌzbənd]"
+  },
+  {
+    "word": "Mannes",
+    "gender": "der",
+    "zh": "男人的（第二格）",
+    "en": "man's [mænz] (genitive)"
+  },
+  {
+    "word": "Markusplatz",
+    "gender": "der",
+    "zh": "圣马可广场",
+    "en": "St Mark's Square [sənt mɑːks skweə]"
+  },
+  {
+    "word": "Nachbarland",
+    "gender": "das",
+    "zh": "邻国",
+    "en": "neighbouring country [ˈneɪbərɪŋ ˈkʌntri]"
+  },
+  {
+    "word": "Nationalsprache",
+    "gender": "die",
+    "zh": "民族语言；国语",
+    "en": "national language [ˈnæʃnəl ˈlæŋɡwɪdʒ]"
+  },
+  {
+    "word": "Neapel",
+    "gender": "das",
+    "zh": "那不勒斯",
+    "en": "Naples [ˈneɪplz]"
+  },
+  {
+    "word": "Niederländisch",
+    "gender": "das",
+    "zh": "荷兰语",
+    "en": "Dutch [dʌtʃ]"
+  },
+  {
+    "word": "Nigeria",
+    "gender": "das",
+    "zh": "尼日利亚",
+    "en": "Nigeria [naɪˈdʒɪəriə]"
+  },
+  {
+    "word": "Norditalien",
+    "gender": "das",
+    "zh": "北意大利",
+    "en": "Northern Italy [ˈnɔːðən ˈɪtəli]"
+  },
+  {
+    "word": "Nordwesten",
+    "gender": "der",
+    "zh": "西北方；西北部",
+    "en": "north-west [nɔːθ west]"
+  },
+  {
+    "word": "Paar",
+    "gender": "das",
+    "zh": "一对；情侣；夫妇",
+    "en": "pair [peə]; couple [ˈkʌpl]"
+  },
+  {
+    "word": "Poznań",
+    "gender": "das",
+    "zh": "波兹南",
+    "en": "Poznań [ˈpɒznæn]"
+  },
+  {
+    "word": "Prater",
+    "gender": "der",
+    "zh": "普拉特公园",
+    "en": "Prater [ˈprɑːtə]"
+  },
+  {
+    "word": "Professor",
+    "gender": "der",
+    "zh": "教授",
+    "en": "professor [prəˈfesə]"
+  },
+  {
+    "word": "Regisseur",
+    "gender": "der",
+    "zh": "导演",
+    "en": "director [dəˈrektə]"
+  },
+  {
+    "word": "Roter Platz",
+    "gender": "der",
+    "zh": "红场（莫斯科地标）",
+    "en": "Red Square [red skweə]"
+  },
+  {
+    "word": "Rumänien",
+    "gender": "das",
+    "zh": "罗马尼亚",
+    "en": "Romania [ruˈmeɪniə]"
+  },
+  {
+    "word": "Russe",
+    "gender": "der",
+    "zh": "俄罗斯人（男性）",
+    "en": "Russian [ˈrʌʃn]"
+  },
+  {
+    "word": "Rätoromanisch",
+    "gender": "das",
+    "zh": "罗曼什语",
+    "en": "Romansh [rəʊˈmænʃ]"
+  },
+  {
+    "word": "Schiefer Turm",
+    "gender": "der",
+    "zh": "比萨斜塔",
+    "en": "Leaning Tower [ˈliːnɪŋ ˈtaʊə]"
+  },
+  {
+    "word": "Seoul",
+    "gender": "das",
+    "zh": "首尔",
+    "en": "Seoul [səʊl]"
+  },
+  {
+    "word": "Serie",
+    "gender": "die",
+    "zh": "系列剧；连续剧",
+    "en": "series [ˈsɪəriːz]"
+  },
+  {
+    "word": "Single",
+    "gender": "der",
+    "zh": "单身人士；单曲",
+    "en": "single [ˈsɪŋɡl̩]"
+  },
+  {
+    "word": "Slowenisch",
+    "gender": "das",
+    "zh": "斯洛文尼亚语",
+    "en": "Slovenian [sləʊˈviːniən]"
+  },
+  {
+    "word": "Sofia",
+    "gender": "das",
+    "zh": "索非亚",
+    "en": "Sofia [ˈsəʊfiə]"
+  },
+  {
+    "word": "Südeuropa",
+    "gender": "das",
+    "zh": "南欧",
+    "en": "Southern Europe [ˈsʌðən ˈjʊərəp]"
+  },
+  {
+    "word": "Südkorea",
+    "gender": "das",
+    "zh": "韩国",
+    "en": "South Korea [saʊθ kəˈrɪə]"
+  },
+  {
+    "word": "Südosten",
+    "gender": "der",
+    "zh": "东南方；东南部",
+    "en": "south-east [saʊθ iːst]"
+  },
+  {
+    "word": "TV",
+    "gender": "das",
+    "zh": "电视",
+    "en": "TV [ˌtiː ˈviː]; television [ˈtelɪvɪʒn]"
+  },
+  {
+    "word": "Tschechien",
+    "gender": "das",
+    "zh": "捷克",
+    "en": "Czechia [ˈtʃekiə]; Czech Republic [tʃek rɪˈpʌblɪk]"
+  },
+  {
+    "word": "Tschechisch",
+    "gender": "das",
+    "zh": "捷克语",
+    "en": "Czech [tʃek]"
+  },
+  {
+    "word": "Venedig",
+    "gender": "das",
+    "zh": "威尼斯",
+    "en": "Venice [ˈvenɪs]"
+  },
+  {
+    "word": "Weimar",
+    "gender": "das",
+    "zh": "魏玛",
+    "en": "Weimar [ˈvaɪmɑː]"
+  },
+  {
+    "word": "West",
+    "gender": "der",
+    "zh": "西；西部",
+    "en": "west [west]"
+  },
+  {
+    "word": "Westafrika",
+    "gender": "das",
+    "zh": "西非",
+    "en": "West Africa [west ˈæfrɪkə]"
+  },
+  {
+    "word": "Wohngemeinschaft",
+    "gender": "die",
+    "zh": "合租公寓；合住团体",
+    "en": "flat share [flæt ʃeə]; shared apartment [ʃeəd əˈpɑːtmənt]"
+  },
+  {
+    "word": "Yoruba",
+    "gender": "das",
+    "zh": "约鲁巴语",
+    "en": "Yoruba [ˈjɒrʊbə]"
+  },
+  {
+    "word": "Zentrum",
+    "gender": "das",
+    "zh": "中心；市中心",
+    "en": "centre [ˈsentə]; city centre [ˈsɪti ˈsentə]"
+  },
+  {
+    "word": "Zentrum Paul Klee",
+    "gender": "das",
+    "zh": "保罗·克利中心",
+    "en": "Zentrum Paul Klee [ˈtsɛntrʊm paʊl kleɪ]"
+  },
+  {
+    "word": "Zürich",
+    "gender": "das",
+    "zh": "苏黎世",
+    "en": "Zurich [ˈzjʊərɪk]"
+  }
+]

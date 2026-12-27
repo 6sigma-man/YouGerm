@@ -1,0 +1,36 @@
+# 大型二进制 / 本机数据，不进 git（由 GitHub Release 语音包资产提供）
+voice_data/
+backups/
+__pycache__/
+_tmp_*
+_*.png
+*.wav
+*.ogg
+*.mp3
+*.exe
+*.msi
+*.zip
+*.db
+!app/src-tauri/resources/base.db
+*.db.bak*
+*.bak*
+*.db-shm
+*.db-wal
+*.log
+/*.png
+/afea2e99440ab69b785eaf8661eef0c6eb4667e545048882ee6d50180c463a3e
+outer_tools/
+style_1022/
+_b2gen/
+_grammar_work/
+
+# 前端 / Rust 构建产物
+app/node_modules/
+app/dist/
+app/src-tauri/target/
+app/exports/
+app/release/
+app/=ro
+
+# 发布语音包（CI 下载解压到 app/src-tauri/resources/voice_data）
+app/src-tauri/resources/voice_data/

@@ -1,0 +1,314 @@
+[
+  {
+    "word": "Abschluss",
+    "gender": "der",
+    "zh": "毕业；学位",
+    "en": "degree [dɪˈɡriː]; conclusion [kənˈkluːʒn]"
+  },
+  {
+    "word": "Abseits",
+    "gender": "das",
+    "zh": "越位",
+    "en": "offside [ˌɒfˈsaɪd]"
+  },
+  {
+    "word": "Abstieg",
+    "gender": "der",
+    "zh": "降级；下降",
+    "en": "relegation [ˌrelɪˈɡeɪʃn]; descent [dɪˈsent]"
+  },
+  {
+    "word": "Aktiv",
+    "gender": "das",
+    "zh": "主动语态",
+    "en": "active voice [ˈæktɪv vɔɪs]"
+  },
+  {
+    "word": "Aufschrift",
+    "gender": "die",
+    "zh": "字样；标签",
+    "en": "inscription [ɪnˈskrɪpʃn]; label [ˈleɪbl]"
+  },
+  {
+    "word": "Bachelorabschluss",
+    "gender": "der",
+    "zh": "本科学位",
+    "en": "bachelor degree [ˈbætʃələ dɪˈɡriː]"
+  },
+  {
+    "word": "Bachelorstudium",
+    "gender": "das",
+    "zh": "本科学习",
+    "en": "bachelor degree programme [ˈbætʃələ dɪˈɡriː ˈprəʊɡræm]"
+  },
+  {
+    "word": "Bankangestellter",
+    "gender": "der",
+    "zh": "银行职员",
+    "en": "bank employee [bæŋk ɪmˈplɔɪiː]"
+  },
+  {
+    "word": "Berufsausbildung",
+    "gender": "die",
+    "zh": "职业培训",
+    "en": "vocational training [vəʊˈkeɪʃənl ˈtreɪnɪŋ]"
+  },
+  {
+    "word": "Betriebsmannschaft",
+    "gender": "die",
+    "zh": "企业球队",
+    "en": "company team [ˈkʌmpəni tiːm]"
+  },
+  {
+    "word": "Beziehungstyp",
+    "gender": "der",
+    "zh": "关系类型",
+    "en": "relationship type [rɪˈleɪʃnʃɪp taɪp]"
+  },
+  {
+    "word": "Diplom",
+    "gender": "das",
+    "zh": "文凭；毕业证书",
+    "en": "diploma [dɪˈpləʊmə]; degree [dɪˈɡriː]"
+  },
+  {
+    "word": "Diplomkaufmann",
+    "gender": "der",
+    "zh": "工商管理文凭持有者",
+    "en": "business administration graduate [ˈbɪznəs ədˌmɪnɪˈstreɪʃn ˈɡrædʒuət]"
+  },
+  {
+    "word": "Druck",
+    "gender": "der",
+    "zh": "压力；印刷",
+    "en": "pressure [ˈpreʃə]; print [prɪnt]"
+  },
+  {
+    "word": "Eins",
+    "gender": "die",
+    "zh": "一；一分",
+    "en": "one [wʌn]; grade A [ɡreɪd eɪ]"
+  },
+  {
+    "word": "Elfmeter",
+    "gender": "der",
+    "zh": "点球",
+    "en": "penalty [ˈpenəlti]"
+  },
+  {
+    "word": "Enttäuschung",
+    "gender": "die",
+    "zh": "失望",
+    "en": "disappointment [ˌdɪsəˈpɔɪntmənt]"
+  },
+  {
+    "word": "Erzähler",
+    "gender": "der",
+    "zh": "叙述者",
+    "en": "narrator [nəˈreɪtə]"
+  },
+  {
+    "word": "Euphorie",
+    "gender": "die",
+    "zh": "兴奋；狂喜",
+    "en": "euphoria [juːˈfɔːriə]"
+  },
+  {
+    "word": "Fanmeile",
+    "gender": "die",
+    "zh": "球迷大道",
+    "en": "fan mile [fæn maɪl]"
+  },
+  {
+    "word": "Filmregisseur",
+    "gender": "der",
+    "zh": "电影导演",
+    "en": "film director [fɪlm dəˈrektə]"
+  },
+  {
+    "word": "Freistoß",
+    "gender": "der",
+    "zh": "任意球",
+    "en": "free kick [friː kɪk]"
+  },
+  {
+    "word": "Freudenfeier",
+    "gender": "die",
+    "zh": "庆祝活动",
+    "en": "celebration [ˌselɪˈbreɪʃn]"
+  },
+  {
+    "word": "Fußballtor",
+    "gender": "das",
+    "zh": "足球球门",
+    "en": "football goal [ˈfʊtbɔːl ɡəʊl]"
+  },
+  {
+    "word": "Handtasche",
+    "gender": "die",
+    "zh": "手提包",
+    "en": "handbag [ˈhændbæɡ]"
+  },
+  {
+    "word": "Heim",
+    "gender": "das",
+    "zh": "家；主场",
+    "en": "home [həʊm]"
+  },
+  {
+    "word": "Hobbykicker",
+    "gender": "der",
+    "zh": "业余足球爱好者",
+    "en": "hobby footballer [ˈhɒbi ˈfʊtbɔːlə]"
+  },
+  {
+    "word": "Kabine",
+    "gender": "die",
+    "zh": "更衣室；客舱",
+    "en": "changing room [ˈtʃeɪndʒɪŋ ruːm]; cabin [ˈkæbɪn]"
+  },
+  {
+    "word": "Karriereweg",
+    "gender": "der",
+    "zh": "职业道路",
+    "en": "career path [kəˈrɪə pɑːθ]"
+  },
+  {
+    "word": "Kombination",
+    "gender": "die",
+    "zh": "组合；结合",
+    "en": "combination [ˌkɒmbɪˈneɪʃn]"
+  },
+  {
+    "word": "Kopfball",
+    "gender": "der",
+    "zh": "头球",
+    "en": "header [ˈhedə]"
+  },
+  {
+    "word": "Marketingbereich",
+    "gender": "der",
+    "zh": "市场营销领域",
+    "en": "marketing area [ˈmɑːkɪtɪŋ ˈeəriə]"
+  },
+  {
+    "word": "Moderatorin",
+    "gender": "die",
+    "zh": "女主持人",
+    "en": "presenter [prɪˈzentə]; moderator [ˈmɒdəreɪtə]"
+  },
+  {
+    "word": "Märchen",
+    "gender": "das",
+    "zh": "童话",
+    "en": "fairy tale [ˈfeəri teɪl]"
+  },
+  {
+    "word": "Naturwissenschaft",
+    "gender": "die",
+    "zh": "自然科学",
+    "en": "natural science [ˈnætʃrəl ˈsaɪəns]"
+  },
+  {
+    "word": "Partylaune",
+    "gender": "die",
+    "zh": "派对兴致",
+    "en": "party mood [ˈpɑːti muːd]"
+  },
+  {
+    "word": "Punktspiel",
+    "gender": "das",
+    "zh": "联赛比赛",
+    "en": "league match [liːɡ mætʃ]"
+  },
+  {
+    "word": "Referent",
+    "gender": "der",
+    "zh": "报告人；演讲者",
+    "en": "speaker [ˈspiːkə]; presenter [prɪˈzentə]"
+  },
+  {
+    "word": "Schuld",
+    "gender": "die",
+    "zh": "责任；债务",
+    "en": "guilt [ɡɪlt]; debt [det]"
+  },
+  {
+    "word": "Sendung",
+    "gender": "die",
+    "zh": "节目；发送",
+    "en": "broadcast [ˈbrɔːdkɑːst]; shipment [ˈʃɪpmənt]"
+  },
+  {
+    "word": "Spalte",
+    "gender": "die",
+    "zh": "列；栏目",
+    "en": "column [ˈkɒləm]"
+  },
+  {
+    "word": "Spieltag",
+    "gender": "der",
+    "zh": "比赛日",
+    "en": "match day [mætʃ deɪ]"
+  },
+  {
+    "word": "Sportlehrerin",
+    "gender": "die",
+    "zh": "女体育老师",
+    "en": "sports teacher [spɔːts ˈtiːtʃə]"
+  },
+  {
+    "word": "Stimmung",
+    "gender": "die",
+    "zh": "气氛；情绪",
+    "en": "atmosphere [ˈætməsfɪə]; mood [muːd]"
+  },
+  {
+    "word": "Stürmer",
+    "gender": "der",
+    "zh": "前锋",
+    "en": "striker [ˈstraɪkə]; forward [ˈfɔːwəd]"
+  },
+  {
+    "word": "Tabelle",
+    "gender": "die",
+    "zh": "表格；积分榜",
+    "en": "table [ˈteɪbl]; league table [liːɡ ˈteɪbl]"
+  },
+  {
+    "word": "Taschenlampe",
+    "gender": "die",
+    "zh": "手电筒",
+    "en": "flashlight [ˈflæʃlaɪt]; torch [tɔːtʃ]"
+  },
+  {
+    "word": "Taschenmesser",
+    "gender": "das",
+    "zh": "折叠刀",
+    "en": "pocket knife [ˈpɒkɪt naɪf]"
+  },
+  {
+    "word": "Teekanne",
+    "gender": "die",
+    "zh": "茶壶",
+    "en": "teapot [ˈtiːpɒt]"
+  },
+  {
+    "word": "Weltmeistertitel",
+    "gender": "der",
+    "zh": "世界冠军头衔",
+    "en": "world championship title [wɜːld ˈtʃæmpiənʃɪp ˈtaɪtl]"
+  },
+  {
+    "word": "Zahnbürste",
+    "gender": "die",
+    "zh": "牙刷",
+    "en": "toothbrush [ˈtuːθbrʌʃ]"
+  },
+  {
+    "word": "Zuhörer",
+    "gender": "der",
+    "zh": "听众",
+    "en": "listener [ˈlɪsənə]"
+  }
+]

@@ -1,0 +1,428 @@
+[
+  {
+    "word": "Altersheim",
+    "gender": "das",
+    "zh": "养老院",
+    "en": "retirement home [rɪˈtaɪəmənt həʊm]; nursing home [ˈnɜːsɪŋ həʊm]"
+  },
+  {
+    "word": "Art",
+    "gender": "die",
+    "zh": "种类; 方式",
+    "en": "kind [kaɪnd]; way [weɪ]"
+  },
+  {
+    "word": "Aussprache",
+    "gender": "die",
+    "zh": "发音",
+    "en": "pronunciation [prəˌnʌnsiˈeɪʃn]"
+  },
+  {
+    "word": "Automat",
+    "gender": "der",
+    "zh": "自动售货机; 自动装置",
+    "en": "vending machine [ˈvendɪŋ məˈʃiːn]; machine [məˈʃiːn]"
+  },
+  {
+    "word": "Baufirma",
+    "gender": "die",
+    "zh": "建筑公司",
+    "en": "construction company [kənˈstrʌkʃn ˈkʌmpəni]"
+  },
+  {
+    "word": "Bedingung",
+    "gender": "die",
+    "zh": "条件; 前提",
+    "en": "condition [kənˈdɪʃn]; prerequisite [ˌpriːˈrekwəzɪt]"
+  },
+  {
+    "word": "Bericht",
+    "gender": "der",
+    "zh": "报告; 报道",
+    "en": "report [rɪˈpɔːt]"
+  },
+  {
+    "word": "Buggy",
+    "gender": "der",
+    "zh": "婴儿推车",
+    "en": "stroller [ˈstrəʊlə]; buggy [ˈbʌɡi]"
+  },
+  {
+    "word": "Chiffre",
+    "gender": "die",
+    "zh": "密码; 代码; 暗号",
+    "en": "cipher [ˈsaɪfə]; code [kəʊd]"
+  },
+  {
+    "word": "Debütalbum",
+    "gender": "das",
+    "zh": "首张专辑; 出道专辑",
+    "en": "debut album [ˈdeɪbjuː ˈælbəm]"
+  },
+  {
+    "word": "Echo",
+    "gender": "das",
+    "zh": "回声; 反响",
+    "en": "echo [ˈekəʊ]"
+  },
+  {
+    "word": "Erwerbstätigkeit",
+    "gender": "die",
+    "zh": "职业活动; 就业",
+    "en": "employment [ɪmˈplɔɪmənt]; gainful activity [ˈɡeɪnfl ækˈtɪvəti]"
+  },
+  {
+    "word": "Faktor",
+    "gender": "der",
+    "zh": "因素; 因子",
+    "en": "factor [ˈfæktə]"
+  },
+  {
+    "word": "Feedback",
+    "gender": "das",
+    "zh": "反馈",
+    "en": "feedback [ˈfiːdbæk]"
+  },
+  {
+    "word": "Fon",
+    "gender": "das",
+    "zh": "电话（多用于名片、信头等书面场景）",
+    "en": "phone [fəʊn]; telephone [ˈtelɪfəʊn]"
+  },
+  {
+    "word": "Fortgeschrittene",
+    "gender": "der",
+    "zh": "进阶学习者（阳性单数）",
+    "en": "advanced learner [ədˈvɑːnst ˈlɜːnə]"
+  },
+  {
+    "word": "Freundeskreis",
+    "gender": "der",
+    "zh": "朋友圈; 社交圈",
+    "en": "circle of friends [ˈsɜːkl əv frendz]"
+  },
+  {
+    "word": "Fähigkeit",
+    "gender": "die",
+    "zh": "能力; 技能",
+    "en": "ability [əˈbɪləti]; skill [skɪl]"
+  },
+  {
+    "word": "Genf",
+    "gender": "das",
+    "zh": "日内瓦",
+    "en": "Geneva [dʒəˈniːvə]"
+  },
+  {
+    "word": "Geschlecht",
+    "gender": "das",
+    "zh": "性别",
+    "en": "gender [ˈdʒendə]; sex [seks]"
+  },
+  {
+    "word": "Hantel",
+    "gender": "die",
+    "zh": "哑铃",
+    "en": "dumbbell [ˈdʌmbel]"
+  },
+  {
+    "word": "Held",
+    "gender": "der",
+    "zh": "英雄",
+    "en": "hero [ˈhɪərəʊ]"
+  },
+  {
+    "word": "Himmelsrichtung",
+    "gender": "die",
+    "zh": "方位; 方向",
+    "en": "cardinal direction [ˈkɑːdɪnl dəˈrekʃn]; direction [dəˈrekʃn]"
+  },
+  {
+    "word": "Hochschulabschluss",
+    "gender": "der",
+    "zh": "大学毕业; 高校学位",
+    "en": "university degree [ˌjuːnɪˈvɜːsəti dɪˈɡriː]"
+  },
+  {
+    "word": "Interessierte",
+    "gender": "der",
+    "zh": "感兴趣的人（阳性单数）",
+    "en": "interested person [ˈɪntrəstɪd ˈpɜːsn]"
+  },
+  {
+    "word": "Kerzenlicht",
+    "gender": "das",
+    "zh": "烛光",
+    "en": "candlelight [ˈkændllaɪt]"
+  },
+  {
+    "word": "Kleinigkeit",
+    "gender": "die",
+    "zh": "小事; 小东西",
+    "en": "small thing [smɔːl θɪŋ]; trifle [ˈtraɪfl]"
+  },
+  {
+    "word": "Klischee",
+    "gender": "das",
+    "zh": "刻板印象; 老套",
+    "en": "cliché [ˈkliːʃeɪ]; stereotype [ˈsteriətaɪp]"
+  },
+  {
+    "word": "Kochtopf",
+    "gender": "der",
+    "zh": "汤锅; 煮锅",
+    "en": "cooking pot [ˈkʊkɪŋ pɒt]; pot [pɒt]"
+  },
+  {
+    "word": "Korkenzieher",
+    "gender": "der",
+    "zh": "开瓶器; 拔塞钻",
+    "en": "corkscrew [ˈkɔːkskruː]"
+  },
+  {
+    "word": "Krach",
+    "gender": "der",
+    "zh": "吵闹; 噪音; 争吵",
+    "en": "noise [nɔɪz]; quarrel [ˈkwɒrəl]"
+  },
+  {
+    "word": "Krebs",
+    "gender": "der",
+    "zh": "癌症; 螃蟹",
+    "en": "cancer [ˈkænsə]; crab [kræb]"
+  },
+  {
+    "word": "Kritik",
+    "gender": "die",
+    "zh": "批评; 评论",
+    "en": "criticism [ˈkrɪtɪsɪzəm]; review [rɪˈvjuː]"
+  },
+  {
+    "word": "Kumpel",
+    "gender": "der",
+    "zh": "伙伴; 哥们",
+    "en": "buddy [ˈbʌdi]; mate [meɪt]"
+  },
+  {
+    "word": "Landschaft",
+    "gender": "die",
+    "zh": "风景; 景观",
+    "en": "landscape [ˈlændskeɪp]"
+  },
+  {
+    "word": "Lieblingsblume",
+    "gender": "die",
+    "zh": "最喜欢的花",
+    "en": "favorite flower [ˈfeɪvərɪt ˈflaʊə]"
+  },
+  {
+    "word": "Luxusrestaurant",
+    "gender": "das",
+    "zh": "豪华餐厅",
+    "en": "luxury restaurant [ˈlʌkʃəri ˈrestrɒnt]"
+  },
+  {
+    "word": "Lächeln",
+    "gender": "das",
+    "zh": "微笑",
+    "en": "smile [smaɪl]"
+  },
+  {
+    "word": "Machtkampf",
+    "gender": "der",
+    "zh": "权力斗争",
+    "en": "power struggle [ˈpaʊə ˈstrʌɡl]"
+  },
+  {
+    "word": "Mobiltelefon",
+    "gender": "das",
+    "zh": "手机; 移动电话",
+    "en": "mobile phone [ˈməʊbaɪl fəʊn]; cell phone [sel fəʊn]"
+  },
+  {
+    "word": "Müll",
+    "gender": "der",
+    "zh": "垃圾",
+    "en": "garbage [ˈɡɑːbɪdʒ]; waste [weɪst]"
+  },
+  {
+    "word": "Nahverkehrszug",
+    "gender": "der",
+    "zh": "短途列车; 近郊列车",
+    "en": "local train [ˈləʊkl treɪn]; regional train [ˈriːdʒənl treɪn]"
+  },
+  {
+    "word": "Objekt",
+    "gender": "das",
+    "zh": "物体; 对象; 宾语",
+    "en": "object [ˈɒbdʒɪkt]"
+  },
+  {
+    "word": "Parklücke",
+    "gender": "die",
+    "zh": "停车位",
+    "en": "parking space [ˈpɑːkɪŋ speɪs]"
+  },
+  {
+    "word": "Plattenfirma",
+    "gender": "die",
+    "zh": "唱片公司",
+    "en": "record company [ˈrekɔːd ˈkʌmpəni]"
+  },
+  {
+    "word": "Putzeimer",
+    "gender": "der",
+    "zh": "清洁桶; 拖把桶",
+    "en": "cleaning bucket [ˈkliːnɪŋ ˈbʌkɪt]; mop bucket [mɒp ˈbʌkɪt]"
+  },
+  {
+    "word": "Radiosender",
+    "gender": "der",
+    "zh": "广播电台",
+    "en": "radio station [ˈreɪdiəʊ ˈsteɪʃn]"
+  },
+  {
+    "word": "Routine",
+    "gender": "die",
+    "zh": "常规; 惯例",
+    "en": "routine [ruːˈtiːn]"
+  },
+  {
+    "word": "Schalter",
+    "gender": "der",
+    "zh": "开关; 柜台",
+    "en": "switch [swɪtʃ]; counter [ˈkaʊntə]"
+  },
+  {
+    "word": "Scheidung",
+    "gender": "die",
+    "zh": "离婚",
+    "en": "divorce [dɪˈvɔːs]"
+  },
+  {
+    "word": "Scheitern",
+    "gender": "das",
+    "zh": "失败",
+    "en": "failure [ˈfeɪljə]"
+  },
+  {
+    "word": "Schwangere",
+    "gender": "die",
+    "zh": "孕妇（阴性单数）",
+    "en": "pregnant woman [ˈpreɡnənt ˈwʊmən]"
+  },
+  {
+    "word": "Schweizerin",
+    "gender": "die",
+    "zh": "瑞士女人",
+    "en": "Swiss woman [swɪs ˈwʊmən]"
+  },
+  {
+    "word": "Schwierigkeit",
+    "gender": "die",
+    "zh": "困难; 难题",
+    "en": "difficulty [ˈdɪfɪkəlti]"
+  },
+  {
+    "word": "Siegerin",
+    "gender": "die",
+    "zh": "女获胜者; 女冠军",
+    "en": "female winner [ˈfiːmeɪl ˈwɪnə]"
+  },
+  {
+    "word": "Sportfanatiker",
+    "gender": "der",
+    "zh": "体育狂热者",
+    "en": "sports fanatic [spɔːts fəˈnætɪk]"
+  },
+  {
+    "word": "Sportwagen",
+    "gender": "der",
+    "zh": "跑车",
+    "en": "sports car [spɔːrts kɑːr]"
+  },
+  {
+    "word": "Strategie",
+    "gender": "die",
+    "zh": "策略; 战略",
+    "en": "strategy [ˈstrætədʒi]"
+  },
+  {
+    "word": "Summe",
+    "gender": "die",
+    "zh": "总额; 和",
+    "en": "sum [sʌm]; total [ˈtəʊtl]"
+  },
+  {
+    "word": "Teilnehmerin",
+    "gender": "die",
+    "zh": "女参与者; 女学员",
+    "en": "female participant [ˈfiːmeɪl pɑːˈtɪsɪpənt]"
+  },
+  {
+    "word": "Trauschein",
+    "gender": "der",
+    "zh": "结婚证",
+    "en": "marriage certificate [ˈmærɪdʒ səˈtɪfɪkət]"
+  },
+  {
+    "word": "Umgebung",
+    "gender": "die",
+    "zh": "环境; 周围",
+    "en": "environment [ɪnˈvaɪrənmənt]; surroundings [səˈraʊndɪŋz]"
+  },
+  {
+    "word": "Unabhängigkeit",
+    "gender": "die",
+    "zh": "独立; 自主",
+    "en": "independence [ˌɪndɪˈpendəns]"
+  },
+  {
+    "word": "Versorgung",
+    "gender": "die",
+    "zh": "供应; 照料",
+    "en": "supply [səˈplaɪ]; care [keə]"
+  },
+  {
+    "word": "Wahrheit",
+    "gender": "die",
+    "zh": "真相; 真理",
+    "en": "truth [truːθ]"
+  },
+  {
+    "word": "Werkzeugkasten",
+    "gender": "der",
+    "zh": "工具箱",
+    "en": "toolbox [ˈtuːlbɒks]"
+  },
+  {
+    "word": "Wochenendbeziehung",
+    "gender": "die",
+    "zh": "周末恋情; 周末情侣关系",
+    "en": "weekend relationship [ˌwiːkˈend rɪˈleɪʃnʃɪp]"
+  },
+  {
+    "word": "Wortfeld",
+    "gender": "das",
+    "zh": "词场; 词汇场",
+    "en": "word field [wɜːd fiːld]; lexical field [ˈleksɪkəl fiːld]"
+  },
+  {
+    "word": "Wunsch",
+    "gender": "der",
+    "zh": "愿望; 请求",
+    "en": "wish [wɪʃ]; request [rɪˈkwest]"
+  },
+  {
+    "word": "Zertifikatstraining",
+    "gender": "das",
+    "zh": "证书培训",
+    "en": "certificate training [səˈtɪfɪkət ˈtreɪnɪŋ]"
+  },
+  {
+    "word": "Zusammensein",
+    "gender": "das",
+    "zh": "相聚; 共处",
+    "en": "being together [ˈbiːɪŋ təˈɡeðə]; togetherness [təˈɡeðənəs]"
+  }
+]

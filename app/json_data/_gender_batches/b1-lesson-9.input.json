@@ -1,0 +1,302 @@
+[
+  {
+    "word": "Alleinerziehende",
+    "gender": "der",
+    "zh": "单亲父母",
+    "en": "single parent"
+  },
+  {
+    "word": "Alterservice",
+    "gender": "der",
+    "zh": "老年服务",
+    "en": "senior service"
+  },
+  {
+    "word": "Augenbraue",
+    "gender": "die",
+    "zh": "眉毛",
+    "en": "eyebrow"
+  },
+  {
+    "word": "Babysitter",
+    "gender": "der",
+    "zh": "保姆;临时看护人",
+    "en": "babysitter"
+  },
+  {
+    "word": "Bahnhofshalle",
+    "gender": "die",
+    "zh": "车站大厅",
+    "en": "station hall"
+  },
+  {
+    "word": "Betracht",
+    "gender": "der",
+    "zh": "考虑;审视",
+    "en": "consideration"
+  },
+  {
+    "word": "Bürotür",
+    "gender": "die",
+    "zh": "办公室门",
+    "en": "office door"
+  },
+  {
+    "word": "Donner",
+    "gender": "der",
+    "zh": "雷;雷声",
+    "en": "thunder"
+  },
+  {
+    "word": "Eintrag",
+    "gender": "der",
+    "zh": "条目;记录",
+    "en": "entry"
+  },
+  {
+    "word": "Eintragung",
+    "gender": "die",
+    "zh": "登记;记录",
+    "en": "entry;registration"
+  },
+  {
+    "word": "Einweihungsfeier",
+    "gender": "die",
+    "zh": "落成典礼;乔迁庆祝",
+    "en": "inauguration party;housewarming"
+  },
+  {
+    "word": "Ferienangebot",
+    "gender": "das",
+    "zh": "假期活动;度假优惠",
+    "en": "holiday offer;vacation program"
+  },
+  {
+    "word": "Geburtstagstorte",
+    "gender": "die",
+    "zh": "生日蛋糕",
+    "en": "birthday cake"
+  },
+  {
+    "word": "Gedächtnis",
+    "gender": "das",
+    "zh": "记忆力;记忆",
+    "en": "memory"
+  },
+  {
+    "word": "Gehorsam",
+    "gender": "der",
+    "zh": "服从;顺从",
+    "en": "obedience"
+  },
+  {
+    "word": "Gemütlichkeit",
+    "gender": "die",
+    "zh": "舒适;惬意",
+    "en": "coziness"
+  },
+  {
+    "word": "Generation",
+    "gender": "die",
+    "zh": "一代;世代",
+    "en": "generation"
+  },
+  {
+    "word": "Hausflur",
+    "gender": "der",
+    "zh": "楼道;门厅",
+    "en": "hallway;entrance hall"
+  },
+  {
+    "word": "Haushaltshilfe",
+    "gender": "die",
+    "zh": "家政帮手;家务助手",
+    "en": "domestic help;housekeeper"
+  },
+  {
+    "word": "Jugend",
+    "gender": "die",
+    "zh": "青年;青春期",
+    "en": "youth"
+  },
+  {
+    "word": "Kinderbetreuung",
+    "gender": "die",
+    "zh": "儿童看护;托儿",
+    "en": "childcare"
+  },
+  {
+    "word": "Kindheit",
+    "gender": "die",
+    "zh": "童年",
+    "en": "childhood"
+  },
+  {
+    "word": "Lebensalter",
+    "gender": "das",
+    "zh": "年龄;寿命",
+    "en": "age"
+  },
+  {
+    "word": "Leihgroßeltern",
+    "gender": "die",
+    "zh": "代理祖父母;出租祖父母",
+    "en": "rent-a-grandparent"
+  },
+  {
+    "word": "Liebling",
+    "gender": "der",
+    "zh": "最爱的人;宠儿",
+    "en": "darling;favorite"
+  },
+  {
+    "word": "Lotto",
+    "gender": "das",
+    "zh": "彩票;乐透",
+    "en": "lottery;lotto"
+  },
+  {
+    "word": "Mehrgenerationenhaus",
+    "gender": "das",
+    "zh": "多代屋",
+    "en": "multi-generation house"
+  },
+  {
+    "word": "Merkbuch",
+    "gender": "das",
+    "zh": "记事本;备忘录",
+    "en": "notebook;memo book"
+  },
+  {
+    "word": "Rötung",
+    "gender": "die",
+    "zh": "发红;红肿",
+    "en": "redness"
+  },
+  {
+    "word": "Schirm",
+    "gender": "der",
+    "zh": "伞;遮阳伞;屏幕",
+    "en": "umbrella;screen"
+  },
+  {
+    "word": "Schulhof",
+    "gender": "der",
+    "zh": "学校操场;校园",
+    "en": "schoolyard"
+  },
+  {
+    "word": "Schulsache",
+    "gender": "die",
+    "zh": "学校用品;学习事务",
+    "en": "school item;school matter"
+  },
+  {
+    "word": "Schutz",
+    "gender": "der",
+    "zh": "保护",
+    "en": "protection"
+  },
+  {
+    "word": "Sinn",
+    "gender": "der",
+    "zh": "意义;感官;感觉",
+    "en": "sense;meaning"
+  },
+  {
+    "word": "Tagesbetreuung",
+    "gender": "die",
+    "zh": "日间照料;日托",
+    "en": "day care"
+  },
+  {
+    "word": "Tagesmutter",
+    "gender": "die",
+    "zh": "日托阿姨;保姆",
+    "en": "childminder;day mother"
+  },
+  {
+    "word": "Taschenkalender",
+    "gender": "der",
+    "zh": "袖珍日历;手账",
+    "en": "pocket calendar"
+  },
+  {
+    "word": "Treffpunkt",
+    "gender": "der",
+    "zh": "聚会地点;集合点",
+    "en": "meeting place;meeting point"
+  },
+  {
+    "word": "Träne",
+    "gender": "die",
+    "zh": "眼泪",
+    "en": "tear"
+  },
+  {
+    "word": "Vergesslichkeit",
+    "gender": "die",
+    "zh": "健忘",
+    "en": "forgetfulness"
+  },
+  {
+    "word": "Vokabellernen",
+    "gender": "das",
+    "zh": "单词学习;词汇记忆",
+    "en": "vocabulary learning"
+  },
+  {
+    "word": "Wange",
+    "gender": "die",
+    "zh": "脸颊",
+    "en": "cheek"
+  },
+  {
+    "word": "Weile",
+    "gender": "die",
+    "zh": "一会儿;片刻",
+    "en": "while"
+  },
+  {
+    "word": "Wille",
+    "gender": "der",
+    "zh": "意志;意愿",
+    "en": "will"
+  },
+  {
+    "word": "Wissen",
+    "gender": "das",
+    "zh": "知识;学问",
+    "en": "knowledge"
+  },
+  {
+    "word": "Wohnungsschlüssel",
+    "gender": "der",
+    "zh": "公寓钥匙",
+    "en": "apartment key"
+  },
+  {
+    "word": "Wohnungstür",
+    "gender": "die",
+    "zh": "公寓门;入户门",
+    "en": "apartment door"
+  },
+  {
+    "word": "Zahnarzttermin",
+    "gender": "der",
+    "zh": "牙医预约",
+    "en": "dentist appointment"
+  },
+  {
+    "word": "Zunge",
+    "gender": "die",
+    "zh": "舌头;语言",
+    "en": "tongue"
+  },
+  {
+    "word": "Zusammenleben",
+    "gender": "das",
+    "zh": "共同生活;同居",
+    "en": "living together;cohabitation"
+  }
+]

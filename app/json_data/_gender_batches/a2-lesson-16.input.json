@@ -1,0 +1,548 @@
+[
+  {
+    "word": "Amt",
+    "gender": "das",
+    "zh": "局;办公室;职务",
+    "en": "office [ˈɔːfɪs]; post [poʊst]"
+  },
+  {
+    "word": "Anteil",
+    "gender": "der",
+    "zh": "份额;比例",
+    "en": "share [ʃɛər]; proportion [prəˈpɔːrʃn]"
+  },
+  {
+    "word": "Aspirin",
+    "gender": "das",
+    "zh": "阿司匹林",
+    "en": "aspirin [ˈæsprɪn]"
+  },
+  {
+    "word": "Autofahrer",
+    "gender": "der",
+    "zh": "汽车司机",
+    "en": "driver [ˈdraɪvər]"
+  },
+  {
+    "word": "Autoindustrie",
+    "gender": "die",
+    "zh": "汽车工业",
+    "en": "automobile industry [ˈɔːtəməbiːl ˈɪndəstri]"
+  },
+  {
+    "word": "Automobil",
+    "gender": "das",
+    "zh": "汽车",
+    "en": "automobile [ˈɔːtəməbiːl]"
+  },
+  {
+    "word": "Backpulver",
+    "gender": "das",
+    "zh": "泡打粉",
+    "en": "baking powder [ˈbeɪkɪŋ ˈpaʊdər]"
+  },
+  {
+    "word": "Bauchweh",
+    "gender": "das",
+    "zh": "肚子疼",
+    "en": "stomach ache [ˈstʌmək eɪk]"
+  },
+  {
+    "word": "Bezirk",
+    "gender": "der",
+    "zh": "区;辖区",
+    "en": "district [ˈdɪstrɪkt]"
+  },
+  {
+    "word": "Brauerei",
+    "gender": "die",
+    "zh": "啤酒厂",
+    "en": "brewery [ˈbruːəri]"
+  },
+  {
+    "word": "Buchdruck",
+    "gender": "der",
+    "zh": "活字印刷",
+    "en": "letterpress printing [ˈlɛtərprɛs ˈprɪntɪŋ]"
+  },
+  {
+    "word": "Buchdruckkunst",
+    "gender": "die",
+    "zh": "印刷术",
+    "en": "printing art [ˈprɪntɪŋ ɑːrt]"
+  },
+  {
+    "word": "Bärchen",
+    "gender": "das",
+    "zh": "小熊",
+    "en": "little bear [ˈlɪtl bɛər]"
+  },
+  {
+    "word": "Conche",
+    "gender": "die",
+    "zh": "精炼机",
+    "en": "conche [kɒntʃ]"
+  },
+  {
+    "word": "Dienststelle",
+    "gender": "die",
+    "zh": "办事处;机关",
+    "en": "office [ˈɔːfɪs]; agency [ˈeɪdʒənsi]"
+  },
+  {
+    "word": "Diesel",
+    "gender": "der",
+    "zh": "柴油;柴油机",
+    "en": "diesel [ˈdiːzl]"
+  },
+  {
+    "word": "Dieselmotor",
+    "gender": "der",
+    "zh": "柴油发动机",
+    "en": "diesel engine [ˈdiːzl ˈɛndʒɪn]"
+  },
+  {
+    "word": "Display",
+    "gender": "das",
+    "zh": "显示屏",
+    "en": "display [dɪˈspleɪ]"
+  },
+  {
+    "word": "Druckpresse",
+    "gender": "die",
+    "zh": "印刷机",
+    "en": "printing press [ˈprɪntɪŋ prɛs]"
+  },
+  {
+    "word": "Erdbeermarmelade",
+    "gender": "die",
+    "zh": "草莓酱",
+    "en": "strawberry jam [ˈstrɔːberi dʒæm]"
+  },
+  {
+    "word": "Erfinder",
+    "gender": "der",
+    "zh": "发明家",
+    "en": "inventor [ɪnˈvɛntər]"
+  },
+  {
+    "word": "Erfinderin",
+    "gender": "die",
+    "zh": "女发明家",
+    "en": "female inventor [ˈfiːmeɪl ɪnˈvɛntər]"
+  },
+  {
+    "word": "Erfindernation",
+    "gender": "die",
+    "zh": "发明之国",
+    "en": "nation of inventors [ˈneɪʃn əv ɪnˈvɛntərz]"
+  },
+  {
+    "word": "Erfindung",
+    "gender": "die",
+    "zh": "发明",
+    "en": "invention [ɪnˈvɛnʃn]"
+  },
+  {
+    "word": "Fließband",
+    "gender": "das",
+    "zh": "流水线",
+    "en": "assembly line [əˈsɛmbli laɪn]"
+  },
+  {
+    "word": "Flüssigkristallbildschirm",
+    "gender": "der",
+    "zh": "液晶显示屏",
+    "en": "liquid crystal display [ˈlɪkwɪd ˈkrɪstl dɪˈspleɪ]"
+  },
+  {
+    "word": "Format",
+    "gender": "das",
+    "zh": "格式;开本",
+    "en": "format [ˈfɔːrmæt]"
+  },
+  {
+    "word": "Füllung",
+    "gender": "die",
+    "zh": "馅;填充物",
+    "en": "filling [ˈfɪlɪŋ]"
+  },
+  {
+    "word": "Geheimnis",
+    "gender": "das",
+    "zh": "秘密",
+    "en": "secret [ˈsiːkrɪt]"
+  },
+  {
+    "word": "Gewürz",
+    "gender": "das",
+    "zh": "香料;调味品",
+    "en": "spice [spaɪs]"
+  },
+  {
+    "word": "Gründer",
+    "gender": "der",
+    "zh": "创始人",
+    "en": "founder [ˈfaʊndər]"
+  },
+  {
+    "word": "Gummibärchen",
+    "gender": "das",
+    "zh": "小熊软糖",
+    "en": "gummy bear [ˈɡʌmi bɛər]"
+  },
+  {
+    "word": "Handarbeit",
+    "gender": "die",
+    "zh": "手工",
+    "en": "handicraft [ˈhændikræft]; manual work [ˈmænjuəl wɜːrk]"
+  },
+  {
+    "word": "Hauptsitz",
+    "gender": "der",
+    "zh": "总部",
+    "en": "headquarters [ˈhɛdkwɔːrtərz]"
+  },
+  {
+    "word": "Herstellung",
+    "gender": "die",
+    "zh": "生产;制造",
+    "en": "production [prəˈdʌkʃn]; manufacture [ˌmænjuˈfæktʃər]"
+  },
+  {
+    "word": "Herzproblem",
+    "gender": "das",
+    "zh": "心脏问题",
+    "en": "heart problem [hɑːrt ˈprɑːbləm]"
+  },
+  {
+    "word": "Kaffeefilter",
+    "gender": "der",
+    "zh": "咖啡滤纸",
+    "en": "coffee filter [ˈkɔːfi ˈfɪltər]"
+  },
+  {
+    "word": "Kakaobohne",
+    "gender": "die",
+    "zh": "可可豆",
+    "en": "cocoa bean [ˈkoʊkoʊ biːn]"
+  },
+  {
+    "word": "Klettverschluss",
+    "gender": "der",
+    "zh": "魔术贴",
+    "en": "Velcro [ˈvɛlkroʊ]"
+  },
+  {
+    "word": "Kochschokolade",
+    "gender": "die",
+    "zh": "烹饪巧克力",
+    "en": "cooking chocolate [ˈkʊkɪŋ ˈtʃɔklət]"
+  },
+  {
+    "word": "Konditor",
+    "gender": "der",
+    "zh": "糕点师",
+    "en": "pastry chef [ˈpeɪstri ʃɛf]"
+  },
+  {
+    "word": "Konditorin",
+    "gender": "die",
+    "zh": "女糕点师",
+    "en": "female pastry chef [ˈfiːmeɪl ˈpeɪstri ʃɛf]"
+  },
+  {
+    "word": "Kopfschmerz",
+    "gender": "der",
+    "zh": "头痛",
+    "en": "headache [ˈhɛdeɪk]"
+  },
+  {
+    "word": "Kundin",
+    "gender": "die",
+    "zh": "女顾客",
+    "en": "female customer [ˈfiːmeɪl ˈkʌstəmər]"
+  },
+  {
+    "word": "Kuvertüre",
+    "gender": "die",
+    "zh": "巧克力糖衣",
+    "en": "couverture chocolate [kuːvərˈtjʊər ˈtʃɔklət]"
+  },
+  {
+    "word": "Königreich",
+    "gender": "das",
+    "zh": "王国",
+    "en": "kingdom [ˈkɪŋdəm]"
+  },
+  {
+    "word": "Kühlmaschine",
+    "gender": "die",
+    "zh": "制冷机",
+    "en": "cooling machine [ˈkuːlɪŋ məˈʃiːn]"
+  },
+  {
+    "word": "Marillenmarmelade",
+    "gender": "die",
+    "zh": "杏子酱",
+    "en": "apricot jam [ˈeɪprɪkɑːt dʒæm]"
+  },
+  {
+    "word": "Maultasche",
+    "gender": "die",
+    "zh": "德国饺子",
+    "en": "Swabian dumpling [ˈsweɪbiən ˈdʌmplɪŋ]"
+  },
+  {
+    "word": "Mitgliedstaat",
+    "gender": "der",
+    "zh": "成员国",
+    "en": "member state [ˈmɛmbər steɪt]"
+  },
+  {
+    "word": "Mus",
+    "gender": "das",
+    "zh": "果酱;泥",
+    "en": "jam [dʒæm]; puree [pjʊˈreɪ]"
+  },
+  {
+    "word": "Niveau",
+    "gender": "das",
+    "zh": "水平;层次",
+    "en": "level [ˈlɛvl]"
+  },
+  {
+    "word": "Nomen",
+    "gender": "das",
+    "zh": "名词",
+    "en": "noun [naʊn]"
+  },
+  {
+    "word": "Nutzung",
+    "gender": "die",
+    "zh": "使用;利用",
+    "en": "use [juːs]; utilization [ˌjuːtələˈzeɪʃn]"
+  },
+  {
+    "word": "Originalrezept",
+    "gender": "das",
+    "zh": "原味配方",
+    "en": "original recipe [əˈrɪdʒɪnl ˈrɛsəpi]"
+  },
+  {
+    "word": "Patent",
+    "gender": "das",
+    "zh": "专利",
+    "en": "patent [ˈpætnt]"
+  },
+  {
+    "word": "Patentamt",
+    "gender": "das",
+    "zh": "专利局",
+    "en": "patent office [ˈpætnt ˈɔːfɪs]"
+  },
+  {
+    "word": "Patentanmeldung",
+    "gender": "die",
+    "zh": "专利申请",
+    "en": "patent application [ˈpætnt ˌæplɪˈkeɪʃn]"
+  },
+  {
+    "word": "Patentstatistik",
+    "gender": "die",
+    "zh": "专利统计",
+    "en": "patent statistics [ˈpætnt stəˈtɪstɪks]"
+  },
+  {
+    "word": "Pflaume",
+    "gender": "die",
+    "zh": "李子",
+    "en": "plum [plʌm]"
+  },
+  {
+    "word": "Pflaumenmus",
+    "gender": "das",
+    "zh": "李子酱",
+    "en": "plum jam [plʌm dʒæm]"
+  },
+  {
+    "word": "Produktionsmethode",
+    "gender": "die",
+    "zh": "生产方法",
+    "en": "production method [prəˈdʌkʃn ˈmɛθəd]"
+  },
+  {
+    "word": "Produktionsstandort",
+    "gender": "der",
+    "zh": "生产基地",
+    "en": "production site [prəˈdʌkʃn saɪt]"
+  },
+  {
+    "word": "Prozess",
+    "gender": "der",
+    "zh": "过程;诉讼",
+    "en": "process [ˈprɑːsɛs]; lawsuit [ˈlɔːsuːt]"
+  },
+  {
+    "word": "Quiz",
+    "gender": "das",
+    "zh": "问答游戏",
+    "en": "quiz [kwɪz]"
+  },
+  {
+    "word": "Revolution",
+    "gender": "die",
+    "zh": "革命",
+    "en": "revolution [ˌrɛvəˈluːʃn]"
+  },
+  {
+    "word": "Sammeln",
+    "gender": "das",
+    "zh": "收集;名词化动词",
+    "en": "collecting [kəˈlɛktɪŋ]"
+  },
+  {
+    "word": "Scheibenwischer",
+    "gender": "der",
+    "zh": "雨刷",
+    "en": "windshield wiper [ˈwɪndʃiːld ˈwaɪpər]"
+  },
+  {
+    "word": "Schiffsschraube",
+    "gender": "die",
+    "zh": "船用螺旋桨",
+    "en": "ship propeller [ʃɪp prəˈpɛlər]"
+  },
+  {
+    "word": "Schlagobers",
+    "gender": "das",
+    "zh": "掼奶油;奥地利",
+    "en": "whipped cream [wɪpt kriːm]"
+  },
+  {
+    "word": "Schneidemaschine",
+    "gender": "die",
+    "zh": "切割机",
+    "en": "cutting machine [ˈkʌtɪŋ məˈʃiːn]"
+  },
+  {
+    "word": "Schokoladenmasse",
+    "gender": "die",
+    "zh": "巧克力浆",
+    "en": "chocolate mass [ˈtʃɔklət mæs]"
+  },
+  {
+    "word": "Serienproduktion",
+    "gender": "die",
+    "zh": "批量生产",
+    "en": "serial production [ˈsɪriəl prəˈdʌkʃn]"
+  },
+  {
+    "word": "Skizze",
+    "gender": "die",
+    "zh": "草图;素描",
+    "en": "sketch [skɛtʃ]"
+  },
+  {
+    "word": "Slogan",
+    "gender": "der",
+    "zh": "口号;标语",
+    "en": "slogan [ˈsloʊɡən]"
+  },
+  {
+    "word": "Supermarktregal",
+    "gender": "das",
+    "zh": "超市货架",
+    "en": "supermarket shelf [ˈsuːpərmɑːrkɪt ʃɛlf]"
+  },
+  {
+    "word": "Teebeutel",
+    "gender": "der",
+    "zh": "茶包",
+    "en": "tea bag [tiː bæɡ]"
+  },
+  {
+    "word": "Teig",
+    "gender": "der",
+    "zh": "面团",
+    "en": "dough [doʊ]"
+  },
+  {
+    "word": "Teigtasche",
+    "gender": "die",
+    "zh": "面皮饺子",
+    "en": "dumpling [ˈdʌmplɪŋ]"
+  },
+  {
+    "word": "Trinkschokolade",
+    "gender": "die",
+    "zh": "热巧克力饮料",
+    "en": "drinking chocolate [ˈdrɪŋkɪŋ ˈtʃɔklət]"
+  },
+  {
+    "word": "Vereinigte Staaten",
+    "gender": "die",
+    "zh": "美国;合众国",
+    "en": "United States [juˈnaɪtɪd steɪts]"
+  },
+  {
+    "word": "Verkaufshit",
+    "gender": "der",
+    "zh": "畅销品",
+    "en": "bestseller [ˌbɛstˈsɛlər]"
+  },
+  {
+    "word": "Verpacker",
+    "gender": "der",
+    "zh": "包装工",
+    "en": "packer [ˈpækər]"
+  },
+  {
+    "word": "Weltspitze",
+    "gender": "die",
+    "zh": "世界顶尖",
+    "en": "world top [wɜːrld tɑːp]"
+  },
+  {
+    "word": "Werbemotto",
+    "gender": "das",
+    "zh": "广告标语",
+    "en": "advertising slogan [ˈædvərtaɪzɪŋ ˈsloʊɡən]"
+  },
+  {
+    "word": "Werbespruch",
+    "gender": "der",
+    "zh": "广告语",
+    "en": "advertising slogan [ˈædvərtaɪzɪŋ ˈsloʊɡən]"
+  },
+  {
+    "word": "Wert",
+    "gender": "der",
+    "zh": "价值;数值",
+    "en": "value [ˈvæljuː]"
+  },
+  {
+    "word": "Zahn",
+    "gender": "der",
+    "zh": "牙齿",
+    "en": "tooth [tuːθ]"
+  },
+  {
+    "word": "Zahnpasta",
+    "gender": "die",
+    "zh": "牙膏",
+    "en": "toothpaste [ˈtuːθpeɪst]"
+  },
+  {
+    "word": "Zentrale",
+    "gender": "die",
+    "zh": "中心;总部",
+    "en": "headquarters [ˈhɛdkwɔːrtərz]; center [ˈsɛntər]"
+  },
+  {
+    "word": "Zimt",
+    "gender": "der",
+    "zh": "肉桂",
+    "en": "cinnamon [ˈsɪnəmən]"
+  }
+]

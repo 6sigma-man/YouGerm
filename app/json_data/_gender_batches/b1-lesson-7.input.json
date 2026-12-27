@@ -1,0 +1,446 @@
+[
+  {
+    "word": "Abstand",
+    "gender": "der",
+    "zh": "距离;间距",
+    "en": "distance [ˈdɪstəns]; spacing [ˈspeɪsɪŋ]"
+  },
+  {
+    "word": "Abteilung",
+    "gender": "die",
+    "zh": "部门;科室",
+    "en": "department [dɪˈpɑːtmənt]; section [ˈsekʃn]"
+  },
+  {
+    "word": "Angestellter",
+    "gender": "der",
+    "zh": "职员;雇员",
+    "en": "employee [ɪmˈplɔɪiː]"
+  },
+  {
+    "word": "Armlänge",
+    "gender": "die",
+    "zh": "臂长",
+    "en": "arm length [ɑːm leŋθ]"
+  },
+  {
+    "word": "Aufmerksamkeit",
+    "gender": "die",
+    "zh": "注意力;关注",
+    "en": "attention [əˈtenʃn]; attentiveness [əˈtentɪvnəs]"
+  },
+  {
+    "word": "Ausdrucksform",
+    "gender": "die",
+    "zh": "表达形式",
+    "en": "form of expression [fɔːm əv ɪkˈspreʃn]"
+  },
+  {
+    "word": "Auslandserfahrung",
+    "gender": "die",
+    "zh": "国外经验",
+    "en": "experience abroad [ɪkˈspɪəriəns əˈbrɔːd]"
+  },
+  {
+    "word": "Auslöser",
+    "gender": "der",
+    "zh": "触发因素;起因",
+    "en": "trigger [ˈtrɪɡə]; cause [kɔːz]"
+  },
+  {
+    "word": "Ausweis",
+    "gender": "der",
+    "zh": "证件;身份证",
+    "en": "ID card [ˌaɪˈdiː kɑːd]; identification [aɪˌdentɪfɪˈkeɪʃn]"
+  },
+  {
+    "word": "Baby",
+    "gender": "das",
+    "zh": "婴儿",
+    "en": "baby [ˈbeɪbi]"
+  },
+  {
+    "word": "Beileid",
+    "gender": "das",
+    "zh": "哀悼;慰问",
+    "en": "condolence [kənˈdəʊləns]"
+  },
+  {
+    "word": "Belastung",
+    "gender": "die",
+    "zh": "负担;压力",
+    "en": "burden [ˈbɜːdn]; strain [streɪn]"
+  },
+  {
+    "word": "Biologe",
+    "gender": "der",
+    "zh": "生物学家",
+    "en": "biologist [baɪˈɒlədʒɪst]"
+  },
+  {
+    "word": "Biomüll",
+    "gender": "der",
+    "zh": "生物垃圾;厨余垃圾",
+    "en": "organic waste [ɔːˈɡænɪk weɪst]; biowaste [ˈbaɪəʊweɪst]"
+  },
+  {
+    "word": "Container",
+    "gender": "der",
+    "zh": "容器;集装箱",
+    "en": "container [kənˈteɪnə]"
+  },
+  {
+    "word": "Einstellung",
+    "gender": "die",
+    "zh": "态度;设置",
+    "en": "attitude [ˈætɪtjuːd]; setting [ˈsetɪŋ]"
+  },
+  {
+    "word": "Einzelzimmer",
+    "gender": "das",
+    "zh": "单人间",
+    "en": "single room [ˈsɪŋɡl ruːm]"
+  },
+  {
+    "word": "Ellenbogen",
+    "gender": "der",
+    "zh": "肘",
+    "en": "elbow [ˈelbəʊ]"
+  },
+  {
+    "word": "Erklärung",
+    "gender": "die",
+    "zh": "解释;说明",
+    "en": "explanation [ˌekspləˈneɪʃn]; declaration [ˌdekləˈreɪʃn]"
+  },
+  {
+    "word": "Fingerspitze",
+    "gender": "die",
+    "zh": "指尖",
+    "en": "fingertip [ˈfɪŋɡətɪp]"
+  },
+  {
+    "word": "Flecken",
+    "gender": "der",
+    "zh": "污渍;斑点",
+    "en": "stain [steɪn]; spot [spɒt]"
+  },
+  {
+    "word": "Flugsicherheitsbeauftragter",
+    "gender": "der",
+    "zh": "飞行安全专员",
+    "en": "aviation safety officer [ˌeɪviˈeɪʃn ˈseɪfti ˈɒfɪsə]"
+  },
+  {
+    "word": "Frechheit",
+    "gender": "die",
+    "zh": "无礼;放肆",
+    "en": "insolence [ˈɪnsələns]; cheek [tʃiːk]"
+  },
+  {
+    "word": "Geräusch",
+    "gender": "das",
+    "zh": "声音;声响",
+    "en": "noise [nɔɪz]; sound [saʊnd]"
+  },
+  {
+    "word": "Geschäftsverhandlung",
+    "gender": "die",
+    "zh": "商务谈判",
+    "en": "business negotiation [ˈbɪznəs nɪˌɡəʊʃiˈeɪʃn]"
+  },
+  {
+    "word": "Handgelenk",
+    "gender": "das",
+    "zh": "手腕",
+    "en": "wrist [rɪst]"
+  },
+  {
+    "word": "Handgepäck",
+    "gender": "das",
+    "zh": "手提行李",
+    "en": "hand luggage [hænd ˈlʌɡɪdʒ]; cabin baggage [ˈkæbɪn ˈbæɡɪdʒ]"
+  },
+  {
+    "word": "Hausmüll",
+    "gender": "der",
+    "zh": "生活垃圾",
+    "en": "household waste [ˈhaʊshəʊld weɪst]"
+  },
+  {
+    "word": "Helm",
+    "gender": "der",
+    "zh": "头盔",
+    "en": "helmet [ˈhelmɪt]"
+  },
+  {
+    "word": "Händedruck",
+    "gender": "der",
+    "zh": "握手",
+    "en": "handshake [ˈhændʃeɪk]"
+  },
+  {
+    "word": "Idealbild",
+    "gender": "das",
+    "zh": "理想形象",
+    "en": "ideal image [aɪˈdiːəl ˈɪmɪdʒ]"
+  },
+  {
+    "word": "Jackett",
+    "gender": "das",
+    "zh": "西装外套",
+    "en": "jacket [ˈdʒækɪt]; suit jacket [suːt ˈdʒækɪt]"
+  },
+  {
+    "word": "Kindergeburtstag",
+    "gender": "der",
+    "zh": "儿童生日聚会",
+    "en": "birthday party for children [ˈbɜːθdeɪ ˈpɑːti fə ˈtʃɪldrən]"
+  },
+  {
+    "word": "Kommunikationsregel",
+    "gender": "die",
+    "zh": "沟通规则",
+    "en": "communication rule [kəˌmjuːnɪˈkeɪʃn ruːl]"
+  },
+  {
+    "word": "Kompliment",
+    "gender": "das",
+    "zh": "赞美;恭维",
+    "en": "compliment [ˈkɒmplɪmənt]"
+  },
+  {
+    "word": "Licht",
+    "gender": "das",
+    "zh": "光;灯",
+    "en": "light [laɪt]"
+  },
+  {
+    "word": "Lob",
+    "gender": "das",
+    "zh": "表扬;赞扬",
+    "en": "praise [preɪz]; commendation [ˌkɒmenˈdeɪʃn]"
+  },
+  {
+    "word": "Menschenkenntnis",
+    "gender": "die",
+    "zh": "识人能力;知人之明",
+    "en": "knowledge of human nature [ˈnɒlɪdʒ əv ˈhjuːmən ˈneɪtʃə]"
+  },
+  {
+    "word": "Missgeschick",
+    "gender": "das",
+    "zh": "不幸;倒霉事",
+    "en": "mishap [ˈmɪshæp]; misfortune [ˌmɪsˈfɔːtʃuːn]"
+  },
+  {
+    "word": "Missverständnis",
+    "gender": "das",
+    "zh": "误解;误会",
+    "en": "misunderstanding [ˌmɪsʌndəˈstændɪŋ]"
+  },
+  {
+    "word": "Müllcontainer",
+    "gender": "der",
+    "zh": "垃圾集装箱",
+    "en": "dumpster [ˈdʌmpstə]; waste container [weɪst kənˈteɪnə]"
+  },
+  {
+    "word": "Mülltonne",
+    "gender": "die",
+    "zh": "垃圾桶",
+    "en": "rubbish bin [ˈrʌbɪʃ bɪn]; dustbin [ˈdʌstbɪn]"
+  },
+  {
+    "word": "Oberarmlänge",
+    "gender": "die",
+    "zh": "上臂长度",
+    "en": "upper arm length [ˈʌpə ɑːm leŋθ]"
+  },
+  {
+    "word": "Parfümflasche",
+    "gender": "die",
+    "zh": "香水瓶",
+    "en": "perfume bottle [ˈpɜːfjuːm ˈbɒtl]"
+  },
+  {
+    "word": "Pech",
+    "gender": "das",
+    "zh": "倒霉;厄运",
+    "en": "bad luck [bæd lʌk]"
+  },
+  {
+    "word": "Peinlichkeit",
+    "gender": "die",
+    "zh": "尴尬;难堪",
+    "en": "embarrassment [ɪmˈbærəsmənt]"
+  },
+  {
+    "word": "Pleite",
+    "gender": "die",
+    "zh": "破产;失败",
+    "en": "bankruptcy [ˈbæŋkrʌptsi]; failure [ˈfeɪljə]"
+  },
+  {
+    "word": "Praline",
+    "gender": "die",
+    "zh": "夹心巧克力",
+    "en": "praline [ˈprɑːliːn]"
+  },
+  {
+    "word": "Prominenter",
+    "gender": "der",
+    "zh": "名人;知名人士",
+    "en": "celebrity [səˈlebrəti]; prominent person [ˈprɒmɪnənt ˈpɜːsn]"
+  },
+  {
+    "word": "Reaktion",
+    "gender": "die",
+    "zh": "反应",
+    "en": "reaction [riˈækʃn]"
+  },
+  {
+    "word": "Rechtschreibproblem",
+    "gender": "das",
+    "zh": "拼写问题",
+    "en": "spelling problem [ˈspelɪŋ ˈprɒbləm]"
+  },
+  {
+    "word": "Reisender",
+    "gender": "der",
+    "zh": "旅行者;旅客",
+    "en": "traveller [ˈtrævələ]; passenger [ˈpæsɪndʒə]"
+  },
+  {
+    "word": "Restmüll",
+    "gender": "der",
+    "zh": "剩余垃圾",
+    "en": "residual waste [rɪˈzɪdjuəl weɪst]"
+  },
+  {
+    "word": "Rotwerden",
+    "gender": "das",
+    "zh": "脸红",
+    "en": "blushing [ˈblʌʃɪŋ]"
+  },
+  {
+    "word": "Schaden",
+    "gender": "der",
+    "zh": "损失;损坏",
+    "en": "damage [ˈdæmɪdʒ]; loss [lɒs]"
+  },
+  {
+    "word": "Schild",
+    "gender": "das",
+    "zh": "牌子;标志",
+    "en": "sign [saɪn]; label [ˈleɪbl]"
+  },
+  {
+    "word": "Schläfe",
+    "gender": "die",
+    "zh": "太阳穴",
+    "en": "temple [ˈtempl]"
+  },
+  {
+    "word": "Schuhmode",
+    "gender": "die",
+    "zh": "鞋履时尚",
+    "en": "shoe fashion [ʃuː ˈfæʃn]"
+  },
+  {
+    "word": "Sicherheit",
+    "gender": "die",
+    "zh": "安全;保障",
+    "en": "safety [ˈseɪfti]; security [sɪˈkjʊərəti]"
+  },
+  {
+    "word": "Sitte",
+    "gender": "die",
+    "zh": "风俗;习俗",
+    "en": "custom [ˈkʌstəm]; tradition [trəˈdɪʃn]"
+  },
+  {
+    "word": "Smalltalk",
+    "gender": "der",
+    "zh": "闲聊;寒暄",
+    "en": "small talk [smɔːl tɔːk]"
+  },
+  {
+    "word": "System",
+    "gender": "das",
+    "zh": "系统;体系",
+    "en": "system [ˈsɪstəm]"
+  },
+  {
+    "word": "Süße",
+    "gender": "die",
+    "zh": "甜;甜食",
+    "en": "sweetness [ˈswiːtnəs]; sweet [swiːt]"
+  },
+  {
+    "word": "Unangenehmes",
+    "gender": "das",
+    "zh": "不愉快的事",
+    "en": "something unpleasant [ˈsʌmθɪŋ ʌnˈpleznt]"
+  },
+  {
+    "word": "Unsicherheit",
+    "gender": "die",
+    "zh": "不确定性;不安全感",
+    "en": "uncertainty [ʌnˈsɜːtnti]; insecurity [ˌɪnsɪˈkjʊərəti]"
+  },
+  {
+    "word": "Verhalten",
+    "gender": "das",
+    "zh": "行为;举止",
+    "en": "behaviour [bɪˈheɪvjə]; conduct [ˈkɒndʌkt]"
+  },
+  {
+    "word": "Verlegenheit",
+    "gender": "die",
+    "zh": "尴尬;窘迫",
+    "en": "embarrassment [ɪmˈbærəsmənt]"
+  },
+  {
+    "word": "Versehen",
+    "gender": "das",
+    "zh": "疏忽;失误",
+    "en": "oversight [ˈəʊvəsaɪt]; mistake [mɪˈsteɪk]"
+  },
+  {
+    "word": "Vertrieb",
+    "gender": "der",
+    "zh": "销售;分销",
+    "en": "sales [seɪlz]; distribution [ˌdɪstrɪˈbjuːʃn]"
+  },
+  {
+    "word": "Verzeihung",
+    "gender": "die",
+    "zh": "原谅;抱歉",
+    "en": "forgiveness [fəˈɡɪvnəs]; pardon [ˈpɑːdn]"
+  },
+  {
+    "word": "Volleyballspielen",
+    "gender": "das",
+    "zh": "打排球",
+    "en": "playing volleyball [ˈpleɪɪŋ ˈvɒlibɔːl]"
+  },
+  {
+    "word": "Vorurteil",
+    "gender": "das",
+    "zh": "偏见",
+    "en": "prejudice [ˈpredʒudɪs]"
+  },
+  {
+    "word": "Wasserhahn",
+    "gender": "der",
+    "zh": "水龙头",
+    "en": "tap [tæp]; faucet [ˈfɔːsɪt]"
+  },
+  {
+    "word": "Zone",
+    "gender": "die",
+    "zh": "区域;地带",
+    "en": "zone [zəʊn]; area [ˈeəriə]"
+  }
+]

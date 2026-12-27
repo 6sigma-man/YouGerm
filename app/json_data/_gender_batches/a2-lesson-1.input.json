@@ -1,0 +1,230 @@
+[
+  {
+    "word": "Adjektiv",
+    "gender": "das",
+    "zh": "形容词",
+    "en": "adjective [ˈædʒɪktɪv]"
+  },
+  {
+    "word": "Aquädukt",
+    "gender": "das",
+    "zh": "高架渠;输水道",
+    "en": "aqueduct [ˈækwɪdʌkt]"
+  },
+  {
+    "word": "Bahnbrücke",
+    "gender": "die",
+    "zh": "铁路桥",
+    "en": "railway bridge [ˈreɪlweɪ brɪdʒ]"
+  },
+  {
+    "word": "Besuch",
+    "gender": "der",
+    "zh": "拜访;客人",
+    "en": "visit [ˈvɪzɪt]; guest [ɡɛst]"
+  },
+  {
+    "word": "Brücke",
+    "gender": "die",
+    "zh": "桥;桥梁",
+    "en": "bridge [brɪdʒ]"
+  },
+  {
+    "word": "Florenz",
+    "gender": "das",
+    "zh": "佛罗伦萨",
+    "en": "Florence [ˈflɔːrəns]"
+  },
+  {
+    "word": "Fragewort",
+    "gender": "das",
+    "zh": "疑问词",
+    "en": "question word [ˈkwɛstʃən wɜːrd]"
+  },
+  {
+    "word": "Fußgänger",
+    "gender": "der",
+    "zh": "行人;步行者",
+    "en": "pedestrian [pəˈdɛstriən]"
+  },
+  {
+    "word": "Hauptstadt",
+    "gender": "die",
+    "zh": "首都; 首府",
+    "en": "capital [ˈkæpɪtl]; capital city [ˈkæpɪtl ˈsɪti]"
+  },
+  {
+    "word": "Holz",
+    "gender": "das",
+    "zh": "木头;木材",
+    "en": "wood [wʊd]; timber [ˈtɪmbər]"
+  },
+  {
+    "word": "Imperativ",
+    "gender": "der",
+    "zh": "命令式",
+    "en": "imperative [ɪmˈpɛrətɪv]"
+  },
+  {
+    "word": "Innenstadt",
+    "gender": "die",
+    "zh": "市中心;内城",
+    "en": "city center [ˈsɪti ˈsɛntər]"
+  },
+  {
+    "word": "Kaltmiete",
+    "gender": "die",
+    "zh": "冷租",
+    "en": "base rent [beɪs rɛnt]"
+  },
+  {
+    "word": "Komparation",
+    "gender": "die",
+    "zh": "比较级",
+    "en": "comparison [kəmˈpærɪsn]"
+  },
+  {
+    "word": "Kontinent",
+    "gender": "der",
+    "zh": "大洲;大陆",
+    "en": "continent [ˈkɑːntɪnənt]"
+  },
+  {
+    "word": "Kreditkarte",
+    "gender": "die",
+    "zh": "信用卡",
+    "en": "credit card [ˈkredɪt kɑːd]"
+  },
+  {
+    "word": "Krämerbrücke",
+    "gender": "die",
+    "zh": "克雷默桥",
+    "en": "Krämerbrücke [ˈkʁɛːmɐˌbʁʏkə]"
+  },
+  {
+    "word": "Metall",
+    "gender": "das",
+    "zh": "金属",
+    "en": "metal [ˈmɛtəl]"
+  },
+  {
+    "word": "Mitbewohner",
+    "gender": "der",
+    "zh": "室友;同住者",
+    "en": "roommate [ˈruːmmeɪt]; co-resident [ˌkoʊˈrɛzɪdənt]"
+  },
+  {
+    "word": "Mittelalter",
+    "gender": "das",
+    "zh": "中世纪",
+    "en": "Middle Ages [ˈmɪdəl ˈeɪdʒɪz]"
+  },
+  {
+    "word": "Modalverb",
+    "gender": "das",
+    "zh": "情态动词",
+    "en": "modal verb [ˈmoʊdəl vɜːrb]"
+  },
+  {
+    "word": "Ostseeinsel",
+    "gender": "die",
+    "zh": "波罗的海岛屿",
+    "en": "Baltic Sea island [ˈbɔːltɪk siː ˈaɪlənd]"
+  },
+  {
+    "word": "Perfekt",
+    "gender": "das",
+    "zh": "现在完成时",
+    "en": "perfect tense [ˈpɜːrfɪkt tɛns]"
+  },
+  {
+    "word": "Ponte Vecchio",
+    "gender": "der",
+    "zh": "老桥",
+    "en": "Ponte Vecchio [ˈpɔnte ˈvɛkːjo]"
+  },
+  {
+    "word": "Possessivartikel",
+    "gender": "der",
+    "zh": "物主冠词",
+    "en": "possessive article [pəˈzɛsɪv ˈɑːrtɪkl]"
+  },
+  {
+    "word": "Präposition",
+    "gender": "die",
+    "zh": "介词",
+    "en": "preposition [ˌprɛpəˈzɪʃn]"
+  },
+  {
+    "word": "San Francisco",
+    "gender": "das",
+    "zh": "旧金山",
+    "en": "San Francisco [ˌsæn frənˈsɪskoʊ]"
+  },
+  {
+    "word": "Satzfrage",
+    "gender": "die",
+    "zh": "一般疑问句",
+    "en": "yes-no question [jɛs noʊ ˈkwɛstʃən]"
+  },
+  {
+    "word": "Sehenswürdigkeiten",
+    "gender": "die",
+    "zh": "名胜; 景点",
+    "en": "sights [saɪts]; attractions [əˈtrækʃnz]"
+  },
+  {
+    "word": "Sitz",
+    "gender": "der",
+    "zh": "座位; 所在地",
+    "en": "seat [siːt]; headquarters [ˌhedˈkwɔːtəz]"
+  },
+  {
+    "word": "Stadtteil",
+    "gender": "der",
+    "zh": "城区;市区",
+    "en": "district [ˈdɪstrɪkt]; neighborhood [ˈneɪbərhʊd]"
+  },
+  {
+    "word": "Stahl",
+    "gender": "der",
+    "zh": "钢;钢铁",
+    "en": "steel [stiːl]"
+  },
+  {
+    "word": "Stein",
+    "gender": "der",
+    "zh": "石头;岩石",
+    "en": "stone [stoʊn]; rock [rɑːk]"
+  },
+  {
+    "word": "Straßenbrücke",
+    "gender": "die",
+    "zh": "公路桥",
+    "en": "road bridge [roʊd brɪdʒ]"
+  },
+  {
+    "word": "Sydney",
+    "gender": "das",
+    "zh": "悉尼",
+    "en": "Sydney [ˈsɪdni]"
+  },
+  {
+    "word": "Südwesten",
+    "gender": "der",
+    "zh": "西南; 西南方",
+    "en": "southwest [ˌsaʊθˈwest]"
+  },
+  {
+    "word": "Verb",
+    "gender": "das",
+    "zh": "动词",
+    "en": "verb [vɜːrb]"
+  },
+  {
+    "word": "Wohnungsanzeige",
+    "gender": "die",
+    "zh": "租房广告;房屋广告",
+    "en": "housing advertisement [ˈhaʊzɪŋ ˌædvərˈtaɪzmənt]"
+  }
+]

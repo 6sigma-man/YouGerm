@@ -1,0 +1,410 @@
+[
+  {
+    "word": "Aktivitäten",
+    "gender": "die",
+    "zh": "活动",
+    "en": "activities [ækˈtɪvətiz]"
+  },
+  {
+    "word": "Aquapark",
+    "gender": "der",
+    "zh": "水上乐园",
+    "en": "water park [ˈwɔːtər pɑːrk]"
+  },
+  {
+    "word": "Autofans",
+    "gender": "die",
+    "zh": "汽车爱好者",
+    "en": "car fans [kɑːr fænz]"
+  },
+  {
+    "word": "Basketball",
+    "gender": "der",
+    "zh": "篮球",
+    "en": "basketball [ˈbæskɪtbɔːl]"
+  },
+  {
+    "word": "Bayern",
+    "gender": "das",
+    "zh": "巴伐利亚",
+    "en": "Bavaria [bəˈveəriə]"
+  },
+  {
+    "word": "Biergarten",
+    "gender": "der",
+    "zh": "啤酒花园",
+    "en": "beer garden [bɪə ˈɡɑːdn]"
+  },
+  {
+    "word": "Billard",
+    "gender": "das",
+    "zh": "台球",
+    "en": "billiards [ˈbɪljərdz]"
+  },
+  {
+    "word": "Blumen",
+    "gender": "die",
+    "zh": "花",
+    "en": "flowers [ˈflaʊərz]"
+  },
+  {
+    "word": "Briefmarken",
+    "gender": "die",
+    "zh": "邮票",
+    "en": "stamps [stæmps]"
+  },
+  {
+    "word": "Bundesbürger",
+    "gender": "der",
+    "zh": "联邦公民",
+    "en": "federal citizen [ˈfedərəl ˈsɪtɪzən]"
+  },
+  {
+    "word": "Bücher",
+    "gender": "das",
+    "zh": "书",
+    "en": "books [bʊks]"
+  },
+  {
+    "word": "Chorsingen",
+    "gender": "das",
+    "zh": "合唱",
+    "en": "choral singing [ˈkɔːrəl ˈsɪŋɪŋ]"
+  },
+  {
+    "word": "Computerspiele",
+    "gender": "das",
+    "zh": "电脑游戏",
+    "en": "computer games [kəmˈpjuːtər ɡeɪmz]"
+  },
+  {
+    "word": "Dorf",
+    "gender": "das",
+    "zh": "村庄",
+    "en": "village [ˈvɪlɪdʒ]"
+  },
+  {
+    "word": "Erholung",
+    "gender": "die",
+    "zh": "恢复;休息",
+    "en": "recovery [rɪˈkʌvəri]; rest [rest]"
+  },
+  {
+    "word": "Familienfeiern",
+    "gender": "die",
+    "zh": "家庭庆祝活动",
+    "en": "family celebrations [ˈfæməli ˌsɛlɪˈbreɪʃnz]"
+  },
+  {
+    "word": "Feste",
+    "gender": "die",
+    "zh": "节日;庆典",
+    "en": "festivals [ˈfɛstɪvlz]; celebrations [ˌsɛlɪˈbreɪʃnz]"
+  },
+  {
+    "word": "Feuerwehr",
+    "gender": "die",
+    "zh": "消防队",
+    "en": "fire department [ˈfaɪər dɪˈpɑːrtmənt]"
+  },
+  {
+    "word": "Frauenkirche",
+    "gender": "die",
+    "zh": "圣母教堂",
+    "en": "Church of Our Lady [tʃɜːtʃ əv aʊə ˈleɪdi]"
+  },
+  {
+    "word": "Freizeitaktivitäten",
+    "gender": "die",
+    "zh": "休闲活动",
+    "en": "leisure activities [ˈliːʒər ækˈtɪvətiz]"
+  },
+  {
+    "word": "Freizeitangebote",
+    "gender": "die",
+    "zh": "休闲活动项目",
+    "en": "leisure activities [ˈliːʒər ækˈtɪvətiz]; leisure offers [ˈliːʒər ˈɔːfərz]"
+  },
+  {
+    "word": "Freizeitmedien",
+    "gender": "die",
+    "zh": "休闲媒体",
+    "en": "leisure media [ˈliːʒər ˈmiːdiə]"
+  },
+  {
+    "word": "Freizeitvergnügen",
+    "gender": "das",
+    "zh": "休闲娱乐",
+    "en": "leisure pleasure [ˈliːʒər ˈplɛʒər]; leisure fun [ˈliːʒər fʌn]"
+  },
+  {
+    "word": "Gartenarbeit",
+    "gender": "die",
+    "zh": "园艺劳动",
+    "en": "gardening [ˈɡɑːrdnɪŋ]"
+  },
+  {
+    "word": "Gartenbau",
+    "gender": "der",
+    "zh": "园艺",
+    "en": "horticulture [ˈhɔːrtɪkʌltʃər]; gardening [ˈɡɑːrdnɪŋ]"
+  },
+  {
+    "word": "Gedichte",
+    "gender": "die",
+    "zh": "诗歌",
+    "en": "poems [ˈpoʊəmz]"
+  },
+  {
+    "word": "Gesang",
+    "gender": "der",
+    "zh": "歌唱",
+    "en": "singing [ˈsɪŋɪŋ]"
+  },
+  {
+    "word": "Glückwünsche",
+    "gender": "die",
+    "zh": "祝贺",
+    "en": "congratulations [kənˌɡrætʃəˈleɪʃnz]"
+  },
+  {
+    "word": "Jazz",
+    "gender": "der",
+    "zh": "爵士乐",
+    "en": "jazz [dʒæz]"
+  },
+  {
+    "word": "Kaninchenzüchter",
+    "gender": "der",
+    "zh": "养兔者",
+    "en": "rabbit breeder [ˈræbɪt ˈbriːdər]"
+  },
+  {
+    "word": "Kaninchenzüchterverein",
+    "gender": "der",
+    "zh": "养兔者协会",
+    "en": "rabbit breeders' association [ˈræbɪt ˈbriːdərz əˌsoʊsiˈeɪʃn]"
+  },
+  {
+    "word": "Karneval",
+    "gender": "der",
+    "zh": "狂欢节",
+    "en": "carnival [ˈkɑːrnɪvl]"
+  },
+  {
+    "word": "Kilometer",
+    "gender": "der",
+    "zh": "公里",
+    "en": "kilometer [kɪˈlɑːmɪtər]"
+  },
+  {
+    "word": "Kreuz",
+    "gender": "das",
+    "zh": "十字;十字架",
+    "en": "cross [krɔːs]; crucifix [ˈkruːsəfɪks]"
+  },
+  {
+    "word": "Läuferinnen",
+    "gender": "die",
+    "zh": "女跑步者",
+    "en": "female runners [ˈfiːmeɪl ˈrʌnərz]"
+  },
+  {
+    "word": "Marathon",
+    "gender": "der",
+    "zh": "马拉松",
+    "en": "marathon [ˈmærəθɑːn]"
+  },
+  {
+    "word": "Marathonlauf",
+    "gender": "der",
+    "zh": "马拉松跑",
+    "en": "marathon run [ˈmærəθɑːn rʌn]"
+  },
+  {
+    "word": "Medienwelt",
+    "gender": "die",
+    "zh": "媒体世界",
+    "en": "media world [ˈmiːdiə wɜːrld]"
+  },
+  {
+    "word": "Naturschützer",
+    "gender": "der",
+    "zh": "自然保护者",
+    "en": "nature conservationist [ˈneɪtʃər ˌkɑːnsərˈveɪʃənɪst]"
+  },
+  {
+    "word": "Picasso",
+    "gender": "der",
+    "zh": "毕加索",
+    "en": "Picasso [pɪˈkæsoʊ]"
+  },
+  {
+    "word": "Pilates",
+    "gender": "das",
+    "zh": "普拉提",
+    "en": "Pilates [pɪˈlɑːtiːz]"
+  },
+  {
+    "word": "Radiohören",
+    "gender": "das",
+    "zh": "听广播",
+    "en": "listening to the radio [ˈlɪsənɪŋ tuː ðə ˈreɪdioʊ]"
+  },
+  {
+    "word": "Radrennen",
+    "gender": "das",
+    "zh": "自行车比赛",
+    "en": "bicycle race [ˈbaɪsɪkl reɪs]"
+  },
+  {
+    "word": "Radsportclub",
+    "gender": "der",
+    "zh": "自行车运动俱乐部",
+    "en": "cycling club [ˈsaɪklɪŋ klʌb]"
+  },
+  {
+    "word": "Reitturnier",
+    "gender": "das",
+    "zh": "马术比赛",
+    "en": "equestrian tournament [ɪˈkwɛstriən ˈtʊrnəmənt]"
+  },
+  {
+    "word": "Reitverein",
+    "gender": "der",
+    "zh": "马术协会",
+    "en": "riding club [ˈraɪdɪŋ klʌb]"
+  },
+  {
+    "word": "Sieger",
+    "gender": "der",
+    "zh": "获胜者",
+    "en": "winner [ˈwɪnər]"
+  },
+  {
+    "word": "Sportverband",
+    "gender": "der",
+    "zh": "体育协会",
+    "en": "sports federation [spɔːrts ˌfedəˈreɪʃn]"
+  },
+  {
+    "word": "Sportverein",
+    "gender": "der",
+    "zh": "体育协会",
+    "en": "sports club [spɔːrts klʌb]"
+  },
+  {
+    "word": "Stiftung",
+    "gender": "die",
+    "zh": "基金会",
+    "en": "foundation [faʊnˈdeɪʃn]"
+  },
+  {
+    "word": "Strecke",
+    "gender": "die",
+    "zh": "路段;路线",
+    "en": "route [ruːt]; distance [ˈdɪstəns]; stretch [strɛtʃ]"
+  },
+  {
+    "word": "Streckenrekord",
+    "gender": "der",
+    "zh": "赛道纪录",
+    "en": "course record [kɔːrs ˈrekərd]"
+  },
+  {
+    "word": "Studie",
+    "gender": "die",
+    "zh": "研究",
+    "en": "study [ˈstʌdi]"
+  },
+  {
+    "word": "Tanz",
+    "gender": "der",
+    "zh": "舞蹈",
+    "en": "dance [dæns]"
+  },
+  {
+    "word": "Tanzkleidung",
+    "gender": "die",
+    "zh": "舞蹈服装",
+    "en": "dance wear [dæns wɛr]"
+  },
+  {
+    "word": "Tischtennisverein",
+    "gender": "der",
+    "zh": "乒乓球协会",
+    "en": "table tennis club [ˈteɪbl ˈtɛnɪs klʌb]"
+  },
+  {
+    "word": "Turnverein",
+    "gender": "der",
+    "zh": "体操协会",
+    "en": "gymnastics club [dʒɪmˈnæstɪks klʌb]"
+  },
+  {
+    "word": "Turnvereine",
+    "gender": "die",
+    "zh": "体操协会",
+    "en": "gymnastics clubs [dʒɪmˈnæstɪks klʌbz]"
+  },
+  {
+    "word": "Unterhaltung",
+    "gender": "die",
+    "zh": "娱乐;交谈",
+    "en": "entertainment [ˌentərˈteɪnmənt]; conversation [ˌkɑːnvərˈseɪʃn]"
+  },
+  {
+    "word": "Verein",
+    "gender": "der",
+    "zh": "协会;俱乐部",
+    "en": "association [əˌsoʊsiˈeɪʃn]; club [klʌb]"
+  },
+  {
+    "word": "Vereine",
+    "gender": "die",
+    "zh": "协会",
+    "en": "associations [əˌsoʊsiˈeɪʃnz]; clubs [klʌbz]"
+  },
+  {
+    "word": "Vereinsheim",
+    "gender": "das",
+    "zh": "协会会所",
+    "en": "clubhouse [ˈklʌbhaʊs]"
+  },
+  {
+    "word": "Viktualienmarkt",
+    "gender": "der",
+    "zh": "食品市场;集市",
+    "en": "food market [fuːd ˈmɑːkɪt];market [ˈmɑːkɪt]"
+  },
+  {
+    "word": "Volkstanzfreunde",
+    "gender": "die",
+    "zh": "民间舞蹈爱好者",
+    "en": "folk dance enthusiasts [foʊk dæns ɪnˈθuːziæsts]"
+  },
+  {
+    "word": "Zeitschriften",
+    "gender": "die",
+    "zh": "杂志",
+    "en": "magazines [ˈmæɡəziːnz]"
+  },
+  {
+    "word": "Zeitunglesen",
+    "gender": "das",
+    "zh": "读报纸",
+    "en": "reading the newspaper [ˈriːdɪŋ ðə ˈnuːzpeɪpər]"
+  },
+  {
+    "word": "Zukunftsfragen",
+    "gender": "die",
+    "zh": "未来问题",
+    "en": "future questions [ˈfjuːtʃər ˈkwɛstʃənz]"
+  },
+  {
+    "word": "Zumba",
+    "gender": "das",
+    "zh": "尊巴",
+    "en": "Zumba [ˈzʊmbə]"
+  }
+]

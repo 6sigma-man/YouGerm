@@ -1,0 +1,548 @@
+[
+  {
+    "word": "Abendessen",
+    "gender": "das",
+    "zh": "晚餐",
+    "en": "dinner [ˈdɪnə]; supper [ˈsʌpə]"
+  },
+  {
+    "word": "Anruf",
+    "gender": "der",
+    "zh": "来电；通话",
+    "en": "call [kɔːl]; phone call [fəʊn kɔːl]"
+  },
+  {
+    "word": "Apotheke",
+    "gender": "die",
+    "zh": "药店；药房",
+    "en": "pharmacy [ˈfɑːməsi]; chemist's [ˈkemɪsts]"
+  },
+  {
+    "word": "Arbeit",
+    "gender": "die",
+    "zh": "工作；劳动",
+    "en": "work [wɜːk]; job [dʒɒb]"
+  },
+  {
+    "word": "Arzthelferin",
+    "gender": "die",
+    "zh": "医生助理（女）",
+    "en": "medical assistant [ˈmedɪkl əˈsɪstənt]"
+  },
+  {
+    "word": "Assistent",
+    "gender": "der",
+    "zh": "助手；助理",
+    "en": "assistant [əˈsɪstənt]"
+  },
+  {
+    "word": "Autobahn",
+    "gender": "die",
+    "zh": "高速公路",
+    "en": "motorway [ˈməʊtəweɪ]; highway [ˈhaɪweɪ]"
+  },
+  {
+    "word": "Bank",
+    "gender": "die",
+    "zh": "银行",
+    "en": "bank [bæŋk]"
+  },
+  {
+    "word": "Beutel",
+    "gender": "der",
+    "zh": "袋子；包",
+    "en": "bag [bæɡ]; pouch [paʊtʃ]"
+  },
+  {
+    "word": "Brief",
+    "gender": "der",
+    "zh": "信；信件",
+    "en": "letter [ˈletə]"
+  },
+  {
+    "word": "Buffet",
+    "gender": "das",
+    "zh": "自助餐",
+    "en": "buffet [ˈbʊfeɪ]"
+  },
+  {
+    "word": "Chance",
+    "gender": "die",
+    "zh": "机会；可能性",
+    "en": "chance [tʃɑːns]; opportunity [ˌɒpəˈtjuːnəti]"
+  },
+  {
+    "word": "Dienstag",
+    "gender": "der",
+    "zh": "星期二",
+    "en": "Tuesday [ˈtjuːzdeɪ]"
+  },
+  {
+    "word": "Dienstagvormittag",
+    "gender": "der",
+    "zh": "周二上午",
+    "en": "Tuesday morning [ˈtjuːzdeɪ ˈmɔːnɪŋ]"
+  },
+  {
+    "word": "Donnerstag",
+    "gender": "der",
+    "zh": "星期四",
+    "en": "Thursday [ˈθɜːzdeɪ]"
+  },
+  {
+    "word": "Donnerstagnachmittag",
+    "gender": "der",
+    "zh": "周四下午",
+    "en": "Thursday afternoon [ˈθɜːzdeɪ ˌɑːftəˈnuːn]"
+  },
+  {
+    "word": "Dose",
+    "gender": "die",
+    "zh": "盒子；罐；剂量",
+    "en": "box [bɒks]; tin [tɪn]; dose [dəʊs]"
+  },
+  {
+    "word": "Dozent",
+    "gender": "der",
+    "zh": "讲师；大学教师",
+    "en": "lecturer [ˈlektʃərə]"
+  },
+  {
+    "word": "Ehepaar",
+    "gender": "das",
+    "zh": "夫妻；夫妇",
+    "en": "married couple [ˈmærid ˈkʌpl]"
+  },
+  {
+    "word": "Einwohner",
+    "gender": "der",
+    "zh": "居民；住户",
+    "en": "inhabitant [ɪnˈhæbɪtənt]; resident [ˈrezɪdənt]"
+  },
+  {
+    "word": "Erdbeeren",
+    "gender": "die",
+    "zh": "草莓（复数）",
+    "en": "strawberries [ˈstrɔːbəriz]"
+  },
+  {
+    "word": "Erdbeerkuchen",
+    "gender": "der",
+    "zh": "草莓蛋糕",
+    "en": "strawberry cake [ˈstrɔːbəri keɪk]"
+  },
+  {
+    "word": "Europäer",
+    "gender": "der",
+    "zh": "欧洲人",
+    "en": "European [ˌjʊərəˈpiːən]"
+  },
+  {
+    "word": "Finanzamt",
+    "gender": "das",
+    "zh": "税务局",
+    "en": "tax office [tæks ˈɒfɪs]"
+  },
+  {
+    "word": "Freitag",
+    "gender": "der",
+    "zh": "星期五",
+    "en": "Friday [ˈfraɪdeɪ]"
+  },
+  {
+    "word": "Freitagabend",
+    "gender": "der",
+    "zh": "周五晚上",
+    "en": "Friday evening [ˈfraɪdeɪ ˈiːvnɪŋ]"
+  },
+  {
+    "word": "Freundschaft",
+    "gender": "die",
+    "zh": "友谊",
+    "en": "friendship [ˈfrendʃɪp]"
+  },
+  {
+    "word": "Frühstück",
+    "gender": "das",
+    "zh": "早餐",
+    "en": "breakfast [ˈbrekfəst]"
+  },
+  {
+    "word": "Gelernte",
+    "gender": "der",
+    "zh": "熟练工人；受过培训的人",
+    "en": "skilled worker [skɪld ˈwɜːkə]"
+  },
+  {
+    "word": "Geschichte",
+    "gender": "die",
+    "zh": "历史；故事",
+    "en": "history [ˈhɪstri]; story [ˈstɔːri]"
+  },
+  {
+    "word": "Geschäft",
+    "gender": "das",
+    "zh": "商店；店铺；生意",
+    "en": "shop [ʃɒp]; business [ˈbɪznəs]"
+  },
+  {
+    "word": "Glas",
+    "gender": "das",
+    "zh": "玻璃；玻璃杯",
+    "en": "glass [ɡlɑːs]"
+  },
+  {
+    "word": "Gramm",
+    "gender": "das",
+    "zh": "克（重量单位）",
+    "en": "gram [ɡræm]"
+  },
+  {
+    "word": "Herr",
+    "gender": "der",
+    "zh": "先生；男士",
+    "en": "Mr [ˈmɪstə]; gentleman [ˈdʒentlmən]"
+  },
+  {
+    "word": "Herz",
+    "gender": "das",
+    "zh": "心；心脏",
+    "en": "heart [hɑːt]"
+  },
+  {
+    "word": "Meinung",
+    "gender": "die",
+    "zh": "意见；看法",
+    "en": "opinion [əˈpɪnjən]"
+  },
+  {
+    "word": "Mittag",
+    "gender": "der",
+    "zh": "中午",
+    "en": "noon [nuːn]; midday [ˈmɪddeɪ]"
+  },
+  {
+    "word": "Mittagessen",
+    "gender": "das",
+    "zh": "午餐",
+    "en": "lunch [lʌntʃ]"
+  },
+  {
+    "word": "Mittagspause",
+    "gender": "die",
+    "zh": "午休",
+    "en": "lunch break [lʌntʃ breɪk]"
+  },
+  {
+    "word": "Mittwoch",
+    "gender": "der",
+    "zh": "星期三",
+    "en": "Wednesday [ˈwenzdeɪ]"
+  },
+  {
+    "word": "Mittwochmittag",
+    "gender": "der",
+    "zh": "周三中午",
+    "en": "Wednesday noon [ˈwenzdeɪ nuːn]"
+  },
+  {
+    "word": "Mittwochnachmittag",
+    "gender": "der",
+    "zh": "周三下午",
+    "en": "Wednesday afternoon [ˈwenzdeɪ ˌɑːftəˈnuːn]"
+  },
+  {
+    "word": "Moldau",
+    "gender": "die",
+    "zh": "摩尔多瓦",
+    "en": "Moldova [mɒlˈdəʊvə]"
+  },
+  {
+    "word": "Mongolei",
+    "gender": "die",
+    "zh": "蒙古",
+    "en": "Mongolia [mɒŋˈɡəʊliə]"
+  },
+  {
+    "word": "Montag",
+    "gender": "der",
+    "zh": "星期一",
+    "en": "Monday [ˈmʌndeɪ]"
+  },
+  {
+    "word": "Montagmorgen",
+    "gender": "der",
+    "zh": "周一早晨",
+    "en": "Monday morning [ˈmʌndeɪ ˈmɔːnɪŋ]"
+  },
+  {
+    "word": "Montagnachmittag",
+    "gender": "der",
+    "zh": "周一下午",
+    "en": "Monday afternoon [ˈmʌndeɪ ˌɑːftəˈnuːn]"
+  },
+  {
+    "word": "Nachmittag",
+    "gender": "der",
+    "zh": "下午",
+    "en": "afternoon [ˌɑːftəˈnuːn]"
+  },
+  {
+    "word": "Nacht",
+    "gender": "die",
+    "zh": "夜里；夜晚",
+    "en": "night [naɪt]"
+  },
+  {
+    "word": "Niederlande",
+    "gender": "die",
+    "zh": "荷兰",
+    "en": "Netherlands [ˈneðələndz]"
+  },
+  {
+    "word": "Niger",
+    "gender": "der",
+    "zh": "尼日尔",
+    "en": "Niger [ˈniːʒeə]"
+  },
+  {
+    "word": "Oktoberfest",
+    "gender": "das",
+    "zh": "慕尼黑啤酒节",
+    "en": "Oktoberfest [ɒkˈtəʊbəfest]"
+  },
+  {
+    "word": "Opfer",
+    "gender": "das",
+    "zh": "牺牲品；受害者",
+    "en": "victim [ˈvɪktɪm]; sacrifice [ˈsækrɪfaɪs]"
+  },
+  {
+    "word": "Panne",
+    "gender": "die",
+    "zh": "（车辆）故障；抛锚",
+    "en": "breakdown [ˈbreɪkdaʊn]"
+  },
+  {
+    "word": "Party",
+    "gender": "die",
+    "zh": "派对；聚会",
+    "en": "party [ˈpɑːti]"
+  },
+  {
+    "word": "Philippinen",
+    "gender": "die",
+    "zh": "菲律宾",
+    "en": "Philippines [ˈfɪlɪpiːnz]"
+  },
+  {
+    "word": "Physik",
+    "gender": "die",
+    "zh": "物理学",
+    "en": "physics [ˈfɪzɪks]"
+  },
+  {
+    "word": "Praxis",
+    "gender": "die",
+    "zh": "（私人）诊所",
+    "en": "practice [ˈpræktɪs]; doctor's surgery [ˈdɒktəz ˈsɜːdʒəri]"
+  },
+  {
+    "word": "Rad",
+    "gender": "das",
+    "zh": "自行车；轮子",
+    "en": "bicycle [ˈbaɪsɪkl]; wheel [wiːl]"
+  },
+  {
+    "word": "Regens",
+    "gender": "der",
+    "zh": "雨（属格）",
+    "en": "rain (genitive) [reɪn]"
+  },
+  {
+    "word": "Republik",
+    "gender": "die",
+    "zh": "共和国",
+    "en": "republic [rɪˈpʌblɪk]"
+  },
+  {
+    "word": "Sache",
+    "gender": "die",
+    "zh": "事情；东西",
+    "en": "thing [θɪŋ]; matter [ˈmætə]"
+  },
+  {
+    "word": "Salomonen",
+    "gender": "die",
+    "zh": "所罗门群岛",
+    "en": "Solomon Islands [ˈsɒləmən ˈaɪləndz]"
+  },
+  {
+    "word": "Samstag",
+    "gender": "der",
+    "zh": "星期六",
+    "en": "Saturday [ˈsætədeɪ]"
+  },
+  {
+    "word": "Samstagabend",
+    "gender": "der",
+    "zh": "周六晚上",
+    "en": "Saturday evening [ˈsætədeɪ ˈiːvnɪŋ]"
+  },
+  {
+    "word": "Schwanz",
+    "gender": "der",
+    "zh": "尾巴",
+    "en": "tail [teɪl]"
+  },
+  {
+    "word": "Schweiz",
+    "gender": "die",
+    "zh": "瑞士",
+    "en": "Switzerland [ˈswɪtsələnd]"
+  },
+  {
+    "word": "Schwester",
+    "gender": "die",
+    "zh": "姐妹；姐姐；妹妹",
+    "en": "sister [ˈsɪstə]"
+  },
+  {
+    "word": "Schwimmbad",
+    "gender": "das",
+    "zh": "游泳馆；游泳池",
+    "en": "swimming pool [ˈswɪmɪŋ puːl]; lido [ˈliːdəʊ]"
+  },
+  {
+    "word": "Seiten",
+    "gender": "die",
+    "zh": "页；面；边（复数）",
+    "en": "pages [ˈpeɪdʒɪz]; sides [saɪdz]"
+  },
+  {
+    "word": "Slowakei",
+    "gender": "die",
+    "zh": "斯洛伐克",
+    "en": "Slovakia [sləʊˈvækiə]"
+  },
+  {
+    "word": "Sonne",
+    "gender": "die",
+    "zh": "太阳；阳光",
+    "en": "sun [sʌn]; sunshine [ˈsʌnʃaɪn]"
+  },
+  {
+    "word": "Sonntag",
+    "gender": "der",
+    "zh": "星期日",
+    "en": "Sunday [ˈsʌndeɪ]"
+  },
+  {
+    "word": "Spielzeug",
+    "gender": "das",
+    "zh": "玩具",
+    "en": "toy [tɔɪ]"
+  },
+  {
+    "word": "Sprechzeiten",
+    "gender": "die",
+    "zh": "问诊时间；接待时间",
+    "en": "consultation hours [ˌkɒnsəlˈteɪʃn ˈaʊəz]; office hours [ˈɒfɪs ˈaʊəz]"
+  },
+  {
+    "word": "Stau",
+    "gender": "der",
+    "zh": "堵车；交通堵塞",
+    "en": "traffic jam [ˈtræfɪk dʒæm]"
+  },
+  {
+    "word": "Stichwort",
+    "gender": "das",
+    "zh": "关键词；提示词",
+    "en": "keyword [ˈkiːwɜːd]; cue [kjuː]"
+  },
+  {
+    "word": "Sudan",
+    "gender": "der",
+    "zh": "苏丹",
+    "en": "Sudan [suːˈdɑːn]"
+  },
+  {
+    "word": "Tankstelle",
+    "gender": "die",
+    "zh": "加油站",
+    "en": "petrol station [ˈpetrəl ˈsteɪʃn]; gas station [ɡæs ˈsteɪʃn]"
+  },
+  {
+    "word": "Termin",
+    "gender": "der",
+    "zh": "预约；约见时间",
+    "en": "appointment [əˈpɔɪntmənt]"
+  },
+  {
+    "word": "Tschad",
+    "gender": "der",
+    "zh": "乍得",
+    "en": "Chad [tʃæd]"
+  },
+  {
+    "word": "Türkei",
+    "gender": "die",
+    "zh": "土耳其",
+    "en": "Turkey [ˈtɜːki]"
+  },
+  {
+    "word": "USA",
+    "gender": "die",
+    "zh": "美国",
+    "en": "USA [ˌjuːesˈeɪ]"
+  },
+  {
+    "word": "Ukraine",
+    "gender": "die",
+    "zh": "乌克兰",
+    "en": "Ukraine [juːˈkreɪn]"
+  },
+  {
+    "word": "Vereinigten Arabischen Emirate",
+    "gender": "die",
+    "zh": "阿拉伯联合酋长国",
+    "en": "United Arab Emirates [juˈnaɪtɪd ˈærəb ˈemɪrəts]"
+  },
+  {
+    "word": "Verspätung",
+    "gender": "die",
+    "zh": "迟到；晚点；延误",
+    "en": "delay [dɪˈleɪ]; lateness [ˈleɪtnəs]"
+  },
+  {
+    "word": "Volksrepublik",
+    "gender": "die",
+    "zh": "人民共和国",
+    "en": "people's republic [ˈpiːplz rɪˈpʌblɪk]"
+  },
+  {
+    "word": "Vormittag",
+    "gender": "der",
+    "zh": "上午",
+    "en": "morning [ˈmɔːnɪŋ]; late morning [leɪt ˈmɔːnɪŋ]"
+  },
+  {
+    "word": "Zahnarzt",
+    "gender": "der",
+    "zh": "牙医",
+    "en": "dentist [ˈdentɪst]"
+  },
+  {
+    "word": "Zentralafrikanische Republik",
+    "gender": "die",
+    "zh": "中非共和国",
+    "en": "Central African Republic [ˈsentrəl ˈæfrɪkən rɪˈpʌblɪk]"
+  },
+  {
+    "word": "Öffnungszeiten",
+    "gender": "die",
+    "zh": "营业时间；开放时间",
+    "en": "opening hours [ˈəʊpənɪŋ ˈaʊəz]"
+  }
+]

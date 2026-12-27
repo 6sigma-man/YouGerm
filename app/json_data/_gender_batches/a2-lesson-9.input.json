@@ -1,0 +1,260 @@
+[
+  {
+    "word": "Bahnsteig",
+    "gender": "der",
+    "zh": "站台;月台",
+    "en": "platform [ˈplætfɔːrm]"
+  },
+  {
+    "word": "Daumen",
+    "gender": "der",
+    "zh": "拇指",
+    "en": "thumb [θʌm]"
+  },
+  {
+    "word": "Ehegattin",
+    "gender": "die",
+    "zh": "妻子;配偶",
+    "en": "wife [waɪf]; spouse [spaʊs]"
+  },
+  {
+    "word": "Eigentümer",
+    "gender": "der",
+    "zh": "所有者;业主",
+    "en": "owner [ˈoʊnər]; proprietor [prəˈpraɪətər]"
+  },
+  {
+    "word": "Farbdesign",
+    "gender": "das",
+    "zh": "色彩设计",
+    "en": "color design [ˈkʌlər dɪˈzaɪn]"
+  },
+  {
+    "word": "Farbtrend",
+    "gender": "der",
+    "zh": "色彩趋势",
+    "en": "color trend [ˈkʌlər trɛnd]"
+  },
+  {
+    "word": "Feier",
+    "gender": "die",
+    "zh": "庆祝活动;派对",
+    "en": "celebration [ˌselɪˈbreɪʃn]; party [ˈpɑːrti]"
+  },
+  {
+    "word": "Gartenzwerg",
+    "gender": "der",
+    "zh": "花园侏儒",
+    "en": "garden gnome [ˈɡɑːrdn noʊm]"
+  },
+  {
+    "word": "Gartenzwergin",
+    "gender": "die",
+    "zh": "女花园侏儒",
+    "en": "female garden gnome [ˈfiːmeɪl ˈɡɑːrdn noʊm]"
+  },
+  {
+    "word": "Geocaching",
+    "gender": "das",
+    "zh": "地理寻宝",
+    "en": "geocaching [ˈdʒiːoʊˌkæʃɪŋ]"
+  },
+  {
+    "word": "Grafik",
+    "gender": "die",
+    "zh": "图形;图像",
+    "en": "graphic [ˈɡræfɪk]"
+  },
+  {
+    "word": "Industriedesigner",
+    "gender": "der",
+    "zh": "工业设计师",
+    "en": "industrial designer [ɪnˈdʌstriəl dɪˈzaɪnər]"
+  },
+  {
+    "word": "Internetbrowser",
+    "gender": "der",
+    "zh": "互联网浏览器",
+    "en": "internet browser [ˈɪntərnet ˈbraʊzər]"
+  },
+  {
+    "word": "Internetsprache",
+    "gender": "die",
+    "zh": "互联网语言",
+    "en": "internet language [ˈɪntərnet ˈlæŋɡwɪdʒ]"
+  },
+  {
+    "word": "Internetsurfer",
+    "gender": "der",
+    "zh": "网上冲浪者",
+    "en": "internet surfer [ˈɪntərnet ˈsɜːrfər]"
+  },
+  {
+    "word": "Kiste",
+    "gender": "die",
+    "zh": "箱子;盒子",
+    "en": "box [bɑːks]; crate [kreɪt]"
+  },
+  {
+    "word": "Koordinate",
+    "gender": "die",
+    "zh": "坐标",
+    "en": "coordinate [koʊˈɔːrdɪnət]"
+  },
+  {
+    "word": "Käufer",
+    "gender": "der",
+    "zh": "买家;购买者",
+    "en": "buyer [ˈbaɪər]; purchaser [ˈpɜːrtʃəsər]"
+  },
+  {
+    "word": "Käufergruppe",
+    "gender": "die",
+    "zh": "买家群体",
+    "en": "buyer group [ˈbaɪər ɡruːp]"
+  },
+  {
+    "word": "Laptop",
+    "gender": "der",
+    "zh": "笔记本电脑",
+    "en": "laptop [ˈlæptɑːp]"
+  },
+  {
+    "word": "Mediengestalter",
+    "gender": "der",
+    "zh": "媒体设计师",
+    "en": "media designer [ˈmiːdiə dɪˈzaɪnər]"
+  },
+  {
+    "word": "Nachbargarten",
+    "gender": "der",
+    "zh": "邻居的花园",
+    "en": "neighbor's garden [ˈneɪbərz ˈɡɑːrdn]"
+  },
+  {
+    "word": "Navigationsgerät",
+    "gender": "das",
+    "zh": "导航设备",
+    "en": "navigation device [ˌnævɪˈɡeɪʃn dɪˈvaɪs]"
+  },
+  {
+    "word": "Notizbuch",
+    "gender": "das",
+    "zh": "笔记本",
+    "en": "notebook [ˈnoʊtbʊk]"
+  },
+  {
+    "word": "Print",
+    "gender": "der",
+    "zh": "印刷;打印",
+    "en": "print [prɪnt]"
+  },
+  {
+    "word": "Reklamation",
+    "gender": "die",
+    "zh": "投诉;索赔",
+    "en": "complaint [kəmˈpleɪnt]; claim [kleɪm]"
+  },
+  {
+    "word": "Rolle",
+    "gender": "die",
+    "zh": "角色;卷",
+    "en": "role [roʊl]; roll [roʊl]"
+  },
+  {
+    "word": "Schatz",
+    "gender": "der",
+    "zh": "宝藏;宝贝",
+    "en": "treasure [ˈtreʒər]; darling [ˈdɑːrlɪŋ]"
+  },
+  {
+    "word": "Schlitten",
+    "gender": "der",
+    "zh": "雪橇",
+    "en": "sled [sled]; sleigh [sleɪ]"
+  },
+  {
+    "word": "Servieren",
+    "gender": "das",
+    "zh": "上菜;服务",
+    "en": "serving [ˈsɜːrvɪŋ]"
+  },
+  {
+    "word": "Skispringen",
+    "gender": "das",
+    "zh": "跳台滑雪",
+    "en": "ski jumping [skiː ˈdʒʌmpɪŋ]"
+  },
+  {
+    "word": "Suchmaschine",
+    "gender": "die",
+    "zh": "搜索引擎",
+    "en": "search engine [sɜːrtʃ ˈendʒɪn]"
+  },
+  {
+    "word": "Versteck",
+    "gender": "das",
+    "zh": "藏身之处;隐藏点",
+    "en": "hiding place [ˈhaɪdɪŋ pleɪs]"
+  },
+  {
+    "word": "Videofilmen",
+    "gender": "das",
+    "zh": "视频拍摄",
+    "en": "video filming [ˈvɪdioʊ ˈfɪlmɪŋ]"
+  },
+  {
+    "word": "Vorschlag",
+    "gender": "der",
+    "zh": "建议",
+    "en": "suggestion [səɡˈdʒestʃən]; proposal [prəˈpoʊzl]"
+  },
+  {
+    "word": "Web",
+    "gender": "das",
+    "zh": "万维网;网络",
+    "en": "web [web]"
+  },
+  {
+    "word": "Webdesigner",
+    "gender": "der",
+    "zh": "网页设计师",
+    "en": "web designer [web dɪˈzaɪnər]"
+  },
+  {
+    "word": "Weltreise",
+    "gender": "die",
+    "zh": "环球旅行",
+    "en": "trip around the world [trɪp əˈraʊnd ðə wɜːrld]"
+  },
+  {
+    "word": "Werbeagentur",
+    "gender": "die",
+    "zh": "广告公司",
+    "en": "advertising agency [ˈædvərtaɪzɪŋ ˈeɪdʒənsi]"
+  },
+  {
+    "word": "Wut",
+    "gender": "die",
+    "zh": "愤怒",
+    "en": "anger [ˈæŋɡər]; rage [reɪdʒ]"
+  },
+  {
+    "word": "Zeichnung",
+    "gender": "die",
+    "zh": "图画;图纸",
+    "en": "drawing [ˈdrɔːɪŋ]; sketch [sketʃ]"
+  },
+  {
+    "word": "Zwerg",
+    "gender": "der",
+    "zh": "侏儒;矮人",
+    "en": "dwarf [dwɔːrf]; gnome [noʊm]"
+  },
+  {
+    "word": "Zwergendame",
+    "gender": "die",
+    "zh": "侏儒女士",
+    "en": "dwarf lady [dwɔːrf ˈleɪdi]"
+  }
+]

@@ -1,0 +1,674 @@
+[
+  {
+    "word": "Anforderung",
+    "gender": "die",
+    "zh": "要求",
+    "en": "requirement [rɪˈkwaɪərmənt]"
+  },
+  {
+    "word": "Apfelstrudel",
+    "gender": "der",
+    "zh": "苹果卷",
+    "en": "apple strudel [ˈæpəl ˈstruːdəl]"
+  },
+  {
+    "word": "Aprikose",
+    "gender": "die",
+    "zh": "杏子",
+    "en": "apricot [ˈeɪprɪkɑːt]"
+  },
+  {
+    "word": "Barelle",
+    "gender": "die",
+    "zh": "杏子（瑞士德语）",
+    "en": "apricot [ˈeɪprɪkɑːt]"
+  },
+  {
+    "word": "Basilikum",
+    "gender": "das",
+    "zh": "罗勒",
+    "en": "basil [ˈbæzəl]"
+  },
+  {
+    "word": "Bauernbratwurst",
+    "gender": "die",
+    "zh": "农家烤香肠",
+    "en": "farmer's bratwurst [ˈfɑːrmərz ˈbrætwɜːrst]"
+  },
+  {
+    "word": "Bohne",
+    "gender": "die",
+    "zh": "豆角",
+    "en": "bean [biːn]"
+  },
+  {
+    "word": "Braten",
+    "gender": "der",
+    "zh": "烤肉",
+    "en": "roast [roʊst]"
+  },
+  {
+    "word": "Bratkartoffel",
+    "gender": "die",
+    "zh": "煎土豆",
+    "en": "fried potato [fraɪd pəˈteɪtoʊ]"
+  },
+  {
+    "word": "Burger",
+    "gender": "der",
+    "zh": "汉堡",
+    "en": "burger [ˈbɜːrɡər]"
+  },
+  {
+    "word": "Catering",
+    "gender": "das",
+    "zh": "餐饮服务",
+    "en": "catering [ˈkeɪtərɪŋ]"
+  },
+  {
+    "word": "Champignon",
+    "gender": "der",
+    "zh": "蘑菇",
+    "en": "mushroom [ˈmʌʃruːm]"
+  },
+  {
+    "word": "Deutschkenntnis",
+    "gender": "die",
+    "zh": "德语知识",
+    "en": "knowledge of German [ˈnɑlɪdʒ əv ˈdʒɜːrmən]"
+  },
+  {
+    "word": "Eglifilet",
+    "gender": "das",
+    "zh": "鲈鱼排",
+    "en": "perch fillet [pɜːrtʃ ˈfɪlɪt]"
+  },
+  {
+    "word": "Eiernockerl",
+    "gender": "das",
+    "zh": "蛋面疙瘩",
+    "en": "egg dumpling [ɛɡ ˈdʌmplɪŋ]"
+  },
+  {
+    "word": "Eisbergsalat",
+    "gender": "der",
+    "zh": "结球生菜",
+    "en": "iceberg lettuce [ˈaɪsbɜːrɡ ˈlɛtɪs]"
+  },
+  {
+    "word": "Erdapfel",
+    "gender": "der",
+    "zh": "土豆（奥地利方言）",
+    "en": "potato [pəˈteɪtoʊ]"
+  },
+  {
+    "word": "Erdbeer",
+    "gender": "die",
+    "zh": "草莓",
+    "en": "strawberry [ˈstrɔːberi]"
+  },
+  {
+    "word": "Erdäpfelsalat",
+    "gender": "der",
+    "zh": "土豆沙拉（奥地利方言）",
+    "en": "potato salad [pəˈteɪtoʊ ˈsæləd]"
+  },
+  {
+    "word": "Faschiertes",
+    "gender": "das",
+    "zh": "肉末（奥地利方言）",
+    "en": "minced meat [mɪnst miːt]"
+  },
+  {
+    "word": "Flexibilität",
+    "gender": "die",
+    "zh": "灵活性",
+    "en": "flexibility [ˌflɛksəˈbɪləti]"
+  },
+  {
+    "word": "Forelle",
+    "gender": "die",
+    "zh": "鳟鱼",
+    "en": "trout [traʊt]"
+  },
+  {
+    "word": "Früchte",
+    "gender": "die",
+    "zh": "水果",
+    "en": "fruits [fruːts]"
+  },
+  {
+    "word": "Früchten",
+    "gender": "die",
+    "zh": "水果（第三格复数）",
+    "en": "fruits [fruːts]"
+  },
+  {
+    "word": "Führerschein",
+    "gender": "der",
+    "zh": "驾驶证",
+    "en": "driver's license [ˈdraɪvərz ˈlaɪsəns]"
+  },
+  {
+    "word": "Gericht",
+    "gender": "das",
+    "zh": "菜肴",
+    "en": "dish [dɪʃ]"
+  },
+  {
+    "word": "Ghackets",
+    "gender": "das",
+    "zh": "肉末（瑞士德语）",
+    "en": "minced meat [mɪnst miːt]"
+  },
+  {
+    "word": "Glace",
+    "gender": "die",
+    "zh": "冰淇淋（瑞士德语）",
+    "en": "ice cream [aɪs kriːm]"
+  },
+  {
+    "word": "Großküche",
+    "gender": "die",
+    "zh": "大型厨房",
+    "en": "large kitchen [lɑːrdʒ ˈkɪtʃən]"
+  },
+  {
+    "word": "Hackfleisch",
+    "gender": "das",
+    "zh": "肉末",
+    "en": "minced meat [mɪnst miːt]"
+  },
+  {
+    "word": "Haerdoepfel",
+    "gender": "der",
+    "zh": "土豆（瑞士德语）",
+    "en": "potato [pəˈteɪtoʊ]"
+  },
+  {
+    "word": "Handschuh",
+    "gender": "der",
+    "zh": "手套",
+    "en": "glove [ɡlʌv]"
+  },
+  {
+    "word": "Hauptspeise",
+    "gender": "die",
+    "zh": "主菜",
+    "en": "main course [meɪn kɔːrs]"
+  },
+  {
+    "word": "Hauptspiisä",
+    "gender": "die",
+    "zh": "主菜（瑞士德语）",
+    "en": "main courses [meɪn kɔːrsɪz]"
+  },
+  {
+    "word": "Hendl",
+    "gender": "das",
+    "zh": "鸡（巴伐利亚/奥地利方言）",
+    "en": "chicken [ˈtʃɪkɪn]"
+  },
+  {
+    "word": "Hygienevorschrift",
+    "gender": "die",
+    "zh": "卫生规定",
+    "en": "hygiene regulation [ˈhaɪdʒiːn ˌrɛɡjəˈleɪʃən]"
+  },
+  {
+    "word": "Höchsttemperatur",
+    "gender": "die",
+    "zh": "最高温度",
+    "en": "maximum temperature [ˈmæksɪməm ˈtɛmpərətʃər]"
+  },
+  {
+    "word": "Instrument",
+    "gender": "das",
+    "zh": "器械",
+    "en": "instrument [ˈɪnstrəmənt]"
+  },
+  {
+    "word": "Kalbspätzli",
+    "gender": "das",
+    "zh": "小牛肉面疙瘩",
+    "en": "veal gnocchi [viːl ˈnɑːki]"
+  },
+  {
+    "word": "Kartoffelsalat",
+    "gender": "der",
+    "zh": "土豆沙拉",
+    "en": "potato salad [pəˈteɪtoʊ ˈsæləd]"
+  },
+  {
+    "word": "Kartoffelsuppe",
+    "gender": "die",
+    "zh": "土豆汤",
+    "en": "potato soup [pəˈteɪtoʊ suːp]"
+  },
+  {
+    "word": "Kloß",
+    "gender": "der",
+    "zh": "面团子",
+    "en": "dumpling [ˈdʌmplɪŋ]"
+  },
+  {
+    "word": "Knödel",
+    "gender": "der",
+    "zh": "面团子",
+    "en": "dumpling [ˈdʌmplɪŋ]"
+  },
+  {
+    "word": "Krankenpfleger",
+    "gender": "der",
+    "zh": "护士",
+    "en": "nurse [nɜːrs]"
+  },
+  {
+    "word": "Kraut",
+    "gender": "das",
+    "zh": "酸菜",
+    "en": "cabbage [ˈkæbɪdʒ]"
+  },
+  {
+    "word": "Käsebrötchen",
+    "gender": "das",
+    "zh": "奶酪面包",
+    "en": "cheese roll [tʃiːz roʊl]"
+  },
+  {
+    "word": "Käsekuchen",
+    "gender": "der",
+    "zh": "奶酪蛋糕",
+    "en": "cheesecake [ˈtʃiːzkeɪk]"
+  },
+  {
+    "word": "Kümmelbraten",
+    "gender": "der",
+    "zh": "葛缕子烤肉",
+    "en": "caraway roast [ˈkærəweɪ roʊst]"
+  },
+  {
+    "word": "Lebensmittel",
+    "gender": "das",
+    "zh": "食品",
+    "en": "food [fuːd]"
+  },
+  {
+    "word": "Lärm",
+    "gender": "der",
+    "zh": "噪音",
+    "en": "noise [nɔɪz]"
+  },
+  {
+    "word": "Marille",
+    "gender": "die",
+    "zh": "杏子（奥地利方言）",
+    "en": "apricot [ˈeɪprɪkɑːt]"
+  },
+  {
+    "word": "Menü",
+    "gender": "das",
+    "zh": "菜单",
+    "en": "menu [ˈmɛnjuː]"
+  },
+  {
+    "word": "Mischsalat",
+    "gender": "der",
+    "zh": "什锦沙拉",
+    "en": "mixed salad [mɪkst ˈsæləd]"
+  },
+  {
+    "word": "Mix",
+    "gender": "der",
+    "zh": "混合物",
+    "en": "mix [mɪks]"
+  },
+  {
+    "word": "Morchelcrèmesuppe",
+    "gender": "die",
+    "zh": "羊肚菌奶油汤",
+    "en": "morel cream soup [məˈrɛl kriːm suːp]"
+  },
+  {
+    "word": "Mütze",
+    "gender": "die",
+    "zh": "帽子",
+    "en": "beanie [ˈbiːni]"
+  },
+  {
+    "word": "Nachspeise",
+    "gender": "die",
+    "zh": "甜点",
+    "en": "dessert [dɪˈzɜːrt]"
+  },
+  {
+    "word": "Operation",
+    "gender": "die",
+    "zh": "手术",
+    "en": "surgery [ˈsɜːrdʒəri]"
+  },
+  {
+    "word": "Parmesan",
+    "gender": "der",
+    "zh": "帕尔马干酪",
+    "en": "Parmesan [ˈpɑːrməzɑːn]"
+  },
+  {
+    "word": "Patientin",
+    "gender": "die",
+    "zh": "女病人",
+    "en": "female patient [ˈfiːmeɪl ˈpeɪʃənt]"
+  },
+  {
+    "word": "Pesto",
+    "gender": "das",
+    "zh": "青酱",
+    "en": "pesto [ˈpɛstoʊ]"
+  },
+  {
+    "word": "Pfeffersauce",
+    "gender": "die",
+    "zh": "胡椒酱",
+    "en": "pepper sauce [ˈpɛpər sɔːs]"
+  },
+  {
+    "word": "Pflegeheim",
+    "gender": "das",
+    "zh": "养老院",
+    "en": "nursing home [ˈnɜːrsɪŋ hoʊm]"
+  },
+  {
+    "word": "Pizzafahrer",
+    "gender": "der",
+    "zh": "披萨外送员",
+    "en": "pizza delivery driver [ˈpiːtsə dɪˈlɪvəri ˈdraɪvər]"
+  },
+  {
+    "word": "Plan",
+    "gender": "der",
+    "zh": "计划",
+    "en": "plan [plæn]"
+  },
+  {
+    "word": "Poulet",
+    "gender": "das",
+    "zh": "鸡（瑞士德语）",
+    "en": "chicken [ˈtʃɪkɪn]"
+  },
+  {
+    "word": "Pouletbruststreifen",
+    "gender": "der",
+    "zh": "鸡胸肉条",
+    "en": "chicken breast strip [ˈtʃɪkɪn brɛst strɪp]"
+  },
+  {
+    "word": "Püree",
+    "gender": "das",
+    "zh": "土豆泥",
+    "en": "mashed potatoes [mæʃt pəˈteɪtoʊz]"
+  },
+  {
+    "word": "Quarkkuchen",
+    "gender": "der",
+    "zh": "凝乳蛋糕",
+    "en": "quark cake [kwɑːrk keɪk]"
+  },
+  {
+    "word": "Rahmsauce",
+    "gender": "die",
+    "zh": "奶油酱",
+    "en": "cream sauce [kriːm sɔːs]"
+  },
+  {
+    "word": "Rindergeschnetzeltes",
+    "gender": "das",
+    "zh": "蘑菇汁牛肉",
+    "en": "sliced beef with mushrooms [slaɪst biːf wɪð ˈmʌʃruːmz]"
+  },
+  {
+    "word": "Roomboy",
+    "gender": "der",
+    "zh": "客房男服务员",
+    "en": "roomboy [ˈruːmbɔɪ]"
+  },
+  {
+    "word": "Rösti",
+    "gender": "die",
+    "zh": "瑞士土豆饼",
+    "en": "hash browns [hæʃ braʊnz]"
+  },
+  {
+    "word": "Salatteller",
+    "gender": "der",
+    "zh": "沙拉拼盘",
+    "en": "salad plate [ˈsæləd pleɪt]"
+  },
+  {
+    "word": "Sauerbraten",
+    "gender": "der",
+    "zh": "酸味烤牛肉",
+    "en": "sauerbraten [ˈzaʊərˌbrɑːtən]"
+  },
+  {
+    "word": "Schafkäsetascherl",
+    "gender": "das",
+    "zh": "羊奶酪饺子",
+    "en": "sheep cheese pocket [ʃiːp tʃiːz ˈpɑːkɪt]"
+  },
+  {
+    "word": "Schicht",
+    "gender": "die",
+    "zh": "班次",
+    "en": "shift [ʃɪft]"
+  },
+  {
+    "word": "Schichtbetrieb",
+    "gender": "der",
+    "zh": "轮班工作",
+    "en": "shift work [ʃɪft wɜːrk]"
+  },
+  {
+    "word": "Schinkenbrötchen",
+    "gender": "das",
+    "zh": "火腿面包",
+    "en": "ham roll [hæm roʊl]"
+  },
+  {
+    "word": "Schneefall",
+    "gender": "der",
+    "zh": "降雪",
+    "en": "snowfall [ˈsnoʊfɔːl]"
+  },
+  {
+    "word": "Schweinefilet",
+    "gender": "das",
+    "zh": "猪里脊",
+    "en": "pork fillet [pɔːrk ˈfɪlɪt]"
+  },
+  {
+    "word": "Schweinssteak",
+    "gender": "das",
+    "zh": "猪排",
+    "en": "pork steak [pɔːrk steɪk]"
+  },
+  {
+    "word": "Semmel",
+    "gender": "die",
+    "zh": "小面包（巴伐利亚方言）",
+    "en": "roll [roʊl]"
+  },
+  {
+    "word": "Spinat",
+    "gender": "der",
+    "zh": "菠菜",
+    "en": "spinach [ˈspɪnɪtʃ]"
+  },
+  {
+    "word": "Station",
+    "gender": "die",
+    "zh": "病区",
+    "en": "ward [wɔːrd]"
+  },
+  {
+    "word": "Steuer",
+    "gender": "die",
+    "zh": "税",
+    "en": "tax [tæks]"
+  },
+  {
+    "word": "Süessi",
+    "gender": "das",
+    "zh": "甜点（瑞士德语）",
+    "en": "dessert [dɪˈzɜːrt]"
+  },
+  {
+    "word": "Tartarsauce",
+    "gender": "die",
+    "zh": "塔塔酱",
+    "en": "tartar sauce [ˈtɑːrtər sɔːs]"
+  },
+  {
+    "word": "Temperatur",
+    "gender": "die",
+    "zh": "温度",
+    "en": "temperature [ˈtɛmpərətʃər]"
+  },
+  {
+    "word": "Thonsalat",
+    "gender": "der",
+    "zh": "金枪鱼沙拉",
+    "en": "tuna salad [ˈtuːnə ˈsæləd]"
+  },
+  {
+    "word": "Tier",
+    "gender": "das",
+    "zh": "动物",
+    "en": "animal [ˈænɪml]"
+  },
+  {
+    "word": "Topfenkuchen",
+    "gender": "der",
+    "zh": "凝乳蛋糕（奥地利方言）",
+    "en": "quark cake [kwɑːrk keɪk]"
+  },
+  {
+    "word": "Trinkgeld",
+    "gender": "das",
+    "zh": "小费",
+    "en": "tip [tɪp]"
+  },
+  {
+    "word": "Tröimli",
+    "gender": "das",
+    "zh": "梦（瑞士德语）",
+    "en": "dream [driːm]"
+  },
+  {
+    "word": "Untersuchung",
+    "gender": "die",
+    "zh": "检查",
+    "en": "examination [ɪɡˌzæməˈneɪʃən]"
+  },
+  {
+    "word": "Vanilleeis",
+    "gender": "das",
+    "zh": "香草冰淇淋",
+    "en": "vanilla ice cream [vəˈnɪlə aɪs kriːm]"
+  },
+  {
+    "word": "Vater",
+    "gender": "der",
+    "zh": "父亲",
+    "en": "father [ˈfɑːðər]"
+  },
+  {
+    "word": "Vogel",
+    "gender": "der",
+    "zh": "鸟",
+    "en": "bird [bɜːrd]"
+  },
+  {
+    "word": "Voraussetzung",
+    "gender": "die",
+    "zh": "前提条件",
+    "en": "prerequisite [ˌpriːˈrɛkwəzɪt]"
+  },
+  {
+    "word": "Vorspeise",
+    "gender": "die",
+    "zh": "前菜",
+    "en": "starter [ˈstɑːrtər]"
+  },
+  {
+    "word": "Vorspiisä",
+    "gender": "die",
+    "zh": "前菜（瑞士德语）",
+    "en": "starters [ˈstɑːrtərz]"
+  },
+  {
+    "word": "Vögel",
+    "gender": "die",
+    "zh": "鸟",
+    "en": "birds [bɜːrdz]"
+  },
+  {
+    "word": "Weggli",
+    "gender": "das",
+    "zh": "小面包（瑞士德语）",
+    "en": "roll [roʊl]"
+  },
+  {
+    "word": "Wienerschnitzel",
+    "gender": "das",
+    "zh": "维也纳炸牛排",
+    "en": "Wiener schnitzel [ˈviːnər ˈʃnɪtsəl]"
+  },
+  {
+    "word": "Winterjacke",
+    "gender": "die",
+    "zh": "冬季夹克",
+    "en": "winter jacket [ˈwɪntər ˈdʒækɪt]"
+  },
+  {
+    "word": "Winterkleidung",
+    "gender": "die",
+    "zh": "冬装",
+    "en": "winter clothing [ˈwɪntər ˈkloʊðɪŋ]"
+  },
+  {
+    "word": "Wintermantel",
+    "gender": "der",
+    "zh": "冬季大衣",
+    "en": "winter coat [ˈwɪntər koʊt]"
+  },
+  {
+    "word": "Würstel",
+    "gender": "das",
+    "zh": "香肠（奥地利方言）",
+    "en": "sausage [ˈsɔːsɪdʒ]"
+  },
+  {
+    "word": "Zimmermädchen",
+    "gender": "das",
+    "zh": "客房女服务员",
+    "en": "chambermaid [ˈtʃeɪmbərmeɪd]"
+  },
+  {
+    "word": "Zitroneneis",
+    "gender": "das",
+    "zh": "柠檬冰淇淋",
+    "en": "lemon ice cream [ˈlɛmən aɪs kriːm]"
+  },
+  {
+    "word": "Zucchini",
+    "gender": "die",
+    "zh": "西葫芦",
+    "en": "zucchini [zuˈkiːni]"
+  },
+  {
+    "word": "Zwiebelsauce",
+    "gender": "die",
+    "zh": "洋葱酱",
+    "en": "onion sauce [ˈʌnjən sɔːs]"
+  }
+]

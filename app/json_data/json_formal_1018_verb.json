@@ -1,0 +1,1406 @@
+[
+  {
+    "german_word": "hören",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈhøːʁən]",
+    "meaning_zh": "听",
+    "meaning_en": "to hear [tu: hɪə]; to listen [tu: ˈlɪsn̩]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gehört [ɡəˈhøːɐ̯t]",
+    "third_person_singular_present": "hört",
+    "third_person_singular_past": "hörte",
+    "original_format": "hören [ˈhøːʁən]",
+    "example": {
+      "de": "Ich höre jeden Abend Musik.",
+      "phonetic": "[ɪç ˈhøːʁə ˈjeːdən ˈaːbn̩t muˈziːk]",
+      "zh": "我每天晚上听音乐。",
+      "en": "I listen to music every evening."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "höre [ˈhøːʁə]",
+        "du": "hörst [høːɐ̯st]",
+        "er_es_sie": "hört [høːɐ̯t]",
+        "ihr": "hört [høːɐ̯t]",
+        "wir_sie_Sie": "hören [ˈhøːʁən]"
+      },
+      "past": {
+        "ich": "hörte [ˈhøːɐ̯tə]",
+        "du": "hörtest [ˈhøːɐ̯təst]",
+        "er_es_sie": "hörte [ˈhøːɐ̯tə]",
+        "ihr": "hörtet [ˈhøːɐ̯tət]",
+        "wir_sie_Sie": "hörten [ˈhøːɐ̯tən]"
+      }
+    }
+  },
+  {
+    "german_word": "markieren",
+    "module": "a1-start-in-german",
+    "phonetic": "[maʁˈkiːʁən]",
+    "meaning_zh": "标记",
+    "meaning_en": "to mark [tu: mɑːk]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "markiert [maʁˈkiːɐ̯t]",
+    "third_person_singular_present": "markiert",
+    "third_person_singular_past": "markierte",
+    "original_format": "markieren [maʁˈkiːʁən]",
+    "example": {
+      "de": "Markieren Sie die Verben im Text.",
+      "phonetic": "[maʁˈkiːʁən ziː diː ˈvɛʁbn̩ ɪm tɛkst]",
+      "zh": "请在文中标出动词。",
+      "en": "Mark the verbs in the text."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "markiere [maʁˈkiːʁə]",
+        "du": "markierst [maʁˈkiːɐ̯st]",
+        "er_es_sie": "markiert [maʁˈkiːɐ̯t]",
+        "ihr": "markiert [maʁˈkiːɐ̯t]",
+        "wir_sie_Sie": "markieren [maʁˈkiːʁən]"
+      },
+      "past": {
+        "ich": "markierte [maʁˈkiːɐ̯tə]",
+        "du": "markiertest [maʁˈkiːɐ̯təst]",
+        "er_es_sie": "markierte [maʁˈkiːɐ̯tə]",
+        "ihr": "markiertet [maʁˈkiːɐ̯tət]",
+        "wir_sie_Sie": "markierten [maʁˈkiːɐ̯tən]"
+      }
+    }
+  },
+  {
+    "german_word": "verbinden",
+    "module": "a1-start-in-german",
+    "phonetic": "[fɛɐ̯ˈbɪndən]",
+    "meaning_zh": "连接；包扎",
+    "meaning_en": "to connect [tu: kəˈnekt]; to bandage [tu: ˈbændɪdʒ]",
+    "verb_type": "strong",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "verbunden [fɛɐ̯ˈbʊndn̩]",
+    "third_person_singular_present": "verbindet",
+    "third_person_singular_past": "verband",
+    "original_format": "verbinden [fɛɐ̯ˈbɪndən]",
+    "example": {
+      "de": "Bitte verbinden Sie die Wörter mit den passenden Bildern.",
+      "phonetic": "[ˈbɪtə fɛɐ̯ˈbɪndən ziː diː ˈvœʁtɐ mɪt deːn ˈpasn̩dən ˈbɪldɐn]",
+      "zh": "请把单词和相应的图片连起来。",
+      "en": "Please connect the words with the matching pictures."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "verbinde [fɛɐ̯ˈbɪndə]",
+        "du": "verbindest [fɛɐ̯ˈbɪndəst]",
+        "er_es_sie": "verbindet [fɛɐ̯ˈbɪndət]",
+        "ihr": "verbindet [fɛɐ̯ˈbɪndət]",
+        "wir_sie_Sie": "verbinden [fɛɐ̯ˈbɪndən]"
+      },
+      "past": {
+        "ich": "verband [fɛɐ̯ˈbant]",
+        "du": "verbandest [fɛɐ̯ˈbandəst]",
+        "er_es_sie": "verband [fɛɐ̯ˈbant]",
+        "ihr": "verbandet [fɛɐ̯ˈbandət]",
+        "wir_sie_Sie": "verbanden [fɛɐ̯ˈbandən]"
+      }
+    }
+  },
+  {
+    "german_word": "antworten",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈantvɔʁtn̩]",
+    "meaning_zh": "回答",
+    "meaning_en": "to answer [tu: ˈɑːnsə]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "geantwortet [ɡəˈʔantvɔʁtət]",
+    "third_person_singular_present": "antwortet",
+    "third_person_singular_past": "antwortete",
+    "original_format": "antworten [ˈantvɔʁtn̩]",
+    "example": {
+      "de": "Er hat richtig geantwortet.",
+      "phonetic": "[eːɐ̯ hat ˈʁɪçtɪç ɡəˈʔantvɔʁtət]",
+      "zh": "他回答正确了。",
+      "en": "He answered correctly."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "antworte [ˈantvɔʁtə]",
+        "du": "antwortest [ˈantvɔʁtəst]",
+        "er_es_sie": "antwortet [ˈantvɔʁtət]",
+        "ihr": "antwortet [ˈantvɔʁtət]",
+        "wir_sie_Sie": "antworten [ˈantvɔʁtn̩]"
+      },
+      "past": {
+        "ich": "antwortete [ˈantvɔʁtətə]",
+        "du": "antwortetest [ˈantvɔʁtətəst]",
+        "er_es_sie": "antwortete [ˈantvɔʁtətə]",
+        "ihr": "antwortetet [ˈantvɔʁtətət]",
+        "wir_sie_Sie": "antworteten [ˈantvɔʁtətən]"
+      }
+    }
+  },
+  {
+    "german_word": "ordnen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈɔʁdnən]",
+    "meaning_zh": "排列；整理",
+    "meaning_en": "to arrange [tu: əˈreɪndʒ]; to organize [tu: ˈɔːɡənaɪz]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "geordnet [ɡəˈʔɔʁdnət]",
+    "third_person_singular_present": "ordnet",
+    "third_person_singular_past": "ordnete",
+    "original_format": "ordnen [ˈɔʁdnən]",
+    "example": {
+      "de": "Ordnen Sie die Wörter alphabetisch.",
+      "phonetic": "[ˈɔʁdnən ziː diː ˈvœʁtɐ alfaˈbeːtɪʃ]",
+      "zh": "请按字母顺序排列这些单词。",
+      "en": "Arrange the words alphabetically."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "ordne [ˈɔʁdnə]",
+        "du": "ordnest [ˈɔʁdnəst]",
+        "er_es_sie": "ordnet [ˈɔʁdnət]",
+        "ihr": "ordnet [ˈɔʁdnət]",
+        "wir_sie_Sie": "ordnen [ˈɔʁdnən]"
+      },
+      "past": {
+        "ich": "ordnete [ˈɔʁdnətə]",
+        "du": "ordnetest [ˈɔʁdnətəst]",
+        "er_es_sie": "ordnete [ˈɔʁdnətə]",
+        "ihr": "ordnetet [ˈɔʁdnətət]",
+        "wir_sie_Sie": "ordneten [ˈɔʁdnətən]"
+      }
+    }
+  },
+  {
+    "german_word": "lernen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈlɛʁnən]",
+    "meaning_zh": "学习",
+    "meaning_en": "to learn [tu: lɜːn]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gelernt [ɡəˈlɛʁnt]",
+    "third_person_singular_present": "lernt",
+    "third_person_singular_past": "lernte",
+    "original_format": "lernen [ˈlɛʁnən]",
+    "example": {
+      "de": "Wir lernen zusammen Deutsch.",
+      "phonetic": "[viːɐ̯ ˈlɛʁnən tsuˈzamən dɔɪ̯tʃ]",
+      "zh": "我们一起学德语。",
+      "en": "We learn German together."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "lerne [ˈlɛʁnə]",
+        "du": "lernst [lɛʁnst]",
+        "er_es_sie": "lernt [lɛʁnt]",
+        "ihr": "lernt [lɛʁnt]",
+        "wir_sie_Sie": "lernen [ˈlɛʁnən]"
+      },
+      "past": {
+        "ich": "lernte [ˈlɛʁntə]",
+        "du": "lerntest [ˈlɛʁntəst]",
+        "er_es_sie": "lernte [ˈlɛʁntə]",
+        "ihr": "lerntet [ˈlɛʁntət]",
+        "wir_sie_Sie": "lernten [ˈlɛʁntən]"
+      }
+    }
+  },
+  {
+    "german_word": "sehen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈzeːən]",
+    "meaning_zh": "看见",
+    "meaning_en": "to see [tu: siː]",
+    "verb_type": "strong",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gesehen [ɡəˈzeːən]",
+    "third_person_singular_present": "sieht",
+    "third_person_singular_past": "sah",
+    "original_format": "sehen [ˈzeːən]",
+    "example": {
+      "de": "Siehst du den Mann dort?",
+      "phonetic": "[ziːst duː deːn man dɔʁt]",
+      "zh": "你看见那边那个男人了吗？",
+      "en": "Do you see the man over there?"
+    },
+    "conjugation": {
+      "present": {
+        "ich": "sehe [ˈzeːə]",
+        "du": "siehst [ziːst]",
+        "er_es_sie": "sieht [ziːt]",
+        "ihr": "seht [zeːt]",
+        "wir_sie_Sie": "sehen [ˈzeːən]"
+      },
+      "past": {
+        "ich": "sah [zaː]",
+        "du": "sahst [zaːst]",
+        "er_es_sie": "sah [zaː]",
+        "ihr": "saht [zaːt]",
+        "wir_sie_Sie": "sahen [ˈzaːən]"
+      }
+    }
+  },
+  {
+    "german_word": "vorstellen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈfoːɐ̯ʃtɛlən]",
+    "meaning_zh": "介绍；想象",
+    "meaning_en": "to introduce [tu: ˌɪntrəˈdjuːs]; to imagine [tu: ɪˈmædʒɪn]",
+    "verb_type": "weak",
+    "separable": true,
+    "auxiliary": "haben",
+    "past_participle": "vorgestellt [ˈfoːɐ̯ɡəʃtɛlt]",
+    "third_person_singular_present": "stellt vor",
+    "third_person_singular_past": "stellte vor",
+    "original_format": "vorstellen [ˈfoːɐ̯ʃtɛlən]",
+    "example": {
+      "de": "Stellen Sie sich bitte kurz vor.",
+      "phonetic": "[ˈʃtɛlən ziː zɪç ˈbɪtə kʊʁts foːɐ̯]",
+      "zh": "请您简要介绍一下自己。",
+      "en": "Please introduce yourself briefly."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "stelle vor [ˈʃtɛlə foːɐ̯]",
+        "du": "stellst vor [ʃtɛlst foːɐ̯]",
+        "er_es_sie": "stellt vor [ʃtɛlt foːɐ̯]",
+        "ihr": "stellt vor [ʃtɛlt foːɐ̯]",
+        "wir_sie_Sie": "stellen vor [ˈʃtɛlən foːɐ̯]"
+      },
+      "past": {
+        "ich": "stellte vor [ˈʃtɛltə foːɐ̯]",
+        "du": "stelltest vor [ˈʃtɛltəst foːɐ̯]",
+        "er_es_sie": "stellte vor [ˈʃtɛltə foːɐ̯]",
+        "ihr": "stelltet vor [ˈʃtɛltət foːɐ̯]",
+        "wir_sie_Sie": "stellten vor [ˈʃtɛltən foːɐ̯]"
+      }
+    }
+  },
+  {
+    "german_word": "ergänzen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ɛɐ̯ˈɡɛnt͡sn̩]",
+    "meaning_zh": "补充",
+    "meaning_en": "to complete [tu: kəmˈpliːt]; to supplement [tu: ˈsʌplɪment]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "ergänzt [ɛɐ̯ˈɡɛnt͡st]",
+    "third_person_singular_present": "ergänzt",
+    "third_person_singular_past": "ergänzte",
+    "original_format": "ergänzen [ɛɐ̯ˈɡɛnt͡sn̩]",
+    "example": {
+      "de": "Ergänzen Sie die Sätze mit den richtigen Wörtern.",
+      "phonetic": "[ɛɐ̯ˈɡɛnt͡sn̩ ziː diː ˈzɛtsə mɪt deːn ˈʁɪçtɪɡn̩ ˈvœʁtɐn]",
+      "zh": "请用正确的单词补全句子。",
+      "en": "Complete the sentences with the correct words."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "ergänze [ɛɐ̯ˈɡɛnt͡sə]",
+        "du": "ergänzt [ɛɐ̯ˈɡɛnt͡st]",
+        "er_es_sie": "ergänzt [ɛɐ̯ˈɡɛnt͡st]",
+        "ihr": "ergänzt [ɛɐ̯ˈɡɛnt͡st]",
+        "wir_sie_Sie": "ergänzen [ɛɐ̯ˈɡɛnt͡sn̩]"
+      },
+      "past": {
+        "ich": "ergänzte [ɛɐ̯ˈɡɛnt͡stə]",
+        "du": "ergänztest [ɛɐ̯ˈɡɛnt͡stəst]",
+        "er_es_sie": "ergänzte [ɛɐ̯ˈɡɛnt͡stə]",
+        "ihr": "ergänztet [ɛɐ̯ˈɡɛnt͡stət]",
+        "wir_sie_Sie": "ergänzten [ɛɐ̯ˈɡɛnt͡stən]"
+      }
+    }
+  },
+  {
+    "german_word": "üben",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈyːbn̩]",
+    "meaning_zh": "练习",
+    "meaning_en": "to practise [tu: ˈpræktɪs]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "geübt [ɡəˈyːpt]",
+    "third_person_singular_present": "übt",
+    "third_person_singular_past": "übte",
+    "original_format": "üben [ˈyːbn̩]",
+    "example": {
+      "de": "Wir üben jeden Tag Grammatik.",
+      "phonetic": "[viːɐ̯ ˈyːbn̩ ˈjeːdən taːk ɡʁaˈmatɪk]",
+      "zh": "我们每天练习语法。",
+      "en": "We practise grammar every day."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "übe [ˈyːbə]",
+        "du": "übst [yːpst]",
+        "er_es_sie": "übt [yːpt]",
+        "ihr": "übt [yːpt]",
+        "wir_sie_Sie": "üben [ˈyːbn̩]"
+      },
+      "past": {
+        "ich": "übte [ˈyːptə]",
+        "du": "übtest [ˈyːptəst]",
+        "er_es_sie": "übte [ˈyːptə]",
+        "ihr": "übtet [ˈyːptət]",
+        "wir_sie_Sie": "übten [ˈyːptən]"
+      }
+    }
+  },
+  {
+    "german_word": "schreiben",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈʃʁaɪ̯bn̩]",
+    "meaning_zh": "写",
+    "meaning_en": "to write [tu: raɪt]",
+    "verb_type": "strong",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "geschrieben [ɡəˈʃʁiːbn̩]",
+    "third_person_singular_present": "schreibt",
+    "third_person_singular_past": "schrieb",
+    "original_format": "schreiben [ˈʃʁaɪ̯bn̩]",
+    "example": {
+      "de": "Schreiben Sie die Sätze ins Heft.",
+      "phonetic": "[ˈʃʁaɪ̯bn̩ ziː diː ˈzɛtsə ɪns hɛft]",
+      "zh": "请把句子写在练习本上。",
+      "en": "Write the sentences in your exercise book."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "schreibe [ˈʃʁaɪ̯bə]",
+        "du": "schreibst [ʃʁaɪ̯pst]",
+        "er_es_sie": "schreibt [ʃʁaɪ̯pt]",
+        "ihr": "schreibt [ʃʁaɪ̯pt]",
+        "wir_sie_Sie": "schreiben [ˈʃʁaɪ̯bn̩]"
+      },
+      "past": {
+        "ich": "schrieb [ʃʁiːp]",
+        "du": "schriebst [ʃʁiːpst]",
+        "er_es_sie": "schrieb [ʃʁiːp]",
+        "ihr": "schriebt [ʃʁiːpt]",
+        "wir_sie_Sie": "schrieben [ˈʃʁiːbn̩]"
+      }
+    }
+  },
+  {
+    "german_word": "anschreiben",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈanˌʃʁaɪ̯bn̩]",
+    "meaning_zh": "写；给……写信；记在账上",
+    "meaning_en": "to write down [tu: raɪt daʊn]; to write to [tu: raɪt tu:]; to charge on account [tu: tʃɑːdʒ ɒn əˈkaʊnt]",
+    "verb_type": "strong",
+    "separable": true,
+    "auxiliary": "haben",
+    "past_participle": "angeschrieben [ˈanɡəʃʁiːbn̩]",
+    "third_person_singular_present": "schreibt an",
+    "third_person_singular_past": "schrieb an",
+    "original_format": "anschreiben [ˈanˌʃʁaɪ̯bn̩]",
+    "example": {
+      "de": "Der Lehrer schrieb eine Aufgabe an.",
+      "phonetic": "[deːɐ ˈleːʁɐ ʃʁiːp ˈaɪ̯nə ˈaʊ̯fɡaːbə an]",
+      "zh": "老师把一道题写在黑板上。",
+      "en": "The teacher wrote a task on the board."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "schreibe an [ˈʃʁaɪ̯bə an]",
+        "du": "schreibst an [ˈʃʁaɪ̯pst an]",
+        "er_es_sie": "schreibt an [ˈʃʁaɪ̯pt an]",
+        "ihr": "schreibt an [ˈʃʁaɪ̯pt an]",
+        "wir_sie_Sie": "schreiben an [ˈʃʁaɪ̯bn̩ an]"
+      },
+      "past": {
+        "ich": "schrieb an [ʃʁiːp an]",
+        "du": "schriebst an [ʃʁiːpst an]",
+        "er_es_sie": "schrieb an [ʃʁiːp an]",
+        "ihr": "schriebt an [ʃʁiːpt an]",
+        "wir_sie_Sie": "schrieben an [ˈʃʁiːbn̩ an]"
+      }
+    }
+  },
+  {
+    "german_word": "buchstabieren",
+    "module": "a1-start-in-german",
+    "phonetic": "[buːxʃtaˈbiːʁən]",
+    "meaning_zh": "拼写",
+    "meaning_en": "to spell [tu: spel]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "buchstabiert [buːxʃtaˈbiːɐ̯t]",
+    "third_person_singular_present": "buchstabiert",
+    "third_person_singular_past": "buchstabierte",
+    "original_format": "buchstabieren [buːxʃtaˈbiːʁən]",
+    "example": {
+      "de": "Buchstabieren Sie bitte Ihren Namen.",
+      "phonetic": "[buːxʃtaˈbiːʁən ziː ˈbɪtə ˈiːʁən ˈnaːmən]",
+      "zh": "请拼写您的名字。",
+      "en": "Please spell your name."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "buchstabiere [buːxʃtaˈbiːʁə]",
+        "du": "buchstabierst [buːxʃtaˈbiːɐ̯st]",
+        "er_es_sie": "buchstabiert [buːxʃtaˈbiːɐ̯t]",
+        "ihr": "buchstabiert [buːxʃtaˈbiːɐ̯t]",
+        "wir_sie_Sie": "buchstabieren [buːxʃtaˈbiːʁən]"
+      },
+      "past": {
+        "ich": "buchstabierte [buːxʃtaˈbiːɐ̯tə]",
+        "du": "buchstabiertest [buːxʃtaˈbiːɐ̯təst]",
+        "er_es_sie": "buchstabierte [buːxʃtaˈbiːɐ̯tə]",
+        "ihr": "buchstabiertet [buːxʃtaˈbiːɐ̯tət]",
+        "wir_sie_Sie": "buchstabierten [buːxʃtaˈbiːɐ̯tən]"
+      }
+    }
+  },
+  {
+    "german_word": "passen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈpasn̩]",
+    "meaning_zh": "适合；相配",
+    "meaning_en": "to fit [tu: fɪt]; to match [tu: mætʃ]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gepasst [ɡəˈpast]",
+    "third_person_singular_present": "passt",
+    "third_person_singular_past": "passte",
+    "original_format": "passen [ˈpasn̩]",
+    "example": {
+      "de": "Welche Wörter passen zu welchen Bildern?",
+      "phonetic": "[ˈvɛlçə ˈvœʁtɐ ˈpasn̩ tsuː ˈvɛlçn̩ ˈbɪldɐn]",
+      "zh": "哪些单词适合哪些图片？",
+      "en": "Which words match which pictures?"
+    },
+    "conjugation": {
+      "present": {
+        "ich": "passe [ˈpasə]",
+        "du": "passt [past]",
+        "er_es_sie": "passt [past]",
+        "ihr": "passt [past]",
+        "wir_sie_Sie": "passen [ˈpasn̩]"
+      },
+      "past": {
+        "ich": "passte [ˈpastə]",
+        "du": "passtest [ˈpastəst]",
+        "er_es_sie": "passte [ˈpastə]",
+        "ihr": "passtet [ˈpastət]",
+        "wir_sie_Sie": "passten [ˈpastən]"
+      }
+    }
+  },
+  {
+    "german_word": "sammeln",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈzaml̩n]",
+    "meaning_zh": "收集",
+    "meaning_en": "to collect [tu: kəˈlekt]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gesammelt [ɡəˈzaml̩t]",
+    "third_person_singular_present": "sammelt",
+    "third_person_singular_past": "sammelte",
+    "original_format": "sammeln [ˈzaml̩n]",
+    "example": {
+      "de": "Wir sammeln Wörter zu einem Thema.",
+      "phonetic": "[viːɐ̯ ˈzaml̩n ˈvœʁtɐ tsuː ˈaɪ̯nəm ˈteːma]",
+      "zh": "我们收集某个主题的词汇。",
+      "en": "We collect words on a topic."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "sammle [ˈzamlə]",
+        "du": "sammelst [ˈzaml̩st]",
+        "er_es_sie": "sammelt [ˈzaml̩t]",
+        "ihr": "sammelt [ˈzaml̩t]",
+        "wir_sie_Sie": "sammeln [ˈzaml̩n]"
+      },
+      "past": {
+        "ich": "sammelte [ˈzaml̩tə]",
+        "du": "sammeltest [ˈzaml̩təst]",
+        "er_es_sie": "sammelte [ˈzaml̩tə]",
+        "ihr": "sammeltet [ˈzaml̩tət]",
+        "wir_sie_Sie": "sammelten [ˈzaml̩tən]"
+      }
+    }
+  },
+  {
+    "german_word": "freut",
+    "module": "a1-start-in-german",
+    "phonetic": "[fʁɔʏ̯t]",
+    "meaning_zh": "使高兴；感到高兴（freuen 的第三人称单数现在时）",
+    "meaning_en": "pleases [ˈpliːzɪz]; is glad [ɪz ɡlæd] (third person singular present of freuen)",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gefreut [ɡəˈfʁɔʏ̯t]",
+    "third_person_singular_present": "freut",
+    "third_person_singular_past": "freute",
+    "original_format": "freuen [ˈfʁɔʏ̯ən]",
+    "example": {
+      "de": "Es freut mich, Sie kennenzulernen.",
+      "phonetic": "[ɛs fʁɔʏ̯t mɪç ziː ˈkɛnənˌtsuːlɛʁnən]",
+      "zh": "很高兴认识您。",
+      "en": "I am pleased to meet you."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "freue [ˈfʁɔʏ̯ə]",
+        "du": "freust [fʁɔʏ̯st]",
+        "er_es_sie": "freut [fʁɔʏ̯t]",
+        "ihr": "freut [fʁɔʏ̯t]",
+        "wir_sie_Sie": "freuen [ˈfʁɔʏ̯ən]"
+      },
+      "past": {
+        "ich": "freute [ˈfʁɔʏ̯tə]",
+        "du": "freutest [ˈfʁɔʏ̯təst]",
+        "er_es_sie": "freute [ˈfʁɔʏ̯tə]",
+        "ihr": "freutet [ˈfʁɔʏ̯tət]",
+        "wir_sie_Sie": "freuten [ˈfʁɔʏ̯tən]"
+      }
+    }
+  },
+  {
+    "german_word": "gehen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈɡeːən]",
+    "meaning_zh": "走；去",
+    "meaning_en": "to go [tu: ɡəʊ]; to walk [tu: wɔːk]",
+    "verb_type": "strong",
+    "separable": false,
+    "auxiliary": "sein",
+    "past_participle": "gegangen [ɡəˈɡaŋən]",
+    "third_person_singular_present": "geht",
+    "third_person_singular_past": "ging",
+    "original_format": "gehen [ˈɡeːən]",
+    "example": {
+      "de": "Ich gehe nach Hause.",
+      "phonetic": "[ɪç ˈɡeːə naːx ˈhaʊzə]",
+      "zh": "我回家。",
+      "en": "I am going home."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "gehe [ˈɡeːə]",
+        "du": "gehst [ɡeːst]",
+        "er_es_sie": "geht [ɡeːt]",
+        "ihr": "geht [ɡeːt]",
+        "wir_sie_Sie": "gehen [ˈɡeːən]"
+      },
+      "past": {
+        "ich": "ging [ɡɪŋ]",
+        "du": "gingst [ɡɪŋst]",
+        "er_es_sie": "ging [ɡɪŋ]",
+        "ihr": "gingt [ɡɪŋt]",
+        "wir_sie_Sie": "gingen [ˈɡɪŋən]"
+      }
+    }
+  },
+  {
+    "german_word": "fahren",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈfaːʁən]",
+    "meaning_zh": "驾驶；行驶；乘车；前往",
+    "meaning_en": "to drive [tu: draɪv]; to travel [tu: ˈtrævl̩]; to go [tu: ɡəʊ]",
+    "verb_type": "strong",
+    "separable": false,
+    "auxiliary": "sein",
+    "past_participle": "gefahren [ɡəˈfaːʁən]",
+    "third_person_singular_present": "fährt",
+    "third_person_singular_past": "fuhr",
+    "original_format": "fahren [ˈfaːʁən]",
+    "example": {
+      "de": "Er fährt nach München.",
+      "phonetic": "[eːɐ̯ fɛːɐ̯t naːx ˈmʏnçn̩]",
+      "zh": "他开车去慕尼黑。",
+      "en": "He is driving to Munich."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "fahre [ˈfaːʁə]",
+        "du": "fährst [fɛːɐ̯st]",
+        "er_es_sie": "fährt [fɛːɐ̯t]",
+        "ihr": "fahrt [faːɐ̯t]",
+        "wir_sie_Sie": "fahren [ˈfaːʁən]"
+      },
+      "past": {
+        "ich": "fuhr [fuːɐ̯]",
+        "du": "fuhrst [fuːɐ̯st]",
+        "er_es_sie": "fuhr [fuːɐ̯]",
+        "ihr": "fuhrt [fuːɐ̯t]",
+        "wir_sie_Sie": "fuhren [ˈfuːʁən]"
+      }
+    }
+  },
+  {
+    "german_word": "studieren",
+    "module": "a1-start-in-german",
+    "phonetic": "[ʃtuˈdiːʁən]",
+    "meaning_zh": "上大学；攻读专业；仔细研究",
+    "meaning_en": "to study [tu: ˈstʌdi]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "studiert [ʃtuˈdiːɐ̯t]",
+    "third_person_singular_present": "studiert",
+    "third_person_singular_past": "studierte",
+    "original_format": "studieren [ʃtuˈdiːʁən]",
+    "example": {
+      "de": "Ich studiere Maschinenbau in München.",
+      "phonetic": "[ɪç ʃtuˈdiːʁə maˈʃiːnənbaʊ̯ ɪn ˈmʏnçn̩]",
+      "zh": "我在慕尼黑学机械制造。",
+      "en": "I study mechanical engineering in Munich."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "studiere [ʃtuˈdiːʁə]",
+        "du": "studierst [ʃtuˈdiːɐ̯st]",
+        "er_es_sie": "studiert [ʃtuˈdiːɐ̯t]",
+        "ihr": "studiert [ʃtuˈdiːɐ̯t]",
+        "wir_sie_Sie": "studieren [ʃtuˈdiːʁən]"
+      },
+      "past": {
+        "ich": "studierte [ʃtuˈdiːɐ̯tə]",
+        "du": "studiertest [ʃtuˈdiːɐ̯təst]",
+        "er_es_sie": "studierte [ʃtuˈdiːɐ̯tə]",
+        "ihr": "studiertet [ʃtuˈdiːɐ̯tət]",
+        "wir_sie_Sie": "studierten [ʃtuˈdiːɐ̯tən]"
+      }
+    }
+  },
+  {
+    "german_word": "warten",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈvaʁtn̩]",
+    "meaning_zh": "等待",
+    "meaning_en": "to wait [tu: weɪt]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gewartet [ɡəˈvaʁtət]",
+    "third_person_singular_present": "wartet",
+    "third_person_singular_past": "wartete",
+    "original_format": "warten [ˈvaʁtn̩]",
+    "example": {
+      "de": "Ich warte auf den Bus.",
+      "phonetic": "[ɪç ˈvaʁtə aʊ̯f deːn bʊs]",
+      "zh": "我在等公交车。",
+      "en": "I am waiting for the bus."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "warte [ˈvaʁtə]",
+        "du": "wartest [ˈvaʁtəst]",
+        "er_es_sie": "wartet [ˈvaʁtət]",
+        "ihr": "wartet [ˈvaʁtət]",
+        "wir_sie_Sie": "warten [ˈvaʁtn̩]"
+      },
+      "past": {
+        "ich": "wartete [ˈvaʁtətə]",
+        "du": "wartetest [ˈvaʁtətəst]",
+        "er_es_sie": "wartete [ˈvaʁtətə]",
+        "ihr": "wartetet [ˈvaʁtətət]",
+        "wir_sie_Sie": "warteten [ˈvaʁtətən]"
+      }
+    }
+  },
+  {
+    "german_word": "bilden",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈbɪldn̩]",
+    "meaning_zh": "构成；形成；教育",
+    "meaning_en": "to form [tu: fɔːm]; to educate [tu: ˈedʒukeɪt]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gebildet [ɡəˈbɪldət]",
+    "third_person_singular_present": "bildet",
+    "third_person_singular_past": "bildete",
+    "original_format": "bilden [ˈbɪldn̩]",
+    "example": {
+      "de": "Reisen bildet junge Menschen.",
+      "phonetic": "[ˈʁaɪ̯zn̩ ˈbɪldət ˈjʊŋə ˈmɛnʃn̩]",
+      "zh": "旅行能教育年轻人。",
+      "en": "Travelling educates young people."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "bilde [ˈbɪldə]",
+        "du": "bildest [ˈbɪldəst]",
+        "er_es_sie": "bildet [ˈbɪldət]",
+        "ihr": "bildet [ˈbɪldət]",
+        "wir_sie_Sie": "bilden [ˈbɪldn̩]"
+      },
+      "past": {
+        "ich": "bildete [ˈbɪldətə]",
+        "du": "bildetest [ˈbɪldətəst]",
+        "er_es_sie": "bildete [ˈbɪldətə]",
+        "ihr": "bildetet [ˈbɪldətət]",
+        "wir_sie_Sie": "bildeten [ˈbɪldətən]"
+      }
+    }
+  },
+  {
+    "german_word": "öffnen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈœfnən]",
+    "meaning_zh": "打开",
+    "meaning_en": "to open [tu: ˈəʊpən]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "geöffnet [ɡəˈʔœfnət]",
+    "third_person_singular_present": "öffnet",
+    "third_person_singular_past": "öffnete",
+    "original_format": "öffnen [ˈœfnən]",
+    "example": {
+      "de": "Er öffnet die Tür.",
+      "phonetic": "[eːɐ̯ ˈœfnət diː tyːɐ̯]",
+      "zh": "他打开门。",
+      "en": "He opens the door."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "öffne [ˈœfnə]",
+        "du": "öffnest [ˈœfnəst]",
+        "er_es_sie": "öffnet [ˈœfnət]",
+        "ihr": "öffnet [ˈœfnət]",
+        "wir_sie_Sie": "öffnen [ˈœfnən]"
+      },
+      "past": {
+        "ich": "öffnete [ˈœfnətə]",
+        "du": "öffnetest [ˈœfnətəst]",
+        "er_es_sie": "öffnete [ˈœfnətə]",
+        "ihr": "öffnetet [ˈœfnətət]",
+        "wir_sie_Sie": "öffneten [ˈœfnətən]"
+      }
+    }
+  },
+  {
+    "german_word": "zeichnen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈt͡saɪ̯çnən]",
+    "meaning_zh": "绘画；素描；签名",
+    "meaning_en": "to draw [tu: drɔː]; to sign [tu: saɪn]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gezeichnet [ɡəˈt͡saɪ̯çnət]",
+    "third_person_singular_present": "zeichnet",
+    "third_person_singular_past": "zeichnete",
+    "original_format": "zeichnen [ˈt͡saɪ̯çnən]",
+    "example": {
+      "de": "Sie zeichnet ein Haus.",
+      "phonetic": "[ziː ˈt͡saɪ̯çnət aɪ̯n haʊs]",
+      "zh": "她画了一座房子。",
+      "en": "She is drawing a house."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "zeichne [ˈt͡saɪ̯çnə]",
+        "du": "zeichnest [ˈt͡saɪ̯çnəst]",
+        "er_es_sie": "zeichnet [ˈt͡saɪ̯çnət]",
+        "ihr": "zeichnet [ˈt͡saɪ̯çnət]",
+        "wir_sie_Sie": "zeichnen [ˈt͡saɪ̯çnən]"
+      },
+      "past": {
+        "ich": "zeichnete [ˈt͡saɪ̯çnətə]",
+        "du": "zeichnetest [ˈt͡saɪ̯çnətəst]",
+        "er_es_sie": "zeichnete [ˈt͡saɪ̯çnətə]",
+        "ihr": "zeichnetet [ˈt͡saɪ̯çnətət]",
+        "wir_sie_Sie": "zeichneten [ˈt͡saɪ̯çnətən]"
+      }
+    }
+  },
+  {
+    "german_word": "sein",
+    "module": "a1-start-in-german",
+    "phonetic": "[zaɪ̯n]",
+    "meaning_zh": "是；存在",
+    "meaning_en": "to be [tu: biː]",
+    "verb_type": "strong",
+    "separable": false,
+    "auxiliary": "sein",
+    "past_participle": "gewesen [ɡəˈveːzn̩]",
+    "third_person_singular_present": "ist",
+    "third_person_singular_past": "war",
+    "original_format": "sein [zaɪ̯n]",
+    "example": {
+      "de": "Deine Antwort ist richtig.",
+      "phonetic": "[ˈdaɪ̯nə ˈantvɔʁt ɪst ˈʁɪçtɪç]",
+      "zh": "你的答案是正确的。",
+      "en": "Your answer is correct."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "bin [bɪn]",
+        "du": "bist [bɪst]",
+        "er_es_sie": "ist [ɪst]",
+        "ihr": "seid [zaɪ̯t]",
+        "wir_sie_Sie": "sind [zɪnt]"
+      },
+      "past": {
+        "ich": "war [vaːɐ̯]",
+        "du": "warst [vaːɐ̯st]",
+        "er_es_sie": "war [vaːɐ̯]",
+        "ihr": "wart [vaːɐ̯t]",
+        "wir_sie_Sie": "waren [ˈvaːʁən]"
+      }
+    }
+  },
+  {
+    "german_word": "wissen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈvɪsn̩]",
+    "meaning_zh": "知道；了解",
+    "meaning_en": "to know [tu: nəʊ]",
+    "verb_type": "mixed",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gewusst [ɡəˈvʊst]",
+    "third_person_singular_present": "weiß",
+    "third_person_singular_past": "wusste",
+    "original_format": "wissen [ˈvɪsn̩]",
+    "example": {
+      "de": "Jeder weiß das.",
+      "phonetic": "[ˈjeːdɐ vaɪ̯s das]",
+      "zh": "每个人都知道这件事。",
+      "en": "Everyone knows that."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "weiß [vaɪ̯s]",
+        "du": "weißt [vaɪ̯st]",
+        "er_es_sie": "weiß [vaɪ̯s]",
+        "ihr": "wisst [vɪst]",
+        "wir_sie_Sie": "wissen [ˈvɪsn̩]"
+      },
+      "past": {
+        "ich": "wusste [ˈvʊstə]",
+        "du": "wusstest [ˈvʊstəst]",
+        "er_es_sie": "wusste [ˈvʊstə]",
+        "ihr": "wusstet [ˈvʊstət]",
+        "wir_sie_Sie": "wussten [ˈvʊstən]"
+      }
+    }
+  },
+  {
+    "german_word": "werden",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈveːɐ̯dn̩]",
+    "meaning_zh": "变成；成为；将",
+    "meaning_en": "to become [tu: bɪˈkʌm]; will [wɪl]",
+    "verb_type": "strong",
+    "separable": false,
+    "auxiliary": "sein",
+    "past_participle": "geworden [ɡəˈvɔʁdn̩]",
+    "third_person_singular_present": "wird",
+    "third_person_singular_past": "wurde",
+    "original_format": "werden [ˈveːɐ̯dn̩]",
+    "example": {
+      "de": "Es wird kalt.",
+      "phonetic": "[ɛs vɪʁt kalt]",
+      "zh": "天气变冷了。",
+      "en": "It is getting cold."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "werde [ˈveːɐ̯də]",
+        "du": "wirst [vɪʁst]",
+        "er_es_sie": "wird [vɪʁt]",
+        "ihr": "werdet [ˈveːɐ̯dət]",
+        "wir_sie_Sie": "werden [ˈveːɐ̯dn̩]"
+      },
+      "past": {
+        "ich": "wurde [ˈvʊʁdə]",
+        "du": "wurdest [ˈvʊʁdəst]",
+        "er_es_sie": "wurde [ˈvʊʁdə]",
+        "ihr": "wurdet [ˈvʊʁdət]",
+        "wir_sie_Sie": "wurden [ˈvʊʁdən]"
+      }
+    }
+  },
+  {
+    "german_word": "arbeiten",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈaʁbaɪ̯tn̩]",
+    "meaning_zh": "工作；劳动；运行",
+    "meaning_en": "to work [tu: wɜːk]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gearbeitet [ɡəˈʔaʁbaɪ̯tət]",
+    "third_person_singular_present": "arbeitet",
+    "third_person_singular_past": "arbeitete",
+    "original_format": "arbeiten [ˈaʁbaɪ̯tn̩]",
+    "example": {
+      "de": "Ich arbeite in einem Büro.",
+      "phonetic": "[ɪç ˈaʁbaɪ̯tə ɪn ˈaɪ̯nəm byˈʁoː]",
+      "zh": "我在办公室工作。",
+      "en": "I work in an office."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "arbeite [ˈaʁbaɪ̯tə]",
+        "du": "arbeitest [ˈaʁbaɪ̯təst]",
+        "er_es_sie": "arbeitet [ˈaʁbaɪ̯tət]",
+        "ihr": "arbeitet [ˈaʁbaɪ̯tət]",
+        "wir_sie_Sie": "arbeiten [ˈaʁbaɪ̯tn̩]"
+      },
+      "past": {
+        "ich": "arbeitete [ˈaʁbaɪ̯tətə]",
+        "du": "arbeitetest [ˈaʁbaɪ̯tətəst]",
+        "er_es_sie": "arbeitete [ˈaʁbaɪ̯tətə]",
+        "ihr": "arbeitetet [ˈaʁbaɪ̯tətət]",
+        "wir_sie_Sie": "arbeiteten [ˈaʁbaɪ̯tətən]"
+      }
+    }
+  },
+  {
+    "german_word": "suchen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈzuːxn̩]",
+    "meaning_zh": "寻找；搜寻",
+    "meaning_en": "to look for [tu: lʊk fɔː]; to search [tu: sɜːtʃ]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gesucht [ɡəˈzuːxt]",
+    "third_person_singular_present": "sucht",
+    "third_person_singular_past": "suchte",
+    "original_format": "suchen [ˈzuːxn̩]",
+    "example": {
+      "de": "Ich suche einen Koffer.",
+      "phonetic": "[ɪç ˈzuːxə ˈaɪ̯nən ˈkɔfɐ]",
+      "zh": "我在找一个箱子。",
+      "en": "I am looking for a suitcase."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "suche [ˈzuːxə]",
+        "du": "suchst [zuːxst]",
+        "er_es_sie": "sucht [zuːxt]",
+        "ihr": "sucht [zuːxt]",
+        "wir_sie_Sie": "suchen [ˈzuːxn̩]"
+      },
+      "past": {
+        "ich": "suchte [ˈzuːxtə]",
+        "du": "suchtest [ˈzuːxtəst]",
+        "er_es_sie": "suchte [ˈzuːxtə]",
+        "ihr": "suchtet [ˈzuːxtət]",
+        "wir_sie_Sie": "suchten [ˈzuːxtən]"
+      }
+    }
+  },
+  {
+    "german_word": "wohnen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈvoːnən]",
+    "meaning_zh": "居住；住",
+    "meaning_en": "to live [tu: lɪv]; to reside [tu: rɪˈzaɪd]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gewohnt [ɡəˈvoːnt]",
+    "third_person_singular_present": "wohnt",
+    "third_person_singular_past": "wohnte",
+    "original_format": "wohnen [ˈvoːnən]",
+    "example": {
+      "de": "Er wohnt in Guilin.",
+      "phonetic": "[eːɐ̯ voːnt ɪn ɡu̯iˈliːn]",
+      "zh": "他住在桂林。",
+      "en": "He lives in Guilin."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "wohne [ˈvoːnə]",
+        "du": "wohnst [voːnst]",
+        "er_es_sie": "wohnt [voːnt]",
+        "ihr": "wohnt [voːnt]",
+        "wir_sie_Sie": "wohnen [ˈvoːnən]"
+      },
+      "past": {
+        "ich": "wohnte [ˈvoːntə]",
+        "du": "wohntest [ˈvoːntəst]",
+        "er_es_sie": "wohnte [ˈvoːntə]",
+        "ihr": "wohntet [ˈvoːntət]",
+        "wir_sie_Sie": "wohnten [ˈvoːntən]"
+      }
+    }
+  },
+  {
+    "german_word": "kaufen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈkaʊ̯fn̩]",
+    "meaning_zh": "购买；买",
+    "meaning_en": "to buy [tu: baɪ]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gekauft [ɡəˈkaʊ̯ft]",
+    "third_person_singular_present": "kauft",
+    "third_person_singular_past": "kaufte",
+    "original_format": "kaufen [ˈkaʊ̯fn̩]",
+    "example": {
+      "de": "Was kauft die Mutter?",
+      "phonetic": "[vas kaʊ̯ft diː ˈmʊtɐ]",
+      "zh": "妈妈在买什么？",
+      "en": "What is the mother buying?"
+    },
+    "conjugation": {
+      "present": {
+        "ich": "kaufe [ˈkaʊ̯fə]",
+        "du": "kaufst [kaʊ̯fst]",
+        "er_es_sie": "kauft [kaʊ̯ft]",
+        "ihr": "kauft [kaʊ̯ft]",
+        "wir_sie_Sie": "kaufen [ˈkaʊ̯fn̩]"
+      },
+      "past": {
+        "ich": "kaufte [ˈkaʊ̯ftə]",
+        "du": "kauftest [ˈkaʊ̯ftəst]",
+        "er_es_sie": "kaufte [ˈkaʊ̯ftə]",
+        "ihr": "kauftet [ˈkaʊ̯ftət]",
+        "wir_sie_Sie": "kauften [ˈkaʊ̯ftən]"
+      }
+    }
+  },
+  {
+    "german_word": "machen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈmaxn̩]",
+    "meaning_zh": "做；干；制作",
+    "meaning_en": "to do [tu: duː]; to make [tu: meɪk]",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gemacht [ɡəˈmaxt]",
+    "third_person_singular_present": "macht",
+    "third_person_singular_past": "machte",
+    "original_format": "machen [ˈmaxn̩]",
+    "example": {
+      "de": "Was machst du hier?",
+      "phonetic": "[vas maxt duː hiːɐ̯]",
+      "zh": "你在这里做什么？",
+      "en": "What are you doing here?"
+    },
+    "conjugation": {
+      "present": {
+        "ich": "mache [ˈmaxə]",
+        "du": "machst [maxst]",
+        "er_es_sie": "macht [maxt]",
+        "ihr": "macht [maxt]",
+        "wir_sie_Sie": "machen [ˈmaxn̩]"
+      },
+      "past": {
+        "ich": "machte [ˈmaxtə]",
+        "du": "machtest [ˈmaxtəst]",
+        "er_es_sie": "machte [ˈmaxtə]",
+        "ihr": "machtet [ˈmaxtət]",
+        "wir_sie_Sie": "machten [ˈmaxtən]"
+      }
+    }
+  },
+  {
+    "german_word": "mag",
+    "module": "a1-start-in-german",
+    "phonetic": "[maːk]",
+    "meaning_zh": "喜欢（mögen 的第一/三人称单数现在时）",
+    "meaning_en": "like [laɪk] (first/third person singular present of mögen)",
+    "verb_type": "modal",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gemocht [ɡəˈmɔxt]",
+    "third_person_singular_present": "mag",
+    "third_person_singular_past": "mochte",
+    "original_format": "mögen [ˈmøːɡn̩]",
+    "example": {
+      "de": "Ich mag seinen Job.",
+      "phonetic": "[ɪç maːk ˈzaɪ̯nən d͡ʒɔp]",
+      "zh": "我喜欢他的工作。",
+      "en": "I like his job."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "mag [maːk]",
+        "du": "magst [maːkst]",
+        "er_es_sie": "mag [maːk]",
+        "ihr": "mögt [møːkt]",
+        "wir_sie_Sie": "mögen [ˈmøːɡn̩]"
+      },
+      "past": {
+        "ich": "mochte [ˈmɔxtə]",
+        "du": "mochtest [ˈmɔxtəst]",
+        "er_es_sie": "mochte [ˈmɔxtə]",
+        "ihr": "mochtet [ˈmɔxtət]",
+        "wir_sie_Sie": "mochten [ˈmɔxtən]"
+      }
+    }
+  },
+  {
+    "german_word": "spricht",
+    "module": "a1-start-in-german",
+    "phonetic": "[ʃpʁɪçt]",
+    "meaning_zh": "说（sprechen 的第三人称单数现在时）",
+    "meaning_en": "speaks [spiːks] (third person singular present of sprechen)",
+    "verb_type": "strong",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gesprochen [ɡəˈʃpʁɔxn̩]",
+    "third_person_singular_present": "spricht",
+    "third_person_singular_past": "sprach",
+    "original_format": "sprechen [ˈʃpʁɛçn̩]",
+    "example": {
+      "de": "Er spricht Englisch.",
+      "phonetic": "[eːɐ̯ ʃpʁɪçt ˈɛŋlɪʃ]",
+      "zh": "他说英语。",
+      "en": "He speaks English."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "spreche [ˈʃpʁɛçə]",
+        "du": "sprichst [ʃpʁɪçst]",
+        "er_es_sie": "spricht [ʃpʁɪçt]",
+        "ihr": "sprecht [ʃpʁɛçt]",
+        "wir_sie_Sie": "sprechen [ˈʃpʁɛçn̩]"
+      },
+      "past": {
+        "ich": "sprach [ʃpʁaːx]",
+        "du": "sprachst [ʃpʁaːxst]",
+        "er_es_sie": "sprach [ʃpʁaːx]",
+        "ihr": "spracht [ʃpʁaːxt]",
+        "wir_sie_Sie": "sprachen [ˈʃpʁaːxn̩]"
+      }
+    }
+  },
+  {
+    "german_word": "spielt",
+    "module": "a1-start-in-german",
+    "phonetic": "[ʃpiːlt]",
+    "meaning_zh": "演奏；玩（spielen 的第三人称单数现在时）",
+    "meaning_en": "plays [pleɪz] (third person singular present of spielen)",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gespielt [ɡəˈʃpiːlt]",
+    "third_person_singular_present": "spielt",
+    "third_person_singular_past": "spielte",
+    "original_format": "spielen [ˈʃpiːlən]",
+    "example": {
+      "de": "Sie spielt Violine.",
+      "phonetic": "[ziː ʃpiːlt vioˈliːnə]",
+      "zh": "她拉小提琴。",
+      "en": "She plays the violin."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "spiele [ˈʃpiːlə]",
+        "du": "spielst [ʃpiːlst]",
+        "er_es_sie": "spielt [ʃpiːlt]",
+        "ihr": "spielt [ʃpiːlt]",
+        "wir_sie_Sie": "spielen [ˈʃpiːlən]"
+      },
+      "past": {
+        "ich": "spielte [ˈʃpiːltə]",
+        "du": "spieltest [ˈʃpiːltəst]",
+        "er_es_sie": "spielte [ˈʃpiːltə]",
+        "ihr": "spieltet [ˈʃpiːltət]",
+        "wir_sie_Sie": "spielten [ˈʃpiːltən]"
+      }
+    }
+  },
+  {
+    "german_word": "gehört",
+    "module": "a1-start-in-german",
+    "phonetic": "[ɡəˈhøːɐ̯t]",
+    "meaning_zh": "属于（gehören 的第三人称单数现在时）",
+    "meaning_en": "belongs [bɪˈlɒŋz] (third person singular present of gehören)",
+    "verb_type": "weak",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gehört [ɡəˈhøːɐ̯t]",
+    "third_person_singular_present": "gehört",
+    "third_person_singular_past": "gehörte",
+    "original_format": "gehören [ɡəˈhøːʁən]",
+    "example": {
+      "de": "Sie gehört zum Ensemble.",
+      "phonetic": "[ziː ɡəˈhøːɐ̯t t͡sʊm ɑ̃ˈsɑ̃ːbl̩]",
+      "zh": "她属于这个乐团。",
+      "en": "She belongs to the ensemble."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "gehöre [ɡəˈhøːʁə]",
+        "du": "gehörst [ɡəˈhøːɐ̯st]",
+        "er_es_sie": "gehört [ɡəˈhøːɐ̯t]",
+        "ihr": "gehört [ɡəˈhøːɐ̯t]",
+        "wir_sie_Sie": "gehören [ɡəˈhøːʁən]"
+      },
+      "past": {
+        "ich": "gehörte [ɡəˈhøːɐ̯tə]",
+        "du": "gehörtest [ɡəˈhøːɐ̯təst]",
+        "er_es_sie": "gehörte [ɡəˈhøːɐ̯tə]",
+        "ihr": "gehörtet [ɡəˈhøːɐ̯tət]",
+        "wir_sie_Sie": "gehörten [ɡəˈhøːɐ̯tən]"
+      }
+    }
+  },
+  {
+    "german_word": "findet",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈfɪndət]",
+    "meaning_zh": "觉得；找到（finden 的第三人称单数现在时）",
+    "meaning_en": "finds [faɪndz]; thinks [θɪŋks] (third person singular present of finden)",
+    "verb_type": "strong",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gefunden [ɡəˈfʊndn̩]",
+    "third_person_singular_present": "findet",
+    "third_person_singular_past": "fand",
+    "original_format": "finden [ˈfɪndn̩]",
+    "example": {
+      "de": "Er findet die Stadt fantastisch.",
+      "phonetic": "[eːɐ̯ ˈfɪndət diː ʃtat fanˈtastɪʃ]",
+      "zh": "他觉得这座城市很棒。",
+      "en": "He finds the city fantastic."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "finde [ˈfɪndə]",
+        "du": "findest [ˈfɪndəst]",
+        "er_es_sie": "findet [ˈfɪndət]",
+        "ihr": "findet [ˈfɪndət]",
+        "wir_sie_Sie": "finden [ˈfɪndn̩]"
+      },
+      "past": {
+        "ich": "fand [fant]",
+        "du": "fandest [ˈfandəst]",
+        "er_es_sie": "fand [fant]",
+        "ihr": "fandet [ˈfandət]",
+        "wir_sie_Sie": "fanden [ˈfandən]"
+      }
+    }
+  },
+  {
+    "german_word": "fährt",
+    "module": "a1-start-in-german",
+    "phonetic": "[fɛːɐ̯t]",
+    "meaning_zh": "行驶；乘车（fahren 的第三人称单数现在时）",
+    "meaning_en": "drives [draɪvz]; travels [ˈtrævl̩z] (third person singular present of fahren)",
+    "verb_type": "strong",
+    "separable": false,
+    "auxiliary": "sein",
+    "past_participle": "gefahren [ɡəˈfaːʁən]",
+    "third_person_singular_present": "fährt",
+    "third_person_singular_past": "fuhr",
+    "original_format": "fahren [ˈfaːʁən]",
+    "example": {
+      "de": "Er fährt nach Brüssel.",
+      "phonetic": "[eːɐ̯ fɛːɐ̯t naːx ˈbʁʏsl̩]",
+      "zh": "他开车去布鲁塞尔。",
+      "en": "He is driving to Brussels."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "fahre [ˈfaːʁə]",
+        "du": "fährst [fɛːɐ̯st]",
+        "er_es_sie": "fährt [fɛːɐ̯t]",
+        "ihr": "fahrt [faːɐ̯t]",
+        "wir_sie_Sie": "fahren [ˈfaːʁən]"
+      },
+      "past": {
+        "ich": "fuhr [fuːɐ̯]",
+        "du": "fuhrst [fuːɐ̯st]",
+        "er_es_sie": "fuhr [fuːɐ̯]",
+        "ihr": "fuhrt [fuːɐ̯t]",
+        "wir_sie_Sie": "fuhren [ˈfuːʁən]"
+      }
+    }
+  },
+  {
+    "german_word": "fahre",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈfaːʁə]",
+    "meaning_zh": "行驶；乘车（fahren 的第一人称单数现在时）",
+    "meaning_en": "drive [draɪv]; travel [ˈtrævl̩] (first person singular present of fahren)",
+    "verb_type": "strong",
+    "separable": false,
+    "auxiliary": "sein",
+    "past_participle": "gefahren [ɡəˈfaːʁən]",
+    "third_person_singular_present": "fährt",
+    "third_person_singular_past": "fuhr",
+    "original_format": "fahren [ˈfaːʁən]",
+    "example": {
+      "de": "Ich fahre nach Berlin.",
+      "phonetic": "[ɪç ˈfaːʁə naːx bɛʁˈliːn]",
+      "zh": "我开车去柏林。",
+      "en": "I am driving to Berlin."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "fahre [ˈfaːʁə]",
+        "du": "fährst [fɛːɐ̯st]",
+        "er_es_sie": "fährt [fɛːɐ̯t]",
+        "ihr": "fahrt [faːɐ̯t]",
+        "wir_sie_Sie": "fahren [ˈfaːʁən]"
+      },
+      "past": {
+        "ich": "fuhr [fuːɐ̯]",
+        "du": "fuhrst [fuːɐ̯st]",
+        "er_es_sie": "fuhr [fuːɐ̯]",
+        "ihr": "fuhrt [fuːɐ̯t]",
+        "wir_sie_Sie": "fuhren [ˈfuːʁən]"
+      }
+    }
+  },
+  {
+    "german_word": "liegen",
+    "module": "a1-start-in-german",
+    "phonetic": "[ˈliːɡn̩]",
+    "meaning_zh": "位于；躺",
+    "meaning_en": "to lie [tu: laɪ]; to be located [tu: biː ləʊˈkeɪtɪd]",
+    "verb_type": "strong",
+    "separable": false,
+    "auxiliary": "haben",
+    "past_participle": "gelegen [ɡəˈleːɡn̩]",
+    "third_person_singular_present": "liegt",
+    "third_person_singular_past": "lag",
+    "original_format": "liegen [ˈliːɡn̩]",
+    "example": {
+      "de": "Die Stadt liegt am Fluss.",
+      "phonetic": "[diː ʃtat liːkt am flʊs]",
+      "zh": "这座城市位于河边。",
+      "en": "The city is located by the river."
+    },
+    "conjugation": {
+      "present": {
+        "ich": "liege [ˈliːɡə]",
+        "du": "liegst [liːkst]",
+        "er_es_sie": "liegt [liːkt]",
+        "ihr": "liegt [liːkt]",
+        "wir_sie_Sie": "liegen [ˈliːɡn̩]"
+      },
+      "past": {
+        "ich": "lag [laːk]",
+        "du": "lagst [laːkst]",
+        "er_es_sie": "lag [laːk]",
+        "ihr": "lagt [laːkt]",
+        "wir_sie_Sie": "lagen [ˈlaːɡn̩]"
+      }
+    }
+  }
+]

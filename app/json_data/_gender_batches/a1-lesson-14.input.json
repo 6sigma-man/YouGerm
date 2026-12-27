@@ -1,0 +1,344 @@
+[
+  {
+    "word": "Angebot",
+    "gender": "das",
+    "zh": "特价; 优惠; 报价",
+    "en": "special offer [ˈspeʃl ˈɒfə]; offer [ˈɒfə]"
+  },
+  {
+    "word": "Anzug",
+    "gender": "der",
+    "zh": "西装",
+    "en": "suit [suːt]"
+  },
+  {
+    "word": "Arbeitswelt",
+    "gender": "die",
+    "zh": "职场; 工作界",
+    "en": "working world [ˈwɜːkɪŋ wɜːld]; workplace [ˈwɜːkpleɪs]"
+  },
+  {
+    "word": "Baum",
+    "gender": "der",
+    "zh": "树; 树木",
+    "en": "tree [triː]"
+  },
+  {
+    "word": "Blau",
+    "gender": "das",
+    "zh": "蓝色",
+    "en": "blue [bluː]"
+  },
+  {
+    "word": "Frühling",
+    "gender": "der",
+    "zh": "春天",
+    "en": "spring [sprɪŋ]"
+  },
+  {
+    "word": "Gelb",
+    "gender": "das",
+    "zh": "黄色",
+    "en": "yellow [ˈjeləʊ]"
+  },
+  {
+    "word": "Gras",
+    "gender": "das",
+    "zh": "草",
+    "en": "grass [ɡrɑːs]"
+  },
+  {
+    "word": "Grillparty",
+    "gender": "die",
+    "zh": "烧烤派对",
+    "en": "barbecue party [ˈbɑːbɪkjuː ˈpɑːti]"
+  },
+  {
+    "word": "Größe",
+    "gender": "die",
+    "zh": "大小;尺寸;身高",
+    "en": "size [saɪz]; height [haɪt]"
+  },
+  {
+    "word": "Grün",
+    "gender": "das",
+    "zh": "绿色",
+    "en": "green [ɡriːn]"
+  },
+  {
+    "word": "Herbst",
+    "gender": "der",
+    "zh": "秋天",
+    "en": "autumn [ˈɔːtəm]; fall [fɔːl]"
+  },
+  {
+    "word": "Herde",
+    "gender": "die",
+    "zh": "兽群; 牧群",
+    "en": "herd [hɜːd]; flock [flɒk]"
+  },
+  {
+    "word": "Himmel",
+    "gender": "der",
+    "zh": "天空; 天堂",
+    "en": "sky [skaɪ]; heaven [ˈhevn]"
+  },
+  {
+    "word": "Hitze",
+    "gender": "die",
+    "zh": "炎热; 高温",
+    "en": "heat [hiːt]"
+  },
+  {
+    "word": "Hoffnung",
+    "gender": "die",
+    "zh": "希望",
+    "en": "hope [həʊp]"
+  },
+  {
+    "word": "Jacke",
+    "gender": "die",
+    "zh": "夹克; 外套",
+    "en": "jacket [ˈdʒækɪt]"
+  },
+  {
+    "word": "Jahreszeit",
+    "gender": "die",
+    "zh": "季节",
+    "en": "season [ˈsiːzn]"
+  },
+  {
+    "word": "Jeans",
+    "gender": "die",
+    "zh": "牛仔裤",
+    "en": "jeans [dʒiːnz]"
+  },
+  {
+    "word": "Kapuze",
+    "gender": "die",
+    "zh": "风帽; 连帽",
+    "en": "hood [hʊd]"
+  },
+  {
+    "word": "Kleid",
+    "gender": "das",
+    "zh": "连衣裙",
+    "en": "dress [dres]"
+  },
+  {
+    "word": "Kommode",
+    "gender": "die",
+    "zh": "斗柜; 五斗橱",
+    "en": "chest of drawers [tʃest əv drɔːz]"
+  },
+  {
+    "word": "Lage",
+    "gender": "die",
+    "zh": "层; 位置; 处境",
+    "en": "layer [ˈleɪə]; position [pəˈzɪʃn]"
+  },
+  {
+    "word": "Laub",
+    "gender": "das",
+    "zh": "树叶; 落叶",
+    "en": "foliage [ˈfəʊliɪdʒ]; leaves [liːvz]"
+  },
+  {
+    "word": "Look",
+    "gender": "der",
+    "zh": "造型; 外观",
+    "en": "look [lʊk]; style [staɪl]"
+  },
+  {
+    "word": "Lust",
+    "gender": "die",
+    "zh": "兴趣; 乐趣; 兴致",
+    "en": "desire [dɪˈzaɪə]; interest [ˈɪntrəst]"
+  },
+  {
+    "word": "Malaysia",
+    "gender": "das",
+    "zh": "马来西亚",
+    "en": "Malaysia [məˈleɪziə]"
+  },
+  {
+    "word": "Malbuch",
+    "gender": "das",
+    "zh": "图画书; 涂色书",
+    "en": "colouring book [ˈkʌlərɪŋ bʊk]"
+  },
+  {
+    "word": "Mantel",
+    "gender": "der",
+    "zh": "大衣; 外套",
+    "en": "coat [kəʊt]"
+  },
+  {
+    "word": "Minimemo",
+    "gender": "das",
+    "zh": "迷你备忘录",
+    "en": "mini memo [ˈmɪni ˈmeməʊ]"
+  },
+  {
+    "word": "Mode",
+    "gender": "die",
+    "zh": "时尚",
+    "en": "fashion [ˈfæʃn]"
+  },
+  {
+    "word": "Modetrend",
+    "gender": "der",
+    "zh": "时尚趋势",
+    "en": "fashion trend [ˈfæʃn trend]"
+  },
+  {
+    "word": "Mut",
+    "gender": "der",
+    "zh": "勇气",
+    "en": "courage [ˈkʌrɪdʒ]"
+  },
+  {
+    "word": "Nebel",
+    "gender": "der",
+    "zh": "雾",
+    "en": "fog [fɒɡ]; mist [mɪst]"
+  },
+  {
+    "word": "Pferd",
+    "gender": "das",
+    "zh": "马",
+    "en": "horse [hɔːs]"
+  },
+  {
+    "word": "Pink",
+    "gender": "das",
+    "zh": "粉色",
+    "en": "pink [pɪŋk]"
+  },
+  {
+    "word": "Regen",
+    "gender": "der",
+    "zh": "雨",
+    "en": "rain [reɪn]"
+  },
+  {
+    "word": "Regenzeit",
+    "gender": "die",
+    "zh": "雨季",
+    "en": "rainy season [ˈreɪni ˈsiːzn]"
+  },
+  {
+    "word": "Rose",
+    "gender": "die",
+    "zh": "玫瑰; 月季",
+    "en": "rose [rəʊz]"
+  },
+  {
+    "word": "Rot",
+    "gender": "das",
+    "zh": "红色",
+    "en": "red [red]"
+  },
+  {
+    "word": "Schal",
+    "gender": "der",
+    "zh": "围巾",
+    "en": "scarf [skɑːf]"
+  },
+  {
+    "word": "Schäfer",
+    "gender": "der",
+    "zh": "牧羊人",
+    "en": "shepherd [ˈʃepəd]"
+  },
+  {
+    "word": "Spielerin",
+    "gender": "die",
+    "zh": "女球员",
+    "en": "player [ˈpleɪə] (female)"
+  },
+  {
+    "word": "Sportabteilung",
+    "gender": "die",
+    "zh": "运动区; 体育用品部",
+    "en": "sports department [spɔːts dɪˈpɑːtmənt]"
+  },
+  {
+    "word": "Staub",
+    "gender": "der",
+    "zh": "灰尘; 粉尘",
+    "en": "dust [dʌst]"
+  },
+  {
+    "word": "Stiefel",
+    "gender": "der",
+    "zh": "靴子",
+    "en": "boot [buːt]"
+  },
+  {
+    "word": "T-Shirt",
+    "gender": "das",
+    "zh": "T恤",
+    "en": "T-shirt [ˈtiː ʃɜːt]"
+  },
+  {
+    "word": "Trainingsanzug",
+    "gender": "der",
+    "zh": "运动服",
+    "en": "tracksuit [ˈtræksuːt]"
+  },
+  {
+    "word": "Trockenzeit",
+    "gender": "die",
+    "zh": "旱季",
+    "en": "dry season [draɪ ˈsiːzn]"
+  },
+  {
+    "word": "Umkleidekabine",
+    "gender": "die",
+    "zh": "试衣间; 更衣室",
+    "en": "fitting room [ˈfɪtɪŋ ruːm]"
+  },
+  {
+    "word": "Vase",
+    "gender": "die",
+    "zh": "花瓶",
+    "en": "vase [vɑːz]"
+  },
+  {
+    "word": "Wetterwort",
+    "gender": "das",
+    "zh": "天气词",
+    "en": "weather word [ˈweðə wɜːd]"
+  },
+  {
+    "word": "Wind",
+    "gender": "der",
+    "zh": "风",
+    "en": "wind [wɪnd]"
+  },
+  {
+    "word": "Winter",
+    "gender": "der",
+    "zh": "冬天",
+    "en": "winter [ˈwɪntə]"
+  },
+  {
+    "word": "Wolke",
+    "gender": "die",
+    "zh": "云",
+    "en": "cloud [klaʊd]"
+  },
+  {
+    "word": "Wärme",
+    "gender": "die",
+    "zh": "温暖",
+    "en": "warmth [wɔːmθ]"
+  },
+  {
+    "word": "Ärmel",
+    "gender": "der",
+    "zh": "袖子",
+    "en": "sleeve [sliːv]"
+  }
+]

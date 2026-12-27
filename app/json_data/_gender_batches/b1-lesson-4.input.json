@@ -1,0 +1,608 @@
+[
+  {
+    "word": "Akte",
+    "gender": "die",
+    "zh": "档案;文件",
+    "en": "file [faɪl]; record [ˈrekɔːd]"
+  },
+  {
+    "word": "Apfelbäumchen",
+    "gender": "das",
+    "zh": "小苹果树",
+    "en": "small apple tree [smɔːl ˈæpl triː]"
+  },
+  {
+    "word": "Arbeitsmigration",
+    "gender": "die",
+    "zh": "劳动力迁移",
+    "en": "labor migration [ˈleɪbə maɪˈɡreɪʃn]"
+  },
+  {
+    "word": "Arbeitstag",
+    "gender": "der",
+    "zh": "工作日",
+    "en": "working day [ˈwɜːkɪŋ deɪ]"
+  },
+  {
+    "word": "Arbeitsunfall",
+    "gender": "der",
+    "zh": "工伤事故",
+    "en": "work accident [wɜːk ˈæksɪdənt]"
+  },
+  {
+    "word": "Arena",
+    "gender": "die",
+    "zh": "竞技场",
+    "en": "arena [əˈriːnə]"
+  },
+  {
+    "word": "Aufschwung",
+    "gender": "der",
+    "zh": "繁荣;上升",
+    "en": "upswing [ˈʌpswɪŋ]; boom [buːm]"
+  },
+  {
+    "word": "Auszubildende",
+    "gender": "der",
+    "zh": "学徒;受训者",
+    "en": "trainee [ˌtreɪˈniː]; apprentice [əˈprentɪs]"
+  },
+  {
+    "word": "Badesee",
+    "gender": "der",
+    "zh": "游泳湖",
+    "en": "swimming lake [ˈswɪmɪŋ leɪk]"
+  },
+  {
+    "word": "Behandlung",
+    "gender": "die",
+    "zh": "治疗;处理",
+    "en": "treatment [ˈtriːtmənt]"
+  },
+  {
+    "word": "Bergarbeiter",
+    "gender": "der",
+    "zh": "矿工",
+    "en": "miner [ˈmaɪnə]"
+  },
+  {
+    "word": "Bergarbeitersiedlung",
+    "gender": "die",
+    "zh": "矿工聚居区",
+    "en": "miners settlement [ˈmaɪnəz ˈsetlmənt]"
+  },
+  {
+    "word": "Bergbau",
+    "gender": "der",
+    "zh": "采矿业",
+    "en": "mining [ˈmaɪnɪŋ]"
+  },
+  {
+    "word": "Bergmann",
+    "gender": "der",
+    "zh": "矿工",
+    "en": "miner [ˈmaɪnə]"
+  },
+  {
+    "word": "Bergwerk",
+    "gender": "das",
+    "zh": "矿山",
+    "en": "mine [maɪn]"
+  },
+  {
+    "word": "Berufsgenossenschaft",
+    "gender": "die",
+    "zh": "同业工伤事故保险协会",
+    "en": "employers liability insurance association [ɪmˈplɔɪəz ˌlaɪəˈbɪləti ɪnˈʃʊərəns əˌsəʊsiˈeɪʃn]"
+  },
+  {
+    "word": "Berufstätige",
+    "gender": "der",
+    "zh": "在职者;职业人士",
+    "en": "working person [ˈwɜːkɪŋ ˈpɜːsn]; employed person [ɪmˈplɔɪd ˈpɜːsn]"
+  },
+  {
+    "word": "Bevölkerung",
+    "gender": "die",
+    "zh": "人口",
+    "en": "population [ˌpɒpjuˈleɪʃn]"
+  },
+  {
+    "word": "Bierchen",
+    "gender": "das",
+    "zh": "小杯啤酒",
+    "en": "small beer [smɔːl bɪə]"
+  },
+  {
+    "word": "Bildung",
+    "gender": "die",
+    "zh": "教育",
+    "en": "education [ˌedʒuˈkeɪʃn]"
+  },
+  {
+    "word": "Brieftaube",
+    "gender": "die",
+    "zh": "信鸽",
+    "en": "carrier pigeon [ˈkæriə ˈpɪdʒɪn]"
+  },
+  {
+    "word": "Bude",
+    "gender": "die",
+    "zh": "小屋;售货亭",
+    "en": "stall [stɔːl]; shack [ʃæk]"
+  },
+  {
+    "word": "Bundesliga",
+    "gender": "die",
+    "zh": "联邦联赛",
+    "en": "Bundesliga [ˈbʊndəsliːɡə]"
+  },
+  {
+    "word": "Dienstleistungsbereich",
+    "gender": "der",
+    "zh": "服务业领域",
+    "en": "service sector [ˈsɜːvɪs ˈsektə]"
+  },
+  {
+    "word": "Ehefrau",
+    "gender": "die",
+    "zh": "妻子",
+    "en": "wife [waɪf]"
+  },
+  {
+    "word": "Einwanderer",
+    "gender": "der",
+    "zh": "移民",
+    "en": "immigrant [ˈɪmɪɡrənt]"
+  },
+  {
+    "word": "Elternversammlung",
+    "gender": "die",
+    "zh": "家长会",
+    "en": "parents meeting [ˈpeərənts ˈmiːtɪŋ]"
+  },
+  {
+    "word": "Entwicklung",
+    "gender": "die",
+    "zh": "发展",
+    "en": "development [dɪˈveləpmənt]"
+  },
+  {
+    "word": "Ernährung",
+    "gender": "die",
+    "zh": "营养",
+    "en": "nutrition [njuˈtrɪʃn]"
+  },
+  {
+    "word": "Erzieherin",
+    "gender": "die",
+    "zh": "女教育工作者",
+    "en": "educator [ˈedʒukeɪtə]; kindergarten teacher [ˈkɪndəɡɑːtn ˈtiːtʃə]"
+  },
+  {
+    "word": "Express",
+    "gender": "der",
+    "zh": "快车",
+    "en": "express train [ɪkˈspres treɪn]"
+  },
+  {
+    "word": "Fahne",
+    "gender": "die",
+    "zh": "旗帜",
+    "en": "flag [flæɡ]"
+  },
+  {
+    "word": "Ferienlager",
+    "gender": "das",
+    "zh": "夏令营",
+    "en": "summer camp [ˈsʌmə kæmp]"
+  },
+  {
+    "word": "Fluss",
+    "gender": "der",
+    "zh": "河流",
+    "en": "river [ˈrɪvə]"
+  },
+  {
+    "word": "Freizeitpark",
+    "gender": "der",
+    "zh": "休闲公园",
+    "en": "amusement park [əˈmjuːzmənt pɑːk]"
+  },
+  {
+    "word": "Fremdwort",
+    "gender": "das",
+    "zh": "外来词",
+    "en": "loanword [ˈləʊnwɜːd]; foreign word [ˈfɒrən wɜːd]"
+  },
+  {
+    "word": "Frührente",
+    "gender": "die",
+    "zh": "提前退休金",
+    "en": "early pension [ˈɜːli ˈpenʃn]"
+  },
+  {
+    "word": "Fußballstadion",
+    "gender": "das",
+    "zh": "足球场",
+    "en": "football stadium [ˈfʊtbɔːl ˈsteɪdiəm]"
+  },
+  {
+    "word": "Fußballverein",
+    "gender": "der",
+    "zh": "足球俱乐部",
+    "en": "football club [ˈfʊtbɔːl klʌb]"
+  },
+  {
+    "word": "Gartenkolonie",
+    "gender": "die",
+    "zh": "小菜园群",
+    "en": "allotment colony [əˈlɒtmənt ˈkɒləni]"
+  },
+  {
+    "word": "Gartentischchen",
+    "gender": "das",
+    "zh": "小花园桌",
+    "en": "small garden table [smɔːl ˈɡɑːdn ˈteɪbl]"
+  },
+  {
+    "word": "Getränkebuffet",
+    "gender": "das",
+    "zh": "饮料自助台",
+    "en": "beverage buffet [ˈbevərɪdʒ ˈbʊfeɪ]"
+  },
+  {
+    "word": "Gewalt",
+    "gender": "die",
+    "zh": "暴力",
+    "en": "violence [ˈvaɪələns]"
+  },
+  {
+    "word": "Gips",
+    "gender": "der",
+    "zh": "石膏",
+    "en": "plaster [ˈplɑːstə]; cast [kɑːst]"
+  },
+  {
+    "word": "Grundstück",
+    "gender": "das",
+    "zh": "地产;地块",
+    "en": "property [ˈprɒpəti]; plot of land [plɒt əv lænd]"
+  },
+  {
+    "word": "Gärtchen",
+    "gender": "das",
+    "zh": "小花园",
+    "en": "small garden [smɔːl ˈɡɑːdn]"
+  },
+  {
+    "word": "Hochschullehrer",
+    "gender": "der",
+    "zh": "高校教师",
+    "en": "university lecturer [ˌjuːnɪˈvɜːsəti ˈlektʃərə]"
+  },
+  {
+    "word": "Horst",
+    "gender": "der",
+    "zh": "猛禽巢;霍斯特",
+    "en": "eyrie [ˈaɪəri]; Horst [hɔːst]"
+  },
+  {
+    "word": "Häuschen",
+    "gender": "das",
+    "zh": "小房子",
+    "en": "small house [smɔːl haʊs]; cottage [ˈkɒtɪdʒ]"
+  },
+  {
+    "word": "Industrieanlage",
+    "gender": "die",
+    "zh": "工业设施",
+    "en": "industrial plant [ɪnˈdʌstriəl plɑːnt]"
+  },
+  {
+    "word": "Industriearbeiter",
+    "gender": "der",
+    "zh": "产业工人",
+    "en": "industrial worker [ɪnˈdʌstriəl ˈwɜːkə]"
+  },
+  {
+    "word": "Industrieregion",
+    "gender": "die",
+    "zh": "工业区",
+    "en": "industrial region [ɪnˈdʌstriəl ˈriːdʒən]"
+  },
+  {
+    "word": "Intercity",
+    "gender": "der",
+    "zh": "城际列车",
+    "en": "intercity train [ˌɪntəˈsɪti treɪn]"
+  },
+  {
+    "word": "Kamerad",
+    "gender": "der",
+    "zh": "同志;伙伴",
+    "en": "comrade [ˈkɒmreɪd]; companion [kəmˈpæniən]"
+  },
+  {
+    "word": "Kohle",
+    "gender": "die",
+    "zh": "煤",
+    "en": "coal [kəʊl]"
+  },
+  {
+    "word": "Krankenhausrechnung",
+    "gender": "die",
+    "zh": "医院费用账单",
+    "en": "hospital bill [ˈhɒspɪtl bɪl]"
+  },
+  {
+    "word": "Kulturzentrum",
+    "gender": "das",
+    "zh": "文化中心",
+    "en": "cultural center [ˈkʌltʃərəl ˈsentə]"
+  },
+  {
+    "word": "Kätzchen",
+    "gender": "das",
+    "zh": "小猫",
+    "en": "kitten [ˈkɪtn]"
+  },
+  {
+    "word": "Laube",
+    "gender": "die",
+    "zh": "凉亭",
+    "en": "arbor [ˈɑːbə]; summerhouse [ˈsʌməhaʊs]"
+  },
+  {
+    "word": "Malocher",
+    "gender": "der",
+    "zh": "苦力工人;口语",
+    "en": "hard worker [hɑːd ˈwɜːkə]; grinder [ˈɡraɪndə]"
+  },
+  {
+    "word": "Mineral",
+    "gender": "das",
+    "zh": "矿物",
+    "en": "mineral [ˈmɪnərəl]"
+  },
+  {
+    "word": "Männchen",
+    "gender": "das",
+    "zh": "小男人;雄性动物",
+    "en": "little man [ˈlɪtl mæn]; male [meɪl]"
+  },
+  {
+    "word": "Mäuschen",
+    "gender": "das",
+    "zh": "小老鼠",
+    "en": "little mouse [ˈlɪtl maʊs]"
+  },
+  {
+    "word": "Mütterchen",
+    "gender": "das",
+    "zh": "小母亲;老妈妈",
+    "en": "little mother [ˈlɪtl ˈmʌðə]; old mother [əʊld ˈmʌðə]"
+  },
+  {
+    "word": "Popkonzert",
+    "gender": "das",
+    "zh": "流行音乐会",
+    "en": "pop concert [pɒp ˈkɒnsət]"
+  },
+  {
+    "word": "Prinzip",
+    "gender": "das",
+    "zh": "原则",
+    "en": "principle [ˈprɪnsəpl]"
+  },
+  {
+    "word": "Rasen",
+    "gender": "der",
+    "zh": "草坪",
+    "en": "lawn [lɔːn]"
+  },
+  {
+    "word": "Renntier",
+    "gender": "das",
+    "zh": "驯鹿",
+    "en": "reindeer [ˈreɪndɪə]"
+  },
+  {
+    "word": "Rente",
+    "gender": "die",
+    "zh": "养老金;退休金",
+    "en": "pension [ˈpenʃn]"
+  },
+  {
+    "word": "Revier",
+    "gender": "das",
+    "zh": "区域;辖区",
+    "en": "area [ˈeəriə]; district [ˈdɪstrɪkt]"
+  },
+  {
+    "word": "Rheintal",
+    "gender": "das",
+    "zh": "莱茵河谷",
+    "en": "Rhine valley [raɪn ˈvæli]"
+  },
+  {
+    "word": "Ruhr",
+    "gender": "die",
+    "zh": "鲁尔河",
+    "en": "Ruhr [ʁuːɐ]"
+  },
+  {
+    "word": "Ruhrpott",
+    "gender": "der",
+    "zh": "鲁尔区;口语",
+    "en": "Ruhr area [ʁuːɐ ˈeəriə]"
+  },
+  {
+    "word": "Schrebergarten",
+    "gender": "der",
+    "zh": "小菜园",
+    "en": "allotment garden [əˈlɒtmənt ˈɡɑːdn]"
+  },
+  {
+    "word": "Schuldirektor",
+    "gender": "der",
+    "zh": "校长",
+    "en": "school principal [skuːl ˈprɪnsəpl]"
+  },
+  {
+    "word": "Schwerarbeiter",
+    "gender": "der",
+    "zh": "重体力劳动者",
+    "en": "heavy laborer [ˈhevi ˈleɪbərə]"
+  },
+  {
+    "word": "Schwerindustrie",
+    "gender": "die",
+    "zh": "重工业",
+    "en": "heavy industry [ˈhevi ˈɪndəstri]"
+  },
+  {
+    "word": "Sozialgesetzgebung",
+    "gender": "die",
+    "zh": "社会立法",
+    "en": "social legislation [ˈsəʊʃl ˌledʒɪsˈleɪʃn]"
+  },
+  {
+    "word": "Spezialklinik",
+    "gender": "die",
+    "zh": "专科医院",
+    "en": "specialized clinic [ˈspeʃəlaɪzd ˈklɪnɪk]"
+  },
+  {
+    "word": "Spielplatz",
+    "gender": "der",
+    "zh": "游乐场",
+    "en": "playground [ˈpleɪɡraʊnd]"
+  },
+  {
+    "word": "Stahlindustrie",
+    "gender": "die",
+    "zh": "钢铁工业",
+    "en": "steel industry [stiːl ˈɪndəstri]"
+  },
+  {
+    "word": "Stahlkonzern",
+    "gender": "der",
+    "zh": "钢铁集团",
+    "en": "steel group [stiːl ɡruːp]; steel corporation [stiːl ˌkɔːpəˈreɪʃn]"
+  },
+  {
+    "word": "Stahlproduktion",
+    "gender": "die",
+    "zh": "钢铁生产",
+    "en": "steel production [stiːl prəˈdʌkʃn]"
+  },
+  {
+    "word": "Stahlwerk",
+    "gender": "das",
+    "zh": "钢厂",
+    "en": "steel mill [stiːl mɪl]; steelworks [ˈstiːlwɜːks]"
+  },
+  {
+    "word": "Stammkneipe",
+    "gender": "die",
+    "zh": "常去的酒吧",
+    "en": "regular pub [ˈreɡjələ pʌb]; local bar [ˈləʊkl bɑː]"
+  },
+  {
+    "word": "Städtchen",
+    "gender": "das",
+    "zh": "小城市",
+    "en": "small town [smɔːl taʊn]"
+  },
+  {
+    "word": "Süppchen",
+    "gender": "das",
+    "zh": "小份汤",
+    "en": "small soup [smɔːl suːp]"
+  },
+  {
+    "word": "Theaterfestspiel",
+    "gender": "das",
+    "zh": "戏剧节",
+    "en": "theater festival [ˈθɪətə ˈfestɪvl]"
+  },
+  {
+    "word": "Theaterhalle",
+    "gender": "die",
+    "zh": "剧院大厅",
+    "en": "theater hall [ˈθɪətə hɔːl]"
+  },
+  {
+    "word": "Treppe",
+    "gender": "die",
+    "zh": "楼梯",
+    "en": "stairs [steəz]; staircase [ˈsteəkeɪs]"
+  },
+  {
+    "word": "Täubchen",
+    "gender": "das",
+    "zh": "小鸽子",
+    "en": "little dove [ˈlɪtl dʌv]"
+  },
+  {
+    "word": "Unfallhäufigkeit",
+    "gender": "die",
+    "zh": "事故频率",
+    "en": "accident frequency [ˈæksɪdənt ˈfriːkwənsi]"
+  },
+  {
+    "word": "Unfallrisiko",
+    "gender": "das",
+    "zh": "事故风险",
+    "en": "accident risk [ˈæksɪdənt rɪsk]"
+  },
+  {
+    "word": "Vereinsmitglied",
+    "gender": "das",
+    "zh": "协会成员;俱乐部成员",
+    "en": "club member [klʌb ˈmembə]"
+  },
+  {
+    "word": "Wirbelsäule",
+    "gender": "die",
+    "zh": "脊柱",
+    "en": "spine [spaɪn]"
+  },
+  {
+    "word": "Wirtschaft",
+    "gender": "die",
+    "zh": "经济",
+    "en": "economy [ɪˈkɒnəmi]"
+  },
+  {
+    "word": "Wirtschaftskrise",
+    "gender": "die",
+    "zh": "经济危机",
+    "en": "economic crisis [ˌiːkəˈnɒmɪk ˈkraɪsɪs]"
+  },
+  {
+    "word": "Wäldchen",
+    "gender": "das",
+    "zh": "小树林",
+    "en": "small wood [smɔːl wʊd]; grove [ɡrəʊv]"
+  },
+  {
+    "word": "Zeche",
+    "gender": "die",
+    "zh": "煤矿",
+    "en": "coal mine [kəʊl maɪn]; colliery [ˈkɒliəri]"
+  },
+  {
+    "word": "Zollverein",
+    "gender": "der",
+    "zh": "关税同盟",
+    "en": "customs union [ˈkʌstəmz ˈjuːniən]"
+  },
+  {
+    "word": "Zweck",
+    "gender": "der",
+    "zh": "目的",
+    "en": "purpose [ˈpɜːpəs]"
+  }
+]

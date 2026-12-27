@@ -1,0 +1,1413 @@
+/* ============================================================================
+   YouGerm 主题令牌层（theme.css）
+   - :root 存 original（当前线上视觉）全部令牌值；其余 7 套主题在文件底部
+     [data-theme="x"] 块只覆盖差异变量。切换机制：html[data-theme] + themeStore。
+   - 命名：--t-* 通用语义令牌 / --gender-* 词性三色 / --f-* 功能主色 /
+     --m-* 首页模块卡色 / --w* 鲸鱼家族配色。
+   - 业务逻辑不得依赖具体值；新增视觉色请引令牌，勿再写死 hex。
+   ========================================================================== */
+
+:root {
+  /* ---------- 中性色阶（slate/gray 统一刻度） ---------- */
+  --t-heading: #1e293b;   /* 标题深字（slate-800/900 系） */
+  --t-heading2: #334155;  /* 深灰字（slate-700/gray-700） */
+  --t-body2: #475569;     /* 正文灰字（slate-600/gray-600） */
+  --t-muted: #64748b;     /* 次要字（slate-500/gray-500） */
+  --t-faint: #94a3b8;     /* 弱化字（slate-400/gray-400） */
+  --t-faint2: #cbd5e1;    /* 占位符/隐藏提示（slate-300） */
+  --t-line: #e2e8f0;      /* 常规描边（slate-200/gray-200/300） */
+  --t-line-soft: #f1f5f9; /* 浅描边（slate-100） */
+  --t-soft: #f1f5f9;      /* 小背景（bg-slate-100） */
+  --t-soft2: #f8fafc;     /* 更浅背景（bg-slate-50/gray-50） */
+  --t-surface: #f1f5f9;   /* 页面根底色（主题可设半透让全局纹理透出） */
+  --t-mask-45: rgb(15 23 42 / 0.45); /* 弹窗遮罩 */
+  --t-mask-50: rgb(15 23 42 / 0.5);
+  --t-mask-55: rgb(15 23 42 / 0.55);
+
+  /* ---------- 全局背景纹理（body） ---------- */
+  --t-body-bg: #f7fafd;
+  --t-body-ink: #1f2328;
+  --t-dot-color: rgba(37, 99, 235, 0.07);
+  --t-dot-size: 24px;
+  --t-body-grad: linear-gradient(160deg, #eaf2fb 0%, #f8fafc 45%, #eaf5ee 100%);
+
+  /* ---------- 主强调蓝（按钮/链接/选中态） ---------- */
+  --t-accent: #2563eb;        /* blue-600 */
+  --t-accent-strong: #1d4ed8; /* blue-700 */
+  --t-accent-ink: #1e40af;    /* blue-800 */
+  --t-accent-deep: #3b82f6;   /* blue-500 */
+  --t-accent-ring2: #60a5fa;  /* blue-400（聚焦 ring） */
+  --t-accent-ring: #93c5fd;   /* blue-300 */
+  --t-accent-soft: #dbeafe;   /* blue-100 */
+  --t-accent-faint: #eff6ff;  /* blue-50 */
+
+  /* ---------- 状态语义色 ---------- */
+  --t-danger: #ef4444;        /* red-500 角标/警示 */
+  --t-danger-ink: #dc2626;    /* red-600 警示文字 */
+  --t-danger-bd: #fecaca;     /* red-300 危险浅描边 */
+  --t-danger-faint: #fef2f2;  /* red-50 */
+  --t-ok: #10b981;            /* emerald-500 判分正确 */
+  --t-ok-strong: #059669;     /* emerald-600 */
+  --t-ok-deep: #047857;       /* emerald-700 */
+  --t-ok-ring: #6ee7b7;       /* emerald-300 */
+  --t-ok-faint: #ecfdf5;      /* emerald-50 */
+  --t-green: #16a34a;         /* green-600（独立绿，勿与 emerald 混） */
+  --t-green2: #15803d;
+  --t-green500: #22c55e;
+  --t-warn: #f59e0b;          /* amber-500 复习/奖励 */
+  --t-warn-strong: #d97706;   /* amber-600 */
+  --t-warn-deep: #b45309;     /* amber-700 */
+  --t-warn-bright: #fbbf24;   /* amber-400 */
+  --t-warn-bd: #fde68a;       /* amber-200 */
+  --t-warn-faint: #fffbeb;    /* amber-50 */
+
+  /* ---------- 紫罗兰（错题主题色等，与三色均区分） ---------- */
+  --t-violet: #8b5cf6;
+  --t-violet-strong: #7c3aed;
+  --t-violet-deep: #6d28d9;
+  --t-violet-ring: #ddd6fe;
+  --t-violet-soft: #ede9fe;
+  --t-violet-faint: #f5f3ff;
+
+  /* ---------- 其余色族（分散装饰/进度条等） ---------- */
+  --t-rose: #e11d48;          /* rose-600 */
+  --t-rose500: #f43f5e;       /* rose-500（YG_PILL danger 同值独立保留） */
+  --t-rose-deep: #f43f5e;
+  --t-rose-ring: #fda4af;     /* rose-300 */
+  --t-rose-faint: #fff1f2;
+  --t-teal: #0d9488;
+  --t-teal500: #14b8a6;
+  --t-teal-ring: #5eead4;
+  --t-cyan: #0891b2;
+  --t-cyan500: #06b6d4;
+  --t-cyan-ink: #155e75;
+  --t-cyan-deep: #0e7490;
+  --t-cyan-faint: #ecfeff;
+  --t-sky: #0284c7;
+  --t-sky400: #38bdf8;
+  --t-sky-bd: #bae6fd;
+  --t-indigo: #6366f1;
+  --t-indigo600: #4f46e5;
+  --t-indigo-strong: #4338ca;
+  --t-indigo-faint: #eef2ff;
+  --t-orange: #f97316;
+  --t-orange400: #fb923c;
+  --t-pink: #ec4899;
+  --t-pink600: #db2777;
+  --t-fuchsia: #c026d3;
+  --t-fuchsia500: #d946ef;
+
+  /* ---------- 词性三色（语义铁律：der红/die蓝/das绿，主题只调质感） ---------- */
+  --gender-der: #e5484d;
+  --gender-die: #3b82f6;
+  --gender-das: #22a06b;
+  --der-bg: #fdeced; --der-fg: #c2333a; --der-bd: #f6c9cb;
+  --die-bg: #e9f2fe; --die-fg: #2563b0; --die-bd: #c4ddfb;
+  --das-bg: #e6f6ed; --das-fg: #177a4d; --das-bd: #bfe6cf;
+
+  /* ---------- 五大功能主色（词库地图点阵/Tab/横幅共用） ---------- */
+  --f-gender: #2563eb;
+  --f-noun: #4f46e5;
+  --f-verb: #059669;
+  --f-adjective: #f59e0b;
+  --f-special: #8b5cf6;
+
+  /* ---------- 词库地图饼图四段（专用令牌；原值≠功能五色，保持 original 零回归） ---------- */
+  --pie-noun: #2563eb;
+  --pie-verb: #10b981;
+  --pie-adj: #f59e0b;
+  --pie-special: #8b5cf6;
+
+  /* ---------- 首页/功能选择页模块卡实底色（15 模块 + 2 附加） ---------- */
+  --m-test: #2563eb;      /* 蓝-600 */
+  --m-learn: #059669;     /* 翠绿-600 */
+  --m-review: #0891b2;    /* 青-600 */
+  --m-listen: #0d9488;    /* teal-600 */
+  --m-dictate: #f97316;   /* 橙-500 */
+  --m-flash: #06b6d4;     /* 青-500 */
+  --m-memory: #ec4899;    /* 粉-500 */
+  --m-battle: #c026d3;    /* 紫红-600 */
+  --m-mistake: #8b5cf6;   /* 紫罗兰-500 */
+  --m-lead: #f59e0b;      /* 琥珀-500 */
+  --m-profile: #6366f1;   /* 靛-500 */
+  --m-map: #0284c7;       /* 天蓝-600 */
+  --m-capsule: #d97706;   /* 琥珀-600 */
+  --m-admin: #334155;     /* 石板-700 */
+  --m-word: #e11d48;      /* 玫红-600 */
+  --x-voicetest: #7c3aed;
+  --x-settings: #475569;
+
+  /* ---------- 词库地图点阵（四态 + 搜索态） ---------- */
+  --t-dot-new: #cbd5e1;   /* 未学 slate-300 */
+  --t-dot-idle: #e2e8f0;  /* 搜索未命中 slate-200 */
+  --t-dot-wrong: #ef4444; /* 错题 red-500 */
+  --t-dot-due: #fbbf24;   /* 今日复习 amber-400（呼吸） */
+
+  /* ---------- 全局组件质感 ---------- */
+  --t-card-bg: rgba(255, 255, 255, 0.88);
+  --t-card-bd: #e8edf5;
+  --t-card-shadow: 0 6px 20px rgba(15, 23, 42, 0.07);
+  --t-card-shadow-h: 0 10px 28px rgba(15, 23, 42, 0.11);
+  /* 首页/功能页玻璃磁贴（阶段39 视觉通透化）：7 套主题在文件尾部分别覆盖 */
+  --t-tile-bg: linear-gradient(158deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.74) 100%);
+  --t-tile-bd: rgba(148, 163, 184, 0.3);
+  --t-tile-bd-h: rgba(100, 116, 139, 0.5);
+  --t-tile-shadow: 0 14px 28px -20px rgba(15, 23, 42, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --t-tile-shadow-h: 0 22px 40px -22px rgba(15, 23, 42, 0.55), inset 0 1px 0 rgba(255, 255, 255, 1);
+  --t-tile-tint: 0.14;
+  --t-tile-blur: 12px;
+  --t-tile-radius: 20px;
+  --t-tile-icon-radius: 14px;
+  --t-tile-ink: var(--t-heading);
+  --t-tile-sub: var(--t-muted);
+  --t-tile-sheen: rgba(255, 255, 255, 0.9);
+  --t-tile-sheen-o: 0.85;
+  --t-pill-bg: #ffffff;
+  --t-pill-bd: #dbe3ee;
+  --t-pill-fg: #475569;
+  --t-pill-h-bg: #f5f9ff;
+  --t-pill-h-bd: #93c5fd;
+  --t-pill-h-fg: #2563eb;
+  --t-pill-h-shadow: 0 2px 8px rgba(59, 130, 246, 0.16);
+  --t-pill-danger: #f43f5e;
+  --t-pill-danger-h: #e11d48;
+  --t-act-ghost-fg: #b91c1c;
+  --t-act-ghost-h-bg: #fee2e2;
+  --t-act-ghost-h-bd: #fecaca;
+  --t-brand-grad: linear-gradient(92deg, #2563eb, #7c3aed 55%, #06b6d4);
+  --t-chip-bg: #f8fafc;
+  --t-chip-bd: #e2e8f0;
+  --t-chip-ok-bd: #bbf7d0;
+  --t-chip-ok-mark: #34d399;
+  --t-chip-bad-bd: #fbcfe8;
+  --t-chip-bad-mark: #f472b6;
+  --t-badge: #8b5cf6;       /* 错题徽记 */
+  --t-timer: #3b82f6;       /* 计时呼吸点 */
+  --t-timer-glow: rgba(59, 130, 246, 0.45);
+  --t-timer-bg: #f0f7ff;
+  --t-timer-bd: #bfdbfe;
+  --t-timer-fg: #1d4ed8;
+  --t-timer-stopped-bg: #f1f5f9; /* 确认后灰态 */
+  --t-avatar-bg: #dbeafe;   /* 页头用户名首字母圆徽 */
+  --t-avatar-fg: #1d4ed8;
+  --t-header-bg: rgb(255 255 255 / 0.8); /* 页头毛玻璃底 */
+  --t-header-bd: #e2e8f0;
+
+  /* ---------- 品牌徽标 BrandMark ---------- */
+  --t-mark-grad: linear-gradient(150deg, #334155 0%, #1e293b 55%, #0f172a 100%);
+  --t-mark-shadow: rgba(15, 23, 42, 0.18);
+  --t-mark-dot-ring: rgba(15, 23, 42, 0.25);
+
+  /* ---------- 语言切换 LangPicker 三枚选中徽标 ---------- */
+  --t-lang-zh: #dc2626;
+  --t-lang-en: #2563eb;
+  --t-lang-de: #d97706;
+
+  /* ---------- 鲸鱼家族（0 蓝鲸 / 1 光环 / 2 金鲸 / 3 彩虹） ---------- */
+  --w0-body: #38bdf8; --w0-tail: #0ea5e9; --w0-ink: #075985;
+  --w0-belly: #e0f2fe; --w0-eye: #0c4a6e; --w0-blush: #7dd3fc;
+  --w2-a: #fde68a; --w2-b: #f59e0b; --w2-tail: #f59e0b; --w2-ink: #b45309;
+  --w2-belly: #fef3c7; --w2-eye: #78350f; --w2-blush: #fbcfe8;
+  --w3-s1: #f472b6; --w3-s2: #fbbf24; --w3-s3: #34d399; --w3-s4: #38bdf8; --w3-s5: #a78bfa;
+  --w3-tail: #818cf8;
+  --w-halo: #fcd34d;
+  --w-note: #7c3aed;
+  --w-scarf-gold: #dc2626; --w-scarf-blue: #16a34a;
+  --w-spout: #0ea5e9;      /* 0/2 阶水柱；3 阶用 s1..s3 */
+  --w-spout-tip: #38bdf8;
+  --w-hwhale-shadow: rgba(14, 165, 233, 0.25);
+
+  /* ---------- 单词泡泡 WordBubble ---------- */
+  --t-bubble-bg: rgba(255, 255, 255, 0.92);
+  --t-bubble-bd: #bae6fd;
+  --t-bubble-glow: rgba(14, 165, 233, 0.22);
+  --t-bubble-inner: rgba(224, 242, 254, 0.8);
+  --t-bubble-word-grad: linear-gradient(135deg, #38bdf8, #2563eb);
+  --t-bubble-word-shadow: rgba(37, 99, 235, 0.35);
+  --t-bubble-tail: rgba(186, 230, 253, 0.9);
+  --t-bub-phon-bg: #eef2ff; --t-bub-phon-fg: #4338ca;
+  --t-bub-class-bg: #f5f3ff; --t-bub-class-fg: #6d28d9;
+  --t-bub-zh-bg: #eff6ff; --t-bub-zh-fg: #1e40af;
+  --t-bub-en-bg: #ecfeff; --t-bub-en-fg: #155e75;
+
+  /* ---------- 水族缸 AquariumStrip ---------- */
+  --t-tank-grad: linear-gradient(180deg, #e0f2fe 0%, #bae6fd 55%, #7dd3fc 100%);
+  --t-tank-bd: #bae6fd;
+  --t-sand1: rgb(214 194 160 / 0.55);
+  --t-sand2: rgb(196 172 132 / 0.85);
+  --t-tank-shine: rgba(255, 255, 255, 0.55); /* 水面高光/折射条 */
+  --t-tank-ray: rgba(255, 255, 255, 0.3);    /* 光束颜色（主题各自换） */
+
+  /* ---------- 时间胶囊 CapsuleModal ---------- */
+  --t-capsule-gold: #fbbf24;
+  --t-capsule-gold-ink: #b45309;
+  --t-capsule-btn: #f59e0b;
+  --t-letter-grad: linear-gradient(180deg, #fffbeb, #fef3c7);
+  --t-letter-bd: #fde68a;
+
+  /* ---------- 内容卡 ContentCard 局部浅底 ---------- */
+  --t-example-bg: #fffbeb;   /* 例句琥珀卡 */
+  --t-example-bd: #fde68a;
+
+  /* ---------- 全局装饰线稿 AnimalDecor（original 值） ---------- */
+  --t-an-whale: #38bdf8;   --t-an-fish: #22d3ee;
+  --t-an-bird1: #60a5fa;   --t-an-bird2: #818cf8;
+  --t-an-cloud: #94a3b8;   --t-an-heart: #fb7185;
+  --t-an-star: #fbbf24;    --t-an-ladybug: #f472b6;
+}
+
+/* ============================================================================
+   七套附加主题：变量覆盖 + 主题专属结构规则 + 装饰层，在各自 Phase 填充。
+   规格书：E:/funny_project/YouGerm/style_1022/<name>.md
+   ========================================================================== */
+
+/* --- moon：秦时明月·水墨秦汉（规格 moon.md） ---
+   四基准：暗金 #b8860b / 赭石 #8b4513 / 竹青 #4a7c59 / 青灰 #4a5568；墨黑 #1c1c1c。
+   词性三色铁律不变（--gender-* 不改色相），只加暗金描边。 */
+html[data-theme="moon"] {
+  /* 中性：slate/gray 收拢到青灰—墨黑刻度 */
+  --color-slate-50: #f3f1ea;  --color-gray-50: #f3f1ea;
+  --color-slate-100: #eceff1; --color-gray-100: #eceff1;
+  --color-slate-200: #d6cfc0; --color-gray-200: #d6cfc0;
+  --color-slate-300: #c4bcab; --color-gray-300: #c4bcab;
+  --color-slate-400: #94a3ad; --color-gray-400: #94a3ad;
+  --color-slate-500: #6b7280; --color-gray-500: #6b7280;
+  --color-slate-600: #4a5568; --color-gray-600: #4a5568;
+  --color-slate-700: #37474f; --color-gray-700: #37474f;
+  --color-slate-800: #1c1c1c; --color-gray-800: #1c1c1c;
+  --color-slate-900: #14181c;
+  /* 主强调蓝 → 赭石/暗金 */
+  --color-blue-50: #f5ebe0;  --color-blue-100: #ead9c4;
+  --color-blue-300: #d9b77a; --color-blue-400: #c99a4a;
+  --color-blue-500: #b8860b; --color-blue-600: #8b4513;
+  --color-blue-700: #6d360f; --color-blue-800: #5c2e0e;
+  /* emerald → 竹青 */
+  --color-emerald-50: #e8f0e8; --color-emerald-300: #9bbfa0;
+  --color-emerald-500: #4a7c59; --color-emerald-600: #3d6b4a; --color-emerald-700: #2f5a3c;
+  /* amber → 暗金/鎏金 */
+  --color-amber-50: #f7f0dc; --color-amber-200: #e6d3a3; --color-amber-400: #d4af37;
+  --color-amber-500: #b8860b; --color-amber-600: #9a7209; --color-amber-700: #7d5c07;
+  /* red 危险族偏赭红（与词性 der 独立，仅调质感） */
+  --color-red-50: #f5ebe0; --color-red-200: #e0bfae; --color-red-300: #cf9d84;
+  --color-red-500: #c0392b; --color-red-600: #a83224;
+  /* violet 错题族 → 紫檀 */
+  --color-violet-50: #ece7e4; --color-violet-100: #d8ccc6; --color-violet-200: #c2ada4;
+  --color-violet-500: #6d4c41; --color-violet-600: #5d4037; --color-violet-700: #4e342e;
+  /* 其余功能/模块族收拢到秦汉色域 */
+  --color-teal-500: #2f7d5c; --color-teal-600: #276749;
+  --color-cyan-500: #4a7c59; --color-cyan-600: #3d6b4a;
+  --color-indigo-500: #4a5568; --color-indigo-600: #37474f;
+  --color-sky-600: #4a5568;
+  --color-orange-500: #8b4513; --color-pink-500: #a83224;
+  --color-fuchsia-500: #6d4c41; --color-fuchsia-600: #5d4037;
+  --color-rose-500: #b23a3a; --color-rose-600: #8b4513;
+
+  /* 全局纹理与基底 */
+  --t-body-bg: #f2efe6;
+  --t-body-ink: #1c1c1c;
+  --t-dot-color: rgba(74, 85, 104, 0.09);
+  --t-body-grad: linear-gradient(160deg, #e9e6db 0%, #f2efe6 45%, #e4e8e0 100%);
+  /* 组件质感：竹简裱铜边 */
+  --t-card-bg: rgba(250, 248, 242, 0.9);
+  --t-card-bd: #d6cfc0;
+  --t-card-shadow: 0 6px 20px rgba(20, 24, 28, 0.1);
+  --t-card-shadow-h: 0 10px 28px rgba(20, 24, 28, 0.16);
+  --t-brand-grad: linear-gradient(92deg, #8b4513, #b8860b 55%, #4a5568);
+  --t-mark-grad: linear-gradient(150deg, #1c1c1c 0%, #4a5568 55%, #5c2e0e 100%);
+  --t-pill-bd: #d6cfc0;
+  --t-pill-h-bd: #b8860b; --t-pill-h-fg: #8b4513; --t-pill-h-bg: #f5ebe0;
+  --t-badge: #6d4c41;
+  --t-timer: #b8860b; --t-timer-glow: rgba(184, 134, 11, 0.45);
+  --t-timer-bg: #eceff1; --t-timer-bd: #9bbfa0; --t-timer-fg: #37474f;
+  --t-act-ghost-fg: #8b4513; --t-act-ghost-h-bg: #f5ebe0; --t-act-ghost-h-bd: #d9b77a;
+  /* 词性浅底：秦汉浅底 + 暗金细描边（色相保留） */
+  --der-bg: #f5ebe0; --die-bg: #e8f0e8; --das-bg: #e8f0e8;
+  /* 点阵四态 */
+  --t-dot-new: #c4bcab; --t-dot-idle: #d6cfc0; --t-dot-due: #b8860b;
+  /* 泡泡 / 徒章：赭石→暗金主词、浅金边、暗金环 */
+  --t-bubble-bg: rgba(252, 250, 244, 0.92);
+  --t-bubble-bd: #d6cfc0;
+  --t-bubble-glow: rgba(139, 69, 19, 0.18);
+  --t-bubble-inner: rgba(245, 235, 224, 0.8);
+  --t-bubble-word-grad: linear-gradient(135deg, #8b4513, #b8860b);
+  --t-bubble-word-shadow: rgba(139, 69, 19, 0.32);
+  --t-bubble-tail: rgba(214, 207, 192, 0.9);
+  --t-mark-dot-ring: #b8860b;
+  /* 饼图四段：名词青灰/动词竹青/形容词暗金/特殊紫檀 */
+  --pie-noun: #4a5568; --pie-verb: #4a7c59; --pie-adj: #b8860b; --pie-special: #6d4c41;
+}
+/* moon 云雷纹方回纹理（蓝点上叠 0.03 暗金方格回纹，48px 间距） */
+html[data-theme="moon"] body {
+  background-image:
+    radial-gradient(circle at 1px 1px, var(--t-dot-color) 1px, transparent 0),
+    repeating-linear-gradient(0deg, rgba(184, 134, 11, 0.035) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(90deg, rgba(184, 134, 11, 0.035) 0 1px, transparent 1px 48px),
+    var(--t-body-grad);
+  background-size: var(--t-dot-size) var(--t-dot-size), 48px 48px, 48px 48px, 100% 100%;
+  background-attachment: fixed, fixed, fixed, fixed;
+}
+/* moon 结构层：卡片铜边内光、词性浅底/实心胶囊暗金描边 */
+html[data-theme="moon"] .yg-card {
+  box-shadow: var(--t-card-shadow), inset 0 0 0 1px rgba(184, 134, 11, 0.3);
+}
+html[data-theme="moon"] .yg-form-pill--der,
+html[data-theme="moon"] .yg-form-pill--die,
+html[data-theme="moon"] .yg-form-pill--das {
+  border-color: #b8860b;
+}
+
+/* --- castle：哈尔的移动城堡·蒸汽朋克油画（规格 castle.md） ---
+   四基准：黄铜 #b8864e / 青绿 #5f9ea0 / 淡蓝 #a8c8e8 / 铁锈棕 #8b5a2b；深棕墨 #2b241c。
+   词性三色铁律不改色相，只加黄铜描边。 */
+html[data-theme="castle"] {
+  --color-slate-50: #f5f1e8;  --color-gray-50: #f5f1e8;
+  --color-slate-100: #efe9dc; --color-gray-100: #efe9dc;
+  --color-slate-200: #e2dccd; --color-gray-200: #e2dccd;
+  --color-slate-300: #d0c7b2; --color-gray-300: #d0c7b2;
+  --color-slate-400: #a89a82; --color-gray-400: #a89a82;
+  --color-slate-500: #7d6f5a; --color-gray-500: #7d6f5a;
+  --color-slate-600: #5f5340; --color-gray-600: #5f5340;
+  --color-slate-700: #4a4030; --color-gray-700: #4a4030;
+  --color-slate-800: #2b241c; --color-gray-800: #2b241c;
+  --color-slate-900: #1f1a14;
+  /* 主强调 blue → 青绿（600）/黄铜（500）/淡蓝 */
+  --color-blue-50: #e8f0f8;  --color-blue-100: #d5e5f0;
+  --color-blue-300: #a8c8e8; --color-blue-400: #7fb0c8;
+  --color-blue-500: #b8864e; --color-blue-600: #5f9ea0;
+  --color-blue-700: #4a8082; --color-blue-800: #2f4f4f;
+  /* emerald → 青绿 */
+  --color-emerald-50: #e6f0ee; --color-emerald-300: #9fc4c2;
+  --color-emerald-500: #5f9ea0; --color-emerald-600: #4a8082; --color-emerald-700: #3a6a6c;
+  /* amber → 黄铜 */
+  --color-amber-50: #f7efe0; --color-amber-200: #e6d3b3; --color-amber-400: #c99a5a;
+  --color-amber-500: #b8864e; --color-amber-600: #9a6d3d; --color-amber-700: #7d5730;
+  /* red → 铁锈棕（词性 der 走 --gender-der 不受影响） */
+  --color-red-50: #f7ece6; --color-red-200: #e0bdb0; --color-red-300: #cf9d84;
+  --color-red-500: #a0522d; --color-red-600: #8b5a2b;
+  /* violet 错题 → 铁锈棕暗调 */
+  --color-violet-50: #ece4dc; --color-violet-100: #d8cabd; --color-violet-200: #c2ada0;
+  --color-violet-500: #8b5a2b; --color-violet-600: #6b4a2f; --color-violet-700: #5a3d26;
+  /* 模块族收拢欧洲奇幻 */
+  --color-teal-500: #5f9ea0; --color-teal-600: #4a8082;
+  --color-cyan-500: #7fb0c8; --color-cyan-600: #5f9ea0;
+  --color-indigo-500: #4a5a78; --color-indigo-600: #2f4f4f;
+  --color-sky-600: #7fb0c8;
+  --color-orange-500: #b8864e; --color-pink-500: #a0522d;
+  --color-fuchsia-500: #5f9ea0; --color-fuchsia-600: #4a8082;
+  --color-rose-500: #a0522d; --color-rose-600: #8b5a2b;
+
+  /* 全局纹理与基底：奶油暖底 */
+  --t-body-bg: #fdf8f0;
+  --t-body-ink: #2b241c;
+  --t-dot-color: rgba(95, 158, 160, 0.09);
+  --t-body-grad: linear-gradient(160deg, #f3ece0 0%, #fdf8f0 45%, #eef3ef 100%);
+  /* 组件质感：油画裱铜边 */
+  --t-card-bg: rgba(253, 250, 244, 0.9);
+  --t-card-bd: #e2dccd;
+  --t-card-shadow: 0 6px 20px rgba(40, 36, 30, 0.09);
+  --t-card-shadow-h: 0 10px 28px rgba(40, 36, 30, 0.15);
+  --t-brand-grad: linear-gradient(92deg, #5f9ea0, #b8864e 55%, #a8c8e8);
+  --t-mark-grad: linear-gradient(150deg, #6b4a2f 0%, #2f4f4f 55%, #1c1c1c 100%);
+  --t-pill-bd: #e2dccd;
+  --t-pill-h-bd: #b8864e; --t-pill-h-fg: #5f9ea0; --t-pill-h-bg: #e8f0f8;
+  --t-badge: #8b5a2b;
+  --t-timer: #b8864e; --t-timer-glow: rgba(184, 134, 78, 0.45);
+  --t-timer-bg: #e8f0f8; --t-timer-bd: #9fc4c2; --t-timer-fg: #2f4f4f;
+  --t-act-ghost-fg: #8b5a2b; --t-act-ghost-h-bg: #f7efe0; --t-act-ghost-h-bd: #e6d3b3;
+  --der-bg: #f7ece6; --die-bg: #e8f0f8; --das-bg: #e6f0ee;
+  --t-dot-new: #d0c7b2; --t-dot-idle: #e2dccd; --t-dot-due: #b8864e;
+  --t-bubble-bg: rgba(253, 250, 244, 0.92);
+  --t-bubble-bd: #e2dccd;
+  --t-bubble-glow: rgba(95, 158, 160, 0.18);
+  --t-bubble-inner: rgba(247, 239, 224, 0.8);
+  --t-bubble-word-grad: linear-gradient(135deg, #5f9ea0, #b8864e);
+  --t-bubble-word-shadow: rgba(95, 158, 160, 0.32);
+  --t-bubble-tail: rgba(226, 220, 205, 0.9);
+  --t-mark-dot-ring: #b8864e;
+  --pie-noun: #7fb0c8; --pie-verb: #5f9ea0; --pie-adj: #b8864e; --pie-special: #8b5a2b;
+}
+/* castle 木构窗棂菱形格纹理 */
+html[data-theme="castle"] body {
+  background-image:
+    radial-gradient(circle at 1px 1px, var(--t-dot-color) 1px, transparent 0),
+    repeating-linear-gradient(45deg, rgba(184, 134, 78, 0.03) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(-45deg, rgba(184, 134, 78, 0.03) 0 1px, transparent 1px 48px),
+    var(--t-body-grad);
+  background-size: var(--t-dot-size) var(--t-dot-size), 48px 48px, 48px 48px, 100% 100%;
+  background-attachment: fixed, fixed, fixed, fixed;
+}
+html[data-theme="castle"] .yg-card {
+  box-shadow: var(--t-card-shadow), inset 0 0 0 1px rgba(184, 134, 78, 0.28);
+}
+html[data-theme="castle"] .yg-form-pill--der,
+html[data-theme="castle"] .yg-form-pill--die,
+html[data-theme="castle"] .yg-form-pill--das {
+  border-color: #b8864e;
+}
+
+/* --- wind：起风了·水彩动漫（规格 wind.md） ---
+   四基准：晴空蓝 #7ec8e3 / 翠绿 #7fb069 / 暖木 #8b6f47 / 积云白 #f5f9fc；深青墨 #2b3a42。 */
+html[data-theme="wind"] {
+  --color-slate-50: #f2f7f5;  --color-gray-50: #f2f7f5;
+  --color-slate-100: #e9f0f2; --color-gray-100: #e9f0f2;
+  --color-slate-200: #dce8f0; --color-gray-200: #dce8f0;
+  --color-slate-300: #c2d6e0; --color-gray-300: #c2d6e0;
+  --color-slate-400: #8fa6ae; --color-gray-400: #8fa6ae;
+  --color-slate-500: #5f7880; --color-gray-500: #5f7880;
+  --color-slate-600: #41606b; --color-gray-600: #41606b;
+  --color-slate-700: #2f6f7e; --color-gray-700: #2f6f7e;
+  --color-slate-800: #2b3a42; --color-gray-800: #2b3a42;
+  --color-slate-900: #1f2b31;
+  /* 主强调 blue → 晴空蓝 */
+  --color-blue-50: #e8f4f8;  --color-blue-100: #cfeaf3;
+  --color-blue-300: #a5d9ec; --color-blue-400: #7ec8e3;
+  --color-blue-500: #5bb4d6; --color-blue-600: #4a9fc4;
+  --color-blue-700: #2f6f7e; --color-blue-800: #2b5a66;
+  /* emerald → 翠绿 */
+  --color-emerald-50: #eef6ea; --color-emerald-300: #a9d29a;
+  --color-emerald-500: #7fb069; --color-emerald-600: #689a55; --color-emerald-700: #558245;
+  /* amber → 暖木 */
+  --color-amber-50: #f5efe6; --color-amber-200: #ddc9ad; --color-amber-400: #b8946a;
+  --color-amber-500: #8b6f47; --color-amber-600: #75593a; --color-amber-700: #5f4830;
+  /* red → 暖橙红 */
+  --color-red-50: #fdeee6; --color-red-200: #f0cbb2; --color-red-300: #e8a87c;
+  --color-red-500: #d67a4a; --color-red-600: #bf6636;
+  /* violet 错题 → 黄昏紫 */
+  --color-violet-50: #f0ebf2; --color-violet-100: #ddd0e2; --color-violet-200: #c6b2ce;
+  --color-violet-500: #9a7fae; --color-violet-600: #7d6492; --color-violet-700: #634e75;
+  /* 模块族收拢水彩 */
+  --color-teal-500: #6bb0a0; --color-teal-600: #4a9585;
+  --color-cyan-500: #7ec8e3; --color-cyan-600: #4a9fc4;
+  --color-indigo-500: #6a8fae; --color-indigo-600: #2f6f7e;
+  --color-sky-600: #7ec8e3;
+  --color-orange-500: #8b6f47; --color-pink-500: #d67a4a;
+  --color-fuchsia-500: #7fb069; --color-fuchsia-600: #689a55;
+  --color-rose-500: #d67a4a; --color-rose-600: #bf6636;
+
+  --t-body-bg: #fbfdfe;
+  --t-body-ink: #2b3a42;
+  --t-dot-color: rgba(126, 200, 227, 0.1);
+  --t-body-grad: linear-gradient(160deg, #eaf5fa 0%, #fbfdfe 45%, #eef6ea 100%);
+  --t-card-bg: rgba(252, 253, 250, 0.9);
+  --t-card-bd: #dce8f0;
+  --t-card-shadow: 0 6px 20px rgba(60, 80, 100, 0.07);
+  --t-card-shadow-h: 0 10px 28px rgba(60, 80, 100, 0.12);
+  --t-brand-grad: linear-gradient(92deg, #7ec8e3, #f5f9fc 55%, #7fb069);
+  --t-mark-grad: linear-gradient(150deg, #7ec8e3 0%, #2f6f7e 55%, #8b6f47 100%);
+  --t-pill-bd: #dce8f0;
+  --t-pill-h-bd: #b8d4b0; --t-pill-h-fg: #4a9fc4; --t-pill-h-bg: #e8f4f8;
+  --t-badge: #9a7fae;
+  --t-timer: #7ec8e3; --t-timer-glow: rgba(126, 200, 227, 0.45);
+  --t-timer-bg: #e8f4f8; --t-timer-bd: #b8d4b0; --t-timer-fg: #2f6f7e;
+  --t-act-ghost-fg: #bf6636; --t-act-ghost-h-bg: #fdeee6; --t-act-ghost-h-bd: #f0cbb2;
+  --der-bg: #fdeee6; --die-bg: #e8f4f8; --das-bg: #eef6ea;
+  --t-dot-new: #c2d6e0; --t-dot-idle: #dce8f0; --t-dot-due: #8b6f47;
+  --t-bubble-bg: rgba(252, 253, 250, 0.92);
+  --t-bubble-bd: #b8d4b0;
+  --t-bubble-glow: rgba(126, 200, 227, 0.2);
+  --t-bubble-inner: rgba(238, 246, 234, 0.8);
+  --t-bubble-word-grad: linear-gradient(135deg, #7ec8e3, #7fb069);
+  --t-bubble-word-shadow: rgba(126, 200, 227, 0.32);
+  --t-bubble-tail: rgba(184, 212, 176, 0.9);
+  --t-mark-dot-ring: #b8d4b0;
+  --pie-noun: #7ec8e3; --pie-verb: #7fb069; --pie-adj: #8b6f47; --pie-special: #e8a87c;
+}
+/* wind 水彩晕点纹理 */
+html[data-theme="wind"] body {
+  background-image:
+    radial-gradient(circle at 1px 1px, var(--t-dot-color) 1px, transparent 0),
+    radial-gradient(circle at 12px 12px, rgba(126, 200, 227, 0.05) 0 10px, transparent 12px),
+    radial-gradient(circle at 40px 30px, rgba(127, 176, 105, 0.045) 0 12px, transparent 14px),
+    var(--t-body-grad);
+  background-size: var(--t-dot-size) var(--t-dot-size), 48px 48px, 60px 60px, 100% 100%;
+  background-attachment: fixed, fixed, fixed, fixed;
+}
+html[data-theme="wind"] .yg-card {
+  box-shadow: var(--t-card-shadow), inset 0 0 0 1px rgba(168, 200, 232, 0.3);
+}
+html[data-theme="wind"] .yg-form-pill--der,
+html[data-theme="wind"] .yg-form-pill--die,
+html[data-theme="wind"] .yg-form-pill--das {
+  border-color: #b8d4b0;
+}
+
+/* --- name：新海诚·光与结绳（规格 name.md） ---
+   四基准：晴空蓝 #5bb8e8 / 湖青 #7ec8c8 / 黄昏橙 #f59e0b / 深紫 #4c1d95；深蓝墨 #1e2a3a。 */
+html[data-theme="name"] {
+  --color-slate-50: #f1f5fa;  --color-gray-50: #f1f5fa;
+  --color-slate-100: #eaf1f8; --color-gray-100: #eaf1f8;
+  --color-slate-200: #e2e8f0; --color-gray-200: #e2e8f0;
+  --color-slate-300: #c6d2e0; --color-gray-300: #c6d2e0;
+  --color-slate-400: #90a4b8; --color-gray-400: #90a4b8;
+  --color-slate-500: #5f7288; --color-gray-500: #5f7288;
+  --color-slate-600: #41546b; --color-gray-600: #41546b;
+  --color-slate-700: #2f4f7e; --color-gray-700: #2f4f7e;
+  --color-slate-800: #1e2a3a; --color-gray-800: #1e2a3a;
+  --color-slate-900: #141c28;
+  /* 主强调 blue → 晴空蓝 */
+  --color-blue-50: #e8f4fc;  --color-blue-100: #cfeaf9;
+  --color-blue-300: #8fd0f0; --color-blue-400: #5bb8e8;
+  --color-blue-500: #3aa8de; --color-blue-600: #2b8fc9;
+  --color-blue-700: #2f6f9e; --color-blue-800: #1e4a70;
+  /* emerald → 湖青 */
+  --color-emerald-50: #e6f6f6; --color-emerald-300: #a5dbdb;
+  --color-emerald-500: #7ec8c8; --color-emerald-600: #5fb0b0; --color-emerald-700: #489898;
+  /* amber → 黄昏橙 */
+  --color-amber-50: #fdf1e3; --color-amber-200: #f8d9ac; --color-amber-400: #f5b342;
+  --color-amber-500: #f59e0b; --color-amber-600: #d98209; --color-amber-700: #b06808;
+  /* red → 暖橙红 */
+  --color-red-50: #fdeee8; --color-red-200: #f5c7a8; --color-red-300: #f5c78a;
+  --color-red-500: #e8663a; --color-red-600: #cf5326;
+  /* violet 错题 → 深紫 */
+  --color-violet-50: #f0ebf8; --color-violet-100: #ddd0f0; --color-violet-200: #c4ade4;
+  --color-violet-500: #7c3aed; --color-violet-600: #4c1d95; --color-violet-700: #3b1672;
+  /* 模块族收拢新海诚 */
+  --color-teal-500: #5fb0b0; --color-teal-600: #489898;
+  --color-cyan-500: #5bb8e8; --color-cyan-600: #2b8fc9;
+  --color-indigo-500: #5a4a9e; --color-indigo-600: #4c1d95;
+  --color-sky-600: #5bb8e8;
+  --color-orange-500: #f59e0b; --color-pink-500: #e8663a;
+  --color-fuchsia-500: #f59e0b; --color-fuchsia-600: #d98209;
+  --color-rose-500: #e8663a; --color-rose-600: #cf5326;
+
+  --t-body-bg: #f7fafd;
+  --t-body-ink: #1e2a3a;
+  --t-dot-color: rgba(91, 184, 232, 0.1);
+  --t-body-grad: linear-gradient(160deg, #e8f4fc 0%, #f7fafd 45%, #fdf1e3 100%);
+  --t-card-bg: rgba(255, 253, 248, 0.9);
+  --t-card-bd: #e2e8f0;
+  --t-card-shadow: 0 6px 20px rgba(60, 70, 100, 0.08);
+  --t-card-shadow-h: 0 10px 28px rgba(60, 70, 100, 0.13);
+  --t-brand-grad: linear-gradient(92deg, #5bb8e8, #f59e0b 55%, #4c1d95);
+  --t-mark-grad: linear-gradient(150deg, #5bb8e8 0%, #4c1d95 55%, #f59e0b 100%);
+  --t-pill-bd: #e2e8f0;
+  --t-pill-h-bd: #f5c78a; --t-pill-h-fg: #2b8fc9; --t-pill-h-bg: #e8f4fc;
+  --t-badge: #7c3aed;
+  --t-timer: #5bb8e8; --t-timer-glow: rgba(91, 184, 232, 0.45);
+  --t-timer-bg: #e8f4fc; --t-timer-bd: #a5dbdb; --t-timer-fg: #2f6f9e;
+  --t-act-ghost-fg: #cf5326; --t-act-ghost-h-bg: #fdeee8; --t-act-ghost-h-bd: #f5c7a8;
+  --der-bg: #fdeee8; --die-bg: #e8f4fc; --das-bg: #e6f6f6;
+  --t-dot-new: #c6d2e0; --t-dot-idle: #e2e8f0; --t-dot-due: #f59e0b;
+  --t-bubble-bg: rgba(255, 253, 248, 0.92);
+  --t-bubble-bd: #f5c78a;
+  --t-bubble-glow: rgba(245, 158, 11, 0.2);
+  --t-bubble-inner: rgba(253, 241, 227, 0.8);
+  --t-bubble-word-grad: linear-gradient(135deg, #5bb8e8, #f59e0b);
+  --t-bubble-word-shadow: rgba(91, 184, 232, 0.32);
+  --t-bubble-tail: rgba(245, 199, 138, 0.9);
+  --t-mark-dot-ring: #f5c78a;
+  --pie-noun: #5bb8e8; --pie-verb: #7ec8c8; --pie-adj: #f59e0b; --pie-special: #7c3aed;
+}
+/* name 结绳编织斜纹纹理 */
+html[data-theme="name"] body {
+  background-image:
+    radial-gradient(circle at 1px 1px, var(--t-dot-color) 1px, transparent 0),
+    repeating-linear-gradient(45deg, rgba(245, 158, 11, 0.035) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(-45deg, rgba(91, 184, 232, 0.03) 0 1px, transparent 1px 48px),
+    var(--t-body-grad);
+  background-size: var(--t-dot-size) var(--t-dot-size), 48px 48px, 48px 48px, 100% 100%;
+  background-attachment: fixed, fixed, fixed, fixed;
+}
+html[data-theme="name"] .yg-card {
+  box-shadow: var(--t-card-shadow), inset 0 0 0 1px rgba(245, 199, 138, 0.32);
+}
+html[data-theme="name"] .yg-form-pill--der,
+html[data-theme="name"] .yg-form-pill--die,
+html[data-theme="name"] .yg-form-pill--das {
+  border-color: #f5c78a;
+}
+
+/* --- dream：寻梦环游记·亡灵节（规格 dream.md） ---
+   四基准：万寿菊橘 #f59e0b / 亡灵深蓝 #1e2a5a / 霓虹紫 #a855f7 / 荧光青 #22d3ee；深蓝墨 #1e2a3a。 */
+html[data-theme="dream"] {
+  --color-slate-50: #f3f2f8;  --color-gray-50: #f3f2f8;
+  --color-slate-100: #eef0f6; --color-gray-100: #eef0f6;
+  --color-slate-200: #e8dcc8; --color-gray-200: #e8dcc8;
+  --color-slate-300: #c8c2dc; --color-gray-300: #c8c2dc;
+  --color-slate-400: #8b86a8; --color-gray-400: #8b86a8;
+  --color-slate-500: #5f5a80; --color-gray-500: #5f5a80;
+  --color-slate-600: #3a4a8a; --color-gray-600: #3a4a8a;
+  --color-slate-700: #2a3a72; --color-gray-700: #2a3a72;
+  --color-slate-800: #1e2a5a; --color-gray-800: #1e2a5a;
+  --color-slate-900: #141c40;
+  /* 主强调 blue → 霓虹紫 */
+  --color-blue-50: #f3e8ff;  --color-blue-100: #e9d5ff;
+  --color-blue-300: #d8b4fe; --color-blue-400: #c084fc;
+  --color-blue-500: #a855f7; --color-blue-600: #9333ea;
+  --color-blue-700: #7e22ce; --color-blue-800: #6b21a8;
+  /* emerald → 荧光青 */
+  --color-emerald-50: #e0f8f8; --color-emerald-300: #8ee8e8;
+  --color-emerald-500: #22d3ee; --color-emerald-600: #06b6d4; --color-emerald-700: #0891b2;
+  /* amber → 万寿菊橘 */
+  --color-amber-50: #fff3e0; --color-amber-200: #ffd9a0; --color-amber-400: #f5b342;
+  --color-amber-500: #f59e0b; --color-amber-600: #d98209; --color-amber-700: #b06808;
+  /* red → 暖砖红 */
+  --color-red-50: #fceae4; --color-red-200: #f0b8a4; --color-red-300: #e59a7d;
+  --color-red-500: #d1495b; --color-red-600: #b03a4a;
+  /* violet 错题 → 霓虹紫 */
+  --color-violet-50: #f3eafc; --color-violet-100: #e6d3fa; --color-violet-200: #d5b8f5;
+  --color-violet-500: #a855f7; --color-violet-600: #9333ea; --color-violet-700: #7e22ce;
+  /* 模块族收拢亡灵节 */
+  --color-teal-500: #22d3ee; --color-teal-600: #06b6d4;
+  --color-cyan-500: #22d3ee; --color-cyan-600: #06b6d4;
+  --color-indigo-500: #4c5bd4; --color-indigo-600: #3730a3;
+  --color-sky-600: #22d3ee;
+  --color-orange-500: #f59e0b; --color-pink-500: #ec4899;
+  --color-fuchsia-500: #a855f7; --color-fuchsia-600: #9333ea;
+  --color-rose-500: #d1495b; --color-rose-600: #b03a4a;
+
+  --t-body-bg: #fffaf4;
+  --t-body-ink: #1e2a3a;
+  --t-dot-color: rgba(168, 85, 247, 0.1);
+  --t-body-grad: linear-gradient(160deg, #f3e8ff 0%, #fffaf4 45%, #fff3e0 100%);
+  --t-card-bg: rgba(255, 250, 244, 0.9);
+  --t-card-bd: #e8dcc8;
+  --t-card-shadow: 0 6px 20px rgba(30, 40, 80, 0.09);
+  --t-card-shadow-h: 0 10px 28px rgba(30, 40, 80, 0.15);
+  --t-brand-grad: linear-gradient(92deg, #f59e0b, #a855f7 55%, #22d3ee);
+  --t-mark-grad: linear-gradient(150deg, #1e2a5a 0%, #a855f7 55%, #f59e0b 100%);
+  --t-pill-bd: #e8dcc8;
+  --t-pill-h-bd: #f5b342; --t-pill-h-fg: #9333ea; --t-pill-h-bg: #f3e8ff;
+  --t-badge: #a855f7;
+  --t-timer: #f59e0b; --t-timer-glow: rgba(245, 158, 11, 0.45);
+  --t-timer-bg: #e8ecf8; --t-timer-bd: #8ee8e8; --t-timer-fg: #3a4a8a;
+  --t-act-ghost-fg: #b03a4a; --t-act-ghost-h-bg: #fceae4; --t-act-ghost-h-bd: #f0b8a4;
+  --der-bg: #fceae4; --die-bg: #e8ecf8; --das-bg: #e0f8f8;
+  --t-dot-new: #c8c2dc; --t-dot-idle: #e8dcc8; --t-dot-due: #f59e0b;
+  --t-bubble-bg: rgba(255, 250, 244, 0.92);
+  --t-bubble-bd: #f5b342;
+  --t-bubble-glow: rgba(245, 158, 11, 0.22);
+  --t-bubble-inner: rgba(255, 243, 224, 0.8);
+  --t-bubble-word-grad: linear-gradient(135deg, #f59e0b, #a855f7);
+  --t-bubble-word-shadow: rgba(168, 85, 247, 0.32);
+  --t-bubble-tail: rgba(245, 179, 66, 0.9);
+  --t-mark-dot-ring: #f5b342;
+  --pie-noun: #1e2a5a; --pie-verb: #22d3ee; --pie-adj: #f59e0b; --pie-special: #a855f7;
+}
+/* dream 万寿菊剪纸菱形镂空纹理 */
+html[data-theme="dream"] body {
+  background-image:
+    radial-gradient(circle at 1px 1px, var(--t-dot-color) 1px, transparent 0),
+    repeating-linear-gradient(45deg, rgba(245, 179, 66, 0.04) 0 1px, transparent 1px 24px, transparent 24px 25px, rgba(168, 85, 247, 0.03) 25px 48px),
+    var(--t-body-grad);
+  background-size: var(--t-dot-size) var(--t-dot-size), 48px 48px, 100% 100%;
+  background-attachment: fixed, fixed, fixed;
+}
+html[data-theme="dream"] .yg-card {
+  box-shadow: var(--t-card-shadow), inset 0 0 0 1px rgba(245, 179, 66, 0.35);
+}
+html[data-theme="dream"] .yg-form-pill--der,
+html[data-theme="dream"] .yg-form-pill--die,
+html[data-theme="dream"] .yg-form-pill--das {
+  border-color: #f59e0b;
+}
+
+/* --- spider：美漫印刷·波普分格（规格 spider.md） ---
+   四基准：霓虹紫 #a855f7 / 荧光粉 #ff2d95 / 电光青 #22d3ee / 漫画黄 #ffd93d；墨黑 #111、米白 #fcfaf4。 */
+html[data-theme="spider"] {
+  --color-slate-50: #f4f2f8;  --color-gray-50: #f4f2f8;
+  --color-slate-100: #ece9f2; --color-gray-100: #ece9f2;
+  --color-slate-200: #d8d4e0; --color-gray-200: #d8d4e0;
+  --color-slate-300: #b8b2c8; --color-gray-300: #b8b2c8;
+  --color-slate-400: #6b6880; --color-gray-400: #6b6880;
+  --color-slate-500: #45425a; --color-gray-500: #45425a;
+  --color-slate-600: #2b2838; --color-gray-600: #2b2838;
+  --color-slate-700: #1c1a26; --color-gray-700: #1c1a26;
+  --color-slate-800: #111111; --color-gray-800: #111111;
+  --color-slate-900: #0a0a0a;
+  /* 主强调 blue → 霓虹紫（600）/电光青（500） */
+  --color-blue-50: #f3e8ff;  --color-blue-100: #e9d5ff;
+  --color-blue-300: #d8b4fe; --color-blue-400: #c084fc;
+  --color-blue-500: #22d3ee; --color-blue-600: #a855f7;
+  --color-blue-700: #9333ea; --color-blue-800: #111111;
+  /* emerald → 电光青 */
+  --color-emerald-50: #e0fbfb; --color-emerald-300: #7feeee;
+  --color-emerald-500: #22d3ee; --color-emerald-600: #0e7490; --color-emerald-700: #0e7490;
+  /* amber → 漫画黄 */
+  --color-amber-50: #fff8dc; --color-amber-200: #ffe98a; --color-amber-400: #ffd93d;
+  --color-amber-500: #e6b800; --color-amber-600: #c99e00; --color-amber-700: #a68400;
+  /* red → 荧光粉 */
+  --color-red-50: #ffe4f1; --color-red-200: #ffb3d6; --color-red-300: #ff8ac4;
+  --color-red-500: #ff2d95; --color-red-600: #e01e80;
+  /* violet 错题 → 荧光粉 */
+  --color-violet-50: #ffe4f1; --color-violet-100: #ffcce4; --color-violet-200: #ffb0d4;
+  --color-violet-500: #ff2d95; --color-violet-600: #e01e80; --color-violet-700: #111111;
+  /* 模块族收拢漫画撞色 */
+  --color-teal-500: #22d3ee; --color-teal-600: #0e7490;
+  --color-cyan-500: #22d3ee; --color-cyan-600: #0e7490;
+  --color-indigo-500: #a855f7; --color-indigo-600: #7c3aed;
+  --color-sky-600: #22d3ee;
+  --color-orange-500: #ffd93d; --color-pink-500: #ff2d95;
+  --color-fuchsia-500: #ff2d95; --color-fuchsia-600: #e01e80;
+  --color-rose-500: #ff2d95; --color-rose-600: #e01e80;
+
+  --t-body-bg: #fcfaf4;
+  --t-body-ink: #111111;
+  --t-dot-color: rgba(17, 17, 17, 0.08);
+  --t-body-grad: linear-gradient(160deg, #f3e8ff 0%, #fcfaf4 45%, #e0fbfb 100%);
+  --t-card-bg: rgba(252, 250, 244, 0.92);
+  --t-card-bd: #111111;
+  --t-card-shadow: 4px 4px 0 rgba(17, 17, 17, 0.85);
+  --t-card-shadow-h: 6px 6px 0 rgba(17, 17, 17, 0.85);
+  --t-brand-grad: linear-gradient(92deg, #a855f7, #ff2d95 55%, #22d3ee);
+  --t-mark-grad: linear-gradient(150deg, #111111 0%, #a855f7 55%, #ff2d95 100%);
+  --t-pill-bg: #fff8dc; --t-pill-bd: #111111; --t-pill-fg: #111111;
+  --t-pill-h-bd: #ff2d95; --t-pill-h-fg: #111111; --t-pill-h-bg: #ffe4f1;
+  --t-badge: #ff2d95;
+  --t-timer: #ff2d95; --t-timer-glow: rgba(255, 45, 149, 0.4);
+  --t-timer-bg: #e0fbfb; --t-timer-bd: #111111; --t-timer-fg: #111111;
+  --t-act-ghost-fg: #e01e80; --t-act-ghost-h-bg: #ffe4f1; --t-act-ghost-h-bd: #ff8ac4;
+  --der-bg: #ffe4f1; --die-bg: #e0fbfb; --das-bg: #fff8dc;
+  --t-dot-new: #b8b2c8; --t-dot-idle: #d8d4e0; --t-dot-due: #ffd93d;
+  --t-bubble-bg: rgba(252, 250, 244, 0.92);
+  --t-bubble-bd: #111111;
+  --t-bubble-glow: rgba(255, 45, 149, 0.25);
+  --t-bubble-inner: rgba(255, 248, 220, 0.8);
+  --t-bubble-word-grad: linear-gradient(135deg, #a855f7, #ff2d95);
+  --t-bubble-word-shadow: rgba(255, 45, 149, 0.32);
+  --t-bubble-tail: rgba(34, 211, 238, 0.9);
+  --t-mark-dot-ring: #111111;
+  --pie-noun: #22d3ee; --pie-verb: #a855f7; --pie-adj: #ffd93d; --pie-special: #ff2d95;
+}
+/* spider 印刷网点 halftone 纹理（12px） */
+html[data-theme="spider"] body {
+  background-image:
+    radial-gradient(circle at 1px 1px, var(--t-dot-color) 1px, transparent 0),
+    radial-gradient(circle, rgba(17, 17, 17, 0.04) 1px, transparent 1.5px),
+    var(--t-body-grad);
+  background-size: var(--t-dot-size) var(--t-dot-size), 12px 12px, 100% 100%;
+  background-attachment: fixed, fixed, fixed;
+}
+/* spider 结构签名：卡片 2px 墨黑边 + 硬投影 */
+html[data-theme="spider"] .yg-card {
+  border: 2px solid #111111;
+  box-shadow: 4px 4px 0 rgba(17, 17, 17, 0.85);
+}
+html[data-theme="spider"] .yg-form-pill--der,
+html[data-theme="spider"] .yg-form-pill--die,
+html[data-theme="spider"] .yg-form-pill--das {
+  border: 2px solid #111111;
+}
+
+/* --- fish：大鱼海棠·东方奇幻（规格 fish.md） ---
+   四基准：鎏金 #d4af37 / 朱红 #c2333a / 青绿 #177a4d / 深海蓝 #1e3a8a；墨黑 #1c1917。 */
+html[data-theme="fish"] {
+  --color-slate-50: #f6f3ec;  --color-gray-50: #f6f3ec;
+  --color-slate-100: #efe9dc; --color-gray-100: #efe9dc;
+  --color-slate-200: #e6d3a3; --color-gray-200: #e6d3a3;
+  --color-slate-300: #d4c3a0; --color-gray-300: #d4c3a0;
+  --color-slate-400: #a89a7a; --color-gray-400: #a89a7a;
+  --color-slate-500: #786a52; --color-gray-500: #786a52;
+  --color-slate-600: #524a3a; --color-gray-600: #524a3a;
+  --color-slate-700: #2e3a35; --color-gray-700: #2e3a35;
+  --color-slate-800: #1c1917; --color-gray-800: #1c1917;
+  --color-slate-900: #12100e;
+  /* 主强调 blue → 深海蓝 */
+  --color-blue-50: #e9f2fe;  --color-blue-100: #cfe0f7;
+  --color-blue-300: #7fa8d8; --color-blue-400: #4a7cc0;
+  --color-blue-500: #2e5f8a; --color-blue-600: #1e3a8a;
+  --color-blue-700: #17306e; --color-blue-800: #12255a;
+  /* emerald → 青绿 */
+  --color-emerald-50: #e6f6ed; --color-emerald-300: #8fceab;
+  --color-emerald-500: #177a4d; --color-emerald-600: #126540; --color-emerald-700: #0e5234;
+  /* amber → 鎏金 */
+  --color-amber-50: #fdf6e3; --color-amber-200: #f0dfa8; --color-amber-400: #d4af37;
+  --color-amber-500: #c9a227; --color-amber-600: #a8861d; --color-amber-700: #806512;
+  /* red → 朱红 */
+  --color-red-50: #fdeced; --color-red-200: #f6c9cb; --color-red-300: #e59a9e;
+  --color-red-500: #c2333a; --color-red-600: #a3282e;
+  /* violet 错题 → 保留紫 */
+  --color-violet-50: #f5f3ff; --color-violet-100: #ede9fe; --color-violet-200: #ddd6fe;
+  --color-violet-500: #8b5cf6; --color-violet-600: #7c3aed; --color-violet-700: #6d28d9;
+  /* 模块族收拢东方 */
+  --color-teal-500: #177a4d; --color-teal-600: #126540;
+  --color-cyan-500: #2e5f8a; --color-cyan-600: #1e3a8a;
+  --color-indigo-500: #3a4a9e; --color-indigo-600: #1e3a8a;
+  --color-sky-600: #2e5f8a;
+  --color-orange-500: #c2333a; --color-pink-500: #c2333a;
+  --color-fuchsia-500: #c2333a; --color-fuchsia-600: #a3282e;
+  --color-rose-500: #c2333a; --color-rose-600: #a3282e;
+
+  --t-body-bg: #fbf8f2;
+  --t-body-ink: #1c1917;
+  --t-dot-color: rgba(30, 58, 138, 0.08);
+  --t-body-grad: linear-gradient(160deg, #eef4fb 0%, #fbf8f2 45%, #eaf6ef 100%);
+  --t-card-bg: rgba(255, 252, 247, 0.9);
+  --t-card-bd: #e8edf5;
+  --t-card-shadow: 0 6px 20px rgba(30, 41, 59, 0.08);
+  --t-card-shadow-h: 0 10px 28px rgba(30, 41, 59, 0.14);
+  --t-brand-grad: linear-gradient(92deg, #c2333a, #d4af37 55%, #177a4d);
+  --t-mark-grad: linear-gradient(150deg, #1e3a8a 0%, #0f172a 55%, #7f1d1d 100%);
+  --t-pill-bd: #e6d3a3;
+  --t-pill-h-bd: #d4af37; --t-pill-h-fg: #1e3a8a; --t-pill-h-bg: #e9f2fe;
+  --t-badge: #8b5cf6;
+  --t-timer: #d4af37; --t-timer-glow: rgba(212, 175, 55, 0.45);
+  --t-timer-bg: #e9f2fe; --t-timer-bd: #8fceab; --t-timer-fg: #1e3a8a;
+  --t-act-ghost-fg: #a3282e; --t-act-ghost-h-bg: #fdeced; --t-act-ghost-h-bd: #f6c9cb;
+  --der-bg: #fdeced; --die-bg: #e9f2fe; --das-bg: #e6f6ed;
+  --t-dot-new: #d4c3a0; --t-dot-idle: #e6d3a3; --t-dot-due: #d4af37;
+  --t-bubble-bg: rgba(255, 252, 247, 0.92);
+  --t-bubble-bd: #e6d3a3;
+  --t-bubble-glow: rgba(212, 175, 55, 0.2);
+  --t-bubble-inner: rgba(253, 246, 227, 0.8);
+  --t-bubble-word-grad: linear-gradient(135deg, #c2333a, #d4af37);
+  --t-bubble-word-shadow: rgba(194, 51, 58, 0.32);
+  --t-bubble-tail: rgba(230, 211, 163, 0.9);
+  --t-mark-dot-ring: #d4af37;
+  --pie-noun: #1e3a8a; --pie-verb: #177a4d; --pie-adj: #d4af37; --pie-special: #8b5cf6;
+}
+/* fish 水墨涟漪同心圆纹理 */
+html[data-theme="fish"] body {
+  background-image:
+    radial-gradient(circle at 1px 1px, var(--t-dot-color) 1px, transparent 0),
+    repeating-radial-gradient(circle at 24px 24px, rgba(23, 122, 77, 0.028) 0 1px, transparent 1px 16px),
+    var(--t-body-grad);
+  background-size: var(--t-dot-size) var(--t-dot-size), 48px 48px, 100% 100%;
+  background-attachment: fixed, fixed, fixed;
+}
+html[data-theme="fish"] .yg-card {
+  box-shadow: var(--t-card-shadow), inset 0 0 0 1px rgba(230, 211, 163, 0.35);
+}
+html[data-theme="fish"] .yg-form-pill--der,
+html[data-theme="fish"] .yg-form-pill--die,
+html[data-theme="fish"] .yg-form-pill--das {
+  border-color: #d4af37;
+}
+
+/* ============================================================================
+   鲸鱼家族各主题覆盖（规格 §四.2）：蓝鲸基色 --w0-* 一律保留 #38bdf8，
+   只调金鲸/彩虹鲸/围巾/光环/音符/hero 背光。未列令牌沿用 :root original。
+   ========================================================================== */
+html[data-theme="moon"] {
+  --w2-a: #d9b77a; --w2-b: #b8860b; --w2-tail: #8b4513; --w2-ink: #6d360f;
+  --w2-belly: #ead9c4; --w2-eye: #5c2e0e; --w2-blush: #d9b77a;
+  --w3-s1: #8b4513; --w3-s2: #b8860b; --w3-s3: #4a7c59; --w3-s4: #4a5568; --w3-s5: #1c1c1c; --w3-tail: #8b4513;
+  --w-scarf-gold: #8b4513; --w-scarf-blue: #4a7c59;
+  --w-halo: #d9b77a; --w-note: #b8860b; --w-hwhale-shadow: rgba(184, 134, 11, 0.28);
+}
+html[data-theme="castle"] {
+  --w2-a: #e6d3b3; --w2-b: #b8864e; --w2-tail: #5f9ea0; --w2-ink: #7d5730;
+  --w2-belly: #f7efe0; --w2-eye: #4a4030; --w2-blush: #e6d3b3;
+  --w3-s1: #5f9ea0; --w3-s2: #b8864e; --w3-s3: #a8c8e8; --w3-s4: #fdf8f0; --w3-s5: #8b5a2b; --w3-tail: #4a8082;
+  --w-scarf-gold: #b8864e; --w-scarf-blue: #5f9ea0;
+  --w-halo: #c99a5a; --w-note: #b8864e; --w-hwhale-shadow: rgba(95, 158, 160, 0.28);
+}
+html[data-theme="wind"] {
+  --w2-a: #ddc9ad; --w2-b: #8b6f47; --w2-tail: #7fb069; --w2-ink: #75593a;
+  --w2-belly: #f5efe6; --w2-eye: #5f4830; --w2-blush: #e2eee0;
+  --w3-s1: #7ec8e3; --w3-s2: #f5f9fc; --w3-s3: #7fb069; --w3-s4: #8b6f47; --w3-s5: #e8a87c; --w3-tail: #4a9fc4;
+  --w-scarf-gold: #8b6f47; --w-scarf-blue: #7fb069;
+  --w-halo: #a5d9ec; --w-note: #4a9fc4; --w-hwhale-shadow: rgba(126, 200, 227, 0.3);
+}
+html[data-theme="name"] {
+  --w2-a: #f8d9ac; --w2-b: #f59e0b; --w2-tail: #4c1d95; --w2-ink: #d98209;
+  --w2-belly: #fdf1e3; --w2-eye: #4c1d95; --w2-blush: #fde8d0;
+  --w3-s1: #5bb8e8; --w3-s2: #eaf1f8; --w3-s3: #f59e0b; --w3-s4: #4c1d95; --w3-s5: #7ec8c8; --w3-tail: #3a2a72;
+  --w-scarf-gold: #f59e0b; --w-scarf-blue: #7ec8c8;
+  --w-halo: #f5b342; --w-note: #4c1d95; --w-hwhale-shadow: rgba(91, 184, 232, 0.3);
+}
+html[data-theme="dream"] {
+  --w2-a: #ffd9a0; --w2-b: #f59e0b; --w2-tail: #a855f7; --w2-ink: #d98209;
+  --w2-belly: #fff3e0; --w2-eye: #7e22ce; --w2-blush: #ffd9a0;
+  --w3-s1: #f59e0b; --w3-s2: #a855f7; --w3-s3: #22d3ee; --w3-s4: #fdf6e3; --w3-s5: #d1495b; --w3-tail: #9333ea;
+  --w-scarf-gold: #f59e0b; --w-scarf-blue: #1e2a5a;
+  --w-halo: #f5b342; --w-note: #a855f7; --w-hwhale-shadow: rgba(34, 211, 238, 0.3);
+}
+html[data-theme="spider"] {
+  --w2-a: #ffe98a; --w2-b: #a855f7; --w2-tail: #ff2d95; --w2-ink: #111111;
+  --w2-belly: #fff8dc; --w2-eye: #111111; --w2-blush: #ffb0d4;
+  --w3-s1: #a855f7; --w3-s2: #ff2d95; --w3-s3: #22d3ee; --w3-s4: #ffd93d; --w3-s5: #111111; --w3-tail: #ff2d95;
+  --w0-ink: #111111; /* 蓝鲸轮廓加墨线描边（规格 §四.2） */
+  --w-scarf-gold: #ff2d95; --w-scarf-blue: #a855f7;
+  --w-halo: #22d3ee; --w-note: #ff2d95; --w-hwhale-shadow: rgba(255, 45, 149, 0.3);
+}
+html[data-theme="fish"] {
+  --w2-a: #e6d3a3; --w2-b: #c2333a; --w2-tail: #c2333a; --w2-ink: #7f1d1d;
+  --w2-belly: #fdf6e3; --w2-eye: #7f1d1d; --w2-blush: #f6c9cb;
+  --w3-s1: #c2333a; --w3-s2: #d4af37; --w3-s3: #177a4d; --w3-s4: #1e3a8a; --w3-s5: #8b5cf6; --w3-tail: #a3282e;
+  --w-scarf-gold: #c2333a; --w-scarf-blue: #177a4d;
+  --w-halo: #d4af37; --w-note: #c2333a; --w-hwhale-shadow: rgba(194, 51, 58, 0.28);
+}
+
+/* ============================================================================
+   装饰线稿各主题覆盖（AnimalDecor .yg-an--* 的 currentColor）：沿用各主题色域。
+   ========================================================================== */
+html[data-theme="moon"] {
+  --t-an-whale: #4a5568; --t-an-fish: #4a7c59; --t-an-bird1: #8b4513; --t-an-bird2: #6b7280;
+  --t-an-cloud: #94a3ad; --t-an-heart: #c0392b; --t-an-star: #b8860b; --t-an-ladybug: #6d4c41;
+}
+html[data-theme="castle"] {
+  --t-an-whale: #5f9ea0; --t-an-fish: #7fb0c8; --t-an-bird1: #a8c8e8; --t-an-bird2: #7d6f5a;
+  --t-an-cloud: #c9c0a8; --t-an-heart: #a0522d; --t-an-star: #b8864e; --t-an-ladybug: #8b5a2b;
+}
+html[data-theme="wind"] {
+  --t-an-whale: #7ec8e3; --t-an-fish: #6bb0a0; --t-an-bird1: #a5d9ec; --t-an-bird2: #8fa6ae;
+  --t-an-cloud: #c2d6e0; --t-an-heart: #d67a4a; --t-an-star: #8b6f47; --t-an-ladybug: #7fb069;
+}
+html[data-theme="name"] {
+  --t-an-whale: #5bb8e8; --t-an-fish: #7ec8c8; --t-an-bird1: #8fd0f0; --t-an-bird2: #5a4a9e;
+  --t-an-cloud: #c6d2e0; --t-an-heart: #e8663a; --t-an-star: #f59e0b; --t-an-ladybug: #7c3aed;
+}
+html[data-theme="dream"] {
+  --t-an-whale: #22d3ee; --t-an-fish: #a855f7; --t-an-bird1: #f59e0b; --t-an-bird2: #4c5bd4;
+  --t-an-cloud: #c8c2dc; --t-an-heart: #d1495b; --t-an-star: #f59e0b; --t-an-ladybug: #a855f7;
+}
+html[data-theme="spider"] {
+  --t-an-whale: #a855f7; --t-an-fish: #22d3ee; --t-an-bird1: #ff2d95; --t-an-bird2: #111111;
+  --t-an-cloud: #b8b2c8; --t-an-heart: #ff2d95; --t-an-star: #ffd93d; --t-an-ladybug: #ff2d95;
+}
+html[data-theme="fish"] {
+  --t-an-whale: #1e3a8a; --t-an-fish: #177a4d; --t-an-bird1: #2e5f8a; --t-an-bird2: #524a3a;
+  --t-an-cloud: #a89a7a; --t-an-heart: #c2333a; --t-an-star: #d4af37; --t-an-ladybug: #c2333a;
+}
+
+/* ============================================================================
+   二阶段补完 · §十.2 鲸鱼发音主题母题粒子（竹叶/齿轮/风纹…+音符混合）
+   .yg-wm 由 WhaleSpeaker/HomeWhale 随 speaking 渲染，默认隐藏；线色随主题音符色。
+   ========================================================================== */
+.yg-wm {
+  display: none;
+  fill: none;
+  stroke: var(--w-note);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  opacity: 0.9;
+}
+html[data-theme="moon"]   .yg-wm--moon,
+html[data-theme="castle"] .yg-wm--castle,
+html[data-theme="wind"]   .yg-wm--wind,
+html[data-theme="name"]   .yg-wm--name,
+html[data-theme="dream"]  .yg-wm--dream,
+html[data-theme="spider"] .yg-wm--spider,
+html[data-theme="fish"]   .yg-wm--fish { display: block; }
+
+/* ============================================================================
+   §二.4/5 SeasonDecor 季节粒子主题化：仅换色/纹样，月份逻辑、粒子尺寸数量不动。
+   original 无 data-theme → 属性色保留、光圈/主题纹样隐藏。
+   ========================================================================== */
+.yg-sc-glow { display: none; stroke-width: 1.5; opacity: 0.55; }
+.yg-egg-motif { display: none; stroke-width: 2; stroke-linecap: round; }
+
+/* 月亮：赭石/暗金 */
+html[data-theme="moon"] .yg-sc-leaf0, html[data-theme="moon"] .yg-sc-leaf2, html[data-theme="moon"] .yg-sc-leaf4 { stroke: #8b4513; }
+html[data-theme="moon"] .yg-sc-leaf1, html[data-theme="moon"] .yg-sc-leaf3 { stroke: #b8860b; }
+html[data-theme="moon"] .yg-sc-snow0 { stroke: #d6cfc0; }
+html[data-theme="moon"] .yg-sc-snow1 { stroke: #b8c0c8; }
+html[data-theme="moon"] .yg-sc-bub0 { stroke: #b8860b; }
+html[data-theme="moon"] .yg-sc-bub1 { stroke: #d9b77a; }
+html[data-theme="moon"] .yg-sc-glow { display: block; stroke: #4a5568; }
+html[data-theme="moon"] .yg-season__sprout, html[data-theme="moon"] .yg-season__tree { stroke: #4a7c59; }
+html[data-theme="moon"] .yg-tree-star { stroke: #b8860b; }
+html[data-theme="moon"] .yg-season__gift { stroke: #8b4513; }
+html[data-theme="moon"] .yg-gift-bow { stroke: #b8860b; }
+html[data-theme="moon"] .yg-season__egg:nth-of-type(odd) ellipse { fill: #b8860b; stroke: #b8860b; }
+html[data-theme="moon"] .yg-season__egg:nth-of-type(even) ellipse { fill: #4a7c59; stroke: #4a7c59; }
+html[data-theme="moon"] .yg-egg-zig { display: none; }
+html[data-theme="moon"] .yg-em--moon { display: block; stroke: #8b4513; }
+
+/* 城堡：青绿/黄铜 */
+html[data-theme="castle"] .yg-sc-leaf0, html[data-theme="castle"] .yg-sc-leaf2, html[data-theme="castle"] .yg-sc-leaf4 { stroke: #5f9ea0; }
+html[data-theme="castle"] .yg-sc-leaf1, html[data-theme="castle"] .yg-sc-leaf3 { stroke: #b8864e; }
+html[data-theme="castle"] .yg-sc-snow0 { stroke: #dce8f0; }
+html[data-theme="castle"] .yg-sc-snow1 { stroke: #c4d8e4; }
+html[data-theme="castle"] .yg-sc-glow { display: block; stroke: #a8c8e8; }
+html[data-theme="castle"] .yg-sc-bub0 { stroke: #b8864e; }
+html[data-theme="castle"] .yg-sc-bub1 { stroke: #e6dcc8; }
+html[data-theme="castle"] .yg-season__sprout, html[data-theme="castle"] .yg-season__tree { stroke: #5f9ea0; }
+html[data-theme="castle"] .yg-tree-star { stroke: #b8864e; }
+html[data-theme="castle"] .yg-season__gift { stroke: #8b5a2b; }
+html[data-theme="castle"] .yg-gift-bow { stroke: #b8864e; }
+html[data-theme="castle"] .yg-season__egg:nth-of-type(odd) ellipse { fill: #5f9ea0; stroke: #5f9ea0; }
+html[data-theme="castle"] .yg-season__egg:nth-of-type(even) ellipse { fill: #a8c8e8; stroke: #a8c8e8; }
+html[data-theme="castle"] .yg-egg-zig { display: none; }
+html[data-theme="castle"] .yg-em--castle { display: block; stroke: #b8864e; }
+
+/* 风：暖橙/浅翠 */
+html[data-theme="wind"] .yg-sc-leaf0, html[data-theme="wind"] .yg-sc-leaf2, html[data-theme="wind"] .yg-sc-leaf4 { stroke: #e8a87c; }
+html[data-theme="wind"] .yg-sc-leaf1, html[data-theme="wind"] .yg-sc-leaf3 { stroke: #7fb069; }
+html[data-theme="wind"] .yg-sc-snow0 { stroke: #eef6ea; }
+html[data-theme="wind"] .yg-sc-snow1 { stroke: #d7e8f4; }
+html[data-theme="wind"] .yg-sc-glow { display: block; stroke: #7ec8e3; }
+html[data-theme="wind"] .yg-sc-bub0 { stroke: #7ec8e3; }
+html[data-theme="wind"] .yg-sc-bub1 { stroke: #a5d9ec; }
+html[data-theme="wind"] .yg-season__sprout, html[data-theme="wind"] .yg-season__tree { stroke: #7fb069; }
+html[data-theme="wind"] .yg-tree-star { stroke: #8b6f47; }
+html[data-theme="wind"] .yg-season__gift { stroke: #8b6f47; }
+html[data-theme="wind"] .yg-gift-bow { stroke: #e8a87c; }
+html[data-theme="wind"] .yg-season__egg:nth-of-type(odd) ellipse { fill: #7ec8e3; stroke: #7ec8e3; }
+html[data-theme="wind"] .yg-season__egg:nth-of-type(even) ellipse { fill: #7fb069; stroke: #7fb069; }
+html[data-theme="wind"] .yg-egg-zig { display: none; }
+html[data-theme="wind"] .yg-em--wind { display: block; stroke: #8b6f47; }
+
+/* 名字：黄昏橙/晴空蓝 */
+html[data-theme="name"] .yg-sc-leaf0, html[data-theme="name"] .yg-sc-leaf2, html[data-theme="name"] .yg-sc-leaf4 { stroke: #f59e0b; }
+html[data-theme="name"] .yg-sc-leaf1, html[data-theme="name"] .yg-sc-leaf3 { stroke: #e8663a; }
+html[data-theme="name"] .yg-sc-snow0 { stroke: #eaf1f8; }
+html[data-theme="name"] .yg-sc-snow1 { stroke: #cfe3f2; }
+html[data-theme="name"] .yg-sc-glow { display: block; stroke: #5bb8e8; }
+html[data-theme="name"] .yg-sc-bub0 { stroke: #5bb8e8; }
+html[data-theme="name"] .yg-sc-bub1 { stroke: #7ec8c8; }
+html[data-theme="name"] .yg-season__sprout, html[data-theme="name"] .yg-season__tree { stroke: #7ec8c8; }
+html[data-theme="name"] .yg-tree-star { stroke: #f59e0b; }
+html[data-theme="name"] .yg-season__gift { stroke: #f59e0b; }
+html[data-theme="name"] .yg-gift-bow { stroke: #4c1d95; }
+html[data-theme="name"] .yg-season__egg:nth-of-type(odd) ellipse { fill: #5bb8e8; stroke: #5bb8e8; }
+html[data-theme="name"] .yg-season__egg:nth-of-type(even) ellipse { fill: #f59e0b; stroke: #f59e0b; }
+html[data-theme="name"] .yg-egg-zig { display: none; }
+html[data-theme="name"] .yg-em--name { display: block; stroke: #4c1d95; }
+
+/* 梦：万寿菊/霓虹紫 */
+html[data-theme="dream"] .yg-sc-leaf0, html[data-theme="dream"] .yg-sc-leaf2, html[data-theme="dream"] .yg-sc-leaf4 { stroke: #f59e0b; }
+html[data-theme="dream"] .yg-sc-leaf1, html[data-theme="dream"] .yg-sc-leaf3 { stroke: #d1495b; }
+html[data-theme="dream"] .yg-sc-snow0 { stroke: #fdf6e3; }
+html[data-theme="dream"] .yg-sc-snow1 { stroke: #e8d8f8; }
+html[data-theme="dream"] .yg-sc-glow { display: block; stroke: #a855f7; }
+html[data-theme="dream"] .yg-sc-bub0 { stroke: #22d3ee; }
+html[data-theme="dream"] .yg-sc-bub1 { stroke: #a855f7; }
+html[data-theme="dream"] .yg-season__sprout, html[data-theme="dream"] .yg-season__tree { stroke: #22d3ee; }
+html[data-theme="dream"] .yg-tree-star { stroke: #f59e0b; }
+html[data-theme="dream"] .yg-season__gift { stroke: #d1495b; }
+html[data-theme="dream"] .yg-gift-bow { stroke: #22d3ee; }
+html[data-theme="dream"] .yg-season__egg:nth-of-type(odd) ellipse { fill: #f59e0b; stroke: #f59e0b; }
+html[data-theme="dream"] .yg-season__egg:nth-of-type(even) ellipse { fill: #a855f7; stroke: #a855f7; }
+html[data-theme="dream"] .yg-egg-zig { display: none; }
+html[data-theme="dream"] .yg-em--dream { display: block; stroke: #22d3ee; }
+
+/* 蜘蛛：荧光粉/漫画黄 */
+html[data-theme="spider"] .yg-sc-leaf0, html[data-theme="spider"] .yg-sc-leaf2, html[data-theme="spider"] .yg-sc-leaf4 { stroke: #ff2d95; }
+html[data-theme="spider"] .yg-sc-leaf1, html[data-theme="spider"] .yg-sc-leaf3 { stroke: #ffd93d; }
+html[data-theme="spider"] .yg-sc-snow0 { stroke: #e8ecf2; }
+html[data-theme="spider"] .yg-sc-snow1 { stroke: #d0d8e4; }
+html[data-theme="spider"] .yg-sc-glow { display: block; stroke: #22d3ee; }
+html[data-theme="spider"] .yg-sc-bub0 { stroke: #22d3ee; }
+html[data-theme="spider"] .yg-sc-bub1 { stroke: #ff2d95; }
+html[data-theme="spider"] .yg-season__sprout, html[data-theme="spider"] .yg-season__tree { stroke: #a855f7; }
+html[data-theme="spider"] .yg-tree-star { stroke: #ffd93d; }
+html[data-theme="spider"] .yg-season__gift { stroke: #ff2d95; }
+html[data-theme="spider"] .yg-gift-bow { stroke: #22d3ee; }
+html[data-theme="spider"] .yg-season__egg:nth-of-type(odd) ellipse { fill: #a855f7; stroke: #a855f7; }
+html[data-theme="spider"] .yg-season__egg:nth-of-type(even) ellipse { fill: #ffd93d; stroke: #ffd93d; }
+html[data-theme="spider"] .yg-egg-zig { display: none; }
+html[data-theme="spider"] .yg-em--spider { display: block; stroke: #ff2d95; }
+
+/* 鱼：朱红/鎏金 */
+html[data-theme="fish"] .yg-sc-leaf0, html[data-theme="fish"] .yg-sc-leaf2, html[data-theme="fish"] .yg-sc-leaf4 { stroke: #c2333a; }
+html[data-theme="fish"] .yg-sc-leaf1, html[data-theme="fish"] .yg-sc-leaf3 { stroke: #d4af37; }
+html[data-theme="fish"] .yg-sc-snow0 { stroke: #dfe8dc; }
+html[data-theme="fish"] .yg-sc-snow1 { stroke: #c4d8cc; }
+html[data-theme="fish"] .yg-sc-glow { display: block; stroke: #177a4d; }
+html[data-theme="fish"] .yg-sc-bub0 { stroke: #d4af37; }
+html[data-theme="fish"] .yg-sc-bub1 { stroke: #7fb8a8; }
+html[data-theme="fish"] .yg-season__sprout, html[data-theme="fish"] .yg-season__tree { stroke: #177a4d; }
+html[data-theme="fish"] .yg-tree-star { stroke: #d4af37; }
+html[data-theme="fish"] .yg-season__gift { stroke: #c2333a; }
+html[data-theme="fish"] .yg-gift-bow { stroke: #d4af37; }
+html[data-theme="fish"] .yg-season__egg:nth-of-type(odd) ellipse { fill: #d4af37; stroke: #d4af37; }
+html[data-theme="fish"] .yg-season__egg:nth-of-type(even) ellipse { fill: #177a4d; stroke: #177a4d; }
+html[data-theme="fish"] .yg-egg-zig { display: none; }
+html[data-theme="fish"] .yg-em--fish { display: block; stroke: #c2333a; }
+
+/* ============================================================================
+   §十.1 · 漂浮/呼吸/上浮动效缓动逐主题化（周期与位移不变，只换手感）。
+   original 保留各组件原 ease；旋转类（光环）保持 linear。spider 用顿挫硬曲线。
+   ========================================================================== */
+html[data-theme="moon"]   :is(.yg-an--whale,.yg-an--fish,.yg-an--bird1,.yg-an--bird2,.yg-an--cloud,.yg-hwhale,.yg-hwhale__belly--speaking,.yg-hwhale__spout--live,.yg-hwhale__star,.yg-hwhale__note,.yg-whale__belly--speaking,.yg-whale__spout--speaking,.yg-whale__star,.yg-whale__note,.yg-tank__bubble,.yg-dot-due,.yg-capsule,.yg-timer-dot,.yg-season__p--rise),
+html[data-theme="moon"]   .yg-capsail svg { animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+html[data-theme="castle"] :is(.yg-an--whale,.yg-an--fish,.yg-an--bird1,.yg-an--bird2,.yg-an--cloud,.yg-hwhale,.yg-hwhale__belly--speaking,.yg-hwhale__spout--live,.yg-hwhale__star,.yg-hwhale__note,.yg-whale__belly--speaking,.yg-whale__spout--speaking,.yg-whale__star,.yg-whale__note,.yg-tank__bubble,.yg-dot-due,.yg-capsule,.yg-timer-dot,.yg-season__p--rise),
+html[data-theme="castle"] .yg-capsail svg { animation-timing-function: cubic-bezier(0.34, 1.2, 0.64, 1); }
+html[data-theme="wind"]   :is(.yg-an--whale,.yg-an--fish,.yg-an--bird1,.yg-an--bird2,.yg-an--cloud,.yg-hwhale,.yg-hwhale__belly--speaking,.yg-hwhale__spout--live,.yg-hwhale__star,.yg-hwhale__note,.yg-whale__belly--speaking,.yg-whale__spout--speaking,.yg-whale__star,.yg-whale__note,.yg-tank__bubble,.yg-dot-due,.yg-capsule,.yg-timer-dot,.yg-season__p--rise),
+html[data-theme="wind"]   .yg-capsail svg { animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+html[data-theme="name"]   :is(.yg-an--whale,.yg-an--fish,.yg-an--bird1,.yg-an--bird2,.yg-an--cloud,.yg-hwhale,.yg-hwhale__belly--speaking,.yg-hwhale__spout--live,.yg-hwhale__star,.yg-hwhale__note,.yg-whale__belly--speaking,.yg-whale__spout--speaking,.yg-whale__star,.yg-whale__note,.yg-tank__bubble,.yg-dot-due,.yg-capsule,.yg-timer-dot,.yg-season__p--rise),
+html[data-theme="name"]   .yg-capsail svg { animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+html[data-theme="dream"]  :is(.yg-an--whale,.yg-an--fish,.yg-an--bird1,.yg-an--bird2,.yg-an--cloud,.yg-hwhale,.yg-hwhale__belly--speaking,.yg-hwhale__spout--live,.yg-hwhale__star,.yg-hwhale__note,.yg-whale__belly--speaking,.yg-whale__spout--speaking,.yg-whale__star,.yg-whale__note,.yg-tank__bubble,.yg-dot-due,.yg-capsule,.yg-timer-dot,.yg-season__p--rise),
+html[data-theme="dream"]  .yg-capsail svg { animation-timing-function: cubic-bezier(0.3, 0.1, 0.3, 1); }
+html[data-theme="spider"] :is(.yg-an--whale,.yg-an--fish,.yg-an--bird1,.yg-an--bird2,.yg-an--cloud,.yg-hwhale,.yg-hwhale__belly--speaking,.yg-hwhale__spout--live,.yg-hwhale__star,.yg-hwhale__note,.yg-whale__belly--speaking,.yg-whale__spout--speaking,.yg-whale__star,.yg-whale__note,.yg-tank__bubble,.yg-dot-due,.yg-capsule,.yg-timer-dot,.yg-season__p--rise),
+html[data-theme="spider"] .yg-capsail svg { animation-timing-function: cubic-bezier(0.9, 0, 0.1, 1); }
+html[data-theme="fish"]   :is(.yg-an--whale,.yg-an--fish,.yg-an--bird1,.yg-an--bird2,.yg-an--cloud,.yg-hwhale,.yg-hwhale__belly--speaking,.yg-hwhale__spout--live,.yg-hwhale__star,.yg-hwhale__note,.yg-whale__belly--speaking,.yg-whale__spout--speaking,.yg-whale__star,.yg-whale__note,.yg-tank__bubble,.yg-dot-due,.yg-capsule,.yg-timer-dot,.yg-season__p--rise),
+html[data-theme="fish"]   .yg-capsail svg { animation-timing-function: cubic-bezier(0.45, 0.05, 0.55, 0.95); }
+
+/* ============================================================================
+   theme_role · 主题角色通用部件动画层（§3.3 发音反馈契约的共用实现）。
+   7 套新角色（ThemeCharacter 分发）部件统一挂 .yg-char__* 类：
+   core=发声腹区 0.6s 脉动 / out=出口跳动 / note=♪♫上浮 / halo=1阶光环 / star=2阶星 / fx=3阶特效环。
+   周期与位移固定，手感缓动随 §十.1 逐主题曲线；whale 角色仍用原 .yg-whale__/.yg-hwhale__ 家族。
+   ========================================================================== */
+.yg-char__deco { pointer-events: none; }
+.yg-char__core {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.yg-char__core--speaking { animation: yg-cc-pulse 0.6s ease-in-out infinite; }
+@keyframes yg-cc-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+.yg-char__out {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+}
+.yg-char__out--live { animation: yg-cc-spout 0.7s ease-in-out infinite; }
+@keyframes yg-cc-spout {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(1.3); }
+}
+.yg-char__note { animation: yg-cc-float 0.9s ease-in-out infinite; }
+.yg-char__note--2 { animation-delay: 0.45s; }
+@keyframes yg-cc-float {
+  0%, 100% { opacity: 0.35; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-5px); }
+}
+.yg-char__halo {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: yg-cc-halo 14s linear infinite;
+}
+@keyframes yg-cc-halo { to { transform: rotate(360deg); } }
+.yg-char__star { animation: yg-cc-twinkle 2.2s ease-in-out infinite; }
+.yg-char__star--2b { animation-delay: 0.8s; }
+.yg-char__star--3 { animation-delay: 1.5s; }
+@keyframes yg-cc-twinkle {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+.yg-char__fx {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: yg-cc-fx 18s linear infinite;
+}
+@keyframes yg-cc-fx { to { transform: rotate(360deg); } }
+/* 缓动逐主题化（与 §十.1 同曲线,作用于新角色家族；光环/特效环保持 linear） */
+html[data-theme="moon"]   :is(.yg-char__core--speaking,.yg-char__out--live,.yg-char__note,.yg-char__star) { animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+html[data-theme="castle"] :is(.yg-char__core--speaking,.yg-char__out--live,.yg-char__note,.yg-char__star) { animation-timing-function: cubic-bezier(0.34, 1.2, 0.64, 1); }
+html[data-theme="wind"]   :is(.yg-char__core--speaking,.yg-char__out--live,.yg-char__note,.yg-char__star) { animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+html[data-theme="name"]   :is(.yg-char__core--speaking,.yg-char__out--live,.yg-char__note,.yg-char__star) { animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+html[data-theme="dream"]  :is(.yg-char__core--speaking,.yg-char__out--live,.yg-char__note,.yg-char__star) { animation-timing-function: cubic-bezier(0.3, 0.1, 0.3, 1); }
+html[data-theme="spider"] :is(.yg-char__core--speaking,.yg-char__out--live,.yg-char__note,.yg-char__star) { animation-timing-function: cubic-bezier(0.9, 0, 0.1, 1); }
+html[data-theme="fish"]   :is(.yg-char__core--speaking,.yg-char__out--live,.yg-char__note,.yg-char__star) { animation-timing-function: cubic-bezier(0.45, 0.05, 0.55, 0.95); }
+
+/* ============================================================================
+   阶段39 · 主题视觉通透化（只改视觉令牌/结构规则，不动任何功能与布局语义）
+   1) 首页·功能页模块卡：实心色块墙 → 玻璃磁贴（白玻 + 模块色柔光 + 悬停掠光）；
+   2) 7 套主题各一套材质：圆角/描边/阴影/纹理/透明度全都不同；
+   3) 水族缸水质、水面高光、光束、底砂随主题变化（--t-tank-*）。
+   ⚠ 模块色取自 --color-*（各主题已重映射），故同一张卡在不同主题下自动换色相。
+   ========================================================================== */
+
+/* 水族缸纹理层缺省（各主题在下方给一层图案） */
+:root {
+  --t-tank-tex: none;
+  --t-tank-tex-size: auto;
+  /* 菜单区环境光（首页/功能页）：两团柔光，让磁贴“浮”在光里而不是贴在墙上 */
+  --t-aura-1: rgba(59, 130, 246, 0.18);
+  --t-aura-2: rgba(6, 182, 212, 0.14);
+}
+
+/* --- fish 青瓷釉面：薄胎白瓷 + 青瓷水 + 顶部釉光带 --- */
+html[data-theme="fish"] {
+  --t-tile-radius: 16px;
+  --t-tile-icon-radius: 12px;
+  --t-tile-tint: 0.16;
+  --t-tile-blur: 10px;
+  --t-tile-bd: rgba(23, 122, 77, 0.24);
+  --t-tile-bd-h: rgba(194, 51, 58, 0.4);
+  --t-tile-shadow: 0 14px 30px -22px rgba(23, 122, 77, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --t-tile-shadow-h: 0 24px 44px -24px rgba(23, 122, 77, 0.6), inset 0 1px 0 rgba(255, 255, 255, 1);
+  --t-tile-ink: #17332c;
+  --t-tile-sub: #4d6f63;
+  --t-tile-sheen: rgba(255, 255, 255, 0.95);
+  --t-tank-grad: linear-gradient(180deg, #f0faf5 0%, #d8ede4 52%, #b9dccd 100%);
+  --t-tank-bd: #a9d3c3;
+  --t-sand1: rgb(228 216 188 / 0.5);
+  --t-sand2: rgb(203 186 148 / 0.8);
+  --t-tank-shine: rgba(255, 255, 255, 0.72);
+  --t-tank-ray: rgba(23, 122, 77, 0.14);
+  --t-tank-tex: repeating-linear-gradient(104deg, transparent 0 30px, rgba(255, 255, 255, 0.2) 30px 32px);
+  --t-aura-1: rgba(23, 122, 77, 0.16);
+  --t-aura-2: rgba(194, 51, 58, 0.1);
+}
+/* 釉面光泽：上三分之一亮带，下缘收白 */
+html[data-theme="fish"] .yg-tile {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.1) 40%, rgba(255, 255, 255, 0) 64%),
+    var(--t-tile-bg);
+}
+
+/* --- moon 竹简：直角绢本 + 暗金压边 + 竖向竹节纹 --- */
+html[data-theme="moon"] {
+  --t-tile-radius: 10px;
+  --t-tile-icon-radius: 8px;
+  --t-tile-tint: 0.1;
+  --t-tile-blur: 6px;
+  --t-tile-bd: rgba(184, 134, 11, 0.38);
+  --t-tile-bd-h: rgba(139, 69, 19, 0.55);
+  --t-tile-shadow: 0 12px 26px -20px rgba(28, 28, 28, 0.5), inset 0 0 0 1px rgba(184, 134, 11, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  --t-tile-shadow-h: 0 20px 36px -22px rgba(28, 28, 28, 0.55), inset 0 0 0 1px rgba(184, 134, 11, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --t-tile-ink: #241d16;
+  --t-tile-sub: #6b5c45;
+  --t-tile-sheen: rgba(247, 240, 220, 0.9);
+  --t-tank-grad: linear-gradient(180deg, #f0f2ea 0%, #dbe1d7 55%, #c5cfc2 100%);
+  --t-tank-bd: #b7c1b2;
+  --t-sand1: rgb(214 207 192 / 0.55);
+  --t-sand2: rgb(184 174 150 / 0.85);
+  --t-tank-shine: rgba(255, 255, 255, 0.5);
+  --t-tank-ray: rgba(184, 134, 11, 0.16);
+  --t-tank-tex: repeating-linear-gradient(90deg, rgba(139, 69, 19, 0.07) 0 1px, transparent 1px 18px);
+  --t-aura-1: rgba(184, 134, 11, 0.16);
+  --t-aura-2: rgba(74, 124, 89, 0.12);
+}
+html[data-theme="moon"] .yg-tile {
+  background-image:
+    repeating-linear-gradient(90deg, rgba(139, 69, 19, 0.05) 0 1px, transparent 1px 15px),
+    var(--t-tile-bg);
+}
+
+/* --- castle 黄铜油画：厚涂圆角 + 四角铆钉 + 青绿海水 --- */
+html[data-theme="castle"] {
+  --t-tile-radius: 18px;
+  --t-tile-icon-radius: 12px;
+  --t-tile-tint: 0.18;
+  --t-tile-blur: 10px;
+  --t-tile-bd: rgba(184, 134, 78, 0.42);
+  --t-tile-bd-h: rgba(95, 158, 160, 0.55);
+  --t-tile-shadow: 0 16px 32px -22px rgba(43, 36, 28, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 0 20px rgba(184, 134, 78, 0.1);
+  --t-tile-shadow-h: 0 26px 46px -24px rgba(43, 36, 28, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 0 26px rgba(184, 134, 78, 0.16);
+  --t-tile-ink: #2b241c;
+  --t-tile-sub: #6b5a44;
+  --t-tank-grad: linear-gradient(180deg, #edf4f6 0%, #d6e6ec 55%, #bcd7e3 100%);
+  --t-tank-bd: #a9c6d6;
+  --t-sand1: rgb(214 198 170 / 0.5);
+  --t-sand2: rgb(180 158 122 / 0.82);
+  --t-tank-shine: rgba(255, 255, 255, 0.6);
+  --t-tank-ray: rgba(168, 200, 232, 0.3);
+  --t-tank-tex: repeating-linear-gradient(0deg, rgba(184, 134, 78, 0.06) 0 1px, transparent 1px 22px);
+  --t-aura-1: rgba(95, 158, 160, 0.2);
+  --t-aura-2: rgba(184, 134, 78, 0.14);
+}
+/* 四角黄铜铆钉（画在卡片自身背景最上层，不靠伪元素） */
+html[data-theme="castle"] .yg-tile {
+  background-image:
+    radial-gradient(circle at 9px 9px, rgba(184, 134, 78, 0.6) 0 1.5px, transparent 2px),
+    radial-gradient(circle at calc(100% - 9px) 9px, rgba(184, 134, 78, 0.6) 0 1.5px, transparent 2px),
+    radial-gradient(circle at 9px calc(100% - 9px), rgba(184, 134, 78, 0.6) 0 1.5px, transparent 2px),
+    radial-gradient(circle at calc(100% - 9px) calc(100% - 9px), rgba(184, 134, 78, 0.6) 0 1.5px, transparent 2px),
+    var(--t-tile-bg);
+}
+
+/* --- wind 随风薄纱：大圆角全透明 + 斜向气流纹 --- */
+html[data-theme="wind"] {
+  --t-tile-radius: 26px;
+  --t-tile-icon-radius: 16px;
+  --t-tile-tint: 0.09;
+  --t-tile-blur: 20px;
+  --t-tile-bd: rgba(126, 200, 227, 0.45);
+  --t-tile-bd-h: rgba(127, 176, 105, 0.5);
+  --t-tile-shadow: 0 18px 40px -28px rgba(56, 120, 160, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --t-tile-shadow-h: 0 28px 52px -30px rgba(56, 120, 160, 0.55), inset 0 1px 0 rgba(255, 255, 255, 1);
+  --t-tile-ink: #1c3a4a;
+  --t-tile-sub: #4d6b7a;
+  --t-tank-grad: linear-gradient(180deg, #f1fafd 0%, #dceff9 55%, #c4e6f4 100%);
+  --t-tank-bd: #b0d9ee;
+  --t-sand1: rgb(222 214 190 / 0.45);
+  --t-sand2: rgb(198 184 150 / 0.75);
+  --t-tank-shine: rgba(255, 255, 255, 0.68);
+  --t-tank-ray: rgba(126, 200, 227, 0.38);
+  --t-tank-tex: repeating-linear-gradient(115deg, transparent 0 34px, rgba(255, 255, 255, 0.28) 34px 36px);
+  --t-aura-1: rgba(126, 200, 227, 0.26);
+  --t-aura-2: rgba(127, 176, 105, 0.16);
+}
+html[data-theme="wind"] .yg-tile {
+  background-image:
+    repeating-linear-gradient(115deg, rgba(126, 200, 227, 0.1) 0 1px, transparent 1px 20px),
+    var(--t-tile-bg);
+}
+
+/* --- name 结绳暖光：左侧绳头色条 + 暖杏水质 --- */
+html[data-theme="name"] {
+  --t-tile-radius: 18px;
+  --t-tile-icon-radius: 12px;
+  --t-tile-tint: 0.17;
+  --t-tile-blur: 14px;
+  --t-tile-bd: rgba(255, 140, 66, 0.34);
+  --t-tile-bd-h: rgba(106, 76, 147, 0.5);
+  --t-tile-shadow: 0 16px 32px -22px rgba(106, 76, 147, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  --t-tile-shadow-h: 0 26px 46px -24px rgba(106, 76, 147, 0.5), inset 0 1px 0 rgba(255, 255, 255, 1);
+  --t-tile-ink: #33241a;
+  --t-tile-sub: #7a5c46;
+  --t-tank-grad: linear-gradient(180deg, #fdf6ee 0%, #f9e8d6 55%, #f3d7bb 100%);
+  --t-tank-bd: #eec9a6;
+  --t-sand1: rgb(226 206 178 / 0.5);
+  --t-sand2: rgb(202 174 140 / 0.8);
+  --t-tank-shine: rgba(255, 255, 255, 0.6);
+  --t-tank-ray: rgba(255, 140, 66, 0.26);
+  --t-tank-tex: repeating-linear-gradient(135deg, rgba(255, 140, 66, 0.07) 0 8px, transparent 8px 18px);
+  --t-aura-1: rgba(255, 140, 66, 0.2);
+  --t-aura-2: rgba(106, 76, 147, 0.13);
+}
+/* 结绳：左缘一道模块色绳头，代替右侧浓色块 */
+html[data-theme="name"] .yg-tile {
+  border-left: 3px solid var(--mod, var(--t-accent));
+  background-image:
+    repeating-linear-gradient(135deg, rgba(255, 140, 66, 0.05) 0 6px, transparent 6px 13px),
+    var(--t-tile-bg);
+}
+
+/* --- dream 梦幻极光：大圆角柔光 + 紫青极光扫过 --- */
+html[data-theme="dream"] {
+  --t-tile-radius: 26px;
+  --t-tile-icon-radius: 15px;
+  --t-tile-tint: 0.2;
+  --t-tile-blur: 18px;
+  --t-tile-bd: rgba(168, 85, 247, 0.28);
+  --t-tile-bd-h: rgba(34, 211, 238, 0.5);
+  --t-tile-shadow: 0 20px 42px -24px rgba(124, 58, 237, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --t-tile-shadow-h: 0 30px 54px -26px rgba(124, 58, 237, 0.5), inset 0 1px 0 rgba(255, 255, 255, 1);
+  --t-tile-ink: #2b2140;
+  --t-tile-sub: #6b5b8a;
+  --t-tile-sheen: rgba(255, 255, 255, 1);
+  --t-tank-grad: linear-gradient(180deg, #f4effd 0%, #e7ddfb 55%, #d2e9fb 100%);
+  --t-tank-bd: #d6c8f6;
+  --t-sand1: rgb(228 216 244 / 0.5);
+  --t-sand2: rgb(198 182 226 / 0.8);
+  --t-tank-shine: rgba(255, 255, 255, 0.66);
+  --t-tank-ray: rgba(168, 85, 247, 0.22);
+  --t-tank-tex: linear-gradient(112deg, rgba(168, 85, 247, 0.14) 0%, transparent 46%, rgba(34, 211, 238, 0.16) 100%);
+  --t-aura-1: rgba(168, 85, 247, 0.18);
+  --t-aura-2: rgba(34, 211, 238, 0.18);
+}
+html[data-theme="dream"] .yg-tile {
+  background-image:
+    linear-gradient(118deg, rgba(168, 85, 247, 0.1) 0%, transparent 44%, rgba(34, 211, 238, 0.12) 100%),
+    var(--t-tile-bg);
+}
+
+/* --- spider 网点霓虹：直角硬边 + 细网点 + 右下霓虹斜楔 --- */
+html[data-theme="spider"] {
+  --t-tile-radius: 4px;
+  --t-tile-icon-radius: 4px;
+  --t-tile-tint: 0.15;
+  --t-tile-blur: 10px;
+  --t-tile-bd: rgba(43, 58, 103, 0.26);
+  --t-tile-bd-h: rgba(255, 45, 149, 0.55);
+  --t-tile-shadow: 0 14px 30px -22px rgba(17, 24, 39, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --t-tile-shadow-h: 0 24px 44px -24px rgba(168, 85, 247, 0.5), 0 0 0 2px rgba(255, 45, 149, 0.16), inset 0 1px 0 rgba(255, 255, 255, 1);
+  --t-tile-ink: #1b2138;
+  --t-tile-sub: #5b6480;
+  --t-tank-grad: linear-gradient(180deg, #f2ecfc 0%, #e4d8fa 55%, #d8c9f5 100%);
+  --t-tank-bd: #c8b6ec;
+  --t-sand1: rgb(220 212 236 / 0.5);
+  --t-sand2: rgb(186 176 212 / 0.8);
+  --t-tank-shine: rgba(255, 255, 255, 0.62);
+  --t-tank-ray: rgba(255, 45, 149, 0.2);
+  --t-tank-tex: radial-gradient(circle at 1px 1px, rgba(17, 24, 39, 0.1) 1px, transparent 0);
+  --t-tank-tex-size: 12px 12px;
+  --t-aura-1: rgba(255, 45, 149, 0.14);
+  --t-aura-2: rgba(168, 85, 247, 0.18);
+}
+html[data-theme="spider"] .yg-tile {
+  background-image:
+    linear-gradient(135deg, transparent 0 86%, rgba(255, 45, 149, 0.22) 86% 100%),
+    radial-gradient(circle at 1px 1px, rgba(17, 24, 39, 0.1) 1px, transparent 0),
+    var(--t-tile-bg);
+  background-size: 100% 100%, 10px 10px, 100% 100%;
+}
+

@@ -1,0 +1,412 @@
+<script setup lang="ts">
+// 项目介绍（全局只读页）：分类分层展示全部功能，并集中维护“更新变动说明”。
+// 约定：每次功能新增/修改/优化后，在 changelog 顶部追加一条三语记录，保持中英德同步。
+import { computed } from "vue";
+import { useRouter } from "vue-router";
+import { useI18n } from "vue-i18n";
+
+const router = useRouter();
+const { t, locale } = useI18n();
+
+type ChangeKind = "new" | "opt" | "fix";
+interface ChangeEntry {
+  date: string;
+  kind: ChangeKind;
+  zh: string;
+  en: string;
+  de: string;
+}
+
+// 当前界面语言映射到 changelog 字段名
+const lang = computed<"zh" | "en" | "de">(() => {
+  const v = String(locale.value);
+  return v.startsWith("zh") ? "zh" : v === "de" ? "de" : "en";
+});
+
+const kindClass: Record<ChangeKind, string> = {
+  new: "bg-emerald-100 text-emerald-700",
+  opt: "bg-blue-100 text-blue-700",
+  fix: "bg-amber-100 text-amber-700",
+};
+const kindKey: Record<ChangeKind, string> = {
+  new: "about.kindNew",
+  opt: "about.kindOpt",
+  fix: "about.kindFix",
+};
+
+interface FeatureSection {
+  id: string;
+  icon: string;
+  tint: string;
+  items: { key: string; icon: string }[];
+}
+
+const sections: FeatureSection[] = [
+  {
+    id: "core",
+    icon: "📚",
+    tint: "var(--color-blue-600)",
+    items: [
+      { key: "gender", icon: "🎭" },
+      { key: "plural", icon: "🔢" },
+      { key: "noun", icon: "📦" },
+      { key: "verb", icon: "⚡" },
+      { key: "adjective", icon: "🎨" },
+      { key: "special", icon: "✨" },
+      { key: "learning", icon: "📖" },
+      { key: "test", icon: "📝" },
+    ],
+  },
+  {
+    id: "scope",
+    icon: "🎯",
+    tint: "var(--color-emerald-600)",
+    items: [
+      { key: "range", icon: "🧩" },
+      { key: "modules", icon: "🗂️" },
+      { key: "scenes", icon: "🌿" },
+      { key: "reset", icon: "↺" },
+    ],
+  },
+  {
+    id: "practice",
+    icon: "🔁",
+    tint: "var(--color-cyan-600)",
+    items: [
+      { key: "review", icon: "🔁" },
+      { key: "mistakes", icon: "📕" },
+      { key: "listen", icon: "🎧" },
+      { key: "dictate", icon: "✍️" },
+      { key: "flash", icon: "🃏" },
+      { key: "memory", icon: "🧠" },
+      { key: "battle", icon: "🎮" },
+    ],
+  },
+  {
+    id: "vocab",
+    icon: "🗺️",
+    tint: "var(--color-violet-600)",
+    items: [
+      { key: "genderGuide", icon: "🧭" },
+      { key: "sceneClass", icon: "🌍" },
+      { key: "wordMap", icon: "🗺️" },
+      { key: "export", icon: "📤" },
+      { key: "compare", icon: "🔍" },
+    ],
+  },
+  {
+    id: "growth",
+    icon: "🐋",
+    tint: "var(--color-indigo-500)",
+    items: [
+      { key: "profile", icon: "👤" },
+      { key: "leaderboard", icon: "🏆" },
+      { key: "capsule", icon: "⏳" },
+      { key: "aquarium", icon: "🐋" },
+      { key: "audioFx", icon: "🔊" },
+    ],
+  },
+  {
+    id: "manage",
+    icon: "⚙️",
+    tint: "var(--color-slate-700)",
+    items: [
+      { key: "login", icon: "🔐" },
+      { key: "import", icon: "📥" },
+      { key: "wordManage", icon: "🗃️" },
+      { key: "batchDelete", icon: "🗑️" },
+      { key: "settings", icon: "⚙️" },
+      { key: "voiceTest", icon: "🎙️" },
+    ],
+  },
+];
+
+const stats = [
+  { valueKey: "about.statFeaturesValue", subKey: "about.statFeaturesSub" },
+  { valueKey: "about.statItemsValue", subKey: "about.statItemsSub" },
+  { valueKey: "about.statLangsValue", subKey: "about.statLangsSub" },
+];
+
+// 更新变动说明：新条目追加在最前（倒序），一次维护三语，无需改模板。
+const changelog: ChangeEntry[] = [
+  {
+    date: "2026-12-25",
+    kind: "fix",
+    zh: "修复复数识别功能的取词与计数口径：该功能一律禁用跨表查询，避免形容词/特殊词及无复数名词进入复数题并被误用单数作答；场景卡片词数改为按有复数词形的名词（v_all_plural）统计，与底部本范围词数一致；复数词形解析改为只取分号/逗号前的首个并列词形（如 Strauß 的 die Strauße），同步校正本机并列写法并补回归测试。",
+    en: "Fixed word selection and counting for Plural Recognition: cross-table lookup is now disabled for this feature so adjectives, special words and nouns without a plural can no longer leak into questions and be answered with their singular form; scene card counts now use nouns with a plural form (v_all_plural), matching the scope footer; plural parsing takes only the first semicolon/comma-separated alternative (e.g. die Strauße for Strauß), with local data normalized and regression tests added.",
+    de: "Korrektur der Wortauswahl und Zählung bei der Pluralerkennung: Für diese Funktion ist die tabellenübergreifende Suche nun dauerhaft deaktiviert, damit Adjektive, Sonderwörter und Substantive ohne Plural nicht mehr als Pluralaufgaben mit der Singularform erscheinen; die Szenenkarten zählen jetzt nur Substantive mit Pluralform (v_all_plural) und stimmen mit der Bereichsanzeige überein; die Pluralanalyse übernimmt nur die erste durch Semikolon/Komma getrennte Variante (z. B. die Strauße für Strauß), lokale Daten wurden bereinigt und Regressionstests ergänzt.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "new",
+    zh: "听写模式快捷字符条新增字母 é（适用于全部词义功能）：便于输入 Café、Theatercafé 等含 é 的单词，与原有 ä/ö/ü/ß 快捷按钮共用同一输入逻辑。",
+    en: "Added the letter é to the Dictation quick-character bar for all features, making words such as Café and Theatercafé easy to type alongside the existing ä/ö/ü/ß buttons.",
+    de: "Die Schnellzeichenleiste im Diktat wurde um den Buchstaben é ergänzt (für alle Wortschatzbereiche), sodass Wörter wie Café oder Theatercafé neben ä/ö/ü/ß direkt eingefügt werden können.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "fix",
+    zh: "审查并澄清自选模块/选择场景卡片词数与底部范围词数口径：卡片显示该模块/子场景总词数，底部原仅显示当前学习块（已学/未学）词数，现改为同时展示「本范围共 X 词，当前「块」Y 词」；学习、测试、听力、听写、闪卡的范围页同步，并同步展示本范围总词数，数据口径本身无偏差。",
+    en: "Audited and clarified the wording of module/scene card counts versus the scope summary: cards show total words in a module/sub-scene while the footer previously showed only the active block (learned/unlearned etc.). All scope screens (Learn, Test, Listen, Dictate, Flash) now show both the scope total and the active block count; the underlying counts were already consistent.",
+    de: "Prüfung und Präzisierung der Wortzahlen auf Modul-/Szenenkarten gegenüber der Bereichsanzeige: Karten zeigen die Gesamtzahl eines Moduls/Teilszenarios, die Fußzeile zeigte bisher nur die aktuelle Teilmenge (gelernt/ungelernt usw.). Alle Bereichsansichten (Lernen, Test, Hören, Diktat, Lernkarten) zeigen nun sowohl die Gesamtzahl des Bereichs als auch die Anzahl der aktiven Teilmenge; die zugrunde liegenden Zahlen waren bereits konsistent.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "fix",
+    zh: "修复词表去重审查口径：此前只扫描 overlay 词表，遗漏了底包独有词条（如 verschieden/verschiedenen 中的 verschiedenen）；改为按 base+overlay 合并可见词表重审三类词，补删 10 个形容词变格词（含 verschiedenen→verschieden、lange→lang、kurze→kurz、internationale→international、Guten→gut、achten→achte、vierten→vierte、viele→viel、Interkulturelle→interkulturell、laute→laut）、2 个动词变位词（erzähl、vorstellt）与 6 个名词变格/复数词（Leuten、Regens、Mannes、Öffnungszeiten、Cappuccini、Erdbeer），同样走墓碑路径可还原。",
+    en: "Fixed the vocabulary dedupe audit scope: earlier passes only scanned overlay rows and missed base-only entries (such as “verschiedenen” alongside “verschieden”); re-audited all three vocabularies against the merged base+overlay view and removed 10 more inflected adjectives (including verschiedenen→verschieden, lange→lang, kurze→kurz, internationale→international, Guten→gut, achten→achte, vierten→vierte, viele→viel, Interkulturelle→interkulturell, laute→laut), 2 conjugated verbs (erzähl, vorstellt) and 6 declined/plural nouns (Leuten, Regens, Mannes, Öffnungszeiten, Cappuccini, Erdbeer), all restorable via tombstones.",
+    de: "Korrektur des Prüfumfangs für die Wortschatz-Bereinigung: Bisher wurden nur Overlay-Zeilen geprüft, sodass reine Basis-Einträge (wie „verschiedenen“ neben „verschieden“) übersehen wurden; nach erneuter Prüfung aller drei Wortschätze auf der zusammengeführten Basis+Overlay-Sicht wurden 10 weitere flektierte Adjektive (u. a. verschiedenen→verschieden, lange→lang, kurze→kurz, internationale→international, Guten→gut, achten→achte, vierten→vierte, viele→viel, Interkulturelle→interkulturell, laute→laut), 2 konjugierte Verben (erzähl, vorstellt) und 6 flektierte/Plural-Substantive (Leuten, Regens, Mannes, Öffnungszeiten, Cappuccini, Erdbeer) über Grabsteine wiederherstellbar entfernt.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "opt",
+    zh: "审查动词与名词词表并去重：删除 5 个动词变位/分词词（保留 hoffen、ärgern、enden、mischen）与 36 个名词复数/变格词（保留对应单数原形），均按既有墓碑与整行快照路径可原 id 还原，并同步清理词景关联及各功能答题进度；同形异义、名词化、不同性别与词形歧义项予以保留待复核。",
+    en: "Audited and deduplicated the verb and noun vocabularies: removed 5 conjugated/participle verb entries (keeping hoffen, ärgern, enden, mischen) and 36 plural/declined noun entries (keeping their singular base forms), all via the standard tombstone + full-row snapshot path so they remain restorable by original ID, with scene links and progress cleaned up; homographs, nominalized forms, gender-distinct and ambiguous lemma variants were kept for manual review.",
+    de: "Verb- und Substantivwortschatz geprüft und bereinigt: 5 konjugierte-/Partizip-Verbeinträge (Grundformen hoffen, ärgern, enden, mischen bleiben) und 36 Plural-/Flektions-Substantiveinträge (Singular-Grundformen bleiben) wurden über den üblichen Grabstein- und Zeilen-Snapshot-Pfad mit Wiederherstellung per Original-ID entfernt, zusammen mit Szenenverknüpfungen und Fortschritt; Homonyme, nominalisierte Formen, geschlechtsspezifische und mehrdeutige Grundformvarianten blieben zur manuellen Prüfung erhalten.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "opt",
+    zh: "审查形容词词表并去重：对同时存在原形与变格/比较级形式的 27 个词条只保留原形，删除对应变格词（按应用既有墓碑与整行快照路径，可原 id 还原），同步清理词景关联与相关答题进度；名词化、序数词及已词汇化的独立词条予以保留。",
+    en: "Audited and deduplicated the adjective vocabulary: where both a base form and declined/comparison forms existed, kept the base form and removed 27 inflected entries via the app's standard tombstone + full-row snapshot path (restorable by original ID), cleaning up scene links and related progress; nominalized, ordinal and lexicalized independent entries were kept.",
+    de: "Adjektivwortschatz geprüft und bereinigt: Wenn Grundform und flektierte-/Komparativformen gleichzeitig vorhanden waren, wurde nur die Grundform behalten und 27 flektierte Einträge über den üblichen Grabstein- und Zeilen-Snapshot-Pfad entfernt (mit Original-ID wiederherstellbar), zusammen mit Szenenverknüpfungen und zugehörigem Fortschritt; nominalisierte, Ordnungszahlen und eigenständige lexikalisierte Einträge blieben erhalten.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "new",
+    zh: "学习、测试、听力、听写、闪卡五处错题本卡片旁新增「查看错题」小按钮：按当前词义功能与对应模式列出错题单词、词性、音标、释义和最近错答，支持逐词复制、一键复制全部单词与纯词表粘贴（与错题本出题、重置完全同口径）。",
+    en: "Added a “View mistakes” button next to all five mistake-book cards (Learn, Test, Listen, Dictate, Flash): lists mistake words with gender, phonetic, meanings and last wrong answer for the current feature and mode; supports copying a single word, copying all words, and pasting a plain word list (same scope as mistake-book practice and reset).",
+    de: "Neben allen fünf Fehlerheft-Karten (Lernen, Test, Hören, Diktat, Lernkarten) wurde ein Button „Fehler ansehen“ ergänzt: zeigt Fehlerwörter mit Artikel, IPA, Bedeutungen und letzter Falschantwort für die aktuelle Funktion und den jeweiligen Modus; einzelne Wörter, alle Wörter oder eine reine Wortliste lassen sich kopieren (deckungsgleich mit Fehlerheft-Übung und -Reset).",
+  },
+  {
+    date: "2026-12-25",
+    kind: "opt",
+    zh: "听力、听写、闪卡三种模式每轮默认单词数统一调整为 30 个（听力/听写原为 10 个，闪卡原为 15 个），所有词义功能与范围选择同步生效。",
+    en: "Unified the default round size to 30 words across Listen, Dictate and Flashcard modes (previously 10 for Listen/Dictate and 15 for Flashcards), applied to all features and scopes.",
+    de: "Die Standard-Rundenlänge für Hören, Diktat und Lernkarten wurde einheitlich auf 30 Wörter erhöht (bisher 10 bei Hören/Diktat bzw. 15 bei Lernkarten) und gilt für alle Bereiche und Auswahlbereiche.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "opt",
+    zh: "听写模式提交规则优化：拼写正确时提示「拼写正确」约 1.2 秒后自动进入下一题；拼写错误则停留在当前题，需手动点「下一题」前进；新增「上一题」按钮可回看已作答单词的正确答案（只读，不重复计分或上报错题）。全部词义功能同步生效。",
+    en: "Improved Dictation submission: a correct spelling shows “Correct spelling” briefly (~1.2s) then advances automatically, while a wrong spelling stays on the current question until you manually tap “Next”; added a “Previous” button to review the previous word's correct answer (read-only, no duplicate scoring or mistake reporting). Applies to all dictation scopes.",
+    de: "Diktat-Auswertung verbessert: Bei richtiger Schreibweise erscheint ca. 1,2 s „Richtig geschrieben“ und es geht automatisch weiter; bei falscher Schreibweise bleibt die aktuelle Aufgabe stehen und wird erst über „Weiter“ verlassen; neuer Button „Zurück“ zeigt die richtige Antwort der vorherigen Aufgabe an (schreibgeschützt, ohne doppelte Wertung oder Fehlermeldung). Gilt für alle Diktatbereiche.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "opt",
+    zh: "系统修复与性能优化：修发音打断令牌、音色连续试听、弹窗卸载与消消乐冠词配色/错题上报；统一各模式定时器与在途请求竞态保护；修跨表导出同 id 覆盖、测试重置同秒边界、新增词场景失败回滚、单条删词进度清理与场景+模块计数口径；补 5 组索引并缓存分类规则、消除导入/检索/删除/回收站等主要 N+1；清理本机坏墓碑与悬空进度引用。",
+    en: "System fixes and performance tuning: repaired speech-interrupt tokens, continuous voice audition, modal unmounting, and Memory game gender colors / mistake reporting; added timer and in-flight request race guards across modes; fixed cross-table export ID collisions, same-second test-reset boundaries, add-word rollback on scene match failure, single-word delete progress cleanup, and scene+module count consistency; added 5 indexes, cached classification rules, and removed major N+1 queries in import, search, delete and recycle bin; cleaned up broken tombstones and dangling progress records in the local database.",
+    de: "Systemreparaturen und Leistungsoptimierung: Sprachunterbrechungs-Tokens, durchgehendes Stimmen-Probehören, Dialog-Abbau sowie Artikel-Farben und Fehlerbericht im Memory-Spiel behoben; Timer- und Wettlaufschutz für laufende Anfragen in allen Modi ergänzt; Überschneidende IDs beim tabellenübergreifenden Export, Sekundengrenze beim Test-Reset, Rollback bei fehlender Szene beim Wortanlegen, Fortschrittsbereinigung bei Einzel Löschung und einheitliche Zählweise für Szene+Modul korrigiert; 5 Indizes ergänzt, Klassifikationsregeln zwischengespeichert und die wichtigsten N+1-Abfragen bei Import, Suche, Löschen und Papierkorb beseitigt; defekte Grabsteine und verwaiste Fortschrittsverweise in der lokalen Datenbank bereinigt.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "opt",
+    zh: "听力/听写等点读提示统一改为「点角色图标」，不再硬编码鲸鱼身体，适配全部 8 套主题。",
+    en: "Unified click-to-play prompts to “character icon” instead of hardcoding the whale, matching all 8 themes.",
+    de: "Klick-Hinweise für die Aussprache auf „Charakter-Symbol“ vereinheitlicht statt fest auf den Wal bezogen, passend für alle 8 Themen.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "opt",
+    zh: "听力与听写模式的盲听阶段不再显示当前词音标，避免提示答案；作答揭晓后仍可在结果区查看音标。",
+    en: "Hidden the current word's phonetic during blind listening in Listen and Dictate modes to avoid giving away the answer; the phonetic remains visible in the reveal area after answering.",
+    de: "In den Modi Hören und Diktat wird das IPA der aktuellen Wortes während des blinden Hörens nicht mehr angezeigt, um keine Hinweise zu geben; nach der Auflösung bleibt es im Ergebnisbereich sichtbar.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "new",
+    zh: "词表新增序数词 111、222、333、444、555、666、777、888、999、1111、1000001（参考 erste，归入「序数词」）；审查并补全 1/2–1/10 与 2–10 倍，另新增 1/20、20 倍、1/100、百倍、1/1000、千倍、1/10000、万倍、1/1000000、百万倍（参考 zweimal，归入「倍数分数词」）。",
+    en: "Added ordinals 111, 222, 333, 444, 555, 666, 777, 888, 999, 1111 and 1000001 (modeled on erste, under “Ordinal Numbers”); audited and completed 1/2–1/10 and 2–10 multiples, plus 1/20, 20×, 1/100, 100×, 1/1000, 1000×, 1/10000, 10000×, 1/1000000 and 1000000× (modeled on zweimal, under “Multiples & Fractions”).",
+    de: "Ordnungszahlen 111, 222, 333, 444, 555, 666, 777, 888, 999, 1111 und 1000001 hinzugefügt (nach erste, unter „Ordnungszahlen“); Brüche 1/2–1/10 und Vielfache 2–10 geprüft und vervollständigt sowie 1/20, 20×, 1/100, 100×, 1/1000, 1000×, 1/10000, 10000×, 1/1000000 und 1000000× ergänzt (nach zweimal, unter „Vielfache und Brüche“).",
+  },
+  {
+    date: "2026-12-25",
+    kind: "new",
+    zh: "词表补全 0–99 全部基数词并新增 101、111、212、222、323、333、434、444、545、555、656、666、767、777、878、888、989、999，统一参考 Sieben 字段并归入「基数词」场景；基数词场景作为例外允许超过 100 词。另新增序数词 fünfzigste（参考 erste），归入「序数词」场景。",
+    en: "Completed all cardinal numbers 0–99 and added 101, 111, 212, 222, 323, 333, 434, 444, 545, 555, 656, 666, 767, 777, 878, 888, 989, 999 using Sieben's field pattern under “Cardinal Numbers”; the cardinal scene is now exempt from the 100-word cap. Also added the ordinal fünfzigste (modeled on erste) under “Ordinal Numbers”.",
+    de: "Alle Grundzahlen 0–99 vervollständigt sowie 101, 111, 212, 222, 323, 333, 434, 444, 545, 555, 656, 666, 767, 777, 878, 888, 989, 999 nach dem Vorbild von Sieben unter „Grundzahlen“ ergänzt; die Grundzahlen-Szene ist nun von der 100-Wörter-Grenze ausgenommen. Zusätzlich die Ordnungszahl fünfzigste (nach erste) unter „Ordnungszahlen“ hinzugefügt.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "new",
+    zh: "场景选择器新增全局「跨表查询」开关（默认关闭），所有场景界面同步；开启后按场景跨名词、动词、形容词、特殊词四表全取关联词，关闭时仍按当前功能单表取词。",
+    en: "Added a global “Cross-table” toggle (off by default) synced across every scene view; when on, scene queries include linked words from all four word tables, and when off, only the current feature's table is used.",
+    de: "Globaler Schalter „Tabellenübergreifend“ (standardmäßig aus) in allen Szenenansichten synchronisiert; Ein berücksichtigt verknüpfte Wörter aus allen vier Worttabellen, Aus nur die Tabelle der aktuellen Funktion.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "opt",
+    zh: "「基数序数与倍数分数」拆分为「基数词」「序数词」「倍数分数词」三个场景，遍历四表补齐数量相关词；所有基数词统一迁入名词表（words）并统一词性与相关字段。",
+    en: "Split “Cardinal, Ordinal & Fractions” into “Cardinal Numbers”, “Ordinal Numbers” and “Multiples & Fractions”, completing quantity-related words across all four tables; all cardinal numbers were migrated into the noun table (words) with unified part of speech and fields.",
+    de: "„Grund-, Ordnungszahlen und Brüche“ in „Grundzahlen“, „Ordnungszahlen“ und „Vielfache und Brüche“ aufgeteilt und mengenbezogene Wörter über alle vier Tabellen vervollständigt; alle Grundzahlen wurden in die Substantivtabelle (words) migriert und vereinheitlicht.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "opt",
+    zh: "精简项目介绍中的账号功能说明文案。",
+    en: "Streamlined the account feature description in About.",
+    de: "Die Konto-Beschreibung in der Projektinfo wurde gestrafft.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "new",
+    zh: "首页新增「项目介绍」，分类分层汇总全部功能，并建立更新变动说明区块。",
+    en: "Added “About” to the home menu: all features grouped by category plus a synchronized changelog section.",
+    de: "„Projektinfo“ im Startmenü hinzugefügt: alle Funktionen nach Kategorien geordnet plus ein synchronisierter Änderungsbereich.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "new",
+    zh: "复习模块与 5 类错题本新增一键重置清零，可单独清空当前功能的复习计划或对应模式错题，保留已练台账与历史。",
+    en: "One-tap reset for spaced review and all five mistake books: clears only the current feature's review plan or the selected mode's mistake marks, keeping practice logs and history.",
+    de: "Ein-Klick-Zurücksetzen für Wiederholung und alle fünf Fehlerhefte: löscht nur den Wiederholungsplan bzw. die Fehlermarkierungen der aktuellen Funktion und behält Fortschritt und Verlauf.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "new",
+    zh: "新增管理员账号 deutsch777，与 delta666 同享导入及词库管理权限。",
+    en: "Added administrator account deutsch777 with the same import and vocabulary management rights as delta666.",
+    de: "Administrator-Konto deutsch777 hinzugefügt, mit denselben Import- und Wortverwaltungsrechten wie delta666.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "opt",
+    zh: "模块与场景搜索框统一为封闭式卡片样式；自选模块 B12 类子模块标签改为纯数字显示。",
+    en: "Unified closed-card styling for module and scene search boxes; B12-style sub-module labels now show plain numbers.",
+    de: "Einheitlicher Kartenstil für Modul- und Szenensuche; B12-Untermodul-Labels werden jetzt als reine Zahlen angezeigt.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "opt",
+    zh: "词条检索嵌入原模块/场景选择器；JSON 导入未匹配场景时整批回滚并列出全部问题词。",
+    en: "Entry search embedded in the original module/scene selectors; JSON import rolls back the whole batch and lists every unmatched word.",
+    de: "Worteintragssuche direkt in Modul-/Szenenauswahl integriert; JSON-Import rollbackt die gesamte Charge und listet alle nicht zugeordneten Wörter.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "fix",
+    zh: "清理无引用的空壳主场景；手工维护的场景不再被自动重算覆盖。",
+    en: "Removed unreferenced empty main scenes; manually curated scenes are no longer overwritten by automatic recomputation.",
+    de: "Nicht referenzierte leere Hauptszenen entfernt; manuell gepflegte Szenen werden nicht mehr automatisch überschrieben.",
+  },
+];
+
+function jumpTo(id: string) {
+  document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function goBack() {
+  if (window.history.length > 1) router.back();
+  else router.push({ name: "select" });
+}
+</script>
+
+<template>
+  <div class="min-h-full flex flex-col">
+    <header class="sticky top-0 z-10 flex items-center justify-between px-4 sm:px-6 py-3 bg-white/85 backdrop-blur border-b border-slate-200/70 shadow-sm">
+      <button class="yg-pill" @click="goBack">← {{ t("common.back") }}</button>
+      <h2 class="font-bold text-lg text-slate-800">📘 {{ t("about.title") }}</h2>
+      <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-500">{{ t("about.version") }}</span>
+    </header>
+
+    <main class="flex-1 p-4 sm:p-6 max-w-6xl mx-auto w-full">
+      <!-- 概览 Hero -->
+      <section class="yg-card p-5 sm:p-7 mb-5 bg-gradient-to-br from-violet-50 via-white to-sky-50 border-violet-100">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-violet-600 mb-2">
+          {{ t("about.eyebrow") }}
+        </span>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-800 leading-tight">
+          {{ t("about.heroTitle") }}
+        </h1>
+        <p class="text-sm text-slate-600 mt-2 max-w-3xl leading-relaxed">
+          {{ t("about.heroDesc") }}
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-5">
+          <div
+            v-for="st in stats"
+            :key="st.valueKey"
+            class="rounded-2xl bg-white/85 border border-slate-200/80 px-4 py-3 shadow-sm"
+          >
+            <div class="text-lg font-extrabold text-slate-800">{{ t(st.valueKey) }}</div>
+            <div class="text-xs text-slate-500 mt-0.5">{{ t(st.subKey) }}</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 分类快跳 -->
+      <nav class="flex flex-wrap gap-2 mb-6">
+        <button
+          v-for="s in sections"
+          :key="s.id"
+          class="yg-pill text-xs yg-press"
+          @click="jumpTo(s.id)"
+        >
+          {{ s.icon }} {{ t(`about.sections.${s.id}.title`) }}
+        </button>
+        <button class="yg-pill text-xs yg-press" @click="jumpTo('updates')">
+          🆕 {{ t("about.updatesTitle") }}
+        </button>
+      </nav>
+
+      <!-- 分类分层功能清单 -->
+      <div class="space-y-7">
+        <section
+          v-for="s in sections"
+          :id="s.id"
+          :key="s.id"
+          class="scroll-mt-24"
+        >
+          <div class="flex items-center gap-3 mb-3">
+            <span
+              class="w-10 h-10 rounded-xl flex items-center justify-center text-xl bg-white/90 border shadow-sm shrink-0"
+              :style="{ borderColor: s.tint, boxShadow: `0 6px 18px -8px ${s.tint}` }"
+            >{{ s.icon }}</span>
+            <div class="min-w-0">
+              <h2 class="text-base sm:text-lg font-bold text-slate-800">{{ t(`about.sections.${s.id}.title`) }}</h2>
+              <p class="text-xs text-slate-500">{{ t(`about.sections.${s.id}.sub`) }}</p>
+            </div>
+            <span class="ml-auto text-xs font-semibold text-slate-400 tabular-nums">{{ s.items.length }}</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            <article
+              v-for="it in s.items"
+              :key="it.key"
+              class="yg-card p-3.5 flex items-start gap-3"
+            >
+              <span class="text-xl leading-none mt-0.5 shrink-0">{{ it.icon }}</span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-bold text-slate-800">{{ t(`about.items.${it.key}.name`) }}</h3>
+                <p class="text-xs text-slate-500 leading-relaxed mt-0.5">{{ t(`about.items.${it.key}.desc`) }}</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <!-- 更新变动说明（每次功能变动同步追加） -->
+      <section
+        id="updates"
+        class="scroll-mt-24 yg-card p-5 sm:p-6 mt-9 border-indigo-100 bg-gradient-to-br from-indigo-50/70 via-white to-slate-50"
+      >
+        <div class="flex items-center gap-2.5 mb-1">
+          <span class="text-2xl">🆕</span>
+          <h2 class="text-lg font-bold text-slate-800">{{ t("about.updatesTitle") }}</h2>
+        </div>
+        <p class="text-xs text-slate-500 mb-5">{{ t("about.updatesHint") }}</p>
+        <ol class="relative border-l-2 border-indigo-200 ml-2 pl-5 space-y-4">
+          <li v-for="(c, i) in changelog" :key="`${c.date}-${i}`" class="relative">
+            <span class="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-indigo-400 ring-4 ring-white"></span>
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <time class="text-xs font-mono font-semibold text-slate-500">{{ c.date }}</time>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full" :class="kindClass[c.kind]">
+                {{ t(kindKey[c.kind]) }}
+              </span>
+            </div>
+            <p class="text-sm text-slate-700 leading-relaxed">{{ c[lang] }}</p>
+          </li>
+        </ol>
+      </section>
+    </main>
+  </div>
+</template>

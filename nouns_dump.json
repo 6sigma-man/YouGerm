@@ -1,0 +1,6266 @@
+[
+  {
+    "german": "Abend",
+    "gender": "der",
+    "ipa": "[ˈaːbn̩t]",
+    "cn": "晚上；傍晚",
+    "en": "evening [ˈiːvnɪŋ]",
+    "single": "der Abend [deːɐ̯ ˈaːbn̩t]",
+    "plural": "die Abende [diː ˈaːbn̩də]"
+  },
+  {
+    "german": "Abendessen",
+    "gender": "das",
+    "ipa": "[ˈaːbəntˌɛsən]",
+    "cn": "晚餐",
+    "en": "dinner [ˈdɪnə]; supper [ˈsʌpə]",
+    "single": "das Abendessen [das ˈaːbəntˌɛsən]",
+    "plural": "die Abendessen [diː ˈaːbəntˌɛsən]"
+  },
+  {
+    "german": "Abkürzung",
+    "gender": "die",
+    "ipa": "[ˈapˌkʏʁt͡sʊŋ]",
+    "cn": "缩写",
+    "en": "abbreviation [əˌbriːviˈeɪʃn]",
+    "single": "die Abkürzung [diː ˈapˌkʏʁt͡sʊŋ]",
+    "plural": "die Abkürzungen [diː ˈapˌkʏʁt͡sʊŋən]"
+  },
+  {
+    "german": "Afrika",
+    "gender": "das",
+    "ipa": "[ˈaːfʁika]",
+    "cn": "非洲",
+    "en": "Africa [ˈæfrɪkə]",
+    "single": "das Afrika [ˈaːfʁika]",
+    "plural": "-"
+  },
+  {
+    "german": "Airbus",
+    "gender": "der",
+    "ipa": "[ˈɛːɐ̯bʊs]",
+    "cn": "空中客车（飞机）",
+    "en": "Airbus [ˈeəbʌs]",
+    "single": "der Airbus [deːɐ̯ ˈɛːɐ̯bʊs]",
+    "plural": "die Airbusse [diː ˈɛːɐ̯bʊsə]"
+  },
+  {
+    "german": "Airport",
+    "gender": "der",
+    "ipa": "[ˈɛːɐ̯pɔːɐ̯t]",
+    "cn": "机场",
+    "en": "airport [ˈeəpɔːt]",
+    "single": "der Airport [deːɐ̯ ˈɛːɐ̯pɔːɐ̯t]",
+    "plural": "die Airports [diː ˈɛːɐ̯pɔːɐ̯t͡s]"
+  },
+  {
+    "german": "Akkusativ",
+    "gender": "der",
+    "ipa": "[ˈakuzatiːf]",
+    "cn": "第四格；宾格",
+    "en": "accusative [əˈkjuːzətɪv]",
+    "single": "der Akkusativ [deːɐ̯ ˈakuzatiːf]",
+    "plural": "die Akkusative [diː ˈakuzatiːvə]"
+  },
+  {
+    "german": "Akropolis",
+    "gender": "die",
+    "ipa": "[aˈkʁoːpolɪs]",
+    "cn": "雅典卫城",
+    "en": "Acropolis [əˈkrɒpəlɪs]",
+    "single": "die Akropolis [diː aˈkʁoːpolɪs]",
+    "plural": "die Akropolen [diː akʁoˈpoːlən]"
+  },
+  {
+    "german": "Aleksandra",
+    "gender": "die",
+    "ipa": "[alɛkˈsandʁa]",
+    "cn": "亚历山德拉（女子名）",
+    "en": "Aleksandra [ˌælɪkˈsɑːndrə]",
+    "single": "die Aleksandra [diː alɛkˈsandʁa]",
+    "plural": "-"
+  },
+  {
+    "german": "Alltag",
+    "gender": "der",
+    "ipa": "[ˈalˌtaːk]",
+    "cn": "日常生活",
+    "en": "everyday life [ˈevrideɪ laɪf]",
+    "single": "der Alltag [deːɐ̯ ˈalˌtaːk]",
+    "plural": "-"
+  },
+  {
+    "german": "Alpen",
+    "gender": "die",
+    "ipa": "[ˈalpn̩]",
+    "cn": "阿尔卑斯山",
+    "en": "Alps [ælps]",
+    "single": "-",
+    "plural": "die Alpen [diː ˈalpn̩]"
+  },
+  {
+    "german": "Alphabet",
+    "gender": "das",
+    "ipa": "[alfaˈbeːt]",
+    "cn": "字母表",
+    "en": "alphabet [ˈælfəbet]",
+    "single": "das Alphabet [das alfaˈbeːt]",
+    "plural": "die Alphabete [diː alfaˈbeːtə]"
+  },
+  {
+    "german": "Altbau",
+    "gender": "der",
+    "ipa": "[ˈaltbaʊ̯]",
+    "cn": "老建筑；旧楼",
+    "en": "old building [əʊld ˈbɪldɪŋ]",
+    "single": "der Altbau [deːɐ̯ ˈaltbaʊ̯]",
+    "plural": "die Altbauten [diː ˈaltbaʊ̯tən]"
+  },
+  {
+    "german": "Altbauwohnung",
+    "gender": "die",
+    "ipa": "[ˈaltbaʊ̯vɔnʊŋ]",
+    "cn": "老楼公寓",
+    "en": "flat in an old building [flæt ɪn ən əʊld ˈbɪldɪŋ]",
+    "single": "die Altbauwohnung [diː ˈaltbaʊ̯vɔnʊŋ]",
+    "plural": "die Altbauwohnungen [diː ˈaltbaʊ̯vɔnʊŋən]"
+  },
+  {
+    "german": "Amerika",
+    "gender": "das",
+    "ipa": "[aˈmeːʁika]",
+    "cn": "美洲; 美国",
+    "en": "America [əˈmerɪkə]",
+    "single": "das Amerika [aˈmeːʁika]",
+    "plural": "-"
+  },
+  {
+    "german": "Anfang",
+    "gender": "der",
+    "ipa": "[ˈanfaŋ]",
+    "cn": "开始；开端",
+    "en": "beginning [bɪˈɡɪnɪŋ]; start [stɑːt]",
+    "single": "der Anfang [deːɐ̯ ˈanfaŋ]",
+    "plural": "die Anfänge [diː ˈanfɛŋə]"
+  },
+  {
+    "german": "Anglistik",
+    "gender": "die",
+    "ipa": "[aŋˈɡlɪstɪk]",
+    "cn": "英美语言文学",
+    "en": "English studies [ˈɪŋɡlɪʃ ˈstʌdiz]",
+    "single": "die Anglistik [diː aŋˈɡlɪstɪk]",
+    "plural": "-"
+  },
+  {
+    "german": "Angst",
+    "gender": "die",
+    "ipa": "[aŋst]",
+    "cn": "害怕；恐惧",
+    "en": "fear [fɪə]; anxiety [æŋˈzaɪəti]",
+    "single": "die Angst [diː aŋst]",
+    "plural": "die Ängste [diː ˈɛŋstə]"
+  },
+  {
+    "german": "Ankara",
+    "gender": "das",
+    "ipa": "[ˈaŋkaʁa]",
+    "cn": "安卡拉",
+    "en": "Ankara [ˈæŋkərə]",
+    "single": "das Ankara [das ˈaŋkaʁa]",
+    "plural": "-"
+  },
+  {
+    "german": "Anruf",
+    "gender": "der",
+    "ipa": "[ˈanʁʊf]",
+    "cn": "来电；通话",
+    "en": "call [kɔːl]; phone call [fəʊn kɔːl]",
+    "single": "der Anruf [deːɐ̯ ˈanʁʊf]",
+    "plural": "die Anrufe [diː ˈanʁuːfə]"
+  },
+  {
+    "german": "Apfelsaft",
+    "gender": "der",
+    "ipa": "[ˈapfl̩zaft]",
+    "cn": "苹果汁",
+    "en": "apple juice [ˈæpl dʒuːs]",
+    "single": "der Apfelsaft [deːɐ̯ ˈapfl̩zaft]",
+    "plural": "die Apfelsäfte [diː ˈapfl̩zɛftə]"
+  },
+  {
+    "german": "Apfelsaftschorle",
+    "gender": "die",
+    "ipa": "[ˈapfl̩zaftʃɔʁlə]",
+    "cn": "苹果汁汽水",
+    "en": "apple juice spritzer [ˈæpl dʒuːs ˈsprɪtsə]",
+    "single": "die Apfelsaftschorle [diː ˈapfl̩zaftʃɔʁlə]",
+    "plural": "die Apfelsaftschorlen [diː ˈapfl̩zaftʃɔʁlən]"
+  },
+  {
+    "german": "Apotheke",
+    "gender": "die",
+    "ipa": "[apoˈteːkə]",
+    "cn": "药店；药房",
+    "en": "pharmacy [ˈfɑːməsi]; chemist's [ˈkemɪsts]",
+    "single": "die Apotheke [diː apoˈteːkə]",
+    "plural": "die Apotheken [diː apoˈteːkn̩]"
+  },
+  {
+    "german": "Apparat",
+    "gender": "der",
+    "ipa": "[apaˈʁaːt]",
+    "cn": "电话机；设备",
+    "en": "telephone [ˈtelɪfəʊn]; device [dɪˈvaɪs]",
+    "single": "der Apparat [deːɐ̯ apaˈʁaːt]",
+    "plural": "die Apparate [diː apaˈʁaːtə]"
+  },
+  {
+    "german": "Arbeit",
+    "gender": "die",
+    "ipa": "[ˈaʁbaɪ̯t]",
+    "cn": "工作；劳动",
+    "en": "work [wɜːk]; job [dʒɒb]",
+    "single": "die Arbeit [diː ˈaʁbaɪ̯t]",
+    "plural": "die Arbeiten [diː ˈaʁbaɪ̯tn̩]"
+  },
+  {
+    "german": "Arbeitsanweisung",
+    "gender": "die",
+    "ipa": "[ˈaʁbaɪ̯t͡sʔanˌvaɪ̯zʊŋ]",
+    "cn": "工作指示",
+    "en": "work instruction [wɜːk ɪnˈstrʌkʃn]",
+    "single": "die Arbeitsanweisung [diː ˈaʁbaɪ̯t͡sʔanˌvaɪ̯zʊŋ]",
+    "plural": "die Arbeitsanweisungen [diː ˈaʁbaɪ̯t͡sʔanˌvaɪ̯zʊŋən]"
+  },
+  {
+    "german": "Arbeitszimmer",
+    "gender": "das",
+    "ipa": "[ˈaʁbaɪ̯t͡st͡sɪmɐ]",
+    "cn": "书房；家庭办公室",
+    "en": "study [ˈstʌdi]; home office [həʊm ˈɒfɪs]",
+    "single": "das Arbeitszimmer [das ˈaʁbaɪ̯t͡st͡sɪmɐ]",
+    "plural": "die Arbeitszimmer [diː ˈaʁbaɪ̯t͡st͡sɪmɐ]"
+  },
+  {
+    "german": "Argentinien",
+    "gender": "das",
+    "ipa": "[aʁɡɛnˈtiːniən]",
+    "cn": "阿根廷",
+    "en": "Argentina [ˌɑːdʒənˈtiːnə]",
+    "single": "das Argentinien [aʁɡɛnˈtiːniən]",
+    "plural": "-"
+  },
+  {
+    "german": "Artikel",
+    "gender": "der",
+    "ipa": "[aʁˈtiːkl̩]",
+    "cn": "文章；冠词",
+    "en": "article [ˈɑːtɪkl]",
+    "single": "der Artikel [deːɐ̯ aʁˈtiːkl̩]",
+    "plural": "die Artikel [diː aʁˈtiːkl̩]"
+  },
+  {
+    "german": "Arzt",
+    "gender": "der",
+    "ipa": "[aːɐ̯t͡st]",
+    "cn": "医生",
+    "en": "doctor [ˈdɒktə]",
+    "single": "der Arzt [deːɐ̯ aːɐ̯t͡st]",
+    "plural": "die Ärzte [diː ˈɛːɐ̯t͡stə]"
+  },
+  {
+    "german": "Arzthelferin",
+    "gender": "die",
+    "ipa": "[ˈaːɐ̯t͡stˌhɛlfəʁɪn]",
+    "cn": "医生助理（女）",
+    "en": "medical assistant [ˈmedɪkl əˈsɪstənt]",
+    "single": "die Arzthelferin [diː ˈaːɐ̯t͡stˌhɛlfəʁɪn]",
+    "plural": "die Arzthelferinnen [diː ˈaːɐ̯t͡stˌhɛlfəʁɪnən]"
+  },
+  {
+    "german": "Asien",
+    "gender": "das",
+    "ipa": "[ˈaːziən]",
+    "cn": "亚洲",
+    "en": "Asia [ˈeɪʒə]",
+    "single": "das Asien [ˈaːziən]",
+    "plural": "-"
+  },
+  {
+    "german": "Assistent",
+    "gender": "der",
+    "ipa": "[asɪsˈtɛnt]",
+    "cn": "助手；助理",
+    "en": "assistant [əˈsɪstənt]",
+    "single": "der Assistent [deːɐ̯ asɪsˈtɛnt]",
+    "plural": "die Assistenten [diː asɪsˈtɛntn̩]"
+  },
+  {
+    "german": "Athen",
+    "gender": "das",
+    "ipa": "[aˈteːn]",
+    "cn": "雅典",
+    "en": "Athens [ˈæθɪnz]",
+    "single": "das Athen [aˈteːn]",
+    "plural": "-"
+  },
+  {
+    "german": "Atmosphäre",
+    "gender": "die",
+    "ipa": "[atmoˈsfɛːʁə]",
+    "cn": "气氛；大气",
+    "en": "atmosphere [ˈætməsfɪə]",
+    "single": "die Atmosphäre [diː atmoˈsfɛːʁə]",
+    "plural": "die Atmosphären [diː atmoˈsfɛːʁən]"
+  },
+  {
+    "german": "Ausbildung",
+    "gender": "die",
+    "ipa": "[ˈaʊ̯sˌbɪldʊŋ]",
+    "cn": "培训；职业教育",
+    "en": "training [ˈtreɪnɪŋ]; vocational training [vəʊˈkeɪʃənl ˈtreɪnɪŋ]",
+    "single": "die Ausbildung [diː ˈaʊ̯sˌbɪldʊŋ]",
+    "plural": "die Ausbildungen [diː ˈaʊ̯sˌbɪldʊŋən]"
+  },
+  {
+    "german": "Australien",
+    "gender": "das",
+    "ipa": "[aʊ̯sˈtʁaːliən]",
+    "cn": "澳大利亚; 大洋洲",
+    "en": "Australia [ɒˈstreɪliə]; Oceania [ˌəʊʃiˈɑːniə]",
+    "single": "das Australien [aʊ̯sˈtʁaːliən]",
+    "plural": "-"
+  },
+  {
+    "german": "Auto",
+    "gender": "das",
+    "ipa": "[ˈaʊ̯to]",
+    "cn": "汽车",
+    "en": "car [kɑː]",
+    "single": "das Auto [das ˈaʊ̯to]",
+    "plural": "die Autos [diː ˈaʊ̯tos]"
+  },
+  {
+    "german": "Autobahn",
+    "gender": "die",
+    "ipa": "[ˈaʊ̯tobaːn]",
+    "cn": "高速公路",
+    "en": "motorway [ˈməʊtəweɪ]; highway [ˈhaɪweɪ]",
+    "single": "die Autobahn [diː ˈaʊ̯tobaːn]",
+    "plural": "die Autobahnen [diː ˈaʊ̯tobaːnən]"
+  },
+  {
+    "german": "Bad",
+    "gender": "das",
+    "ipa": "[baːt]",
+    "cn": "浴室；卫生间",
+    "en": "bathroom [ˈbɑːθruːm]",
+    "single": "das Bad [das baːt]",
+    "plural": "die Bäder [diː ˈbɛːdɐ]"
+  },
+  {
+    "german": "Bad Homburg",
+    "gender": "das",
+    "ipa": "[baːt ˈhɔmbʊʁk]",
+    "cn": "巴特洪堡",
+    "en": "Bad Homburg [bæd ˈhɒmbɜːɡ]",
+    "single": "das Bad Homburg [baːt ˈhɔmbʊʁk]",
+    "plural": "-"
+  },
+  {
+    "german": "Badezimmer",
+    "gender": "das",
+    "ipa": "[ˈbaːdət͡sɪmɐ]",
+    "cn": "浴室",
+    "en": "bathroom [ˈbɑːθruːm]",
+    "single": "das Badezimmer [das ˈbaːdət͡sɪmɐ]",
+    "plural": "die Badezimmer [diː ˈbaːdət͡sɪmɐ]"
+  },
+  {
+    "german": "Bahamas",
+    "gender": "die",
+    "ipa": "-",
+    "cn": "巴哈马",
+    "en": "Bahamas [bəˈhɑːməz]",
+    "single": "die Bahamas [diː bəˈhɑːməz]",
+    "plural": "die Bahamas [diː bəˈhɑːməz]"
+  },
+  {
+    "german": "Bahnhof",
+    "gender": "der",
+    "ipa": "[ˈbaːnhoːf]",
+    "cn": "火车站",
+    "en": "train station [treɪn ˈsteɪʃn]",
+    "single": "der Bahnhof [deːɐ̯ ˈbaːnhoːf]",
+    "plural": "die Bahnhöfe [diː ˈbaːnhøːfə]"
+  },
+  {
+    "german": "Balkon",
+    "gender": "der",
+    "ipa": "[balˈkoːn]",
+    "cn": "阳台",
+    "en": "balcony [ˈbælkəni]",
+    "single": "der Balkon [deːɐ̯ balˈkoːn]",
+    "plural": "die Balkone [diː balˈkoːnə]"
+  },
+  {
+    "german": "Bananensaft",
+    "gender": "der",
+    "ipa": "[baˈnaːnənzaft]",
+    "cn": "香蕉汁",
+    "en": "banana juice [bəˈnɑːnə dʒuːs]",
+    "single": "der Bananensaft [deːɐ̯ baˈnaːnənzaft]",
+    "plural": "die Bananensäfte [diː baˈnaːnənzɛftə]"
+  },
+  {
+    "german": "Band",
+    "gender": "die",
+    "ipa": "[bɛnt]",
+    "cn": "乐队",
+    "en": "band [bænd]",
+    "single": "die Band [diː bɛnt]",
+    "plural": "die Bands [diː bɛnts]"
+  },
+  {
+    "german": "Bank",
+    "gender": "die",
+    "ipa": "[baŋk]",
+    "cn": "银行",
+    "en": "bank [bæŋk]",
+    "single": "die Bank [diː baŋk]",
+    "plural": "die Banken [diː ˈbaŋkən]"
+  },
+  {
+    "german": "Barcelona",
+    "gender": "das",
+    "ipa": "[baʁsəˈloːna]",
+    "cn": "巴塞罗那",
+    "en": "Barcelona [ˌbɑːsəˈləʊnə]",
+    "single": "das Barcelona [das baʁsəˈloːna]",
+    "plural": "-"
+  },
+  {
+    "german": "Basar",
+    "gender": "der",
+    "ipa": "[baˈzaːɐ̯]",
+    "cn": "集市；巴扎",
+    "en": "bazaar [bəˈzɑː]",
+    "single": "der Basar [deːɐ̯ baˈzaːɐ̯]",
+    "plural": "die Basare [diː baˈzaːʁə]"
+  },
+  {
+    "german": "Bauernhof",
+    "gender": "der",
+    "ipa": "[ˈbaʊ̯ɐnhoːf]",
+    "cn": "农庄；农家院",
+    "en": "farm [fɑːm]",
+    "single": "der Bauernhof [deːɐ̯ ˈbaʊ̯ɐnhoːf]",
+    "plural": "die Bauernhöfe [diː ˈbaʊ̯ɐnhøːfə]"
+  },
+  {
+    "german": "Bauhaus-Museum",
+    "gender": "das",
+    "ipa": "[ˈbaʊ̯haʊ̯smuzeːʊm]",
+    "cn": "包豪斯博物馆",
+    "en": "Bauhaus Museum [ˈbaʊhaʊs mjuˈziːəm]",
+    "single": "das Bauhaus-Museum [das ˈbaʊ̯haʊ̯smuzeːʊm]",
+    "plural": "die Bauhaus-Museen [diː ˈbaʊ̯haʊ̯smuzeːən]"
+  },
+  {
+    "german": "Becher",
+    "gender": "der",
+    "ipa": "[ˈbɛçɐ]",
+    "cn": "杯子",
+    "en": "cup [kʌp]; mug [mʌɡ]",
+    "single": "der Becher [deːɐ̯ ˈbɛçɐ]",
+    "plural": "die Becher [diː ˈbɛçɐ]"
+  },
+  {
+    "german": "Beethoven",
+    "gender": "der",
+    "ipa": "[ˈbeːthoːfn̩]",
+    "cn": "贝多芬",
+    "en": "Beethoven [ˈbeɪtəʊvn̩]",
+    "single": "der Beethoven [deːɐ̯ ˈbeːthoːfn̩]",
+    "plural": "-"
+  },
+  {
+    "german": "Begrüßung",
+    "gender": "die",
+    "ipa": "[bəˈɡʁyːsʊŋ]",
+    "cn": "问候；打招呼",
+    "en": "greeting [ˈɡriːtɪŋ]",
+    "single": "die Begrüßung [diː bəˈɡʁyːsʊŋ]",
+    "plural": "die Begrüßungen [diː bəˈɡʁyːsʊŋən]"
+  },
+  {
+    "german": "Beijing",
+    "gender": "das",
+    "ipa": "[ˈbeɪ̯dʒɪŋ]",
+    "cn": "北京",
+    "en": "Beijing [ˌbeɪˈdʒɪŋ]",
+    "single": "das Beijing [ˈbeɪ̯dʒɪŋ]",
+    "plural": "-"
+  },
+  {
+    "german": "Beispiel",
+    "gender": "das",
+    "ipa": "[ˈbaɪ̯ʃpiːl]",
+    "cn": "例子；榜样",
+    "en": "example [ɪɡˈzɑːmpl]",
+    "single": "das Beispiel [das ˈbaɪ̯ʃpiːl]",
+    "plural": "die Beispiele [diː ˈbaɪ̯ʃpiːlə]"
+  },
+  {
+    "german": "Bekannte",
+    "gender": "der",
+    "ipa": "[bəˈkantə]",
+    "cn": "熟人；认识的人",
+    "en": "acquaintance [əˈkweɪntəns]",
+    "single": "der/die Bekannte [deːɐ̯/diː bəˈkantə]",
+    "plural": "die Bekannten [diː bəˈkantən]"
+  },
+  {
+    "german": "Belgien",
+    "gender": "das",
+    "ipa": "[ˈbɛlɡiən]",
+    "cn": "比利时",
+    "en": "Belgium [ˈbeldʒəm]",
+    "single": "das Belgien [ˈbɛlɡiən]",
+    "plural": "-"
+  },
+  {
+    "german": "Benzin",
+    "gender": "das",
+    "ipa": "[bɛnˈt͡siːn]",
+    "cn": "汽油",
+    "en": "petrol [ˈpetrəl]; gasoline [ˈɡæsəliːn]",
+    "single": "das Benzin [das bɛnˈt͡siːn]",
+    "plural": "die Benzine [diː bɛnˈt͡siːnə]"
+  },
+  {
+    "german": "Bergmannstraße",
+    "gender": "die",
+    "ipa": "[ˈbɛʁkmanˌʃtʁaːsə]",
+    "cn": "贝格曼街（柏林街道名）",
+    "en": "Bergmannstrasse [ˈbɜːɡmənʃtrɑːsə]",
+    "single": "die Bergmannstraße [diː ˈbɛʁkmanˌʃtʁaːsə]",
+    "plural": "-"
+  },
+  {
+    "german": "Berlin",
+    "gender": "das",
+    "ipa": "[bɛʁˈliːn]",
+    "cn": "柏林",
+    "en": "Berlin [bɜːˈlɪn]",
+    "single": "das Berlin [das bɛʁˈliːn]",
+    "plural": "-"
+  },
+  {
+    "german": "Bern",
+    "gender": "das",
+    "ipa": "[bɛʁn]",
+    "cn": "伯尔尼",
+    "en": "Bern [bɜːn]",
+    "single": "das Bern [bɛʁn]",
+    "plural": "-"
+  },
+  {
+    "german": "Beruf",
+    "gender": "der",
+    "ipa": "[bəˈʁuːf]",
+    "cn": "职业；行业",
+    "en": "profession [prəˈfeʃn]; occupation [ˌɒkjuˈpeɪʃn]",
+    "single": "der Beruf [deːɐ̯ bəˈʁuːf]",
+    "plural": "die Berufe [diː bəˈʁuːfə]"
+  },
+  {
+    "german": "Bett",
+    "gender": "das",
+    "ipa": "[bɛt]",
+    "cn": "床",
+    "en": "bed [bed]",
+    "single": "das Bett [das bɛt]",
+    "plural": "die Betten [diː ˈbɛtən]"
+  },
+  {
+    "german": "Beutel",
+    "gender": "der",
+    "ipa": "[ˈbɔʏ̯tl̩]",
+    "cn": "袋子；包",
+    "en": "bag [bæɡ]; pouch [paʊtʃ]",
+    "single": "der Beutel [deːɐ̯ ˈbɔʏ̯tl̩]",
+    "plural": "die Beutel [diː ˈbɔʏ̯tl̩]"
+  },
+  {
+    "german": "Bibliothek",
+    "gender": "die",
+    "ipa": "[biblioˈteːk]",
+    "cn": "图书馆",
+    "en": "library [ˈlaɪbrəri]",
+    "single": "die Bibliothek [diː biblioˈteːk]",
+    "plural": "die Bibliotheken [diː biblioˈteːkən]"
+  },
+  {
+    "german": "Bier",
+    "gender": "das",
+    "ipa": "[biːɐ̯]",
+    "cn": "啤酒",
+    "en": "beer [bɪə]",
+    "single": "das Bier [das biːɐ̯]",
+    "plural": "die Biere [diː ˈbiːʁə]"
+  },
+  {
+    "german": "Big Ben",
+    "gender": "der",
+    "ipa": "[bɪk ˈbɛn]",
+    "cn": "大本钟",
+    "en": "Big Ben [bɪɡ ben]",
+    "single": "der Big Ben [deːɐ̯ bɪk ˈbɛn]",
+    "plural": "-"
+  },
+  {
+    "german": "Biografie",
+    "gender": "die",
+    "ipa": "[bioɡʁaˈfiː]",
+    "cn": "传记",
+    "en": "biography [baɪˈɒɡrəfi]",
+    "single": "die Biografie [diː bioɡʁaˈfiː]",
+    "plural": "die Biografien [diː bioɡʁaˈfiːən]"
+  },
+  {
+    "german": "Biologie",
+    "gender": "die",
+    "ipa": "[bi̯oloˈɡiː]",
+    "cn": "生物学",
+    "en": "biology [baɪˈɒlədʒi]",
+    "single": "die Biologie [diː bi̯oloˈɡiː]",
+    "plural": "-"
+  },
+  {
+    "german": "Blaue Moschee",
+    "gender": "die",
+    "ipa": "[ˈblaʊ̯ə mɔˈʃeː]",
+    "cn": "蓝色清真寺",
+    "en": "Blue Mosque [bluː mɒsk]",
+    "single": "die Blaue Moschee [diː ˈblaʊ̯ə mɔˈʃeː]",
+    "plural": "-"
+  },
+  {
+    "german": "Bleistift",
+    "gender": "der",
+    "ipa": "[ˈblaɪ̯ˌʃtɪft]",
+    "cn": "铅笔",
+    "en": "pencil [ˈpensl]",
+    "single": "der Bleistift [deːɐ̯ ˈblaɪ̯ˌʃtɪft]",
+    "plural": "die Bleistifte [diː ˈblaɪ̯ˌʃtɪftə]"
+  },
+  {
+    "german": "Brasilia",
+    "gender": "das",
+    "ipa": "[bʁaˈziːli̯a]",
+    "cn": "巴西利亚",
+    "en": "Brasília [brəˈzɪliə]",
+    "single": "das Brasilia [das bʁaˈziːli̯a]",
+    "plural": "-"
+  },
+  {
+    "german": "Brasilien",
+    "gender": "das",
+    "ipa": "[bʁaˈziːli̯ən]",
+    "cn": "巴西",
+    "en": "Brazil [brəˈzɪl]",
+    "single": "das Brasilien [bʁaˈziːli̯ən]",
+    "plural": "-"
+  },
+  {
+    "german": "Brief",
+    "gender": "der",
+    "ipa": "[bʁiːf]",
+    "cn": "信；信件",
+    "en": "letter [ˈletə]",
+    "single": "der Brief [deːɐ̯ bʁiːf]",
+    "plural": "die Briefe [diː ˈbʁiːfə]"
+  },
+  {
+    "german": "Brille",
+    "gender": "die",
+    "ipa": "[ˈbʁɪlə]",
+    "cn": "眼镜",
+    "en": "glasses [ˈɡlɑːsɪz]",
+    "single": "die Brille [diː ˈbʁɪlə]",
+    "plural": "die Brillen [diː ˈbʁɪlən]"
+  },
+  {
+    "german": "Brot",
+    "gender": "das",
+    "ipa": "[bʁoːt]",
+    "cn": "面包",
+    "en": "bread [bred]",
+    "single": "das Brot [das bʁoːt]",
+    "plural": "die Brote [diː ˈbʁoːtə]"
+  },
+  {
+    "german": "Bruder",
+    "gender": "der",
+    "ipa": "[ˈbʁuːdɐ]",
+    "cn": "兄弟；哥哥；弟弟",
+    "en": "brother [ˈbrʌðə]",
+    "single": "der Bruder [deːɐ̯ ˈbʁuːdɐ]",
+    "plural": "die Brüder [diː ˈbʁyːdɐ]"
+  },
+  {
+    "german": "Brötchen",
+    "gender": "das",
+    "ipa": "[ˈbʁøːtçən]",
+    "cn": "小面包",
+    "en": "bread roll [bred rəʊl]",
+    "single": "das Brötchen [das ˈbʁøːtçən]",
+    "plural": "die Brötchen [diː ˈbʁøːtçən]"
+  },
+  {
+    "german": "Brüssel",
+    "gender": "das",
+    "ipa": "[ˈbʁʏsl̩]",
+    "cn": "布鲁塞尔",
+    "en": "Brussels [ˈbrʌsl̩z]",
+    "single": "das Brüssel [das ˈbʁʏsl̩]",
+    "plural": "-"
+  },
+  {
+    "german": "Buch",
+    "gender": "das",
+    "ipa": "[buːx]",
+    "cn": "书",
+    "en": "book [bʊk]",
+    "single": "das Buch [das buːx]",
+    "plural": "die Bücher [diː ˈbyːçɐ]"
+  },
+  {
+    "german": "Buchstabe",
+    "gender": "der",
+    "ipa": "[ˈbuːxʃtaːbə]",
+    "cn": "字母",
+    "en": "letter [ˈletə]",
+    "single": "der Buchstabe [deːɐ̯ ˈbuːxʃtaːbə]",
+    "plural": "die Buchstaben [diː ˈbuːxʃtaːbn̩]"
+  },
+  {
+    "german": "Budapest",
+    "gender": "das",
+    "ipa": "[ˈbuːdaˌpɛst]",
+    "cn": "布达佩斯",
+    "en": "Budapest [ˈbuːdəpest]",
+    "single": "das Budapest [ˈbuːdaˌpɛst]",
+    "plural": "-"
+  },
+  {
+    "german": "Buffet",
+    "gender": "das",
+    "ipa": "[bʏˈfɛ]",
+    "cn": "自助餐",
+    "en": "buffet [ˈbʊfeɪ]",
+    "single": "das Buffet [das bʏˈfɛ]",
+    "plural": "die Buffets [diː bʏˈfɛs]"
+  },
+  {
+    "german": "Bulgarien",
+    "gender": "das",
+    "ipa": "[bʊlˈɡaːʁi̯ən]",
+    "cn": "保加利亚",
+    "en": "Bulgaria [bʌlˈɡeəriə]",
+    "single": "das Bulgarien [das bʊlˈɡaːʁi̯ən]",
+    "plural": "-"
+  },
+  {
+    "german": "Bundesrepublik",
+    "gender": "die",
+    "ipa": "[ˈbʊndəsʁepuˌbliːk]",
+    "cn": "联邦共和国",
+    "en": "federal republic [ˈfedərəl rɪˈpʌblɪk]",
+    "single": "die Bundesrepublik [diː ˈbʊndəsʁepuˌbliːk]",
+    "plural": "die Bundesrepubliken [diː ˈbʊndəsʁepuˌbliːkn̩]"
+  },
+  {
+    "german": "Bücherregal",
+    "gender": "das",
+    "ipa": "[ˈbyːçɐʁeɡaːl]",
+    "cn": "书架",
+    "en": "bookshelf [ˈbʊkʃelf]",
+    "single": "das Bücherregal [das ˈbyːçɐʁeɡaːl]",
+    "plural": "die Bücherregale [diː ˈbyːçɐʁeɡaːlə]"
+  },
+  {
+    "german": "Büro",
+    "gender": "das",
+    "ipa": "[byˈʁoː]",
+    "cn": "办公室",
+    "en": "office [ˈɒfɪs]",
+    "single": "das Büro [das byˈʁoː]",
+    "plural": "die Büros [diː byˈʁoːs]"
+  },
+  {
+    "german": "Bürostuhl",
+    "gender": "der",
+    "ipa": "[ˈbyːʁoʃtuːl]",
+    "cn": "办公椅",
+    "en": "office chair [ˈɒfɪs tʃeə]",
+    "single": "der Bürostuhl [deːɐ̯ ˈbyːʁoʃtuːl]",
+    "plural": "die Bürostühle [diː ˈbyːʁoʃtyːlə]"
+  },
+  {
+    "german": "Café",
+    "gender": "das",
+    "ipa": "[kaˈfeː]",
+    "cn": "咖啡馆",
+    "en": "café [ˈkæfeɪ]; coffee house [ˈkɒfi haʊs]",
+    "single": "das Café [das kaˈfeː]",
+    "plural": "die Cafés [diː kaˈfeːs]"
+  },
+  {
+    "german": "Café-Kette",
+    "gender": "die",
+    "ipa": "[kaˈfeːˌkɛtə]",
+    "cn": "连锁咖啡馆",
+    "en": "café chain [ˈkæfeɪ tʃeɪn]",
+    "single": "die Café-Kette [diː kaˈfeːˌkɛtə]",
+    "plural": "die Café-Ketten [diː kaˈfeːˌkɛtn̩]"
+  },
+  {
+    "german": "Capali Çarşi",
+    "gender": "der",
+    "ipa": "[kaˈpalɪ tʃaɐ̯ˈʃɪ]",
+    "cn": "大巴扎",
+    "en": "Grand Bazaar [ɡrænd bəˈzɑː]",
+    "single": "der Capali Çarşi [deːɐ̯ kaˈpalɪ tʃaɐ̯ˈʃɪ]",
+    "plural": "-"
+  },
+  {
+    "german": "Cappuccini",
+    "gender": "der",
+    "ipa": "[kapuˈt͡ʃiːni]",
+    "cn": "卡布奇诺（复数）",
+    "en": "cappuccinos [ˌkæpuˈtʃiːnəʊz]",
+    "single": "der Cappuccino [deːɐ̯ kapuˈt͡ʃiːno]",
+    "plural": "die Cappuccini [diː kapuˈt͡ʃiːni]"
+  },
+  {
+    "german": "Cappuccino",
+    "gender": "der",
+    "ipa": "[kapuˈtʃiːno]",
+    "cn": "卡布奇诺",
+    "en": "cappuccino [ˌkæpuˈtʃiːnəʊ]",
+    "single": "der Cappuccino [deːɐ̯ kapuˈtʃiːno]",
+    "plural": "die Cappuccinos [diː kapuˈtʃiːnos]"
+  },
+  {
+    "german": "CD",
+    "gender": "die",
+    "ipa": "[t͡seː ˈdeː]",
+    "cn": "CD光盘",
+    "en": "CD [ˌsiː ˈdiː]",
+    "single": "die CD [diː t͡seː ˈdeː]",
+    "plural": "die CDs [diː t͡seː ˈdeːs]"
+  },
+  {
+    "german": "Chance",
+    "gender": "die",
+    "ipa": "[ˈʃaŋsə]",
+    "cn": "机会；可能性",
+    "en": "chance [tʃɑːns]; opportunity [ˌɒpəˈtjuːnəti]",
+    "single": "die Chance [diː ˈʃaŋsə]",
+    "plural": "die Chancen [diː ˈʃaŋsn̩]"
+  },
+  {
+    "german": "Chaos",
+    "gender": "das",
+    "ipa": "[ˈkaɔ̯s]",
+    "cn": "混乱；一团糟",
+    "en": "chaos [ˈkeɪɒs]",
+    "single": "das Chaos [das ˈkaɔ̯s]",
+    "plural": "-"
+  },
+  {
+    "german": "Chemie",
+    "gender": "die",
+    "ipa": "[çeˈmiː]",
+    "cn": "化学",
+    "en": "chemistry [ˈkemɪstri]",
+    "single": "die Chemie [diː çeˈmiː]",
+    "plural": "-"
+  },
+  {
+    "german": "China",
+    "gender": "das",
+    "ipa": "[ˈçiːna]",
+    "cn": "中国",
+    "en": "China [ˈtʃaɪnə]",
+    "single": "das China [ˈçiːna]",
+    "plural": "-"
+  },
+  {
+    "german": "Chinesisch",
+    "gender": "das",
+    "ipa": "[çiˈneːzɪʃ]",
+    "cn": "中文；汉语",
+    "en": "Chinese [ˌtʃaɪˈniːz]",
+    "single": "das Chinesisch [das çiˈneːzɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Coffee Bean",
+    "gender": "der",
+    "ipa": "[ˈkɔfi biːn]",
+    "cn": "香啡缤",
+    "en": "Coffee Bean [ˈkɒfi biːn]",
+    "single": "der Coffee Bean [deːɐ̯ ˈkɔfi biːn]",
+    "plural": "-"
+  },
+  {
+    "german": "Cola",
+    "gender": "die",
+    "ipa": "[ˈkoːla]",
+    "cn": "可乐",
+    "en": "cola [ˈkəʊlə]; Coke [kəʊk]",
+    "single": "die Cola [diː ˈkoːla]",
+    "plural": "die Colas [diː ˈkoːlas]"
+  },
+  {
+    "german": "Computer",
+    "gender": "der",
+    "ipa": "[kɔmˈpuːtɐ]",
+    "cn": "电脑；计算机",
+    "en": "computer [kəmˈpjuːtə]",
+    "single": "der Computer [deːɐ̯ kɔmˈpuːtɐ]",
+    "plural": "die Computer [diː kɔmˈpuːtɐ]"
+  },
+  {
+    "german": "Dativ",
+    "gender": "der",
+    "ipa": "[ˈdaːtiːf]",
+    "cn": "第三格；与格",
+    "en": "dative [ˈdeɪtɪv]",
+    "single": "der Dativ [deːɐ̯ ˈdaːtiːf]",
+    "plural": "die Dative [diː ˈdaːtiːvə]"
+  },
+  {
+    "german": "Deutsch",
+    "gender": "das",
+    "ipa": "[dɔʏ̯t͡ʃ]",
+    "cn": "德语",
+    "en": "German [ˈdʒɜːmən]",
+    "single": "das Deutsch [das dɔʏ̯t͡ʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Deutsche",
+    "gender": "die",
+    "ipa": "[ˈdɔʏ̯t͡ʃə]",
+    "cn": "德国人（女性）；德国女人",
+    "en": "German woman [ˈdʒɜːmən ˈwʊmən]",
+    "single": "die Deutsche [diː ˈdɔʏ̯t͡ʃə]",
+    "plural": "die Deutschen [diː ˈdɔʏ̯t͡ʃn̩]"
+  },
+  {
+    "german": "Deutscher",
+    "gender": "der",
+    "ipa": "[ˈdɔʏ̯t͡ʃɐ]",
+    "cn": "德国人（男性）；德国男人",
+    "en": "German man [ˈdʒɜːmən mæn]",
+    "single": "der Deutsche [deːɐ̯ ˈdɔʏ̯t͡ʃə]",
+    "plural": "die Deutschen [diː ˈdɔʏ̯t͡ʃn̩]"
+  },
+  {
+    "german": "Deutschkurs",
+    "gender": "der",
+    "ipa": "[ˈdɔʏ̯t͡ʃkʊʁs]",
+    "cn": "德语课",
+    "en": "German course [ˈdʒɜːmən kɔːs]",
+    "single": "der Deutschkurs [deːɐ̯ ˈdɔʏ̯t͡ʃkʊʁs]",
+    "plural": "die Deutschkurse [diː ˈdɔʏ̯t͡ʃkʊʁzə]"
+  },
+  {
+    "german": "Deutschland",
+    "gender": "das",
+    "ipa": "[ˈdɔɪtʃlant]",
+    "cn": "德国",
+    "en": "Germany [ˈdʒɜːməni]",
+    "single": "das Deutschland [ˈdɔɪtʃlant]",
+    "plural": "-"
+  },
+  {
+    "german": "Deutschlehrerin",
+    "gender": "die",
+    "ipa": "[ˈdɔʏ̯t͡ʃleːʁəʁɪn]",
+    "cn": "德语女老师",
+    "en": "German teacher [ˈdʒɜːmən ˈtiːtʃə]",
+    "single": "die Deutschlehrerin [diː ˈdɔʏ̯t͡ʃleːʁəʁɪn]",
+    "plural": "die Deutschlehrerinnen [diː ˈdɔʏ̯t͡ʃleːʁəʁɪnən]"
+  },
+  {
+    "german": "Deutschunterricht",
+    "gender": "der",
+    "ipa": "[ˈdɔʏtʃʔʊntɐʁɪçt]",
+    "cn": "德语课",
+    "en": "German lesson [ˈdʒɜːmən ˈlesn]",
+    "single": "der Deutschunterricht [deːɐ̯ ˈdɔʏtʃʔʊntɐʁɪçt]",
+    "plural": "-"
+  },
+  {
+    "german": "Dialog",
+    "gender": "der",
+    "ipa": "[diaˈloːk]",
+    "cn": "对话",
+    "en": "dialogue [ˈdaɪəlɒɡ]",
+    "single": "der Dialog [deːɐ̯ diaˈloːk]",
+    "plural": "die Dialoge [diː diaˈloːɡə]"
+  },
+  {
+    "german": "Dienstag",
+    "gender": "der",
+    "ipa": "[ˈdiːnstaːk]",
+    "cn": "星期二",
+    "en": "Tuesday [ˈtjuːzdeɪ]",
+    "single": "der Dienstag [deːɐ̯ ˈdiːnstaːk]",
+    "plural": "die Dienstage [diː ˈdiːnstaːɡə]"
+  },
+  {
+    "german": "Dienstagvormittag",
+    "gender": "der",
+    "ipa": "[ˈdiːnstaːkˌfoːɐ̯mɪtaːk]",
+    "cn": "周二上午",
+    "en": "Tuesday morning [ˈtjuːzdeɪ ˈmɔːnɪŋ]",
+    "single": "der Dienstagvormittag [deːɐ̯ ˈdiːnstaːkˌfoːɐ̯mɪtaːk]",
+    "plural": "die Dienstagvormittage [diː ˈdiːnstaːkˌfoːɐ̯mɪtaːɡə]"
+  },
+  {
+    "german": "Ding",
+    "gender": "das",
+    "ipa": "[dɪŋ]",
+    "cn": "东西；事情",
+    "en": "thing [θɪŋ]",
+    "single": "das Ding [das dɪŋ]",
+    "plural": "die Dinge [diː ˈdɪŋə]"
+  },
+  {
+    "german": "Diphthong",
+    "gender": "der",
+    "ipa": "[dɪfˈtɔŋ]",
+    "cn": "双元音",
+    "en": "diphthong [ˈdɪfθɒŋ]",
+    "single": "der Diphthong [deːɐ̯ dɪfˈtɔŋ]",
+    "plural": "die Diphthonge [diː dɪfˈtɔŋə]"
+  },
+  {
+    "german": "DJ",
+    "gender": "der",
+    "ipa": "[ˈdiːdʒɛɪ̯]",
+    "cn": "唱片骑师；打碟者",
+    "en": "DJ [ˈdiːdʒeɪ]",
+    "single": "der DJ [deːɐ̯ ˈdiːdʒɛɪ̯]",
+    "plural": "die DJs [diː ˈdiːdʒɛɪ̯s]"
+  },
+  {
+    "german": "Dominikanische Republik",
+    "gender": "die",
+    "ipa": "-",
+    "cn": "多米尼加共和国",
+    "en": "Dominican Republic [dəˈmɪnɪkən rɪˈpʌblɪk]",
+    "single": "die Dominikanische Republik [diː dominiˈkaːnɪʃə ʁepuˌbliːk]",
+    "plural": "-"
+  },
+  {
+    "german": "Donau",
+    "gender": "die",
+    "ipa": "[ˈdoːnaʊ̯]",
+    "cn": "多瑙河",
+    "en": "Danube [ˈdænjuːb]",
+    "single": "die Donau [diː ˈdoːnaʊ̯]",
+    "plural": "-"
+  },
+  {
+    "german": "Donnerstag",
+    "gender": "der",
+    "ipa": "[ˈdɔnɐstaːk]",
+    "cn": "星期四",
+    "en": "Thursday [ˈθɜːzdeɪ]",
+    "single": "der Donnerstag [deːɐ̯ ˈdɔnɐstaːk]",
+    "plural": "die Donnerstage [diː ˈdɔnɐstaːɡə]"
+  },
+  {
+    "german": "Donnerstagnachmittag",
+    "gender": "der",
+    "ipa": "[ˈdɔnɐstaːkˌnaːxmɪtaːk]",
+    "cn": "周四下午",
+    "en": "Thursday afternoon [ˈθɜːzdeɪ ˌɑːftəˈnuːn]",
+    "single": "der Donnerstagnachmittag [deːɐ̯ ˈdɔnɐstaːkˌnaːxmɪtaːk]",
+    "plural": "die Donnerstagnachmittage [diː ˈdɔnɐstaːkˌnaːxmɪtaːɡə]"
+  },
+  {
+    "german": "Dose",
+    "gender": "die",
+    "ipa": "[ˈdoːzə]",
+    "cn": "盒子；罐；剂量",
+    "en": "box [bɒks]; tin [tɪn]; dose [dəʊs]",
+    "single": "die Dose [diː ˈdoːzə]",
+    "plural": "die Dosen [diː ˈdoːzn̩]"
+  },
+  {
+    "german": "Dozent",
+    "gender": "der",
+    "ipa": "[doˈt͡sɛnt]",
+    "cn": "讲师；大学教师",
+    "en": "lecturer [ˈlektʃərə]",
+    "single": "der Dozent [deːɐ̯ doˈt͡sɛnt]",
+    "plural": "die Dozenten [diː doˈt͡sɛntn̩]"
+  },
+  {
+    "german": "Dresden",
+    "gender": "das",
+    "ipa": "[ˈdʁeːsdən]",
+    "cn": "德累斯顿",
+    "en": "Dresden [ˈdrezdn̩]",
+    "single": "das Dresden [das ˈdʁeːsdən]",
+    "plural": "-"
+  },
+  {
+    "german": "Duisburg",
+    "gender": "das",
+    "ipa": "[ˈduːsbʊʁk]",
+    "cn": "杜伊斯堡",
+    "en": "Duisburg [ˈdjuːsbɜːɡ]",
+    "single": "das Duisburg [das ˈduːsbʊʁk]",
+    "plural": "-"
+  },
+  {
+    "german": "Durchwahl",
+    "gender": "die",
+    "ipa": "[ˈdʊʁçvaːl]",
+    "cn": "分机号",
+    "en": "extension [ɪkˈstenʃn]",
+    "single": "die Durchwahl [diː ˈdʊʁçvaːl]",
+    "plural": "die Durchwahlen [diː ˈdʊʁçvaːlən]"
+  },
+  {
+    "german": "Durst",
+    "gender": "der",
+    "ipa": "[dʊʁst]",
+    "cn": "口渴",
+    "en": "thirst [θɜːst]",
+    "single": "der Durst [deːɐ̯ dʊʁst]",
+    "plural": "-"
+  },
+  {
+    "german": "Dänemark",
+    "gender": "das",
+    "ipa": "[ˈdɛːnəmaʁk]",
+    "cn": "丹麦",
+    "en": "Denmark [ˈdenmɑːk]",
+    "single": "das Dänemark [ˈdɛːnəmaʁk]",
+    "plural": "-"
+  },
+  {
+    "german": "Dänisch",
+    "gender": "das",
+    "ipa": "[ˈdɛːnɪʃ]",
+    "cn": "丹麦语",
+    "en": "Danish [ˈdeɪnɪʃ]",
+    "single": "das Dänisch [das ˈdɛːnɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Düsseldorf",
+    "gender": "das",
+    "ipa": "[ˈdyːsl̩dɔʁf]",
+    "cn": "杜塞尔多夫",
+    "en": "Düsseldorf [ˈdʊsəldɔːf]",
+    "single": "das Düsseldorf [das ˈdyːsl̩dɔʁf]",
+    "plural": "-"
+  },
+  {
+    "german": "E-Mail",
+    "gender": "die",
+    "ipa": "[ˈiːmɛɪl]",
+    "cn": "电子邮件",
+    "en": "email [ˈiːmeɪl]",
+    "single": "die E-Mail [diː ˈiːmɛɪl]",
+    "plural": "die E-Mails [diː ˈiːmɛɪls]"
+  },
+  {
+    "german": "Ecke",
+    "gender": "die",
+    "ipa": "[ˈɛkə]",
+    "cn": "街角；角落",
+    "en": "corner [ˈkɔːnə]",
+    "single": "die Ecke [diː ˈɛkə]",
+    "plural": "die Ecken [diː ˈɛkən]"
+  },
+  {
+    "german": "Ecuador",
+    "gender": "das",
+    "ipa": "[ˈɛkvadoːɐ̯]",
+    "cn": "厄瓜多尔",
+    "en": "Ecuador [ˈekwədɔː]",
+    "single": "das Ecuador [ˈɛkvadoːɐ̯]",
+    "plural": "-"
+  },
+  {
+    "german": "Ehepaar",
+    "gender": "das",
+    "ipa": "[ˈeːəpaːɐ̯]",
+    "cn": "夫妻；夫妇",
+    "en": "married couple [ˈmærid ˈkʌpl]",
+    "single": "das Ehepaar [das ˈeːəpaːɐ̯]",
+    "plural": "die Ehepaare [diː ˈeːəpaːʁə]"
+  },
+  {
+    "german": "Eiffelturm",
+    "gender": "der",
+    "ipa": "[ˈaɪ̯fl̩ˌtʊʁm]",
+    "cn": "埃菲尔铁塔",
+    "en": "Eiffel Tower [ˈaɪfl ˈtaʊə]",
+    "single": "der Eiffelturm [deːɐ̯ ˈaɪ̯fl̩ˌtʊʁm]",
+    "plural": "-"
+  },
+  {
+    "german": "Einfamilienhaus",
+    "gender": "das",
+    "ipa": "[ˈaɪ̯nfamiːli̯ənhaʊ̯s]",
+    "cn": "独栋住宅",
+    "en": "detached house [dɪˈtætʃt haʊs]; single-family house [ˈsɪŋɡl ˈfæməli haʊs]",
+    "single": "das Einfamilienhaus [das ˈaɪ̯nfamiːli̯ənhaʊ̯s]",
+    "plural": "die Einfamilienhäuser [diː ˈaɪ̯nfamiːli̯ənhɔɪ̯zɐ]"
+  },
+  {
+    "german": "Einwohner",
+    "gender": "der",
+    "ipa": "[ˈaɪ̯nvoːnɐ]",
+    "cn": "居民；住户",
+    "en": "inhabitant [ɪnˈhæbɪtənt]; resident [ˈrezɪdənt]",
+    "single": "der Einwohner [deːɐ̯ ˈaɪ̯nvoːnɐ]",
+    "plural": "die Einwohner [diː ˈaɪ̯nvoːnɐ]"
+  },
+  {
+    "german": "Eiskaffee",
+    "gender": "der",
+    "ipa": "[ˈaɪ̯skafe]",
+    "cn": "冰咖啡",
+    "en": "iced coffee [aɪst ˈkɒfi]",
+    "single": "der Eiskaffee [deːɐ̯ ˈaɪ̯skafe]",
+    "plural": "die Eiskaffees [diː ˈaɪ̯skafes]"
+  },
+  {
+    "german": "Eistee",
+    "gender": "der",
+    "ipa": "[ˈaɪ̯steː]",
+    "cn": "冰茶",
+    "en": "iced tea [aɪst tiː]",
+    "single": "der Eistee [deːɐ̯ ˈaɪ̯steː]",
+    "plural": "die Eistees [diː ˈaɪ̯steːs]"
+  },
+  {
+    "german": "Elbphilharmonie",
+    "gender": "die",
+    "ipa": "[ɛlpfɪlhaʁmoˈniː]",
+    "cn": "易北爱乐音乐厅",
+    "en": "Elbphilharmonie [ˌɛlbfɪlhɑːməˈniː]",
+    "single": "die Elbphilharmonie [diː ɛlpfɪlhaʁmoˈniː]",
+    "plural": "-"
+  },
+  {
+    "german": "Elektronikingenieurin",
+    "gender": "die",
+    "ipa": "[elɛkˈtʁoːnɪkʔɪnʒeˌni̯øːʁɪn]",
+    "cn": "电子工程师（女）",
+    "en": "electronics engineer [ɪlekˈtrɒnɪks ˌendʒɪˈnɪə]",
+    "single": "die Elektronikingenieurin [diː elɛkˈtʁoːnɪkʔɪnʒeˌni̯øːʁɪn]",
+    "plural": "die Elektronikingenieurinnen [diː elɛkˈtʁoːnɪkʔɪnʒeˌni̯øːʁɪnən]"
+  },
+  {
+    "german": "Eltern",
+    "gender": "die",
+    "ipa": "[ˈɛltɐn]",
+    "cn": "父母；双亲",
+    "en": "parents [ˈpeərənts]",
+    "single": "-",
+    "plural": "die Eltern [diː ˈɛltɐn]"
+  },
+  {
+    "german": "Emirate",
+    "gender": "die",
+    "ipa": "[emiˈʁaːtə]",
+    "cn": "酋长国（复数）",
+    "en": "emirates [ˈemɪrəts]",
+    "single": "der Emirat [deːɐ̯ emiˈʁaːt]",
+    "plural": "die Emirate [diː emiˈʁaːtə]"
+  },
+  {
+    "german": "Empfang",
+    "gender": "der",
+    "ipa": "[ɛmˈp͡faŋ]",
+    "cn": "前台；接待",
+    "en": "reception [rɪˈsepʃn]",
+    "single": "der Empfang [deːɐ̯ ɛmˈp͡faŋ]",
+    "plural": "die Empfänge [diː ɛmˈp͡fɛŋə]"
+  },
+  {
+    "german": "England",
+    "gender": "das",
+    "ipa": "[ˈɛŋlant]",
+    "cn": "英格兰；（口语中常泛指）英国",
+    "en": "England [ˈɪŋɡlənd]",
+    "single": "das England [das ˈɛŋlant]",
+    "plural": "-"
+  },
+  {
+    "german": "Englisch",
+    "gender": "das",
+    "ipa": "[ˈɛŋlɪʃ]",
+    "cn": "英语",
+    "en": "English [ˈɪŋɡlɪʃ]",
+    "single": "das Englisch [das ˈɛŋlɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Ensemble",
+    "gender": "das",
+    "ipa": "[ɑ̃ˈsɑ̃ːbl̩]",
+    "cn": "乐团；合奏团",
+    "en": "ensemble [ɒnˈsɒmbl]",
+    "single": "das Ensemble [das ɑ̃ˈsɑ̃ːbl̩]",
+    "plural": "die Ensembles [diː ɑ̃ˈsɑ̃ːbl̩s]"
+  },
+  {
+    "german": "Entschuldigung",
+    "gender": "die",
+    "ipa": "[ɛntˈʃʊldɪɡʊŋ]",
+    "cn": "道歉；抱歉",
+    "en": "apology [əˈpɒlədʒi]; excuse me [ɪkˈskjuːz miː]",
+    "single": "die Entschuldigung [diː ɛntˈʃʊldɪɡʊŋ]",
+    "plural": "die Entschuldigungen [diː ɛntˈʃʊldɪɡʊŋən]"
+  },
+  {
+    "german": "Erdbeeren",
+    "gender": "die",
+    "ipa": "[ˈeːɐ̯tbeːʁən]",
+    "cn": "草莓（复数）",
+    "en": "strawberries [ˈstrɔːbəriz]",
+    "single": "die Erdbeere [diː ˈeːɐ̯tbeːʁə]",
+    "plural": "die Erdbeeren [diː ˈeːɐ̯tbeːʁən]"
+  },
+  {
+    "german": "Erdbeerkuchen",
+    "gender": "der",
+    "ipa": "[ˈeːɐ̯tbeːɐ̯ˌkuːxn̩]",
+    "cn": "草莓蛋糕",
+    "en": "strawberry cake [ˈstrɔːbəri keɪk]",
+    "single": "der Erdbeerkuchen [deːɐ̯ ˈeːɐ̯tbeːɐ̯ˌkuːxn̩]",
+    "plural": "die Erdbeerkuchen [diː ˈeːɐ̯tbeːɐ̯ˌkuːxn̩]"
+  },
+  {
+    "german": "Erding",
+    "gender": "das",
+    "ipa": "[ˈɛʁdɪŋ]",
+    "cn": "埃尔丁",
+    "en": "Erding [ˈɜːdɪŋ]",
+    "single": "das Erding [ˈɛʁdɪŋ]",
+    "plural": "-"
+  },
+  {
+    "german": "Erkan",
+    "gender": "der",
+    "ipa": "[ˈɛʁkan]",
+    "cn": "埃尔坎（男子名）",
+    "en": "Erkan [ˈɜːkɑːn]",
+    "single": "der Erkan [deːɐ̯ ˈɛʁkan]",
+    "plural": "-"
+  },
+  {
+    "german": "Espresso",
+    "gender": "der",
+    "ipa": "[ɛsˈpʁɛso]",
+    "cn": "浓缩咖啡",
+    "en": "espresso [eˈspresəʊ]",
+    "single": "der Espresso [deːɐ̯ ɛsˈpʁɛso]",
+    "plural": "die Espressi [diː ɛsˈpʁɛsi]"
+  },
+  {
+    "german": "Esstisch",
+    "gender": "der",
+    "ipa": "[ˈɛstɪʃ]",
+    "cn": "餐桌",
+    "en": "dining table [ˈdaɪnɪŋ ˈteɪbl]",
+    "single": "der Esstisch [deːɐ̯ ˈɛstɪʃ]",
+    "plural": "die Esstische [diː ˈɛstɪʃə]"
+  },
+  {
+    "german": "Esszimmer",
+    "gender": "das",
+    "ipa": "[ˈɛst͡sɪmɐ]",
+    "cn": "餐厅",
+    "en": "dining room [ˈdaɪnɪŋ ruːm]",
+    "single": "das Esszimmer [das ˈɛst͡sɪmɐ]",
+    "plural": "die Esszimmer [diː ˈɛst͡sɪmɐ]"
+  },
+  {
+    "german": "Estland",
+    "gender": "das",
+    "ipa": "[ˈɛstlant]",
+    "cn": "爱沙尼亚",
+    "en": "Estonia [eˈstəʊniə]",
+    "single": "das Estland [das ˈɛstlant]",
+    "plural": "-"
+  },
+  {
+    "german": "Estnisch",
+    "gender": "das",
+    "ipa": "[ˈɛstnɪʃ]",
+    "cn": "爱沙尼亚语",
+    "en": "Estonian [eˈstəʊniən]",
+    "single": "das Estnisch [das ˈɛstnɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Euro",
+    "gender": "der",
+    "ipa": "[ˈɔʏ̯ʁo]",
+    "cn": "欧元",
+    "en": "euro [ˈjʊərəʊ]",
+    "single": "der Euro [deːɐ̯ ˈɔʏ̯ʁo]",
+    "plural": "die Euros [diː ˈɔʏ̯ʁos]"
+  },
+  {
+    "german": "Eurocity",
+    "gender": "der",
+    "ipa": "[ˈɔʏ̯ʁoˌsɪti]",
+    "cn": "欧洲城际列车",
+    "en": "EuroCity [ˈjʊərəʊ ˈsɪti]",
+    "single": "der Eurocity [deːɐ̯ ˈɔʏ̯ʁoˌsɪti]",
+    "plural": "die Eurocitys [diː ˈɔʏ̯ʁoˌsɪtis]"
+  },
+  {
+    "german": "Europa",
+    "gender": "das",
+    "ipa": "[ɔʏ̯ˈʁoːpa]",
+    "cn": "欧洲",
+    "en": "Europe [ˈjʊərəp]",
+    "single": "das Europa [das ɔʏ̯ˈʁoːpa]",
+    "plural": "-"
+  },
+  {
+    "german": "Europäer",
+    "gender": "der",
+    "ipa": "[ɔʏ̯ʁoˈpɛːɐ̯]",
+    "cn": "欧洲人",
+    "en": "European [ˌjʊərəˈpiːən]",
+    "single": "der Europäer [deːɐ̯ ɔʏ̯ʁoˈpɛːɐ̯]",
+    "plural": "die Europäer [diː ɔʏ̯ʁoˈpɛːɐ̯]"
+  },
+  {
+    "german": "Europäische Union",
+    "gender": "die",
+    "ipa": "[ɔʏ̯ʁoˈpɛːɪʃə uniˈoːn]",
+    "cn": "欧盟",
+    "en": "European Union [ˌjʊərəˈpiːən ˈjuːniən]",
+    "single": "die Europäische Union [diː ɔʏ̯ʁoˈpɛːɪʃə uniˈoːn]",
+    "plural": "-"
+  },
+  {
+    "german": "Euroschein",
+    "gender": "der",
+    "ipa": "[ˈɔʏ̯ʁoʃaɪ̯n]",
+    "cn": "欧元纸币",
+    "en": "euro banknote [ˈjʊərəʊ ˈbæŋknəʊt]",
+    "single": "der Euroschein [deːɐ̯ ˈɔʏ̯ʁoʃaɪ̯n]",
+    "plural": "die Euroscheine [diː ˈɔʏ̯ʁoʃaɪ̯nə]"
+  },
+  {
+    "german": "Eurozone",
+    "gender": "die",
+    "ipa": "[ˈɔʏ̯ʁot͡soːnə]",
+    "cn": "欧元区",
+    "en": "eurozone [ˈjʊərəʊzəʊn]",
+    "single": "die Eurozone [diː ˈɔʏ̯ʁot͡soːnə]",
+    "plural": "-"
+  },
+  {
+    "german": "Fahrrad",
+    "gender": "das",
+    "ipa": "[ˈfaːɐ̯ʁaːt]",
+    "cn": "自行车",
+    "en": "bicycle [ˈbaɪsɪkl]; bike [baɪk]",
+    "single": "das Fahrrad [das ˈfaːɐ̯ʁaːt]",
+    "plural": "die Fahrräder [diː ˈfaːɐ̯ʁɛːdɐ]"
+  },
+  {
+    "german": "Familie",
+    "gender": "die",
+    "ipa": "[faˈmiːli̯ə]",
+    "cn": "家庭；家人",
+    "en": "family [ˈfæməli]",
+    "single": "die Familie [diː faˈmiːli̯ə]",
+    "plural": "die Familien [diː faˈmiːli̯ən]"
+  },
+  {
+    "german": "Familienname",
+    "gender": "der",
+    "ipa": "[faˈmiːli̯ənˌnaːmə]",
+    "cn": "姓；姓氏",
+    "en": "surname [ˈsɜːneɪm]; family name [ˈfæməli neɪm]",
+    "single": "der Familienname [deːɐ̯ faˈmiːli̯ənˌnaːmə]",
+    "plural": "die Familiennamen [diː faˈmiːli̯ənˌnaːmən]"
+  },
+  {
+    "german": "Family",
+    "gender": "die",
+    "ipa": "[ˈfɛməli]",
+    "cn": "家庭（英语借词）",
+    "en": "family [ˈfæməli]",
+    "single": "die Family [diː ˈfɛməli]",
+    "plural": "die Familys [diː ˈfɛməlis]"
+  },
+  {
+    "german": "Fanta",
+    "gender": "die",
+    "ipa": "[ˈfanta]",
+    "cn": "芬达",
+    "en": "Fanta [ˈfæntə]",
+    "single": "die Fanta [diː ˈfanta]",
+    "plural": "die Fantas [diː ˈfantas]"
+  },
+  {
+    "german": "Farbe",
+    "gender": "die",
+    "ipa": "[ˈfaʁbə]",
+    "cn": "颜色；颜料",
+    "en": "colour [ˈkʌlə]; paint [peɪnt]",
+    "single": "die Farbe [diː ˈfaʁbə]",
+    "plural": "die Farben [diː ˈfaʁbn̩]"
+  },
+  {
+    "german": "Fell",
+    "gender": "das",
+    "ipa": "[fɛl]",
+    "cn": "皮毛；兽皮",
+    "en": "fur [fɜː]; coat [kəʊt]",
+    "single": "das Fell [das fɛl]",
+    "plural": "die Felle [diː ˈfɛlə]"
+  },
+  {
+    "german": "Fernsehen",
+    "gender": "das",
+    "ipa": "[ˈfɛʁnˌzeːən]",
+    "cn": "电视",
+    "en": "television [ˈtelɪvɪʒn]",
+    "single": "das Fernsehen [das ˈfɛʁnˌzeːən]",
+    "plural": "-"
+  },
+  {
+    "german": "Fernseher",
+    "gender": "der",
+    "ipa": "[ˈfɛʁnzeːɐ]",
+    "cn": "电视机",
+    "en": "television [ˈtelɪvɪʒn]; TV [ˌtiː ˈviː]",
+    "single": "der Fernseher [deːɐ̯ ˈfɛʁnzeːɐ]",
+    "plural": "die Fernseher [diː ˈfɛʁnzeːɐ]"
+  },
+  {
+    "german": "Film",
+    "gender": "der",
+    "ipa": "[fɪlm]",
+    "cn": "电影；胶片",
+    "en": "film [fɪlm]; movie [ˈmuːvi]",
+    "single": "der Film [deːɐ̯ fɪlm]",
+    "plural": "die Filme [diː ˈfɪlmə]"
+  },
+  {
+    "german": "Finanzamt",
+    "gender": "das",
+    "ipa": "[fiˈnantsamt]",
+    "cn": "税务局",
+    "en": "tax office [tæks ˈɒfɪs]",
+    "single": "das Finanzamt [das fiˈnantsamt]",
+    "plural": "die Finanzämter [diː fiˈnantsˌɛmtɐ]"
+  },
+  {
+    "german": "Finnland",
+    "gender": "das",
+    "ipa": "[ˈfɪnlant]",
+    "cn": "芬兰",
+    "en": "Finland [ˈfɪnlənd]",
+    "single": "das Finnland [das ˈfɪnlant]",
+    "plural": "-"
+  },
+  {
+    "german": "Firma",
+    "gender": "die",
+    "ipa": "[ˈfɪʁma]",
+    "cn": "公司；商号",
+    "en": "company [ˈkʌmpəni]; firm [fɜːm]",
+    "single": "die Firma [diː ˈfɪʁma]",
+    "plural": "die Firmen [diː ˈfɪʁmen]"
+  },
+  {
+    "german": "Fitness",
+    "gender": "die",
+    "ipa": "[ˈfɪtnɛs]",
+    "cn": "健身",
+    "en": "fitness [ˈfɪtnəs]",
+    "single": "die Fitness [diː ˈfɪtnɛs]",
+    "plural": "-"
+  },
+  {
+    "german": "Flasche",
+    "gender": "die",
+    "ipa": "[ˈflaʃə]",
+    "cn": "瓶子",
+    "en": "bottle [ˈbɒtl]",
+    "single": "die Flasche [diː ˈflaʃə]",
+    "plural": "die Flaschen [diː ˈflaʃn̩]"
+  },
+  {
+    "german": "Flur",
+    "gender": "der",
+    "ipa": "[fluːɐ̯]",
+    "cn": "走廊；门厅",
+    "en": "hallway [ˈhɔːlweɪ]; corridor [ˈkɒrɪdɔː]",
+    "single": "der Flur [deːɐ̯ fluːɐ̯]",
+    "plural": "die Flure [diː ˈfluːʁə]"
+  },
+  {
+    "german": "Flüchtling",
+    "gender": "der",
+    "ipa": "[ˈflʏçtlɪŋ]",
+    "cn": "难民",
+    "en": "refugee [ˌrefjuˈdʒiː]",
+    "single": "der Flüchtling [deːɐ̯ ˈflʏçtlɪŋ]",
+    "plural": "die Flüchtlinge [diː ˈflʏçtlɪŋə]"
+  },
+  {
+    "german": "Formel",
+    "gender": "die",
+    "ipa": "[ˈfɔʁml̩]",
+    "cn": "公式；方程式",
+    "en": "formula [ˈfɔːmjələ]",
+    "single": "die Formel [diː ˈfɔʁml̩]",
+    "plural": "die Formeln [diː ˈfɔʁml̩n]"
+  },
+  {
+    "german": "Foto",
+    "gender": "das",
+    "ipa": "[ˈfoːto]",
+    "cn": "照片",
+    "en": "photo [ˈfəʊtəʊ]",
+    "single": "das Foto [das ˈfoːto]",
+    "plural": "die Fotos [diː ˈfoːtos]"
+  },
+  {
+    "german": "Frage",
+    "gender": "die",
+    "ipa": "[ˈfʁaːɡə]",
+    "cn": "问题；疑问",
+    "en": "question [ˈkwestʃən]",
+    "single": "die Frage [diː ˈfʁaːɡə]",
+    "plural": "die Fragen [diː ˈfʁaːɡn̩]"
+  },
+  {
+    "german": "Frankfurt",
+    "gender": "das",
+    "ipa": "[ˈfʁaŋkfʊʁt]",
+    "cn": "法兰克福",
+    "en": "Frankfurt [ˈfræŋkfət]",
+    "single": "das Frankfurt [ˈfʁaŋkfʊʁt]",
+    "plural": "-"
+  },
+  {
+    "german": "Frankreich",
+    "gender": "das",
+    "ipa": "[ˈfʁaŋkʁaɪ̯ç]",
+    "cn": "法国",
+    "en": "France [frɑːns]",
+    "single": "das Frankreich [ˈfʁaŋkʁaɪ̯ç]",
+    "plural": "-"
+  },
+  {
+    "german": "Franzose",
+    "gender": "der",
+    "ipa": "[fʁanˈt͡soːzə]",
+    "cn": "法国人（男）",
+    "en": "Frenchman [ˈfrentʃmən]",
+    "single": "der Franzose [deːɐ̯ fʁanˈt͡soːzə]",
+    "plural": "die Franzosen [diː fʁanˈt͡soːzn̩]"
+  },
+  {
+    "german": "Französin",
+    "gender": "die",
+    "ipa": "[fʁanˈt͡søːzɪn]",
+    "cn": "法国人（女）",
+    "en": "Frenchwoman [ˈfrentʃwʊmən]",
+    "single": "die Französin [diː fʁanˈt͡søːzɪn]",
+    "plural": "die Französinnen [diː fʁanˈt͡søːzɪnən]"
+  },
+  {
+    "german": "Französisch",
+    "gender": "das",
+    "ipa": "[fʁanˈt͡syːzɪʃ]",
+    "cn": "法语",
+    "en": "French [frentʃ]",
+    "single": "das Französisch [das fʁanˈt͡syːzɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Frau",
+    "gender": "die",
+    "ipa": "[fʁaʊ̯]",
+    "cn": "女人；女士；妻子",
+    "en": "woman [ˈwʊmən]; Mrs [ˈmɪsɪz]; wife [waɪf]",
+    "single": "die Frau [diː fʁaʊ̯]",
+    "plural": "die Frauen [diː ˈfʁaʊ̯ən]"
+  },
+  {
+    "german": "Freitag",
+    "gender": "der",
+    "ipa": "[ˈfʁaɪ̯taːk]",
+    "cn": "星期五",
+    "en": "Friday [ˈfraɪdeɪ]",
+    "single": "der Freitag [deːɐ̯ ˈfʁaɪ̯taːk]",
+    "plural": "die Freitage [diː ˈfʁaɪ̯taːɡə]"
+  },
+  {
+    "german": "Freitagabend",
+    "gender": "der",
+    "ipa": "[ˈfʁaɪ̯taːkˌaːbənt]",
+    "cn": "周五晚上",
+    "en": "Friday evening [ˈfraɪdeɪ ˈiːvnɪŋ]",
+    "single": "der Freitagabend [deːɐ̯ ˈfʁaɪ̯taːkˌaːbənt]",
+    "plural": "die Freitagabende [diː ˈfʁaɪ̯taːkˌaːbəndə]"
+  },
+  {
+    "german": "Fremdsprache",
+    "gender": "die",
+    "ipa": "[ˈfʁɛmtʃpʁaːxə]",
+    "cn": "外语",
+    "en": "foreign language [ˈfɒrən ˈlæŋɡwɪdʒ]",
+    "single": "die Fremdsprache [diː ˈfʁɛmtʃpʁaːxə]",
+    "plural": "die Fremdsprachen [diː ˈfʁɛmtʃpʁaːxn̩]"
+  },
+  {
+    "german": "Freude",
+    "gender": "die",
+    "ipa": "[ˈfʁɔʏ̯də]",
+    "cn": "快乐；喜悦",
+    "en": "joy [dʒɔɪ]; pleasure [ˈpleʒə]",
+    "single": "die Freude [diː ˈfʁɔʏ̯də]",
+    "plural": "die Freuden [diː ˈfʁɔʏ̯dn̩]"
+  },
+  {
+    "german": "Freund",
+    "gender": "der",
+    "ipa": "[fʁɔʏ̯nt]",
+    "cn": "男朋友；朋友",
+    "en": "boyfriend [ˈbɔɪfrend]; friend [frend]",
+    "single": "der Freund [deːɐ̯ fʁɔʏ̯nt]",
+    "plural": "die Freunde [diː ˈfʁɔʏ̯ndə]"
+  },
+  {
+    "german": "Freunde",
+    "gender": "die",
+    "ipa": "[ˈfʁɔʏ̯ndə]",
+    "cn": "朋友（复数）",
+    "en": "friends [frendz]",
+    "single": "der Freund [deːɐ̯ fʁɔʏ̯nt]",
+    "plural": "die Freunde [diː ˈfʁɔʏ̯ndə]"
+  },
+  {
+    "german": "Freundin",
+    "gender": "die",
+    "ipa": "[ˈfʁɔʏ̯ndɪn]",
+    "cn": "女朋友；女性朋友",
+    "en": "girlfriend [ˈɡɜːlfrend]; friend [frend]",
+    "single": "die Freundin [diː ˈfʁɔʏ̯ndɪn]",
+    "plural": "die Freundinnen [diː ˈfʁɔʏ̯ndɪnən]"
+  },
+  {
+    "german": "Freundschaft",
+    "gender": "die",
+    "ipa": "[ˈfʁɔʏ̯ntʃaft]",
+    "cn": "友谊",
+    "en": "friendship [ˈfrendʃɪp]",
+    "single": "die Freundschaft [diː ˈfʁɔʏ̯ntʃaft]",
+    "plural": "die Freundschaften [diː ˈfʁɔʏ̯ntʃaftn̩]"
+  },
+  {
+    "german": "Friedrichshain",
+    "gender": "der",
+    "ipa": "[ˈfʁiːdʁɪçshaɪn]",
+    "cn": "腓特烈斯海因（柏林城区）",
+    "en": "Friedrichshain [ˈfriːdrɪçshaɪn]",
+    "single": "der Friedrichshain [deːɐ̯ ˈfʁiːdʁɪçshaɪn]",
+    "plural": "-"
+  },
+  {
+    "german": "Friesisch",
+    "gender": "das",
+    "ipa": "[ˈfʁiːzɪʃ]",
+    "cn": "弗里西语",
+    "en": "Frisian [ˈfrɪziən]",
+    "single": "das Friesisch [das ˈfʁiːzɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Frühstück",
+    "gender": "das",
+    "ipa": "[ˈfʁyːʃtʏk]",
+    "cn": "早餐",
+    "en": "breakfast [ˈbrekfəst]",
+    "single": "das Frühstück [das ˈfʁyːʃtʏk]",
+    "plural": "die Frühstücke [diː ˈfʁyːʃtʏkə]"
+  },
+  {
+    "german": "Fußball",
+    "gender": "der",
+    "ipa": "[ˈfuːsbal]",
+    "cn": "足球",
+    "en": "football [ˈfʊtbɔːl]; soccer [ˈsɒkə]",
+    "single": "der Fußball [deːɐ̯ ˈfuːsbal]",
+    "plural": "die Fußbälle [diː ˈfuːsˌbɛlə]"
+  },
+  {
+    "german": "Fußballspielerin",
+    "gender": "die",
+    "ipa": "[ˈfuːsbalˌʃpiːləʁɪn]",
+    "cn": "女足球运动员",
+    "en": "footballer [ˈfʊtbɔːlə]; soccer player [ˈsɒkə ˈpleɪə]",
+    "single": "die Fußballspielerin [diː ˈfuːsbalˌʃpiːləʁɪn]",
+    "plural": "die Fußballspielerinnen [diː ˈfuːsbalˌʃpiːləʁɪnən]"
+  },
+  {
+    "german": "Füller",
+    "gender": "der",
+    "ipa": "[ˈfʏlɐ]",
+    "cn": "钢笔",
+    "en": "fountain pen [ˈfaʊntən pen]",
+    "single": "der Füller [deːɐ̯ ˈfʏlɐ]",
+    "plural": "die Füller [diː ˈfʏlɐ]"
+  },
+  {
+    "german": "Garten",
+    "gender": "der",
+    "ipa": "[ˈɡaʁtn̩]",
+    "cn": "花园",
+    "en": "garden [ˈɡɑːdn]",
+    "single": "der Garten [deːɐ̯ ˈɡaʁtn̩]",
+    "plural": "die Gärten [diː ˈɡɛːʁtn̩]"
+  },
+  {
+    "german": "Geduld",
+    "gender": "die",
+    "ipa": "[ɡəˈdʊlt]",
+    "cn": "耐心",
+    "en": "patience [ˈpeɪʃns]",
+    "single": "die Geduld [diː ɡəˈdʊlt]",
+    "plural": "-"
+  },
+  {
+    "german": "Gelernte",
+    "gender": "der",
+    "ipa": "[ɡəˈlɛʁntə]",
+    "cn": "熟练工人；受过培训的人",
+    "en": "skilled worker [skɪld ˈwɜːkə]",
+    "single": "der Gelernte [deːɐ̯ ɡəˈlɛʁntə]",
+    "plural": "die Gelernten [diː ɡəˈlɛʁntn̩]"
+  },
+  {
+    "german": "Gemüseladen",
+    "gender": "der",
+    "ipa": "[ɡəˈmyːzəˌlaːdn̩]",
+    "cn": "蔬菜店",
+    "en": "greengrocer [ˈɡriːnɡrəʊsə]",
+    "single": "der Gemüseladen [deːɐ̯ ɡəˈmyːzəˌlaːdn̩]",
+    "plural": "die Gemüseläden [diː ɡəˈmyːzəˌlɛːdn̩]"
+  },
+  {
+    "german": "Genitiv",
+    "gender": "der",
+    "ipa": "[ˈɡeːnitiːf]",
+    "cn": "第二格；属格",
+    "en": "genitive [ˈdʒenətɪv]",
+    "single": "der Genitiv [deːɐ̯ ˈɡeːnitiːf]",
+    "plural": "die Genitive [diː ˈɡeːnitiːvə]"
+  },
+  {
+    "german": "Germanistik",
+    "gender": "die",
+    "ipa": "[ɡɛʁmaˈnɪstɪk]",
+    "cn": "日耳曼语言文学",
+    "en": "German studies [ˈdʒɜːmən ˈstʌdiz]",
+    "single": "die Germanistik [diː ɡɛʁmaˈnɪstɪk]",
+    "plural": "-"
+  },
+  {
+    "german": "Geschichte",
+    "gender": "die",
+    "ipa": "[ɡəˈʃɪçtə]",
+    "cn": "历史；故事",
+    "en": "history [ˈhɪstri]; story [ˈstɔːri]",
+    "single": "die Geschichte [diː ɡəˈʃɪçtə]",
+    "plural": "die Geschichten [diː ɡəˈʃɪçtn̩]"
+  },
+  {
+    "german": "Geschäft",
+    "gender": "das",
+    "ipa": "[ɡəˈʃɛft]",
+    "cn": "商店；店铺；生意",
+    "en": "shop [ʃɒp]; business [ˈbɪznəs]",
+    "single": "das Geschäft [das ɡəˈʃɛft]",
+    "plural": "die Geschäfte [diː ɡəˈʃɛftə]"
+  },
+  {
+    "german": "Gespräch",
+    "gender": "das",
+    "ipa": "[ɡəˈʃpʁɛːç]",
+    "cn": "对话；谈话",
+    "en": "conversation [ˌkɒnvəˈseɪʃn]; talk [tɔːk]",
+    "single": "das Gespräch [das ɡəˈʃpʁɛːç]",
+    "plural": "die Gespräche [diː ɡəˈʃpʁɛːçə]"
+  },
+  {
+    "german": "Getränk",
+    "gender": "das",
+    "ipa": "[ɡəˈtʁɛŋk]",
+    "cn": "饮料",
+    "en": "drink [drɪŋk]; beverage [ˈbevərɪdʒ]",
+    "single": "das Getränk [das ɡəˈtʁɛŋk]",
+    "plural": "die Getränke [diː ɡəˈtʁɛŋkə]"
+  },
+  {
+    "german": "Gitarre",
+    "gender": "die",
+    "ipa": "[ɡiˈtaʁə]",
+    "cn": "吉他",
+    "en": "guitar [ɡɪˈtɑː]",
+    "single": "die Gitarre [diː ɡiˈtaʁə]",
+    "plural": "die Gitarren [diː ɡiˈtaʁən]"
+  },
+  {
+    "german": "Glas",
+    "gender": "das",
+    "ipa": "[ɡlaːs]",
+    "cn": "玻璃；玻璃杯",
+    "en": "glass [ɡlɑːs]",
+    "single": "das Glas [das ɡlaːs]",
+    "plural": "die Gläser [diː ˈɡlɛːzɐ]"
+  },
+  {
+    "german": "Glück",
+    "gender": "das",
+    "ipa": "[ɡlʏk]",
+    "cn": "幸运；幸福",
+    "en": "luck [lʌk]; happiness [ˈhæpinəs]",
+    "single": "das Glück [das ɡlʏk]",
+    "plural": "-"
+  },
+  {
+    "german": "Goethe",
+    "gender": "der",
+    "ipa": "[ˈɡøːtə]",
+    "cn": "歌德（德国诗人）",
+    "en": "Goethe [ˈɡɜːtə]",
+    "single": "der Goethe [deːɐ̯ ˈɡøːtə]",
+    "plural": "-"
+  },
+  {
+    "german": "Gramm",
+    "gender": "das",
+    "ipa": "[ɡʁam]",
+    "cn": "克（重量单位）",
+    "en": "gram [ɡræm]",
+    "single": "das Gramm [das ɡʁam]",
+    "plural": "die Gramme [diː ˈɡʁamə]"
+  },
+  {
+    "german": "Grand",
+    "gender": "der",
+    "ipa": "[ɡʁɑ̃]",
+    "cn": "大的（法语借词，用于 Grand Prix）",
+    "en": "grand [ɡrænd]",
+    "single": "der Grand [deːɐ̯ ɡʁɑ̃]",
+    "plural": "-"
+  },
+  {
+    "german": "Grand Prix",
+    "gender": "der",
+    "ipa": "[ɡʁɑ̃ ˈpʁiː]",
+    "cn": "大奖赛",
+    "en": "Grand Prix [ɡrænd priː]",
+    "single": "der Grand Prix [deːɐ̯ ɡʁɑ̃ ˈpʁiː]",
+    "plural": "die Grand Prix [diː ɡʁɑ̃ ˈpʁiː]"
+  },
+  {
+    "german": "Graz",
+    "gender": "das",
+    "ipa": "[ɡʁaːt͡s]",
+    "cn": "格拉茨",
+    "en": "Graz [ɡrɑːts]",
+    "single": "das Graz [das ɡʁaːt͡s]",
+    "plural": "-"
+  },
+  {
+    "german": "Griechenland",
+    "gender": "das",
+    "ipa": "[ˈɡʁiːçn̩lant]",
+    "cn": "希腊",
+    "en": "Greece [ɡriːs]",
+    "single": "das Griechenland [ˈɡʁiːçn̩lant]",
+    "plural": "-"
+  },
+  {
+    "german": "Griechisch",
+    "gender": "das",
+    "ipa": "[ˈɡʁiːçɪʃ]",
+    "cn": "希腊语",
+    "en": "Greek [ɡriːk]",
+    "single": "das Griechisch [das ˈɡʁiːçɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Großbritannien",
+    "gender": "das",
+    "ipa": "[ˌɡʁoːsbʁiˈtaniən]",
+    "cn": "英国",
+    "en": "Great Britain [ˌɡreɪt ˈbrɪtn̩]",
+    "single": "das Großbritannien [ˌɡʁoːsbʁiˈtaniən]",
+    "plural": "-"
+  },
+  {
+    "german": "Guangzhou",
+    "gender": "das",
+    "ipa": "[ˈɡu̯aŋdʒoʊ̯]",
+    "cn": "广州",
+    "en": "Guangzhou [ˈɡwæŋˈdʒəʊ]",
+    "single": "das Guangzhou [ˈɡu̯aŋdʒoʊ̯]",
+    "plural": "-"
+  },
+  {
+    "german": "Hafen",
+    "gender": "der",
+    "ipa": "[ˈhaːfn̩]",
+    "cn": "港口；港湾",
+    "en": "harbour [ˈhɑːbə]; port [pɔːt]",
+    "single": "der Hafen [deːɐ̯ ˈhaːfn̩]",
+    "plural": "die Häfen [diː ˈhɛːfn̩]"
+  },
+  {
+    "german": "Hagia Sophia",
+    "gender": "die",
+    "ipa": "[ˈhaːɡi̯a zoˈfiːa]",
+    "cn": "圣索菲亚大教堂",
+    "en": "Hagia Sophia [ˈhɑːɡiə səˈfiːə]",
+    "single": "die Hagia Sophia [diː ˈhaːɡi̯a zoˈfiːa]",
+    "plural": "-"
+  },
+  {
+    "german": "Hamburg",
+    "gender": "das",
+    "ipa": "[ˈhambʊʁk]",
+    "cn": "汉堡",
+    "en": "Hamburg [ˈhæmbɜːɡ]",
+    "single": "das Hamburg [das ˈhambʊʁk]",
+    "plural": "-"
+  },
+  {
+    "german": "Hand",
+    "gender": "die",
+    "ipa": "[hant]",
+    "cn": "手",
+    "en": "hand [hænd]",
+    "single": "die Hand [diː hant]",
+    "plural": "die Hände [diː ˈhɛndə]"
+  },
+  {
+    "german": "Handy",
+    "gender": "das",
+    "ipa": "[ˈhɛndi]",
+    "cn": "手机",
+    "en": "mobile phone [ˈməʊbaɪl fəʊn]; cell phone [sel fəʊn]",
+    "single": "das Handy [das ˈhɛndi]",
+    "plural": "die Handys [diː ˈhɛndis]"
+  },
+  {
+    "german": "Harbin",
+    "gender": "das",
+    "ipa": "[haʁˈbiːn]",
+    "cn": "哈尔滨",
+    "en": "Harbin [hɑːˈbiːn]",
+    "single": "das Harbin [haʁˈbiːn]",
+    "plural": "-"
+  },
+  {
+    "german": "Haus",
+    "gender": "das",
+    "ipa": "[haʊ̯s]",
+    "cn": "房子；房屋",
+    "en": "house [haʊs]",
+    "single": "das Haus [das haʊ̯s]",
+    "plural": "die Häuser [diː ˈhɔʏ̯zɐ]"
+  },
+  {
+    "german": "Hausboot",
+    "gender": "das",
+    "ipa": "[ˈhaʊ̯sboːt]",
+    "cn": "船屋；水上住宅",
+    "en": "houseboat [ˈhaʊsbəʊt]",
+    "single": "das Hausboot [das ˈhaʊ̯sboːt]",
+    "plural": "die Hausboote [diː ˈhaʊ̯sboːtə]"
+  },
+  {
+    "german": "Heft",
+    "gender": "das",
+    "ipa": "[hɛft]",
+    "cn": "练习本",
+    "en": "exercise book [ˈeksəsaɪz bʊk]; notebook [ˈnəʊtbʊk]",
+    "single": "das Heft [das hɛft]",
+    "plural": "die Hefte [diː ˈhɛftə]"
+  },
+  {
+    "german": "Heimat",
+    "gender": "die",
+    "ipa": "[ˈhaɪ̯mat]",
+    "cn": "家乡；故乡",
+    "en": "home [həʊm]; homeland [ˈhəʊmlænd]",
+    "single": "die Heimat [diː ˈhaɪ̯mat]",
+    "plural": "die Heimaten [diː ˈhaɪ̯matn̩]"
+  },
+  {
+    "german": "Henan",
+    "gender": "das",
+    "ipa": "[həˈnan]",
+    "cn": "河南",
+    "en": "Henan [həˈnæn]",
+    "single": "das Henan [həˈnan]",
+    "plural": "-"
+  },
+  {
+    "german": "Herd",
+    "gender": "der",
+    "ipa": "[heːɐ̯t]",
+    "cn": "（厨房）炉灶",
+    "en": "stove [stəʊv]; cooker [ˈkʊkə]",
+    "single": "der Herd [deːɐ̯ heːɐ̯t]",
+    "plural": "die Herde [diː ˈheːɐ̯də]"
+  },
+  {
+    "german": "Herr",
+    "gender": "der",
+    "ipa": "[hɛʁ]",
+    "cn": "先生；男士",
+    "en": "Mr [ˈmɪstə]; gentleman [ˈdʒentlmən]",
+    "single": "der Herr [deːɐ̯ hɛʁ]",
+    "plural": "die Herren [diː ˈhɛʁən]"
+  },
+  {
+    "german": "Herz",
+    "gender": "das",
+    "ipa": "[hɛʁt͡s]",
+    "cn": "心；心脏",
+    "en": "heart [hɑːt]",
+    "single": "das Herz [das hɛʁt͡s]",
+    "plural": "die Herzen [diː ˈhɛʁt͡sn̩]"
+  },
+  {
+    "german": "Hilfe",
+    "gender": "die",
+    "ipa": "[ˈhɪlfə]",
+    "cn": "帮助",
+    "en": "help [help]; assistance [əˈsɪstəns]",
+    "single": "die Hilfe [diː ˈhɪlfə]",
+    "plural": "-"
+  },
+  {
+    "german": "Hobby",
+    "gender": "das",
+    "ipa": "[ˈhɔbi]",
+    "cn": "爱好；业余爱好",
+    "en": "hobby [ˈhɒbi]",
+    "single": "das Hobby [das ˈhɔbi]",
+    "plural": "die Hobbys [diː ˈhɔbis]"
+  },
+  {
+    "german": "Hochhaus",
+    "gender": "das",
+    "ipa": "[ˈhɔxhaʊ̯s]",
+    "cn": "高层建筑；高楼",
+    "en": "high-rise building [ˈhaɪraɪz ˈbɪldɪŋ]",
+    "single": "das Hochhaus [das ˈhɔxhaʊ̯s]",
+    "plural": "die Hochhäuser [diː ˈhɔxhɔɪ̯zɐ]"
+  },
+  {
+    "german": "Hofburg",
+    "gender": "die",
+    "ipa": "[ˈhoːfbʊʁk]",
+    "cn": "霍夫堡皇宫",
+    "en": "Hofburg [ˈhəʊfbɜːɡ]",
+    "single": "die Hofburg [diː ˈhoːfbʊʁk]",
+    "plural": "-"
+  },
+  {
+    "german": "Honduras",
+    "gender": "das",
+    "ipa": "[hɔnˈduːʁas]",
+    "cn": "洪都拉斯",
+    "en": "Honduras [hɒnˈdjʊərəs]",
+    "single": "das Honduras [hɔnˈduːʁas]",
+    "plural": "-"
+  },
+  {
+    "german": "Hongkong",
+    "gender": "das",
+    "ipa": "[ˈhɔŋkɔŋ]",
+    "cn": "香港",
+    "en": "Hong Kong [ˌhɒŋ ˈkɒŋ]",
+    "single": "das Hongkong [das ˈhɔŋkɔŋ]",
+    "plural": "-"
+  },
+  {
+    "german": "Honig",
+    "gender": "der",
+    "ipa": "[ˈhoːnɪç]",
+    "cn": "蜂蜜",
+    "en": "honey [ˈhʌni]",
+    "single": "der Honig [deːɐ̯ ˈhoːnɪç]",
+    "plural": "die Honige [diː ˈhoːnɪɡə]"
+  },
+  {
+    "german": "Humboldt",
+    "gender": "der",
+    "ipa": "[ˈhʊmbɔlt]",
+    "cn": "洪堡",
+    "en": "Humboldt [ˈhʌmbəʊlt]",
+    "single": "der Humboldt [deːɐ̯ ˈhʊmbɔlt]",
+    "plural": "-"
+  },
+  {
+    "german": "Hund",
+    "gender": "der",
+    "ipa": "[hʊnt]",
+    "cn": "狗",
+    "en": "dog [dɒɡ]",
+    "single": "der Hund [deːɐ̯ hʊnt]",
+    "plural": "die Hunde [diː ˈhʊndə]"
+  },
+  {
+    "german": "Hunger",
+    "gender": "der",
+    "ipa": "[ˈhʊŋɐ]",
+    "cn": "饥饿",
+    "en": "hunger [ˈhʌŋɡə]",
+    "single": "der Hunger [deːɐ̯ ˈhʊŋɐ]",
+    "plural": "-"
+  },
+  {
+    "german": "Indien",
+    "gender": "das",
+    "ipa": "[ˈɪndiən]",
+    "cn": "印度",
+    "en": "India [ˈɪndiə]",
+    "single": "das Indien [ˈɪndiən]",
+    "plural": "-"
+  },
+  {
+    "german": "Indischer Ozean",
+    "gender": "der",
+    "ipa": "[ˈɪndɪʃə ʔoːtseˈaːn]",
+    "cn": "印度洋",
+    "en": "Indian Ocean [ˈɪndiən ˈəʊʃn]",
+    "single": "der Indische Ozean [deːɐ̯ ˈɪndɪʃə ʔoːtseˈaːn]",
+    "plural": "-"
+  },
+  {
+    "german": "Ingenieur",
+    "gender": "der",
+    "ipa": "[ɪnʒeˈni̯øːɐ̯]",
+    "cn": "工程师",
+    "en": "engineer [ˌendʒɪˈnɪə]",
+    "single": "der Ingenieur [deːɐ̯ ɪnʒeˈni̯øːɐ̯]",
+    "plural": "die Ingenieure [diː ɪnʒeˈni̯øːʁə]"
+  },
+  {
+    "german": "Inhalt",
+    "gender": "der",
+    "ipa": "[ˈɪnhalt]",
+    "cn": "内容",
+    "en": "content [ˈkɒntent]",
+    "single": "der Inhalt [deːɐ̯ ˈɪnhalt]",
+    "plural": "die Inhalte [diː ˈɪnhaltə]"
+  },
+  {
+    "german": "Innsbruck",
+    "gender": "das",
+    "ipa": "[ˈɪnsbʁʊk]",
+    "cn": "因斯布鲁克",
+    "en": "Innsbruck [ˈɪnzbrʊk]",
+    "single": "das Innsbruck [das ˈɪnsbʁʊk]",
+    "plural": "-"
+  },
+  {
+    "german": "Institut",
+    "gender": "das",
+    "ipa": "[ɪnstiˈtuːt]",
+    "cn": "学院；研究所",
+    "en": "institute [ˈɪnstɪtjuːt]",
+    "single": "das Institut [das ɪnstiˈtuːt]",
+    "plural": "die Institute [diː ɪnstiˈtuːtə]"
+  },
+  {
+    "german": "Internet",
+    "gender": "das",
+    "ipa": "[ˈɪntɐnɛt]",
+    "cn": "互联网；网络",
+    "en": "internet [ˈɪntənet]",
+    "single": "das Internet [das ˈɪntɐnɛt]",
+    "plural": "-"
+  },
+  {
+    "german": "iPod",
+    "gender": "der",
+    "ipa": "[ˈaɪ̯pɔt]",
+    "cn": "iPod（苹果音乐播放器）",
+    "en": "iPod [ˈaɪpɒd]",
+    "single": "der iPod [deːɐ̯ ˈaɪ̯pɔt]",
+    "plural": "die iPods [diː ˈaɪ̯pɔts]"
+  },
+  {
+    "german": "Irak",
+    "gender": "der",
+    "ipa": "[iˈʁaːk]",
+    "cn": "伊拉克",
+    "en": "Iraq [ɪˈrɑːk]",
+    "single": "der Irak [deːɐ̯ iˈʁaːk]",
+    "plural": "-"
+  },
+  {
+    "german": "Iran",
+    "gender": "der",
+    "ipa": "[iˈʁaːn]",
+    "cn": "伊朗",
+    "en": "Iran [ɪˈrɑːn]",
+    "single": "der Iran [deːɐ̯ iˈʁaːn]",
+    "plural": "-"
+  },
+  {
+    "german": "Irland",
+    "gender": "das",
+    "ipa": "[ˈɪʁlant]",
+    "cn": "爱尔兰",
+    "en": "Ireland [ˈaɪələnd]",
+    "single": "das Irland [das ˈɪʁlant]",
+    "plural": "-"
+  },
+  {
+    "german": "Istanbul",
+    "gender": "das",
+    "ipa": "[ˈɪstanbuːl]",
+    "cn": "伊斯坦布尔",
+    "en": "Istanbul [ˌɪstænˈbʊl]",
+    "single": "das Istanbul [das ˈɪstanbuːl]",
+    "plural": "-"
+  },
+  {
+    "german": "Italien",
+    "gender": "das",
+    "ipa": "[iˈtaːli̯ən]",
+    "cn": "意大利",
+    "en": "Italy [ˈɪtəli]",
+    "single": "das Italien [iˈtaːli̯ən]",
+    "plural": "-"
+  },
+  {
+    "german": "Italienisch",
+    "gender": "das",
+    "ipa": "[itaˈli̯eːnɪʃ]",
+    "cn": "意大利语",
+    "en": "Italian [ɪˈtæliən]",
+    "single": "das Italienisch [das itaˈli̯eːnɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Jahr",
+    "gender": "das",
+    "ipa": "[jaːɐ̯]",
+    "cn": "年；年份",
+    "en": "year [jɪə]",
+    "single": "das Jahr [das jaːɐ̯]",
+    "plural": "die Jahre [diː ˈjaːʁə]"
+  },
+  {
+    "german": "Janine",
+    "gender": "die",
+    "ipa": "[ʒaˈniːnə]",
+    "cn": "雅尼内（女子名）",
+    "en": "Janine [ʒəˈniːn]",
+    "single": "die Janine [diː ʒaˈniːnə]",
+    "plural": "-"
+  },
+  {
+    "german": "Japan",
+    "gender": "das",
+    "ipa": "[ˈjaːpan]",
+    "cn": "日本",
+    "en": "Japan [dʒəˈpæn]",
+    "single": "das Japan [ˈjaːpan]",
+    "plural": "-"
+  },
+  {
+    "german": "Japanerin",
+    "gender": "die",
+    "ipa": "[jaˈpaːnəʁɪn]",
+    "cn": "日本人（女）",
+    "en": "Japanese woman [ˌdʒæpəˈniːz ˈwʊmən]",
+    "single": "die Japanerin [diː jaˈpaːnəʁɪn]",
+    "plural": "die Japanerinnen [diː jaˈpaːnəʁɪnən]"
+  },
+  {
+    "german": "Japanisch",
+    "gender": "das",
+    "ipa": "[jaˈpaːnɪʃ]",
+    "cn": "日语",
+    "en": "Japanese [ˌdʒæpəˈniːz]",
+    "single": "das Japanisch [das jaˈpaːnɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Jemen",
+    "gender": "der",
+    "ipa": "[ˈjeːmən]",
+    "cn": "也门",
+    "en": "Yemen [ˈjemən]",
+    "single": "der Jemen [deːɐ̯ ˈjeːmən]",
+    "plural": "-"
+  },
+  {
+    "german": "Jena",
+    "gender": "das",
+    "ipa": "[ˈjeːna]",
+    "cn": "耶拿",
+    "en": "Jena [ˈjeɪnə]",
+    "single": "das Jena [ˈjeːna]",
+    "plural": "-"
+  },
+  {
+    "german": "Job",
+    "gender": "der",
+    "ipa": "[d͡ʒɔp]",
+    "cn": "工作；职业",
+    "en": "job [dʒɒb]",
+    "single": "der Job [deːɐ̯ d͡ʒɔp]",
+    "plural": "die Jobs [diː d͡ʒɔps]"
+  },
+  {
+    "german": "Journal",
+    "gender": "das",
+    "ipa": "[ʒʊʁˈnaːl]",
+    "cn": "期刊；杂志",
+    "en": "journal [ˈdʒɜːnl]",
+    "single": "das Journal [das ʒʊʁˈnaːl]",
+    "plural": "die Journale [diː ʒʊʁˈnaːlə]"
+  },
+  {
+    "german": "Judo",
+    "gender": "das",
+    "ipa": "[ˈdʒuːdo]",
+    "cn": "柔道",
+    "en": "judo [ˈdʒuːdəʊ]",
+    "single": "das Judo [das ˈdʒuːdo]",
+    "plural": "-"
+  },
+  {
+    "german": "Junge",
+    "gender": "der",
+    "ipa": "[ˈjʊŋə]",
+    "cn": "男孩",
+    "en": "boy [bɔɪ]",
+    "single": "der Junge [deːɐ̯ ˈjʊŋə]",
+    "plural": "die Jungen [diː ˈjʊŋən]"
+  },
+  {
+    "german": "Kaffee",
+    "gender": "der",
+    "ipa": "[ˈkafe]",
+    "cn": "咖啡",
+    "en": "coffee [ˈkɒfi]",
+    "single": "der Kaffee [deːɐ̯ ˈkafe]",
+    "plural": "die Kaffees [diː ˈkafes]"
+  },
+  {
+    "german": "Kaffeehaus",
+    "gender": "das",
+    "ipa": "[ˈkafehaʊ̯s]",
+    "cn": "咖啡馆",
+    "en": "coffee house [ˈkɒfi haʊs]",
+    "single": "das Kaffeehaus [das ˈkafehaʊ̯s]",
+    "plural": "die Kaffeehäuser [diː ˈkafehɔɪ̯zɐ]"
+  },
+  {
+    "german": "Kaffeehaus-tradition",
+    "gender": "die",
+    "ipa": "[ˈkafehaʊ̯stʁadiˌt͡si̯oːn]",
+    "cn": "咖啡馆传统",
+    "en": "coffee house tradition [ˈkɒfi haʊs trəˈdɪʃn]",
+    "single": "die Kaffeehaus-tradition [diː ˈkafehaʊ̯stʁadiˌt͡si̯oːn]",
+    "plural": "die Kaffeehaus-traditionen [diː ˈkafehaʊ̯stʁadiˌt͡si̯oːnən]"
+  },
+  {
+    "german": "Kaffeetrinken",
+    "gender": "das",
+    "ipa": "[ˈkafeˌtʁɪŋkn̩]",
+    "cn": "喝咖啡",
+    "en": "coffee drinking [ˈkɒfi ˈdrɪŋkɪŋ]",
+    "single": "das Kaffeetrinken [das ˈkafeˌtʁɪŋkn̩]",
+    "plural": "-"
+  },
+  {
+    "german": "Kaffeevariation",
+    "gender": "die",
+    "ipa": "[ˈkafefaʁi̯aˌt͡si̯oːn]",
+    "cn": "咖啡变种",
+    "en": "coffee variation [ˈkɒfi ˌveəriˈeɪʃn]",
+    "single": "die Kaffeevariation [diː ˈkafefaʁi̯aˌt͡si̯oːn]",
+    "plural": "die Kaffeevariationen [diː ˈkafefaʁi̯aˌt͡si̯oːnən]"
+  },
+  {
+    "german": "Kaffeevariationen",
+    "gender": "die",
+    "ipa": "[ˈkafefaʁi̯aˌt͡si̯oːnən]",
+    "cn": "咖啡变种（复数）",
+    "en": "coffee variations [ˈkɒfi ˌveəriˈeɪʃnz]",
+    "single": "die Kaffeevariation [diː ˈkafefaʁi̯aˌt͡si̯oːn]",
+    "plural": "die Kaffeevariationen [diː ˈkafefaʁi̯aˌt͡si̯oːnən]"
+  },
+  {
+    "german": "Kakao",
+    "gender": "der",
+    "ipa": "[kaˈkaʊ̯]",
+    "cn": "可可（饮品）",
+    "en": "cocoa [ˈkəʊkəʊ]; hot chocolate [hɒt ˈtʃɒklət]",
+    "single": "der Kakao [deːɐ̯ kaˈkaʊ̯]",
+    "plural": "die Kakaos [diː kaˈkaʊ̯s]"
+  },
+  {
+    "german": "Kanada",
+    "gender": "das",
+    "ipa": "[ˈkanada]",
+    "cn": "加拿大",
+    "en": "Canada [ˈkænədə]",
+    "single": "das Kanada [ˈkanada]",
+    "plural": "-"
+  },
+  {
+    "german": "Kapellbrücke",
+    "gender": "die",
+    "ipa": "[kaˈpɛlˌbʁykə]",
+    "cn": "卡佩尔廊桥",
+    "en": "Chapel Bridge [ˈtʃæpl brɪdʒ]",
+    "single": "die Kapellbrücke [diː kaˈpɛlˌbʁykə]",
+    "plural": "-"
+  },
+  {
+    "german": "Kartoffeln",
+    "gender": "die",
+    "ipa": "[kaʁˈtɔfl̩n]",
+    "cn": "土豆（复数）",
+    "en": "potatoes [pəˈteɪtəʊz]",
+    "single": "die Kartoffel [diː kaʁˈtɔfl̩]",
+    "plural": "die Kartoffeln [diː kaʁˈtɔfl̩n]"
+  },
+  {
+    "german": "Kasachstan",
+    "gender": "das",
+    "ipa": "[kaˈzaxstan]",
+    "cn": "哈萨克斯坦",
+    "en": "Kazakhstan [ˈkæzəkstæn]",
+    "single": "das Kasachstan [kaˈzaxstan]",
+    "plural": "-"
+  },
+  {
+    "german": "Kasse",
+    "gender": "die",
+    "ipa": "[ˈkasə]",
+    "cn": "收银台；售票处",
+    "en": "cash desk [kæʃ desk]; ticket office [ˈtɪkɪt ˈɒfɪs]",
+    "single": "die Kasse [diː ˈkasə]",
+    "plural": "die Kassen [diː ˈkasn̩]"
+  },
+  {
+    "german": "Katze",
+    "gender": "die",
+    "ipa": "[ˈkat͡sə]",
+    "cn": "猫",
+    "en": "cat [kæt]",
+    "single": "die Katze [diː ˈkat͡sə]",
+    "plural": "die Katzen [diː ˈkat͡sn̩]"
+  },
+  {
+    "german": "Kaufhaus",
+    "gender": "das",
+    "ipa": "[ˈkaʊfhaʊs]",
+    "cn": "百货商场",
+    "en": "department store [dɪˈpɑːtmənt stɔː]",
+    "single": "das Kaufhaus [das ˈkaʊfhaʊs]",
+    "plural": "die Kaufhäuser [diː ˈkaʊfhɔʏzɐ]"
+  },
+  {
+    "german": "Keller",
+    "gender": "der",
+    "ipa": "[ˈkɛlɐ]",
+    "cn": "地下室",
+    "en": "cellar [ˈselə]; basement [ˈbeɪsmənt]",
+    "single": "der Keller [deːɐ̯ ˈkɛlɐ]",
+    "plural": "die Keller [diː ˈkɛlɐ]"
+  },
+  {
+    "german": "Kenia",
+    "gender": "das",
+    "ipa": "[ˈkeːni̯a]",
+    "cn": "肯尼亚",
+    "en": "Kenya [ˈkenjə]",
+    "single": "das Kenia [ˈkeːni̯a]",
+    "plural": "-"
+  },
+  {
+    "german": "Kinderzimmer",
+    "gender": "das",
+    "ipa": "[ˈkɪndɐt͡sɪmɐ]",
+    "cn": "儿童房",
+    "en": "children's room [ˈtʃɪldrənz ruːm]",
+    "single": "das Kinderzimmer [das ˈkɪndɐt͡sɪmɐ]",
+    "plural": "die Kinderzimmer [diː ˈkɪndɐt͡sɪmɐ]"
+  },
+  {
+    "german": "Kirschsaft",
+    "gender": "der",
+    "ipa": "[ˈkɪʁʃzaft]",
+    "cn": "樱桃汁",
+    "en": "cherry juice [ˈtʃeri dʒuːs]",
+    "single": "der Kirschsaft [deːɐ̯ ˈkɪʁʃzaft]",
+    "plural": "die Kirschsäfte [diː ˈkɪʁʃzɛftə]"
+  },
+  {
+    "german": "Klasse",
+    "gender": "die",
+    "ipa": "[ˈklasə]",
+    "cn": "班级；年级；等级",
+    "en": "class [klɑːs]; grade [ɡreɪd]",
+    "single": "die Klasse [diː ˈklasə]",
+    "plural": "die Klassen [diː ˈklasn̩]"
+  },
+  {
+    "german": "Klassenzimmer",
+    "gender": "das",
+    "ipa": "[ˈklasn̩ˌt͡sɪmɐ]",
+    "cn": "教室",
+    "en": "classroom [ˈklɑːsruːm]",
+    "single": "das Klassenzimmer [das ˈklasn̩ˌt͡sɪmɐ]",
+    "plural": "die Klassenzimmer [diː ˈklasn̩ˌt͡sɪmɐ]"
+  },
+  {
+    "german": "Kleider",
+    "gender": "die",
+    "ipa": "[ˈklaɪ̯dɐ]",
+    "cn": "衣服（复数）；连衣裙（复数）",
+    "en": "clothes [kləʊðz]; dresses [ˈdresɪz]",
+    "single": "das Kleid [das klaɪ̯t]",
+    "plural": "die Kleider [diː ˈklaɪ̯dɐ]"
+  },
+  {
+    "german": "Kleidung",
+    "gender": "die",
+    "ipa": "[ˈklaɪ̯dʊŋ]",
+    "cn": "衣服；服装",
+    "en": "clothing [ˈkləʊðɪŋ]; clothes [kləʊðz]",
+    "single": "die Kleidung [diː ˈklaɪ̯dʊŋ]",
+    "plural": "-"
+  },
+  {
+    "german": "Koch",
+    "gender": "der",
+    "ipa": "[kɔx]",
+    "cn": "厨师（男）",
+    "en": "cook [kʊk]; chef [ʃef]",
+    "single": "der Koch [deːɐ̯ kɔx]",
+    "plural": "die Köche [diː ˈkœçə]"
+  },
+  {
+    "german": "Kochstraße",
+    "gender": "die",
+    "ipa": "[ˈkɔxˌʃtʁaːsə]",
+    "cn": "科赫街（柏林街道名）",
+    "en": "Kochstrasse [ˈkɒkʃtrɑːsə]",
+    "single": "die Kochstraße [diː ˈkɔxˌʃtʁaːsə]",
+    "plural": "-"
+  },
+  {
+    "german": "Koffer",
+    "gender": "der",
+    "ipa": "[ˈkɔfɐ]",
+    "cn": "行李箱；箱子",
+    "en": "suitcase [ˈsuːtkeɪs]",
+    "single": "der Koffer [deːɐ̯ ˈkɔfɐ]",
+    "plural": "die Koffer [diː ˈkɔfɐ]"
+  },
+  {
+    "german": "Kollege",
+    "gender": "der",
+    "ipa": "[kɔˈleːɡə]",
+    "cn": "同事；同行",
+    "en": "colleague [ˈkɒliːɡ]",
+    "single": "der Kollege [deːɐ̯ kɔˈleːɡə]",
+    "plural": "die Kollegen [diː kɔˈleːɡn̩]"
+  },
+  {
+    "german": "Kollegin",
+    "gender": "die",
+    "ipa": "[kɔleˈɡɪn]",
+    "cn": "女同事",
+    "en": "colleague [ˈkɒliːɡ]",
+    "single": "die Kollegin [diː kɔleˈɡɪn]",
+    "plural": "die Kolleginnen [diː kɔleˈɡɪnən]"
+  },
+  {
+    "german": "Kolumbien",
+    "gender": "das",
+    "ipa": "[koˈlʊmbi̯ən]",
+    "cn": "哥伦比亚",
+    "en": "Colombia [kəˈlɒmbiə]",
+    "single": "das Kolumbien [das koˈlʊmbi̯ən]",
+    "plural": "-"
+  },
+  {
+    "german": "Komma",
+    "gender": "das",
+    "ipa": "[ˈkɔma]",
+    "cn": "逗号",
+    "en": "comma [ˈkɒmə]",
+    "single": "das Komma [das ˈkɔma]",
+    "plural": "die Kommas [diː ˈkɔmas]"
+  },
+  {
+    "german": "Kommunikation",
+    "gender": "die",
+    "ipa": "[kɔmunikaˈt͡si̯oːn]",
+    "cn": "交流；沟通",
+    "en": "communication [kəˌmjuːnɪˈkeɪʃn]",
+    "single": "die Kommunikation [diː kɔmunikaˈt͡si̯oːn]",
+    "plural": "die Kommunikationen [diː kɔmunikaˈt͡si̯oːnən]"
+  },
+  {
+    "german": "Komoren",
+    "gender": "die",
+    "ipa": "[koˈmoːʁən]",
+    "cn": "科摩罗",
+    "en": "Comoros [ˈkɒmərəʊz]",
+    "single": "die Komoren [diː koˈmoːʁən]",
+    "plural": "die Komoren [diː koˈmoːʁən]"
+  },
+  {
+    "german": "Kongo",
+    "gender": "der",
+    "ipa": "[ˈkɔŋɡo]",
+    "cn": "刚果",
+    "en": "Congo [ˈkɒŋɡəʊ]",
+    "single": "der Kongo [deːɐ̯ ˈkɔŋɡo]",
+    "plural": "-"
+  },
+  {
+    "german": "Konsonant",
+    "gender": "der",
+    "ipa": "[kɔnzoˈnant]",
+    "cn": "辅音",
+    "en": "consonant [ˈkɒnsənənt]",
+    "single": "der Konsonant [deːɐ̯ kɔnzoˈnant]",
+    "plural": "die Konsonanten [diː kɔnzoˈnantn̩]"
+  },
+  {
+    "german": "Kontakt",
+    "gender": "der",
+    "ipa": "[kɔnˈtakt]",
+    "cn": "接触；联系",
+    "en": "contact [ˈkɒntækt]",
+    "single": "der Kontakt [deːɐ̯ kɔnˈtakt]",
+    "plural": "die Kontakte [diː kɔnˈtaktə]"
+  },
+  {
+    "german": "Kontakte",
+    "gender": "der",
+    "ipa": "[kɔnˈtaktə]",
+    "cn": "接触；社交（复数）",
+    "en": "contacts [ˈkɒntækts]",
+    "single": "der Kontakt [deːɐ̯ kɔnˈtakt]",
+    "plural": "die Kontakte [diː kɔnˈtaktə]"
+  },
+  {
+    "german": "Konzert",
+    "gender": "das",
+    "ipa": "[kɔnˈt͡sɛʁt]",
+    "cn": "音乐会；演唱会",
+    "en": "concert [ˈkɒnsət]",
+    "single": "das Konzert [das kɔnˈt͡sɛʁt]",
+    "plural": "die Konzerte [diː kɔnˈt͡sɛʁtə]"
+  },
+  {
+    "german": "Koreanisch",
+    "gender": "das",
+    "ipa": "[koˈʁeːanɪʃ]",
+    "cn": "韩语",
+    "en": "Korean [kəˈriːən]",
+    "single": "das Koreanisch [das koˈʁeːanɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Kosovo",
+    "gender": "das",
+    "ipa": "[ˈkɔsovo]",
+    "cn": "科索沃",
+    "en": "Kosovo [ˈkɒsəvəʊ]",
+    "single": "das Kosovo [das ˈkɔsovo]",
+    "plural": "-"
+  },
+  {
+    "german": "Krakau",
+    "gender": "das",
+    "ipa": "[ˈkʁaːkaʊ̯]",
+    "cn": "克拉科夫",
+    "en": "Kraków [ˈkrækaʊ]",
+    "single": "das Krakau [ˈkʁaːkaʊ̯]",
+    "plural": "-"
+  },
+  {
+    "german": "Kroatien",
+    "gender": "das",
+    "ipa": "[kʁoˈaːt͡si̯ən]",
+    "cn": "克罗地亚",
+    "en": "Croatia [krəʊˈeɪʃə]",
+    "single": "das Kroatien [das kʁoˈaːt͡si̯ən]",
+    "plural": "-"
+  },
+  {
+    "german": "Kronberg",
+    "gender": "das",
+    "ipa": "[ˈkʁoːnbɛʁk]",
+    "cn": "克罗嫩贝格",
+    "en": "Kronberg [ˈkrɒnbɜːɡ]",
+    "single": "das Kronberg [ˈkʁoːnbɛʁk]",
+    "plural": "-"
+  },
+  {
+    "german": "Kuba",
+    "gender": "das",
+    "ipa": "[ˈkuːba]",
+    "cn": "古巴",
+    "en": "Cuba [ˈkjuːbə]",
+    "single": "das Kuba [ˈkuːba]",
+    "plural": "-"
+  },
+  {
+    "german": "Kugelschreiber",
+    "gender": "der",
+    "ipa": "[ˈkuːɡl̩ˌʃʁaɪ̯bɐ]",
+    "cn": "圆珠笔",
+    "en": "ballpoint pen [ˈbɔːlpɔɪnt pen]",
+    "single": "der Kugelschreiber [deːɐ̯ ˈkuːɡl̩ˌʃʁaɪ̯bɐ]",
+    "plural": "die Kugelschreiber [diː ˈkuːɡl̩ˌʃʁaɪ̯bɐ]"
+  },
+  {
+    "german": "Kuli",
+    "gender": "der",
+    "ipa": "[ˈkuːli]",
+    "cn": "圆珠笔",
+    "en": "ballpoint pen [ˈbɔːlpɔɪnt pen]",
+    "single": "der Kuli [deːɐ̯ ˈkuːli]",
+    "plural": "die Kulis [diː ˈkuːlis]"
+  },
+  {
+    "german": "Kultur",
+    "gender": "die",
+    "ipa": "[kʊlˈtuːɐ̯]",
+    "cn": "文化；文明",
+    "en": "culture [ˈkʌltʃə]",
+    "single": "die Kultur [diː kʊlˈtuːɐ̯]",
+    "plural": "die Kulturen [diː kʊlˈtuːʁən]"
+  },
+  {
+    "german": "Kunsthaus",
+    "gender": "das",
+    "ipa": "[ˈkʊnsthaʊ̯s]",
+    "cn": "艺术馆；美术馆",
+    "en": "art museum [ɑːt mjuˈziːəm]; art gallery [ɑːt ˈɡæləri]",
+    "single": "das Kunsthaus [das ˈkʊnsthaʊ̯s]",
+    "plural": "die Kunsthäuser [diː ˈkʊnstˌhɔʏ̯zɐ]"
+  },
+  {
+    "german": "Kurs",
+    "gender": "der",
+    "ipa": "[kʊʁs]",
+    "cn": "课程；培训班",
+    "en": "course [kɔːs]",
+    "single": "der Kurs [deːɐ̯ kʊʁs]",
+    "plural": "die Kurse [diː ˈkʊʁzə]"
+  },
+  {
+    "german": "Kursbuch",
+    "gender": "das",
+    "ipa": "[ˈkʊʁsbuːx]",
+    "cn": "教材；课程用书",
+    "en": "coursebook [ˈkɔːsbʊk]",
+    "single": "das Kursbuch [das ˈkʊʁsbuːx]",
+    "plural": "die Kursbücher [diː ˈkʊʁsˌbyːçɐ]"
+  },
+  {
+    "german": "Kursparty",
+    "gender": "die",
+    "ipa": "[ˈkʊʁsˌpaʁti]",
+    "cn": "课程聚会",
+    "en": "course party [kɔːs ˈpɑːti]",
+    "single": "die Kursparty [diː ˈkʊʁsˌpaʁti]",
+    "plural": "die Kurspartys [diː ˈkʊʁsˌpaʁtis]"
+  },
+  {
+    "german": "Kälte",
+    "gender": "die",
+    "ipa": "[ˈkɛltə]",
+    "cn": "寒冷",
+    "en": "cold [kəʊld]; coldness [ˈkəʊldnəs]",
+    "single": "die Kälte [diː ˈkɛltə]",
+    "plural": "-"
+  },
+  {
+    "german": "Köchin",
+    "gender": "die",
+    "ipa": "[ˈkœçɪn]",
+    "cn": "厨师（女）",
+    "en": "cook [kʊk]; chef [ʃef]",
+    "single": "die Köchin [diː ˈkœçɪn]",
+    "plural": "die Köchinnen [diː ˈkœçɪnən]"
+  },
+  {
+    "german": "Köln",
+    "gender": "das",
+    "ipa": "[kœln]",
+    "cn": "科隆",
+    "en": "Cologne [kəˈləʊn]",
+    "single": "das Köln [kœln]",
+    "plural": "-"
+  },
+  {
+    "german": "Küche",
+    "gender": "die",
+    "ipa": "[ˈkʏçə]",
+    "cn": "厨房",
+    "en": "kitchen [ˈkɪtʃɪn]",
+    "single": "die Küche [diː ˈkʏçə]",
+    "plural": "die Küchen [diː ˈkʏçən]"
+  },
+  {
+    "german": "Küchenlampe",
+    "gender": "die",
+    "ipa": "[ˈkʏçənlampə]",
+    "cn": "厨房灯",
+    "en": "kitchen lamp [ˈkɪtʃɪn læmp]",
+    "single": "die Küchenlampe [diː ˈkʏçənlampə]",
+    "plural": "die Küchenlampen [diː ˈkʏçənlampən]"
+  },
+  {
+    "german": "Küchenschrank",
+    "gender": "der",
+    "ipa": "[ˈkʏçənʃʁaŋk]",
+    "cn": "厨房柜；橱柜",
+    "en": "kitchen cupboard [ˈkɪtʃɪn ˈkʌbəd]",
+    "single": "der Küchenschrank [deːɐ̯ ˈkʏçənʃʁaŋk]",
+    "plural": "die Küchenschränke [diː ˈkʏçənʃʁɛŋkə]"
+  },
+  {
+    "german": "Küchenstuhl",
+    "gender": "der",
+    "ipa": "[ˈkʏçənʃtuːl]",
+    "cn": "厨房椅",
+    "en": "kitchen chair [ˈkɪtʃɪn tʃeə]",
+    "single": "der Küchenstuhl [deːɐ̯ ˈkʏçənʃtuːl]",
+    "plural": "die Küchenstühle [diː ˈkʏçənʃtyːlə]"
+  },
+  {
+    "german": "Küchentisch",
+    "gender": "der",
+    "ipa": "[ˈkʏçəntɪʃ]",
+    "cn": "厨房餐桌",
+    "en": "kitchen table [ˈkɪtʃɪn ˈteɪbl]",
+    "single": "der Küchentisch [deːɐ̯ ˈkʏçəntɪʃ]",
+    "plural": "die Küchentische [diː ˈkʏçəntɪʃə]"
+  },
+  {
+    "german": "Kühlschrank",
+    "gender": "der",
+    "ipa": "[ˈkyːlʃʁaŋk]",
+    "cn": "冰箱",
+    "en": "fridge [frɪdʒ]; refrigerator [rɪˈfrɪdʒəreɪtə]",
+    "single": "der Kühlschrank [deːɐ̯ ˈkyːlʃʁaŋk]",
+    "plural": "die Kühlschränke [diː ˈkyːlʃʁɛŋkə]"
+  },
+  {
+    "german": "Lampe",
+    "gender": "die",
+    "ipa": "[ˈlampə]",
+    "cn": "灯",
+    "en": "lamp [læmp]",
+    "single": "die Lampe [diː ˈlampə]",
+    "plural": "die Lampen [diː ˈlampn̩]"
+  },
+  {
+    "german": "Land",
+    "gender": "das",
+    "ipa": "[lant]",
+    "cn": "国家；联邦州；乡村",
+    "en": "country [ˈkʌntri]; state [steɪt]; countryside [ˈkʌntrisaɪd]",
+    "single": "das Land [das lant]",
+    "plural": "die Länder [diː ˈlɛndɐ]"
+  },
+  {
+    "german": "Landkarte",
+    "gender": "die",
+    "ipa": "[ˈlantkaʁtə]",
+    "cn": "地图",
+    "en": "map [mæp]",
+    "single": "die Landkarte [diː ˈlantkaʁtə]",
+    "plural": "die Landkarten [diː ˈlantkaʁtn̩]"
+  },
+  {
+    "german": "Latte macchiato",
+    "gender": "der",
+    "ipa": "[ˈlatə maˈki̯aːto]",
+    "cn": "拿铁玛奇朵",
+    "en": "latte macchiato [ˈlɑːteɪ ˌmækiˈɑːtəʊ]",
+    "single": "der Latte macchiato [deːɐ̯ ˈlatə maˈki̯aːto]",
+    "plural": "die Latte macchiato [diː ˈlatə maˈki̯aːto]"
+  },
+  {
+    "german": "Leben",
+    "gender": "das",
+    "ipa": "[ˈleːbn̩]",
+    "cn": "生活；生命",
+    "en": "life [laɪf]",
+    "single": "das Leben [das ˈleːbn̩]",
+    "plural": "die Leben [diː ˈleːbn̩]"
+  },
+  {
+    "german": "Lehrbuch",
+    "gender": "das",
+    "ipa": "[ˈleːɐ̯buːx]",
+    "cn": "教科书；课本",
+    "en": "textbook [ˈtekstbʊk]",
+    "single": "das Lehrbuch [das ˈleːɐ̯buːx]",
+    "plural": "die Lehrbücher [diː ˈleːɐ̯byːçɐ]"
+  },
+  {
+    "german": "Lehrer",
+    "gender": "der",
+    "ipa": "[ˈleːʁɐ]",
+    "cn": "老师（男）",
+    "en": "teacher [ˈtiːtʃə]",
+    "single": "der Lehrer [deːɐ̯ ˈleːʁɐ]",
+    "plural": "die Lehrer [diː ˈleːʁɐ]"
+  },
+  {
+    "german": "Lehrerin",
+    "gender": "die",
+    "ipa": "[ˈleːʁəʁɪn]",
+    "cn": "老师（女）",
+    "en": "teacher [ˈtiːtʃə]",
+    "single": "die Lehrerin [diː ˈleːʁəʁɪn]",
+    "plural": "die Lehrerinnen [diː ˈleːʁəʁɪnən]"
+  },
+  {
+    "german": "Leipzig",
+    "gender": "das",
+    "ipa": "[ˈlaɪ̯ptsɪç]",
+    "cn": "莱比锡",
+    "en": "Leipzig [ˈlaɪpsɪɡ]",
+    "single": "das Leipzig [das ˈlaɪ̯ptsɪç]",
+    "plural": "-"
+  },
+  {
+    "german": "Lernplakat",
+    "gender": "das",
+    "ipa": "[ˈlɛʁnplaˌkaːt]",
+    "cn": "学习海报",
+    "en": "learning poster [ˈlɜːnɪŋ ˈpəʊstə]",
+    "single": "das Lernplakat [das ˈlɛʁnplaˌkaːt]",
+    "plural": "die Lernplakate [diː ˈlɛʁnplaˌkaːtə]"
+  },
+  {
+    "german": "Lettland",
+    "gender": "das",
+    "ipa": "[ˈlɛtlant]",
+    "cn": "拉脱维亚",
+    "en": "Latvia [ˈlætviə]",
+    "single": "das Lettland [das ˈlɛtlant]",
+    "plural": "-"
+  },
+  {
+    "german": "Leute",
+    "gender": "die",
+    "ipa": "[ˈlɔʏ̯tə]",
+    "cn": "人们；人（复数）",
+    "en": "people [ˈpiːpl]",
+    "single": "die Leute [diː ˈlɔʏ̯tə]",
+    "plural": "die Leute [diː ˈlɔʏ̯tə]"
+  },
+  {
+    "german": "Leuten",
+    "gender": "die",
+    "ipa": "[ˈlɔʏ̯tn̩]",
+    "cn": "人们（与格复数）",
+    "en": "people (dative plural) [ˈpiːpl]",
+    "single": "-",
+    "plural": "den Leuten [deːn ˈlɔʏ̯tn̩]"
+  },
+  {
+    "german": "Libanon",
+    "gender": "der",
+    "ipa": "[ˈliːbanɔn]",
+    "cn": "黎巴嫩",
+    "en": "Lebanon [ˈlebənən]",
+    "single": "der Libanon [deːɐ̯ ˈliːbanɔn]",
+    "plural": "-"
+  },
+  {
+    "german": "Lindenstraße",
+    "gender": "die",
+    "ipa": "[ˈlɪndn̩ˌʃtʁaːsə]",
+    "cn": "《林登大街》（德国长寿肥皂剧）",
+    "en": "Lindenstrasse [ˈlɪndənʃtrɑːsə]",
+    "single": "die Lindenstraße [diː ˈlɪndn̩ˌʃtʁaːsə]",
+    "plural": "die Lindenstraßen [diː ˈlɪndn̩ˌʃtʁaːsn̩]"
+  },
+  {
+    "german": "Litauen",
+    "gender": "das",
+    "ipa": "[ˈlɪtaʊ̯ən]",
+    "cn": "立陶宛",
+    "en": "Lithuania [ˌlɪθjuˈeɪniə]",
+    "single": "das Litauen [das ˈlɪtaʊ̯ən]",
+    "plural": "-"
+  },
+  {
+    "german": "Liter",
+    "gender": "der",
+    "ipa": "[ˈliːtɐ]",
+    "cn": "升（容量单位）",
+    "en": "litre [ˈliːtə]; liter [ˈliːtə]",
+    "single": "der Liter [deːɐ̯ ˈliːtɐ]",
+    "plural": "die Liter [diː ˈliːtɐ]"
+  },
+  {
+    "german": "London",
+    "gender": "das",
+    "ipa": "[ˈlɔndɔn]",
+    "cn": "伦敦",
+    "en": "London [ˈlʌndən]",
+    "single": "das London [ˈlɔndɔn]",
+    "plural": "-"
+  },
+  {
+    "german": "Lotto-Zahl",
+    "gender": "die",
+    "ipa": "[ˈlɔto t͡saːl]",
+    "cn": "彩票号码",
+    "en": "lottery number [ˈlɒtəri ˈnʌmbə]",
+    "single": "die Lotto-Zahl [diː ˈlɔto t͡saːl]",
+    "plural": "die Lotto-Zahlen [diː ˈlɔto ˈt͡saːlən]"
+  },
+  {
+    "german": "Lufthansa",
+    "gender": "die",
+    "ipa": "[ˈlʊftˌhanza]",
+    "cn": "汉莎航空",
+    "en": "Lufthansa [ˈlʊfthanzə]",
+    "single": "die Lufthansa [diː ˈlʊftˌhanza]",
+    "plural": "-"
+  },
+  {
+    "german": "Luxemburg",
+    "gender": "das",
+    "ipa": "[ˈlʊksəmbʊʁk]",
+    "cn": "卢森堡",
+    "en": "Luxembourg [ˈlʌksəmbɜːɡ]",
+    "single": "das Luxemburg [ˈlʊksəmbʊʁk]",
+    "plural": "-"
+  },
+  {
+    "german": "Luxemburgisch",
+    "gender": "das",
+    "ipa": "[ˈlʊksəmbʊʁɡɪʃ]",
+    "cn": "卢森堡语",
+    "en": "Luxembourgish [ˈlʌksəmbɜːɡɪʃ]",
+    "single": "das Luxemburgisch [das ˈlʊksəmbʊʁɡɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Luzern",
+    "gender": "das",
+    "ipa": "[luˈt͡sɛʁn]",
+    "cn": "卢塞恩",
+    "en": "Lucerne [luːˈsɜːn]",
+    "single": "das Luzern [das luˈt͡sɛʁn]",
+    "plural": "-"
+  },
+  {
+    "german": "Lüdenscheid",
+    "gender": "das",
+    "ipa": "[ˈlyːdn̩ʃaɪ̯t]",
+    "cn": "吕登沙伊德",
+    "en": "Lüdenscheid [ˈlyːdənʃaɪt]",
+    "single": "das Lüdenscheid [das ˈlyːdn̩ʃaɪ̯t]",
+    "plural": "-"
+  },
+  {
+    "german": "Madagaskar",
+    "gender": "das",
+    "ipa": "[madəˈɡaskaʁ]",
+    "cn": "马达加斯加",
+    "en": "Madagascar [ˌmædəˈɡæskə]",
+    "single": "das Madagaskar [das madəˈɡaskaʁ]",
+    "plural": "-"
+  },
+  {
+    "german": "Madagassisch",
+    "gender": "das",
+    "ipa": "[madagasˈzɪʃ]",
+    "cn": "马达加斯加语",
+    "en": "Malagasy [ˌmæləˈɡæsi]",
+    "single": "das Madagassisch [das madagasˈzɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Madrid",
+    "gender": "das",
+    "ipa": "[maˈdʁɪt]",
+    "cn": "马德里",
+    "en": "Madrid [məˈdrɪd]",
+    "single": "das Madrid [maˈdʁɪt]",
+    "plural": "-"
+  },
+  {
+    "german": "Magazin",
+    "gender": "das",
+    "ipa": "[maɡaˈt͡siːn]",
+    "cn": "杂志",
+    "en": "magazine [ˌmæɡəˈziːn]",
+    "single": "das Magazin [das maɡaˈt͡siːn]",
+    "plural": "die Magazine [diː maɡaˈt͡siːnə]"
+  },
+  {
+    "german": "Mailand",
+    "gender": "das",
+    "ipa": "[ˈmaɪ̯lant]",
+    "cn": "米兰",
+    "en": "Milan [mɪˈlæn]",
+    "single": "das Mailand [das ˈmaɪ̯lant]",
+    "plural": "-"
+  },
+  {
+    "german": "Main",
+    "gender": "der",
+    "ipa": "[maɪ̯n]",
+    "cn": "美因河",
+    "en": "Main [maɪn]",
+    "single": "der Main [deːɐ̯ maɪ̯n]",
+    "plural": "-"
+  },
+  {
+    "german": "Malediven",
+    "gender": "die",
+    "ipa": "[maliˈdiːvn̩]",
+    "cn": "马尔代夫",
+    "en": "Maldives [ˈmɔːldiːvz]",
+    "single": "die Malediven [diː maliˈdiːvn̩]",
+    "plural": "die Malediven [diː maliˈdiːvn̩]"
+  },
+  {
+    "german": "Malta",
+    "gender": "das",
+    "ipa": "[ˈmalta]",
+    "cn": "马耳他",
+    "en": "Malta [ˈmɔːltə]",
+    "single": "das Malta [das ˈmalta]",
+    "plural": "-"
+  },
+  {
+    "german": "Mann",
+    "gender": "der",
+    "ipa": "[man]",
+    "cn": "男人；丈夫",
+    "en": "man [mæn]; husband [ˈhʌzbənd]",
+    "single": "der Mann [deːɐ̯ man]",
+    "plural": "die Männer [diː ˈmɛnɐ]"
+  },
+  {
+    "german": "Mannes",
+    "gender": "der",
+    "ipa": "[ˈmanəs]",
+    "cn": "男人的（第二格）",
+    "en": "man's [mænz] (genitive)",
+    "single": "des Mannes [dɛs ˈmanəs]",
+    "plural": "-"
+  },
+  {
+    "german": "Marketingabteilung",
+    "gender": "die",
+    "ipa": "[ˈmaʁkətɪŋʔapˌtaɪ̯lʊŋ]",
+    "cn": "市场部",
+    "en": "marketing department [ˈmɑːkɪtɪŋ dɪˈpɑːtmənt]",
+    "single": "die Marketingabteilung [diː ˈmaʁkətɪŋʔapˌtaɪ̯lʊŋ]",
+    "plural": "die Marketingabteilungen [diː ˈmaʁkətɪŋʔapˌtaɪ̯lʊŋən]"
+  },
+  {
+    "german": "Markusplatz",
+    "gender": "der",
+    "ipa": "[ˈmaʁkʊsˌplats]",
+    "cn": "圣马可广场",
+    "en": "St Mark's Square [sənt mɑːks skweə]",
+    "single": "der Markusplatz [deːɐ̯ ˈmaʁkʊsˌplats]",
+    "plural": "-"
+  },
+  {
+    "german": "Marmelade",
+    "gender": "die",
+    "ipa": "[maʁməˈlaːdə]",
+    "cn": "果酱",
+    "en": "jam [dʒæm]; marmalade [ˈmɑːməleɪd]",
+    "single": "die Marmelade [diː maʁməˈlaːdə]",
+    "plural": "die Marmeladen [diː maʁməˈlaːdn̩]"
+  },
+  {
+    "german": "Marokko",
+    "gender": "das",
+    "ipa": "[maˈʁɔko]",
+    "cn": "摩洛哥",
+    "en": "Morocco [məˈrɒkəʊ]",
+    "single": "das Marokko [maˈʁɔko]",
+    "plural": "-"
+  },
+  {
+    "german": "Mathematik",
+    "gender": "die",
+    "ipa": "[ˌmatəmaˈtɪk]",
+    "cn": "数学",
+    "en": "mathematics [ˌmæθəˈmætɪks]",
+    "single": "die Mathematik [diː ˌmatəmaˈtɪk]",
+    "plural": "-"
+  },
+  {
+    "german": "McDonalds",
+    "gender": "der",
+    "ipa": "[mɛkˈdɔnalts]",
+    "cn": "麦当劳",
+    "en": "McDonald's [məkˈdɒnəldz]",
+    "single": "der McDonalds [deːɐ̯ mɛkˈdɔnalts]",
+    "plural": "-"
+  },
+  {
+    "german": "Medizin",
+    "gender": "die",
+    "ipa": "[mediˈt͡siːn]",
+    "cn": "医学；药物",
+    "en": "medicine [ˈmedsn]",
+    "single": "die Medizin [diː mediˈt͡siːn]",
+    "plural": "die Medizinen [diː mediˈt͡siːnən]"
+  },
+  {
+    "german": "Medizintechnologie",
+    "gender": "die",
+    "ipa": "[mediˈt͡siːntɛçnoloˌɡiː]",
+    "cn": "医疗技术",
+    "en": "medical technology [ˈmedɪkl tekˈnɒlədʒi]",
+    "single": "die Medizintechnologie [diː mediˈt͡siːntɛçnoloˌɡiː]",
+    "plural": "-"
+  },
+  {
+    "german": "Mehl",
+    "gender": "das",
+    "ipa": "[meːl]",
+    "cn": "面粉",
+    "en": "flour [ˈflaʊə]",
+    "single": "das Mehl [das meːl]",
+    "plural": "die Mehle [diː ˈmeːlə]"
+  },
+  {
+    "german": "Meinung",
+    "gender": "die",
+    "ipa": "[ˈmaɪ̯nʊŋ]",
+    "cn": "意见；看法",
+    "en": "opinion [əˈpɪnjən]",
+    "single": "die Meinung [diː ˈmaɪ̯nʊŋ]",
+    "plural": "die Meinungen [diː ˈmaɪ̯nʊŋən]"
+  },
+  {
+    "german": "Melbourne",
+    "gender": "das",
+    "ipa": "[ˈmɛlbɐn]",
+    "cn": "墨尔本",
+    "en": "Melbourne [ˈmelbən]",
+    "single": "das Melbourne [das ˈmɛlbɐn]",
+    "plural": "-"
+  },
+  {
+    "german": "Mensch",
+    "gender": "der",
+    "ipa": "[mɛnʃ]",
+    "cn": "人；人类",
+    "en": "human being [ˈhjuːmən ˈbiːɪŋ]; person [ˈpɜːsn]",
+    "single": "der Mensch [deːɐ̯ mɛnʃ]",
+    "plural": "die Menschen [diː ˈmɛnʃn̩]"
+  },
+  {
+    "german": "Mexiko",
+    "gender": "das",
+    "ipa": "[ˈmɛksiko]",
+    "cn": "墨西哥",
+    "en": "Mexico [ˈmeksɪkəʊ]",
+    "single": "das Mexiko [das ˈmɛksiko]",
+    "plural": "-"
+  },
+  {
+    "german": "Milch",
+    "gender": "die",
+    "ipa": "[mɪlç]",
+    "cn": "牛奶",
+    "en": "milk [mɪlk]",
+    "single": "die Milch [diː mɪlç]",
+    "plural": "-"
+  },
+  {
+    "german": "Milchkaffee",
+    "gender": "der",
+    "ipa": "[ˈmɪlçkafe]",
+    "cn": "牛奶咖啡",
+    "en": "milk coffee [mɪlk ˈkɒfi]; latte [ˈlɑːteɪ]",
+    "single": "der Milchkaffee [deːɐ̯ ˈmɪlçkafe]",
+    "plural": "die Milchkaffees [diː ˈmɪlçkafes]"
+  },
+  {
+    "german": "Milliarde",
+    "gender": "die",
+    "ipa": "[mɪˈli̯aʁdə]",
+    "cn": "十亿",
+    "en": "billion [ˈbɪljən]",
+    "single": "die Milliarde [diː mɪˈli̯aʁdə]",
+    "plural": "die Milliarden [diː mɪˈli̯aʁdn̩]"
+  },
+  {
+    "german": "Milliliter",
+    "gender": "der",
+    "ipa": "[ˌmɪliˈliːtɐ]",
+    "cn": "毫升",
+    "en": "millilitre [ˈmɪliliːtə]; milliliter [ˈmɪliliːtə]",
+    "single": "der Milliliter [deːɐ̯ ˌmɪliˈliːtɐ]",
+    "plural": "die Milliliter [diː ˌmɪliˈliːtɐ]"
+  },
+  {
+    "german": "Million",
+    "gender": "die",
+    "ipa": "[mɪˈli̯oːn]",
+    "cn": "百万",
+    "en": "million [ˈmɪljən]",
+    "single": "die Million [diː mɪˈli̯oːn]",
+    "plural": "die Millionen [diː mɪˈli̯oːnən]"
+  },
+  {
+    "german": "Millionen",
+    "gender": "die",
+    "ipa": "[mɪˈli̯oːnən]",
+    "cn": "百万（复数）",
+    "en": "millions [ˈmɪljənz]",
+    "single": "die Million [diː mɪˈli̯oːn]",
+    "plural": "die Millionen [diː mɪˈli̯oːnən]"
+  },
+  {
+    "german": "Mineralwasser",
+    "gender": "das",
+    "ipa": "[mineˈʁaːlvasɐ]",
+    "cn": "矿泉水",
+    "en": "mineral water [ˈmɪnərəl ˈwɔːtə]",
+    "single": "das Mineralwasser [das mineˈʁaːlvasɐ]",
+    "plural": "die Mineralwasser [diː mineˈʁaːlvasɐ]"
+  },
+  {
+    "german": "Minute",
+    "gender": "die",
+    "ipa": "[miˈnuːtə]",
+    "cn": "分钟",
+    "en": "minute [ˈmɪnɪt]",
+    "single": "die Minute [diː miˈnuːtə]",
+    "plural": "die Minuten [diː miˈnuːtn̩]"
+  },
+  {
+    "german": "Mittag",
+    "gender": "der",
+    "ipa": "[ˈmɪtaːk]",
+    "cn": "中午",
+    "en": "noon [nuːn]; midday [ˈmɪddeɪ]",
+    "single": "der Mittag [deːɐ̯ ˈmɪtaːk]",
+    "plural": "die Mittage [diː ˈmɪtaːɡə]"
+  },
+  {
+    "german": "Mittagessen",
+    "gender": "das",
+    "ipa": "[ˈmɪtaːkˌɛsən]",
+    "cn": "午餐",
+    "en": "lunch [lʌntʃ]",
+    "single": "das Mittagessen [das ˈmɪtaːkˌɛsən]",
+    "plural": "die Mittagessen [diː ˈmɪtaːkˌɛsən]"
+  },
+  {
+    "german": "Mittagspause",
+    "gender": "die",
+    "ipa": "[ˈmɪtaːksˌpaʊ̯zə]",
+    "cn": "午休",
+    "en": "lunch break [lʌntʃ breɪk]",
+    "single": "die Mittagspause [diː ˈmɪtaːksˌpaʊ̯zə]",
+    "plural": "die Mittagspausen [diː ˈmɪtaːksˌpaʊ̯zən]"
+  },
+  {
+    "german": "Mitteleuropa",
+    "gender": "das",
+    "ipa": "[ˈmɪtl̩ʔɔʏ̯ˌʁoːpa]",
+    "cn": "中欧",
+    "en": "Central Europe [ˈsentrəl ˈjʊərəp]",
+    "single": "das Mitteleuropa [das ˈmɪtl̩ʔɔʏ̯ˌʁoːpa]",
+    "plural": "-"
+  },
+  {
+    "german": "Mittwoch",
+    "gender": "der",
+    "ipa": "[ˈmɪtvɔx]",
+    "cn": "星期三",
+    "en": "Wednesday [ˈwenzdeɪ]",
+    "single": "der Mittwoch [deːɐ̯ ˈmɪtvɔx]",
+    "plural": "die Mittwoche [diː ˈmɪtvɔxə]"
+  },
+  {
+    "german": "Mittwochmittag",
+    "gender": "der",
+    "ipa": "[ˈmɪtvɔxˌmɪtaːk]",
+    "cn": "周三中午",
+    "en": "Wednesday noon [ˈwenzdeɪ nuːn]",
+    "single": "der Mittwochmittag [deːɐ̯ ˈmɪtvɔxˌmɪtaːk]",
+    "plural": "die Mittwochmittage [diː ˈmɪtvɔxˌmɪtaːɡə]"
+  },
+  {
+    "german": "Mittwochnachmittag",
+    "gender": "der",
+    "ipa": "[ˈmɪtvɔxˌnaːxmɪtaːk]",
+    "cn": "周三下午",
+    "en": "Wednesday afternoon [ˈwenzdeɪ ˌɑːftəˈnuːn]",
+    "single": "der Mittwochnachmittag [deːɐ̯ ˈmɪtvɔxˌnaːxmɪtaːk]",
+    "plural": "die Mittwochnachmittage [diː ˈmɪtvɔxˌnaːxmɪtaːɡə]"
+  },
+  {
+    "german": "Mokka",
+    "gender": "der",
+    "ipa": "[ˈmɔka]",
+    "cn": "摩卡",
+    "en": "mocha [ˈməʊkə]",
+    "single": "der Mokka [deːɐ̯ ˈmɔka]",
+    "plural": "die Mokkas [diː ˈmɔkas]"
+  },
+  {
+    "german": "Moldau",
+    "gender": "die",
+    "ipa": "[ˈmɔldaʊ̯]",
+    "cn": "摩尔多瓦",
+    "en": "Moldova [mɒlˈdəʊvə]",
+    "single": "die Moldau [diː ˈmɔldaʊ̯]",
+    "plural": "-"
+  },
+  {
+    "german": "Moment",
+    "gender": "der",
+    "ipa": "[moˈmɛnt]",
+    "cn": "瞬间；片刻",
+    "en": "moment [ˈməʊmənt]",
+    "single": "der Moment [deːɐ̯ moˈmɛnt]",
+    "plural": "die Momente [diː moˈmɛntə]"
+  },
+  {
+    "german": "Mongolei",
+    "gender": "die",
+    "ipa": "[mɔŋɡoˈlaɪ̯]",
+    "cn": "蒙古",
+    "en": "Mongolia [mɒŋˈɡəʊliə]",
+    "single": "die Mongolei [diː mɔŋɡoˈlaɪ̯]",
+    "plural": "-"
+  },
+  {
+    "german": "Montag",
+    "gender": "der",
+    "ipa": "[ˈmoːntaːk]",
+    "cn": "星期一",
+    "en": "Monday [ˈmʌndeɪ]",
+    "single": "der Montag [deːɐ̯ ˈmoːntaːk]",
+    "plural": "die Montage [diː ˈmoːntaːɡə]"
+  },
+  {
+    "german": "Montagmorgen",
+    "gender": "der",
+    "ipa": "[ˈmoːntaːkˌmɔʁɡn̩]",
+    "cn": "周一早晨",
+    "en": "Monday morning [ˈmʌndeɪ ˈmɔːnɪŋ]",
+    "single": "der Montagmorgen [deːɐ̯ ˈmoːntaːkˌmɔʁɡn̩]",
+    "plural": "die Montagmorgen [diː ˈmoːntaːkˌmɔʁɡn̩]"
+  },
+  {
+    "german": "Montagnachmittag",
+    "gender": "der",
+    "ipa": "[ˈmoːntaːkˌnaːxmɪtaːk]",
+    "cn": "周一下午",
+    "en": "Monday afternoon [ˈmʌndeɪ ˌɑːftəˈnuːn]",
+    "single": "der Montagnachmittag [deːɐ̯ ˈmoːntaːkˌnaːxmɪtaːk]",
+    "plural": "die Montagnachmittage [diː ˈmoːntaːkˌnaːxmɪtaːɡə]"
+  },
+  {
+    "german": "Morgen",
+    "gender": "der",
+    "ipa": "[ˈmɔʁɡn̩]",
+    "cn": "早晨；上午",
+    "en": "morning [ˈmɔːnɪŋ]",
+    "single": "der Morgen [deːɐ̯ ˈmɔʁɡn̩]",
+    "plural": "die Morgen [diː ˈmɔʁɡn̩]"
+  },
+  {
+    "german": "Moskau",
+    "gender": "das",
+    "ipa": "[ˈmɔskaʊ̯]",
+    "cn": "莫斯科",
+    "en": "Moscow [ˈmɒskəʊ]",
+    "single": "das Moskau [ˈmɔskaʊ̯]",
+    "plural": "-"
+  },
+  {
+    "german": "Motorrad",
+    "gender": "das",
+    "ipa": "[ˈmoːtoːɐ̯ˌʁaːt]",
+    "cn": "摩托车",
+    "en": "motorcycle [ˈməʊtəsaɪkl]",
+    "single": "das Motorrad [das ˈmoːtoːɐ̯ˌʁaːt]",
+    "plural": "die Motorräder [diː ˈmoːtoːɐ̯ˌʁɛːdɐ]"
+  },
+  {
+    "german": "Mountainbiking",
+    "gender": "das",
+    "ipa": "[ˈmaʊ̯ntn̩baɪ̯kɪŋ]",
+    "cn": "山地自行车运动",
+    "en": "mountain biking [ˈmaʊntən ˈbaɪkɪŋ]",
+    "single": "das Mountainbiking [das ˈmaʊ̯ntn̩baɪ̯kɪŋ]",
+    "plural": "-"
+  },
+  {
+    "german": "Musical",
+    "gender": "das",
+    "ipa": "[ˈmjuːzɪkl̩]",
+    "cn": "音乐剧",
+    "en": "musical [ˈmjuːzɪkl]",
+    "single": "das Musical [das ˈmjuːzɪkl̩]",
+    "plural": "die Musicals [diː ˈmjuːzɪkl̩s]"
+  },
+  {
+    "german": "Musik",
+    "gender": "die",
+    "ipa": "[muˈziːk]",
+    "cn": "音乐",
+    "en": "music [ˈmjuːzɪk]",
+    "single": "die Musik [diː muˈziːk]",
+    "plural": "die Musiken [diː muˈziːkn̩]"
+  },
+  {
+    "german": "Musikerin",
+    "gender": "die",
+    "ipa": "[ˈmuːzɪkəʁɪn]",
+    "cn": "音乐家（女）",
+    "en": "musician [mjuˈzɪʃn]",
+    "single": "die Musikerin [diː ˈmuːzɪkəʁɪn]",
+    "plural": "die Musikerinnen [diː ˈmuːzɪkəʁɪnən]"
+  },
+  {
+    "german": "München",
+    "gender": "das",
+    "ipa": "[ˈmʏnçn̩]",
+    "cn": "慕尼黑",
+    "en": "Munich [ˈmjuːnɪk]",
+    "single": "das München [ˈmʏnçn̩]",
+    "plural": "-"
+  },
+  {
+    "german": "Münze",
+    "gender": "die",
+    "ipa": "[ˈmʏnt͡sə]",
+    "cn": "硬币",
+    "en": "coin [kɔɪn]",
+    "single": "die Münze [diː ˈmʏnt͡sə]",
+    "plural": "die Münzen [diː ˈmʏnt͡sn̩]"
+  },
+  {
+    "german": "Nachbar",
+    "gender": "der",
+    "ipa": "[ˈnaːxbɐ]",
+    "cn": "邻居",
+    "en": "neighbour [ˈneɪbə]",
+    "single": "der Nachbar [deːɐ̯ ˈnaːxbɐ]",
+    "plural": "die Nachbarn [diː ˈnaːxbɐn]"
+  },
+  {
+    "german": "Nachbarland",
+    "gender": "das",
+    "ipa": "[ˈnaːxbaːɐ̯ˌlant]",
+    "cn": "邻国",
+    "en": "neighbouring country [ˈneɪbərɪŋ ˈkʌntri]",
+    "single": "das Nachbarland [das ˈnaːxbaːɐ̯ˌlant]",
+    "plural": "die Nachbarländer [diː ˈnaːxbaːɐ̯ˌlɛndɐ]"
+  },
+  {
+    "german": "Nachmittag",
+    "gender": "der",
+    "ipa": "[ˈnaːxmɪtaːk]",
+    "cn": "下午",
+    "en": "afternoon [ˌɑːftəˈnuːn]",
+    "single": "der Nachmittag [deːɐ̯ ˈnaːxmɪtaːk]",
+    "plural": "die Nachmittage [diː ˈnaːxmɪtaːɡə]"
+  },
+  {
+    "german": "Nacht",
+    "gender": "die",
+    "ipa": "[naxt]",
+    "cn": "夜里；夜晚",
+    "en": "night [naɪt]",
+    "single": "die Nacht [diː naxt]",
+    "plural": "die Nächte [diː ˈnɛçtə]"
+  },
+  {
+    "german": "Nahrung",
+    "gender": "die",
+    "ipa": "[ˈnaːʁʊŋ]",
+    "cn": "食物；营养",
+    "en": "food [fuːd]; nourishment [ˈnʌrɪʃmənt]",
+    "single": "die Nahrung [diː ˈnaːʁʊŋ]",
+    "plural": "-"
+  },
+  {
+    "german": "Name",
+    "gender": "der",
+    "ipa": "[ˈnaːmə]",
+    "cn": "名字；名称",
+    "en": "name [neɪm]",
+    "single": "der Name [deːɐ̯ ˈnaːmə]",
+    "plural": "die Namen [diː ˈnaːmən]"
+  },
+  {
+    "german": "Nanjing",
+    "gender": "das",
+    "ipa": "[nanˈdʒɪŋ]",
+    "cn": "南京",
+    "en": "Nanjing [ˌnænˈdʒɪŋ]",
+    "single": "das Nanjing [nanˈdʒɪŋ]",
+    "plural": "-"
+  },
+  {
+    "german": "Nationalmannschaft",
+    "gender": "die",
+    "ipa": "[nat͡si̯oˈnaːlmanʃaft]",
+    "cn": "国家队",
+    "en": "national team [ˈnæʃnəl tiːm]",
+    "single": "die Nationalmannschaft [diː nat͡si̯oˈnaːlmanʃaft]",
+    "plural": "die Nationalmannschaften [diː nat͡si̯oˈnaːlmanʃaftn̩]"
+  },
+  {
+    "german": "Nationalsprache",
+    "gender": "die",
+    "ipa": "[nat͡si̯oˈnaːlˌʃpʁaːxə]",
+    "cn": "民族语言；国语",
+    "en": "national language [ˈnæʃnəl ˈlæŋɡwɪdʒ]",
+    "single": "die Nationalsprache [diː nat͡si̯oˈnaːlˌʃpʁaːxə]",
+    "plural": "die Nationalsprachen [diː nat͡si̯oˈnaːlˌʃpʁaːxn̩]"
+  },
+  {
+    "german": "Natur",
+    "gender": "die",
+    "ipa": "[naˈtuːɐ̯]",
+    "cn": "自然；大自然",
+    "en": "nature [ˈneɪtʃə]",
+    "single": "die Natur [diː naˈtuːɐ̯]",
+    "plural": "-"
+  },
+  {
+    "german": "Neapel",
+    "gender": "das",
+    "ipa": "[ˈneːapl̩]",
+    "cn": "那不勒斯",
+    "en": "Naples [ˈneɪplz]",
+    "single": "das Neapel [das ˈneːapl̩]",
+    "plural": "-"
+  },
+  {
+    "german": "New York",
+    "gender": "das",
+    "ipa": "[njuː ˈjɔʁk]",
+    "cn": "纽约",
+    "en": "New York [njuː jɔːk]",
+    "single": "das New York [das njuː ˈjɔʁk]",
+    "plural": "-"
+  },
+  {
+    "german": "Niederlande",
+    "gender": "die",
+    "ipa": "[ˈniːdɐˌlandə]",
+    "cn": "荷兰",
+    "en": "Netherlands [ˈneðələndz]",
+    "single": "die Niederlande [diː ˈniːdɐˌlandə]",
+    "plural": "die Niederlande [diː ˈniːdɐˌlandə]"
+  },
+  {
+    "german": "Niederländisch",
+    "gender": "das",
+    "ipa": "[ˈniːdɐlɛndɪʃ]",
+    "cn": "荷兰语",
+    "en": "Dutch [dʌtʃ]",
+    "single": "das Niederländisch [das ˈniːdɐlɛndɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Niger",
+    "gender": "der",
+    "ipa": "[ˈniːɡɐ]",
+    "cn": "尼日尔",
+    "en": "Niger [ˈniːʒeə]",
+    "single": "der Niger [deːɐ̯ ˈniːɡɐ]",
+    "plural": "-"
+  },
+  {
+    "german": "Nigeria",
+    "gender": "das",
+    "ipa": "[niˈɡeːʁi̯a]",
+    "cn": "尼日利亚",
+    "en": "Nigeria [naɪˈdʒɪəriə]",
+    "single": "das Nigeria [das niˈɡeːʁi̯a]",
+    "plural": "-"
+  },
+  {
+    "german": "Nitra",
+    "gender": "das",
+    "ipa": "[ˈnɪtʁa]",
+    "cn": "尼特拉",
+    "en": "Nitra [ˈniːtrə]",
+    "single": "das Nitra [ˈnɪtʁa]",
+    "plural": "-"
+  },
+  {
+    "german": "Nominativ",
+    "gender": "der",
+    "ipa": "[ˈnoːminatiːf]",
+    "cn": "第一格；主格",
+    "en": "nominative [ˈnɒmɪnətɪv]",
+    "single": "der Nominativ [deːɐ̯ ˈnoːminatiːf]",
+    "plural": "die Nominative [diː ˈnoːminatiːvə]"
+  },
+  {
+    "german": "Norden",
+    "gender": "der",
+    "ipa": "[ˈnɔʁdn̩]",
+    "cn": "北方",
+    "en": "north [nɔːθ]",
+    "single": "der Norden [deːɐ ˈnɔʁdn̩]",
+    "plural": "-"
+  },
+  {
+    "german": "Norditalien",
+    "gender": "das",
+    "ipa": "[nɔʁtʔiˈtaːli̯ən]",
+    "cn": "北意大利",
+    "en": "Northern Italy [ˈnɔːðən ˈɪtəli]",
+    "single": "das Norditalien [das nɔʁtʔiˈtaːli̯ən]",
+    "plural": "-"
+  },
+  {
+    "german": "Nordwesten",
+    "gender": "der",
+    "ipa": "[nɔʁtˈvɛstn̩]",
+    "cn": "西北方；西北部",
+    "en": "north-west [nɔːθ west]",
+    "single": "der Nordwesten [deːɐ̯ nɔʁtˈvɛstn̩]",
+    "plural": "-"
+  },
+  {
+    "german": "Norwegen",
+    "gender": "das",
+    "ipa": "[ˈnoːɐ̯veːɡn̩]",
+    "cn": "挪威",
+    "en": "Norway [ˈnɔːweɪ]",
+    "single": "das Norwegen [ˈnoːɐ̯veːɡn̩]",
+    "plural": "-"
+  },
+  {
+    "german": "Nummer",
+    "gender": "die",
+    "ipa": "[ˈnʊmɐ]",
+    "cn": "号码；编号",
+    "en": "number [ˈnʌmbə]",
+    "single": "die Nummer [diː ˈnʊmɐ]",
+    "plural": "die Nummern [diː ˈnʊmɐn]"
+  },
+  {
+    "german": "Nähe",
+    "gender": "die",
+    "ipa": "[ˈnɛːə]",
+    "cn": "附近；近距离",
+    "en": "proximity [prɒkˈsɪməti]; vicinity [vəˈsɪnəti]",
+    "single": "die Nähe [diː ˈnɛːə]",
+    "plural": "-"
+  },
+  {
+    "german": "Obst",
+    "gender": "das",
+    "ipa": "[oːpst]",
+    "cn": "水果",
+    "en": "fruit [fruːt]",
+    "single": "das Obst [das oːpst]",
+    "plural": "-"
+  },
+  {
+    "german": "Oktoberfest",
+    "gender": "das",
+    "ipa": "[ɔkˈtoːbɐˌfɛst]",
+    "cn": "慕尼黑啤酒节",
+    "en": "Oktoberfest [ɒkˈtəʊbəfest]",
+    "single": "das Oktoberfest [das ɔkˈtoːbɐˌfɛst]",
+    "plural": "-"
+  },
+  {
+    "german": "Oman",
+    "gender": "das",
+    "ipa": "[ˈoːman]",
+    "cn": "阿曼",
+    "en": "Oman [əʊˈmɑːn]",
+    "single": "das Oman [ˈoːman]",
+    "plural": "-"
+  },
+  {
+    "german": "Oper",
+    "gender": "die",
+    "ipa": "[ˈoːpɐ]",
+    "cn": "歌剧；歌剧院",
+    "en": "opera [ˈɒprə]",
+    "single": "die Oper [diː ˈoːpɐ]",
+    "plural": "die Opern [diː ˈoːpɐn]"
+  },
+  {
+    "german": "Opfer",
+    "gender": "das",
+    "ipa": "[ˈɔpfɐ]",
+    "cn": "牺牲品；受害者",
+    "en": "victim [ˈvɪktɪm]; sacrifice [ˈsækrɪfaɪs]",
+    "single": "das Opfer [das ˈɔpfɐ]",
+    "plural": "die Opfer [diː ˈɔpfɐ]"
+  },
+  {
+    "german": "Optimist",
+    "gender": "der",
+    "ipa": "[ɔptiˈmɪst]",
+    "cn": "乐观主义者",
+    "en": "optimist [ˈɒptɪmɪst]",
+    "single": "der Optimist [deːɐ̯ ɔptiˈmɪst]",
+    "plural": "die Optimisten [diː ɔptiˈmɪstn̩]"
+  },
+  {
+    "german": "Orangensaft",
+    "gender": "der",
+    "ipa": "[oˈʁɑ̃ːʒn̩zaft]",
+    "cn": "橙汁",
+    "en": "orange juice [ˈɒrɪndʒ dʒuːs]",
+    "single": "der Orangensaft [deːɐ̯ oˈʁɑ̃ːʒn̩zaft]",
+    "plural": "die Orangensäfte [diː oˈʁɑ̃ːʒn̩zɛftə]"
+  },
+  {
+    "german": "Osten",
+    "gender": "der",
+    "ipa": "[ˈɔstn̩]",
+    "cn": "东方",
+    "en": "east [iːst]",
+    "single": "der Osten [deːɐ ˈɔstn̩]",
+    "plural": "-"
+  },
+  {
+    "german": "Paar",
+    "gender": "das",
+    "ipa": "[paːɐ̯]",
+    "cn": "一对；情侣；夫妇",
+    "en": "pair [peə]; couple [ˈkʌpl]",
+    "single": "das Paar [das paːɐ̯]",
+    "plural": "die Paare [diː ˈpaːʁə]"
+  },
+  {
+    "german": "Packung",
+    "gender": "die",
+    "ipa": "[ˈpakʊŋ]",
+    "cn": "包装；一包",
+    "en": "pack [pæk]; packet [ˈpækɪt]",
+    "single": "die Packung [diː ˈpakʊŋ]",
+    "plural": "die Packungen [diː ˈpakʊŋən]"
+  },
+  {
+    "german": "Panne",
+    "gender": "die",
+    "ipa": "[ˈpanə]",
+    "cn": "（车辆）故障；抛锚",
+    "en": "breakdown [ˈbreɪkdaʊn]",
+    "single": "die Panne [diː ˈpanə]",
+    "plural": "die Pannen [diː ˈpanən]"
+  },
+  {
+    "german": "Papier",
+    "gender": "das",
+    "ipa": "[paˈpiːɐ̯]",
+    "cn": "纸",
+    "en": "paper [ˈpeɪpə]",
+    "single": "das Papier [das paˈpiːɐ̯]",
+    "plural": "die Papiere [diː paˈpiːʁə]"
+  },
+  {
+    "german": "Paris",
+    "gender": "das",
+    "ipa": "[paˈʁiːs]",
+    "cn": "巴黎",
+    "en": "Paris [ˈpærɪs]",
+    "single": "das Paris [paˈʁiːs]",
+    "plural": "-"
+  },
+  {
+    "german": "Parlament",
+    "gender": "das",
+    "ipa": "[paʁlaˈmɛnt]",
+    "cn": "议会；国会",
+    "en": "parliament [ˈpɑːləmənt]",
+    "single": "das Parlament [das paʁlaˈmɛnt]",
+    "plural": "die Parlamente [diː paʁlaˈmɛntə]"
+  },
+  {
+    "german": "Partner",
+    "gender": "der",
+    "ipa": "[ˈpaʁtnɐ]",
+    "cn": "伙伴；搭档",
+    "en": "partner [ˈpɑːtnə]",
+    "single": "der Partner [deːɐ̯ ˈpaʁtnɐ]",
+    "plural": "die Partner [diː ˈpaʁtnɐ]"
+  },
+  {
+    "german": "Party",
+    "gender": "die",
+    "ipa": "[ˈpaʁti]",
+    "cn": "派对；聚会",
+    "en": "party [ˈpɑːti]",
+    "single": "die Party [diː ˈpaʁti]",
+    "plural": "die Partys [diː ˈpaʁtis]"
+  },
+  {
+    "german": "Pause",
+    "gender": "die",
+    "ipa": "[ˈpaʊ̯zə]",
+    "cn": "休息；暂停",
+    "en": "break [breɪk]; pause [pɔːz]",
+    "single": "die Pause [diː ˈpaʊ̯zə]",
+    "plural": "die Pausen [diː ˈpaʊ̯zn̩]"
+  },
+  {
+    "german": "Personalangaben",
+    "gender": "die",
+    "ipa": "[pɛʁzoˈnaːlˌʔanɡaːbn̩]",
+    "cn": "个人信息（复数）",
+    "en": "personal details [ˈpɜːsənl ˈdiːteɪlz]",
+    "single": "die Personalangabe [diː pɛʁzoˈnaːlˌʔanɡaːbə]",
+    "plural": "die Personalangaben [diː pɛʁzoˈnaːlˌʔanɡaːbn̩]"
+  },
+  {
+    "german": "Pessimist",
+    "gender": "der",
+    "ipa": "[pɛsiˈmɪst]",
+    "cn": "悲观主义者",
+    "en": "pessimist [ˈpesɪmɪst]",
+    "single": "der Pessimist [deːɐ̯ pɛsiˈmɪst]",
+    "plural": "die Pessimisten [diː pɛsiˈmɪstn̩]"
+  },
+  {
+    "german": "Pfund",
+    "gender": "das",
+    "ipa": "[p͡fʊnt]",
+    "cn": "磅；半公斤",
+    "en": "pound [paʊnd]",
+    "single": "das Pfund [das p͡fʊnt]",
+    "plural": "die Pfunde [diː ˈp͡fʊndə]"
+  },
+  {
+    "german": "Philippinen",
+    "gender": "die",
+    "ipa": "[filɪˈpiːnən]",
+    "cn": "菲律宾",
+    "en": "Philippines [ˈfɪlɪpiːnz]",
+    "single": "die Philippinen [diː filɪˈpiːnən]",
+    "plural": "die Philippinen [diː filɪˈpiːnən]"
+  },
+  {
+    "german": "Philosophie",
+    "gender": "die",
+    "ipa": "[filozoˈfiː]",
+    "cn": "哲学",
+    "en": "philosophy [fəˈlɒsəfi]",
+    "single": "die Philosophie [diː filozoˈfiː]",
+    "plural": "-"
+  },
+  {
+    "german": "Phonetikvorkurs",
+    "gender": "der",
+    "ipa": "[foˈneːtɪkˌfoːɐ̯kʊʁs]",
+    "cn": "语音预备课程",
+    "en": "phonetics preparatory course [fəˈnetɪks prɪˈpærətri kɔːs]",
+    "single": "der Phonetikvorkurs [deːɐ̯ foˈneːtɪkˌfoːɐ̯kʊʁs]",
+    "plural": "die Phonetikvorkurse [diː foˈneːtɪkˌfoːɐ̯kʊʁzə]"
+  },
+  {
+    "german": "Physik",
+    "gender": "die",
+    "ipa": "[fyˈziːk]",
+    "cn": "物理学",
+    "en": "physics [ˈfɪzɪks]",
+    "single": "die Physik [diː fyˈziːk]",
+    "plural": "-"
+  },
+  {
+    "german": "Pilot",
+    "gender": "der",
+    "ipa": "[piˈloːt]",
+    "cn": "飞行员",
+    "en": "pilot [ˈpaɪlət]",
+    "single": "der Pilot [deːɐ̯ piˈloːt]",
+    "plural": "die Piloten [diː piˈloːtn̩]"
+  },
+  {
+    "german": "Pizza",
+    "gender": "die",
+    "ipa": "[ˈpɪt͡sa]",
+    "cn": "披萨",
+    "en": "pizza [ˈpiːtsə]",
+    "single": "die Pizza [diː ˈpɪt͡sa]",
+    "plural": "die Pizzas [diː ˈpɪt͡sas]"
+  },
+  {
+    "german": "Platz",
+    "gender": "der",
+    "ipa": "[plats]",
+    "cn": "空间；地方；广场；座位",
+    "en": "space [speɪs]; place [pleɪs]; square [skweə]; seat [siːt]",
+    "single": "der Platz [deːɐ̯ plats]",
+    "plural": "die Plätze [diː ˈplɛt͡sə]"
+  },
+  {
+    "german": "Polen",
+    "gender": "das",
+    "ipa": "[ˈpoːlən]",
+    "cn": "波兰",
+    "en": "Poland [ˈpəʊlənd]",
+    "single": "das Polen [ˈpoːlən]",
+    "plural": "-"
+  },
+  {
+    "german": "Polizist",
+    "gender": "der",
+    "ipa": "[poliˈt͡sɪst]",
+    "cn": "警察",
+    "en": "policeman [pəˈliːsmən]; police officer [pəˈliːs ˈɒfɪsə]",
+    "single": "der Polizist [deːɐ̯ poliˈt͡sɪst]",
+    "plural": "die Polizisten [diː poliˈt͡sɪstn̩]"
+  },
+  {
+    "german": "Portugal",
+    "gender": "das",
+    "ipa": "[ˈpɔʁtuɡal]",
+    "cn": "葡萄牙",
+    "en": "Portugal [ˈpɔːtʃʊɡl]",
+    "single": "das Portugal [das ˈpɔʁtuɡal]",
+    "plural": "-"
+  },
+  {
+    "german": "Portugiesisch",
+    "gender": "das",
+    "ipa": "[ˌpɔʁtuˈɡiːzɪʃ]",
+    "cn": "葡萄牙语",
+    "en": "Portuguese [ˌpɔːtʃʊˈɡiːz]",
+    "single": "das Portugiesisch [das ˌpɔʁtuˈɡiːzɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Postleitzahl",
+    "gender": "die",
+    "ipa": "[ˈpɔstlaɪ̯t͡saːl]",
+    "cn": "邮政编码",
+    "en": "postcode [ˈpəʊstkəʊd]; zip code [zɪp kəʊd]",
+    "single": "die Postleitzahl [diː ˈpɔstlaɪ̯t͡saːl]",
+    "plural": "die Postleitzahlen [diː ˈpɔstlaɪ̯t͡saːlən]"
+  },
+  {
+    "german": "Poznań",
+    "gender": "das",
+    "ipa": "[ˈpɔznaɲ]",
+    "cn": "波兹南",
+    "en": "Poznań [ˈpɒznæn]",
+    "single": "das Poznań [das ˈpɔznaɲ]",
+    "plural": "-"
+  },
+  {
+    "german": "Praktikum",
+    "gender": "das",
+    "ipa": "[pʁaktiˈkuːm]",
+    "cn": "实习",
+    "en": "internship [ˈɪntɜːnʃɪp]",
+    "single": "das Praktikum [das pʁaktiˈkuːm]",
+    "plural": "die Praktika [ˈpʁaktika]"
+  },
+  {
+    "german": "Prater",
+    "gender": "der",
+    "ipa": "[ˈpʁaːtɐ]",
+    "cn": "普拉特公园",
+    "en": "Prater [ˈprɑːtə]",
+    "single": "der Prater [deːɐ̯ ˈpʁaːtɐ]",
+    "plural": "-"
+  },
+  {
+    "german": "Praxis",
+    "gender": "die",
+    "ipa": "[ˈpʁaksɪs]",
+    "cn": "（私人）诊所",
+    "en": "practice [ˈpræktɪs]; doctor's surgery [ˈdɒktəz ˈsɜːdʒəri]",
+    "single": "die Praxis [diː ˈpʁaksɪs]",
+    "plural": "die Praxen [diː ˈpʁaksən]"
+  },
+  {
+    "german": "Prix",
+    "gender": "der",
+    "ipa": "[ˈpʁiː]",
+    "cn": "奖（法语借词，用于 Grand Prix）",
+    "en": "prize [praɪz]",
+    "single": "der Prix [deːɐ̯ ˈpʁiː]",
+    "plural": "die Prix [diː ˈpʁiː]"
+  },
+  {
+    "german": "Problem",
+    "gender": "das",
+    "ipa": "[pʁoˈbleːm]",
+    "cn": "问题；麻烦",
+    "en": "problem [ˈprɒbləm]",
+    "single": "das Problem [das pʁoˈbleːm]",
+    "plural": "die Probleme [diː pʁoˈbleːmə]"
+  },
+  {
+    "german": "Professor",
+    "gender": "der",
+    "ipa": "[pʁoˈfɛsoːɐ̯]",
+    "cn": "教授",
+    "en": "professor [prəˈfesə]",
+    "single": "der Professor [deːɐ̯ pʁoˈfɛsoːɐ̯]",
+    "plural": "die Professoren [diː pʁofɛˈsoːʁən]"
+  },
+  {
+    "german": "Projekt",
+    "gender": "das",
+    "ipa": "[pʁoˈjɛkt]",
+    "cn": "项目；专题作业",
+    "en": "project [ˈprɒdʒekt]",
+    "single": "das Projekt [das pʁoˈjɛkt]",
+    "plural": "die Projekte [diː pʁoˈjɛktə]"
+  },
+  {
+    "german": "Präsidenten",
+    "gender": "der",
+    "ipa": "[pʁɛziˈdɛntn̩]",
+    "cn": "总统（复数/与格）",
+    "en": "presidents [ˈprezɪdənts]",
+    "single": "der Präsident [deːɐ̯ pʁɛziˈdɛnt]",
+    "plural": "die Präsidenten [diː pʁɛziˈdɛntn̩]"
+  },
+  {
+    "german": "Punkt",
+    "gender": "der",
+    "ipa": "[pʊŋkt]",
+    "cn": "点；句号；分数",
+    "en": "point [pɔɪnt]; dot [dɒt]; full stop [fʊl stɒp]",
+    "single": "der Punkt [deːɐ̯ pʊŋkt]",
+    "plural": "die Punkte [diː ˈpʊŋktə]"
+  },
+  {
+    "german": "Quadratmeter",
+    "gender": "der",
+    "ipa": "[kvaˈdʁaːtmeːtɐ]",
+    "cn": "平方米",
+    "en": "square metre [skweə ˈmiːtə]",
+    "single": "der Quadratmeter [deːɐ̯ kvaˈdʁaːtmeːtɐ]",
+    "plural": "die Quadratmeter [diː kvaˈdʁaːtmeːtɐ]"
+  },
+  {
+    "german": "Rad",
+    "gender": "das",
+    "ipa": "[ʁaːt]",
+    "cn": "自行车；轮子",
+    "en": "bicycle [ˈbaɪsɪkl]; wheel [wiːl]",
+    "single": "das Rad [das ʁaːt]",
+    "plural": "die Räder [diː ˈʁɛːdɐ]"
+  },
+  {
+    "german": "Radfahren",
+    "gender": "das",
+    "ipa": "[ˈʁaːtˌfaːʁən]",
+    "cn": "骑自行车",
+    "en": "cycling [ˈsaɪklɪŋ]",
+    "single": "das Radfahren [das ˈʁaːtˌfaːʁən]",
+    "plural": "-"
+  },
+  {
+    "german": "Radiergummi",
+    "gender": "der",
+    "ipa": "[ʁaˈdiːɐ̯ɡʊmi]",
+    "cn": "橡皮",
+    "en": "eraser [ɪˈreɪzə]; rubber [ˈrʌbə]",
+    "single": "der Radiergummi [deːɐ̯ ʁaˈdiːɐ̯ɡʊmi]",
+    "plural": "die Radiergummis [diː ʁaˈdiːɐ̯ɡʊmis]"
+  },
+  {
+    "german": "Radio",
+    "gender": "das",
+    "ipa": "[ˈʁaːdi̯o]",
+    "cn": "收音机；广播",
+    "en": "radio [ˈreɪdiəʊ]",
+    "single": "das Radio [das ˈʁaːdi̯o]",
+    "plural": "die Radios [diː ˈʁaːdi̯os]"
+  },
+  {
+    "german": "Recht",
+    "gender": "das",
+    "ipa": "[ʁɛçt]",
+    "cn": "权利；法律；正确",
+    "en": "right [raɪt]; law [lɔː]",
+    "single": "das Recht [das ʁɛçt]",
+    "plural": "die Rechte [diː ˈʁɛçtə]"
+  },
+  {
+    "german": "Regel",
+    "gender": "die",
+    "ipa": "[ˈʁeːɡl̩]",
+    "cn": "规则；规矩",
+    "en": "rule [ruːl]",
+    "single": "die Regel [diː ˈʁeːɡl̩]",
+    "plural": "die Regeln [diː ˈʁeːɡln̩]"
+  },
+  {
+    "german": "Regens",
+    "gender": "der",
+    "ipa": "[ˈʁeːɡn̩s]",
+    "cn": "雨（属格）",
+    "en": "rain (genitive) [reɪn]",
+    "single": "der Regen [deːɐ̯ ˈʁeːɡn̩]",
+    "plural": "-"
+  },
+  {
+    "german": "Regisseur",
+    "gender": "der",
+    "ipa": "[ʁeʒɪˈsyːɐ̯]",
+    "cn": "导演",
+    "en": "director [dəˈrektə]",
+    "single": "der Regisseur [deːɐ̯ ʁeʒɪˈsyːɐ̯]",
+    "plural": "die Regisseure [diː ʁeʒɪˈsyːʁə]"
+  },
+  {
+    "german": "Reichstag",
+    "gender": "der",
+    "ipa": "[ˈʁaɪ̯çsˌtaːk]",
+    "cn": "帝国大厦；德国国会大厦",
+    "en": "Reichstag [ˈraɪçstɑːk]",
+    "single": "der Reichstag [deːɐ̯ ˈʁaɪ̯çsˌtaːk]",
+    "plural": "-"
+  },
+  {
+    "german": "Reihenhaus",
+    "gender": "das",
+    "ipa": "[ˈʁaɪ̯ənhaʊ̯s]",
+    "cn": "联排别墅",
+    "en": "terraced house [ˈterəst haʊs]; townhouse [ˈtaʊnhaʊs]",
+    "single": "das Reihenhaus [das ˈʁaɪ̯ənhaʊ̯s]",
+    "plural": "die Reihenhäuser [diː ˈʁaɪ̯ənhɔɪ̯zɐ]"
+  },
+  {
+    "german": "Republik",
+    "gender": "die",
+    "ipa": "[ʁepuˈbliːk]",
+    "cn": "共和国",
+    "en": "republic [rɪˈpʌblɪk]",
+    "single": "die Republik [diː ʁepuˈbliːk]",
+    "plural": "die Republiken [diː ʁepuˈbliːkn̩]"
+  },
+  {
+    "german": "Restaurant",
+    "gender": "das",
+    "ipa": "[ʁɛstoˈʁɑ̃ː]",
+    "cn": "餐馆；饭店",
+    "en": "restaurant [ˈrestrɒnt]",
+    "single": "das Restaurant [das ʁɛstoˈʁɑ̃ː]",
+    "plural": "die Restaurants [diː ʁɛstoˈʁɑ̃ːs]"
+  },
+  {
+    "german": "Rhein",
+    "gender": "der",
+    "ipa": "[ʁaɪ̯n]",
+    "cn": "莱茵河",
+    "en": "Rhine [raɪn]",
+    "single": "der Rhein [deːɐ̯ ʁaɪ̯n]",
+    "plural": "-"
+  },
+  {
+    "german": "Rhein-Main-Airport",
+    "gender": "der",
+    "ipa": "-",
+    "cn": "莱茵-美因机场",
+    "en": "Rhine-Main Airport [raɪn maɪn ˈeəpɔːt]",
+    "single": "der Rhein-Main-Airport [deːɐ̯ ʁaɪ̯n maɪ̯n ˈɛːɐ̯pɔːɐ̯t]",
+    "plural": "-"
+  },
+  {
+    "german": "Rom",
+    "gender": "das",
+    "ipa": "[ʁoːm]",
+    "cn": "罗马",
+    "en": "Rome [rəʊm]",
+    "single": "das Rom [ʁoːm]",
+    "plural": "-"
+  },
+  {
+    "german": "Roter Platz",
+    "gender": "der",
+    "ipa": "[ˈʁoːtɐ plats]",
+    "cn": "红场（莫斯科地标）",
+    "en": "Red Square [red skweə]",
+    "single": "der Rote Platz [deːɐ̯ ˈʁoːtə plats]",
+    "plural": "-"
+  },
+  {
+    "german": "Rotwein",
+    "gender": "der",
+    "ipa": "[ˈʁoːtvaɪ̯n]",
+    "cn": "红葡萄酒",
+    "en": "red wine [red waɪn]",
+    "single": "der Rotwein [deːɐ̯ ˈʁoːtvaɪ̯n]",
+    "plural": "die Rotweine [diː ˈʁoːtvaɪ̯nə]"
+  },
+  {
+    "german": "Rucksack",
+    "gender": "der",
+    "ipa": "[ˈʁʊkzak]",
+    "cn": "背包",
+    "en": "backpack [ˈbækpæk]; rucksack [ˈrʌksæk]",
+    "single": "der Rucksack [deːɐ̯ ˈʁʊkzak]",
+    "plural": "die Rucksäcke [diː ˈʁʊkzɛkə]"
+  },
+  {
+    "german": "Rumänien",
+    "gender": "das",
+    "ipa": "[ʁuˈmɛːni̯ən]",
+    "cn": "罗马尼亚",
+    "en": "Romania [ruˈmeɪniə]",
+    "single": "das Rumänien [das ʁuˈmɛːni̯ən]",
+    "plural": "-"
+  },
+  {
+    "german": "Russe",
+    "gender": "der",
+    "ipa": "[ˈʁʊsə]",
+    "cn": "俄罗斯人（男性）",
+    "en": "Russian [ˈrʌʃn]",
+    "single": "der Russe [deːɐ̯ ˈʁʊsə]",
+    "plural": "die Russen [diː ˈʁʊsn̩]"
+  },
+  {
+    "german": "Russland",
+    "gender": "das",
+    "ipa": "[ˈʁʊslant]",
+    "cn": "俄罗斯",
+    "en": "Russia [ˈrʌʃə]",
+    "single": "das Russland [ˈʁʊslant]",
+    "plural": "-"
+  },
+  {
+    "german": "Rätoromanisch",
+    "gender": "das",
+    "ipa": "[ʁɛtoʁoˈmaːnɪʃ]",
+    "cn": "罗曼什语",
+    "en": "Romansh [rəʊˈmænʃ]",
+    "single": "das Rätoromanisch [das ʁɛtoʁoˈmaːnɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Rücken",
+    "gender": "der",
+    "ipa": "[ˈʁʏkn̩]",
+    "cn": "背；背部",
+    "en": "back [bæk]",
+    "single": "der Rücken [deːɐ̯ ˈʁʏkn̩]",
+    "plural": "die Rücken [diː ˈʁʏkn̩]"
+  },
+  {
+    "german": "Rücksicht",
+    "gender": "die",
+    "ipa": "[ˈʁʏkzɪçt]",
+    "cn": "体谅；顾及",
+    "en": "consideration [kənˌsɪdəˈreɪʃn]; regard [rɪˈɡɑːd]",
+    "single": "die Rücksicht [diː ˈʁʏkzɪçt]",
+    "plural": "die Rücksichten [diː ˈʁʏkzɪçtn̩]"
+  },
+  {
+    "german": "Sache",
+    "gender": "die",
+    "ipa": "[ˈzaxə]",
+    "cn": "事情；东西",
+    "en": "thing [θɪŋ]; matter [ˈmætə]",
+    "single": "die Sache [diː ˈzaxə]",
+    "plural": "die Sachen [diː ˈzaxn̩]"
+  },
+  {
+    "german": "Salomonen",
+    "gender": "die",
+    "ipa": "[zaloˈmoːnən]",
+    "cn": "所罗门群岛",
+    "en": "Solomon Islands [ˈsɒləmən ˈaɪləndz]",
+    "single": "die Salomonen [diː zaloˈmoːnən]",
+    "plural": "die Salomonen [diː zaloˈmoːnən]"
+  },
+  {
+    "german": "Samstag",
+    "gender": "der",
+    "ipa": "[ˈzamstaːk]",
+    "cn": "星期六",
+    "en": "Saturday [ˈsætədeɪ]",
+    "single": "der Samstag [deːɐ̯ ˈzamstaːk]",
+    "plural": "die Samstage [diː ˈzamstaːɡə]"
+  },
+  {
+    "german": "Samstagabend",
+    "gender": "der",
+    "ipa": "[ˈzamstaːkˌaːbənt]",
+    "cn": "周六晚上",
+    "en": "Saturday evening [ˈsætədeɪ ˈiːvnɪŋ]",
+    "single": "der Samstagabend [deːɐ̯ ˈzamstaːkˌaːbənt]",
+    "plural": "die Samstagabende [diː ˈzamstaːkˌaːbəndə]"
+  },
+  {
+    "german": "Satz",
+    "gender": "der",
+    "ipa": "[zat͡s]",
+    "cn": "句子",
+    "en": "sentence [ˈsentəns]",
+    "single": "der Satz [deːɐ̯ zat͡s]",
+    "plural": "die Sätze [diː ˈzɛt͡sə]"
+  },
+  {
+    "german": "Schauspieler",
+    "gender": "der",
+    "ipa": "[ˈʃaʊ̯ˌʃpiːlɐ]",
+    "cn": "演员（男）",
+    "en": "actor [ˈæktə]",
+    "single": "der Schauspieler [deːɐ̯ ˈʃaʊ̯ˌʃpiːlɐ]",
+    "plural": "die Schauspieler [diː ˈʃaʊ̯ˌʃpiːlɐ]"
+  },
+  {
+    "german": "Schauspielerin",
+    "gender": "die",
+    "ipa": "[ˈʃaʊ̯ˌʃpiːləʁɪn]",
+    "cn": "演员（女）",
+    "en": "actress [ˈæktrəs]",
+    "single": "die Schauspielerin [diː ˈʃaʊ̯ˌʃpiːləʁɪn]",
+    "plural": "die Schauspielerinnen [diː ˈʃaʊ̯ˌʃpiːləʁɪnən]"
+  },
+  {
+    "german": "Schiefer Turm",
+    "gender": "der",
+    "ipa": "[ˈʃiːfɐ tʊʁm]",
+    "cn": "比萨斜塔",
+    "en": "Leaning Tower [ˈliːnɪŋ ˈtaʊə]",
+    "single": "der Schiefe Turm [deːɐ̯ ˈʃiːfə tʊʁm]",
+    "plural": "-"
+  },
+  {
+    "german": "Schiffer",
+    "gender": "der",
+    "ipa": "[ˈʃɪfɐ]",
+    "cn": "船夫；船员",
+    "en": "boatman [ˈbəʊtmən]; sailor [ˈseɪlə]",
+    "single": "der Schiffer [deːɐ̯ ˈʃɪfɐ]",
+    "plural": "die Schiffer [diː ˈʃɪfɐ]"
+  },
+  {
+    "german": "Schlafzimmer",
+    "gender": "das",
+    "ipa": "[ˈʃlaːft͡sɪmɐ]",
+    "cn": "卧室",
+    "en": "bedroom [ˈbedruːm]",
+    "single": "das Schlafzimmer [das ˈʃlaːft͡sɪmɐ]",
+    "plural": "die Schlafzimmer [diː ˈʃlaːft͡sɪmɐ]"
+  },
+  {
+    "german": "Schlüssel",
+    "gender": "der",
+    "ipa": "[ˈʃlʏsl̩]",
+    "cn": "钥匙",
+    "en": "key [kiː]",
+    "single": "der Schlüssel [deːɐ̯ ˈʃlʏsl̩]",
+    "plural": "die Schlüssel [diː ˈʃlʏsl̩]"
+  },
+  {
+    "german": "Schmuck",
+    "gender": "der",
+    "ipa": "[ʃmʊk]",
+    "cn": "首饰；装饰品",
+    "en": "jewellery [ˈdʒuːəlri]; ornament [ˈɔːnəmənt]",
+    "single": "der Schmuck [deːɐ̯ ʃmʊk]",
+    "plural": "-"
+  },
+  {
+    "german": "Schokolade",
+    "gender": "die",
+    "ipa": "[ʃokoˈlaːdə]",
+    "cn": "巧克力",
+    "en": "chocolate [ˈtʃɒklət]",
+    "single": "die Schokolade [diː ʃokoˈlaːdə]",
+    "plural": "die Schokoladen [diː ʃokoˈlaːdn̩]"
+  },
+  {
+    "german": "Schrank",
+    "gender": "der",
+    "ipa": "[ʃʁaŋk]",
+    "cn": "柜子",
+    "en": "wardrobe [ˈwɔːdrəʊb]; cupboard [ˈkʌbəd]",
+    "single": "der Schrank [deːɐ̯ ʃʁaŋk]",
+    "plural": "die Schränke [diː ˈʃʁɛŋkə]"
+  },
+  {
+    "german": "Schreibtisch",
+    "gender": "der",
+    "ipa": "[ˈʃʁaɪ̯ptɪʃ]",
+    "cn": "写字台；书桌",
+    "en": "desk [desk]",
+    "single": "der Schreibtisch [deːɐ̯ ˈʃʁaɪ̯ptɪʃ]",
+    "plural": "die Schreibtische [diː ˈʃʁaɪ̯ptɪʃə]"
+  },
+  {
+    "german": "Schreibtischlampe",
+    "gender": "die",
+    "ipa": "[ˈʃʁaɪ̯ptɪʃlampə]",
+    "cn": "书桌台灯",
+    "en": "desk lamp [desk læmp]",
+    "single": "die Schreibtischlampe [diː ˈʃʁaɪ̯ptɪʃlampə]",
+    "plural": "die Schreibtischlampen [diː ˈʃʁaɪ̯ptɪʃlampən]"
+  },
+  {
+    "german": "Schubert",
+    "gender": "der",
+    "ipa": "[ˈʃuːbɛʁt]",
+    "cn": "舒伯特",
+    "en": "Schubert [ˈʃuːbət]",
+    "single": "der Schubert [deːɐ̯ ˈʃuːbɛʁt]",
+    "plural": "-"
+  },
+  {
+    "german": "Schule",
+    "gender": "die",
+    "ipa": "[ˈʃuːlə]",
+    "cn": "学校",
+    "en": "school [skuːl]",
+    "single": "die Schule [diː ˈʃuːlə]",
+    "plural": "die Schulen [diː ˈʃuːlən]"
+  },
+  {
+    "german": "Schwanz",
+    "gender": "der",
+    "ipa": "[ʃvant͡s]",
+    "cn": "尾巴",
+    "en": "tail [teɪl]",
+    "single": "der Schwanz [deːɐ̯ ʃvant͡s]",
+    "plural": "die Schwänze [diː ˈʃvɛnt͡sə]"
+  },
+  {
+    "german": "Schweden",
+    "gender": "das",
+    "ipa": "[ˈʃveːdn̩]",
+    "cn": "瑞典",
+    "en": "Sweden [ˈswiːdn̩]",
+    "single": "das Schweden [ˈʃveːdn̩]",
+    "plural": "-"
+  },
+  {
+    "german": "Schweiz",
+    "gender": "die",
+    "ipa": "[ʃvaɪ̯t͡s]",
+    "cn": "瑞士",
+    "en": "Switzerland [ˈswɪtsələnd]",
+    "single": "die Schweiz [diː ʃvaɪ̯t͡s]",
+    "plural": "-"
+  },
+  {
+    "german": "Schwester",
+    "gender": "die",
+    "ipa": "[ˈʃvɛstɐ]",
+    "cn": "姐妹；姐姐；妹妹",
+    "en": "sister [ˈsɪstə]",
+    "single": "die Schwester [diː ˈʃvɛstɐ]",
+    "plural": "die Schwestern [diː ˈʃvɛstɐn]"
+  },
+  {
+    "german": "Schwimmbad",
+    "gender": "das",
+    "ipa": "[ˈʃvɪmbaːt]",
+    "cn": "游泳馆；游泳池",
+    "en": "swimming pool [ˈswɪmɪŋ puːl]; lido [ˈliːdəʊ]",
+    "single": "das Schwimmbad [das ˈʃvɪmbaːt]",
+    "plural": "die Schwimmbäder [diː ˈʃvɪmˌbɛːdɐ]"
+  },
+  {
+    "german": "Segafredo",
+    "gender": "der",
+    "ipa": "[zeɡaˈfʁeːdo]",
+    "cn": "世家兰铎",
+    "en": "Segafredo [zeɡaˈfreɪdəʊ]",
+    "single": "der Segafredo [deːɐ̯ zeɡaˈfʁeːdo]",
+    "plural": "-"
+  },
+  {
+    "german": "Seiten",
+    "gender": "die",
+    "ipa": "[ˈzaɪ̯tn̩]",
+    "cn": "页；面；边（复数）",
+    "en": "pages [ˈpeɪdʒɪz]; sides [saɪdz]",
+    "single": "die Seite [diː ˈzaɪ̯tə]",
+    "plural": "die Seiten [diː ˈzaɪ̯tn̩]"
+  },
+  {
+    "german": "Sekretärin",
+    "gender": "die",
+    "ipa": "[zekʁeˈtɛːʁɪn]",
+    "cn": "女秘书",
+    "en": "secretary [ˈsekrətri]",
+    "single": "die Sekretärin [diː zekʁeˈtɛːʁɪn]",
+    "plural": "die Sekretärinnen [diː zekʁeˈtɛːʁɪnən]"
+  },
+  {
+    "german": "Semester",
+    "gender": "das",
+    "ipa": "[zeˈmɛstɐ]",
+    "cn": "学期",
+    "en": "semester [sɪˈmestə]",
+    "single": "das Semester [das zeˈmɛstɐ]",
+    "plural": "die Semester [diː zeˈmɛstɐ]"
+  },
+  {
+    "german": "Seminar",
+    "gender": "das",
+    "ipa": "[zemiˈnaːɐ̯]",
+    "cn": "研讨课；专题课",
+    "en": "seminar [ˈsemɪnɑː]",
+    "single": "das Seminar [das zemiˈnaːɐ̯]",
+    "plural": "die Seminare [diː zemiˈnaːʁə]"
+  },
+  {
+    "german": "Seoul",
+    "gender": "das",
+    "ipa": "[seˈuːl]",
+    "cn": "首尔",
+    "en": "Seoul [səʊl]",
+    "single": "das Seoul [das seˈuːl]",
+    "plural": "-"
+  },
+  {
+    "german": "Serie",
+    "gender": "die",
+    "ipa": "[ˈzeːʁi̯ə]",
+    "cn": "系列剧；连续剧",
+    "en": "series [ˈsɪəriːz]",
+    "single": "die Serie [diː ˈzeːʁi̯ə]",
+    "plural": "die Serien [diː ˈzeːʁi̯ən]"
+  },
+  {
+    "german": "Serviceteam",
+    "gender": "das",
+    "ipa": "[ˈsœʁvɪstiːm]",
+    "cn": "服务团队",
+    "en": "service team [ˈsɜːvɪs tiːm]",
+    "single": "das Serviceteam [das ˈsœʁvɪstiːm]",
+    "plural": "die Serviceteams [diː ˈsœʁvɪstiːms]"
+  },
+  {
+    "german": "Sessel",
+    "gender": "der",
+    "ipa": "[ˈzɛsl̩]",
+    "cn": "扶手椅；单人安乐椅",
+    "en": "armchair [ˈɑːmtʃeə]",
+    "single": "der Sessel [deːɐ̯ ˈzɛsl̩]",
+    "plural": "die Sessel [diː ˈzɛsl̩]"
+  },
+  {
+    "german": "Shanghai",
+    "gender": "das",
+    "ipa": "[ˈʃaŋhaɪ̯]",
+    "cn": "上海",
+    "en": "Shanghai [ʃæŋˈhaɪ]",
+    "single": "das Shanghai [ˈʃaŋhaɪ̯]",
+    "plural": "-"
+  },
+  {
+    "german": "Siemens",
+    "gender": "das",
+    "ipa": "[ˈziːmɛns]",
+    "cn": "西门子",
+    "en": "Siemens [ˈziːmənz]",
+    "single": "das Siemens [ˈziːmɛns]",
+    "plural": "-"
+  },
+  {
+    "german": "Singapur",
+    "gender": "das",
+    "ipa": "[ˈzɪŋɡapuːɐ̯]",
+    "cn": "新加坡",
+    "en": "Singapore [ˈsɪŋəpɔː]",
+    "single": "das Singapur [ˈzɪŋɡapuːɐ̯]",
+    "plural": "-"
+  },
+  {
+    "german": "Single",
+    "gender": "der",
+    "ipa": "[ˈsɪŋl̩]",
+    "cn": "单身人士；单曲",
+    "en": "single [ˈsɪŋɡl̩]",
+    "single": "der Single [deːɐ̯ ˈsɪŋl̩]",
+    "plural": "die Singles [diː ˈsɪŋl̩s]"
+  },
+  {
+    "german": "Ski",
+    "gender": "der",
+    "ipa": "[ʃiː]",
+    "cn": "滑雪板；滑雪",
+    "en": "ski [skiː]",
+    "single": "der Ski [deːɐ̯ ʃiː]",
+    "plural": "die Ski [diː ʃiː]"
+  },
+  {
+    "german": "Slowakei",
+    "gender": "die",
+    "ipa": "[sloˈvaˈkaɪ̯]",
+    "cn": "斯洛伐克",
+    "en": "Slovakia [sləʊˈvækiə]",
+    "single": "die Slowakei [diː sloˈvaˈkaɪ̯]",
+    "plural": "-"
+  },
+  {
+    "german": "Slowenien",
+    "gender": "das",
+    "ipa": "[sloˈveːni̯ən]",
+    "cn": "斯洛文尼亚",
+    "en": "Slovenia [sləʊˈviːniə]",
+    "single": "das Slowenien [das sloˈveːni̯ən]",
+    "plural": "-"
+  },
+  {
+    "german": "Slowenisch",
+    "gender": "das",
+    "ipa": "[sloˈveːnɪʃ]",
+    "cn": "斯洛文尼亚语",
+    "en": "Slovenian [sləʊˈviːniən]",
+    "single": "das Slowenisch [das sloˈveːnɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Snowboard",
+    "gender": "das",
+    "ipa": "[ˈsnoːboːɐ̯t]",
+    "cn": "单板滑雪板",
+    "en": "snowboard [ˈsnəʊbɔːd]",
+    "single": "das Snowboard [das ˈsnoːboːɐ̯t]",
+    "plural": "die Snowboards [diː ˈsnoːboːɐ̯ts]"
+  },
+  {
+    "german": "Sofa",
+    "gender": "das",
+    "ipa": "[ˈzoːfa]",
+    "cn": "沙发",
+    "en": "sofa [ˈsəʊfə]",
+    "single": "das Sofa [das ˈzoːfa]",
+    "plural": "die Sofas [diː ˈzoːfas]"
+  },
+  {
+    "german": "Sofia",
+    "gender": "das",
+    "ipa": "[ˈzoːfi̯a]",
+    "cn": "索非亚",
+    "en": "Sofia [ˈsəʊfiə]",
+    "single": "das Sofia [das ˈzoːfi̯a]",
+    "plural": "-"
+  },
+  {
+    "german": "Sommer",
+    "gender": "der",
+    "ipa": "[ˈzɔmɐ]",
+    "cn": "夏天",
+    "en": "summer [ˈsʌmə]",
+    "single": "der Sommer [deːɐ̯ ˈzɔmɐ]",
+    "plural": "die Sommer [diː ˈzɔmɐ]"
+  },
+  {
+    "german": "Sonne",
+    "gender": "die",
+    "ipa": "[ˈzɔnə]",
+    "cn": "太阳；阳光",
+    "en": "sun [sʌn]; sunshine [ˈsʌnʃaɪn]",
+    "single": "die Sonne [diː ˈzɔnə]",
+    "plural": "die Sonnen [diː ˈzɔnən]"
+  },
+  {
+    "german": "Sonntag",
+    "gender": "der",
+    "ipa": "[ˈzɔntaːk]",
+    "cn": "星期日",
+    "en": "Sunday [ˈsʌndeɪ]",
+    "single": "der Sonntag [deːɐ̯ ˈzɔntaːk]",
+    "plural": "die Sonntage [diː ˈzɔntaːɡə]"
+  },
+  {
+    "german": "Sorte",
+    "gender": "die",
+    "ipa": "[ˈzɔʁtə]",
+    "cn": "种类；品种",
+    "en": "kind [kaɪnd]; sort [sɔːt]",
+    "single": "die Sorte [diː ˈzɔʁtə]",
+    "plural": "die Sorten [diː ˈzɔʁtn̩]"
+  },
+  {
+    "german": "Spanien",
+    "gender": "das",
+    "ipa": "[ˈʃpaːniən]",
+    "cn": "西班牙",
+    "en": "Spain [speɪn]",
+    "single": "das Spanien [ˈʃpaːniən]",
+    "plural": "-"
+  },
+  {
+    "german": "Spaß",
+    "gender": "der",
+    "ipa": "[ʃpaːs]",
+    "cn": "乐趣；趣味",
+    "en": "fun [fʌn]",
+    "single": "der Spaß [deːɐ̯ ʃpaːs]",
+    "plural": "die Späße [diː ˈʃpɛːsə]"
+  },
+  {
+    "german": "Spezi",
+    "gender": "das",
+    "ipa": "[ˈʃpeːt͡si]",
+    "cn": "可乐芬达混合饮料",
+    "en": "Spezi (cola-orange mix) [ˈʃpeːtsi]",
+    "single": "das Spezi [das ˈʃpeːt͡si]",
+    "plural": "die Spezis [diː ˈʃpeːt͡sis]"
+  },
+  {
+    "german": "Spezialität",
+    "gender": "die",
+    "ipa": "[ʃpet͡si̯aliˈtɛːt]",
+    "cn": "特产；特色菜",
+    "en": "speciality [ˌspeʃiˈæləti]",
+    "single": "die Spezialität [diː ʃpet͡si̯aliˈtɛːt]",
+    "plural": "die Spezialitäten [diː ʃpet͡si̯aliˈtɛːtn̩]"
+  },
+  {
+    "german": "Spiegel",
+    "gender": "der",
+    "ipa": "[ˈʃpiːɡl̩]",
+    "cn": "镜子",
+    "en": "mirror [ˈmɪrə]",
+    "single": "der Spiegel [deːɐ̯ ˈʃpiːɡl̩]",
+    "plural": "die Spiegel [diː ˈʃpiːɡl̩]"
+  },
+  {
+    "german": "Spiel",
+    "gender": "das",
+    "ipa": "[ʃpiːl]",
+    "cn": "游戏；比赛",
+    "en": "game [ɡeɪm]; match [mætʃ]",
+    "single": "das Spiel [das ʃpiːl]",
+    "plural": "die Spiele [diː ˈʃpiːlə]"
+  },
+  {
+    "german": "Spieler",
+    "gender": "der",
+    "ipa": "[ˈʃpiːlɐ]",
+    "cn": "玩家；运动员",
+    "en": "player [ˈpleɪə]",
+    "single": "der Spieler [deːɐ̯ ˈʃpiːlɐ]",
+    "plural": "die Spieler [diː ˈʃpiːlɐ]"
+  },
+  {
+    "german": "Spielzeug",
+    "gender": "das",
+    "ipa": "[ˈʃpiːlt͡sɔʏ̯k]",
+    "cn": "玩具",
+    "en": "toy [tɔɪ]",
+    "single": "das Spielzeug [das ˈʃpiːlt͡sɔʏ̯k]",
+    "plural": "die Spielzeuge [diː ˈʃpiːlt͡sɔʏ̯ɡə]"
+  },
+  {
+    "german": "Sprache",
+    "gender": "die",
+    "ipa": "[ˈʃpʁaːxə]",
+    "cn": "语言",
+    "en": "language [ˈlæŋɡwɪdʒ]",
+    "single": "die Sprache [diː ˈʃpʁaːxə]",
+    "plural": "die Sprachen [diː ˈʃpʁaːxn̩]"
+  },
+  {
+    "german": "Sprachinstitut",
+    "gender": "das",
+    "ipa": "[ˈʃpʁaːxˌɪnstiˈtuːt]",
+    "cn": "语言学院；语言培训学校",
+    "en": "language institute [ˈlæŋɡwɪdʒ ˈɪnstɪtjuːt]",
+    "single": "das Sprachinstitut [das ˈʃpʁaːxˌɪnstiˈtuːt]",
+    "plural": "die Sprachinstitute [diː ˈʃpʁaːxˌɪnstiˈtuːtə]"
+  },
+  {
+    "german": "Sprechzeiten",
+    "gender": "die",
+    "ipa": "[ˈʃpʁɛçˌtsaɪ̯tən]",
+    "cn": "问诊时间；接待时间",
+    "en": "consultation hours [ˌkɒnsəlˈteɪʃn ˈaʊəz]; office hours [ˈɒfɪs ˈaʊəz]",
+    "single": "die Sprechzeit [diː ˈʃpʁɛçˌtsaɪ̯t]",
+    "plural": "die Sprechzeiten [diː ˈʃpʁɛçˌtsaɪ̯tən]"
+  },
+  {
+    "german": "Sprite",
+    "gender": "die",
+    "ipa": "[ʃpʁaɪ̯t]",
+    "cn": "雪碧",
+    "en": "Sprite [spraɪt]",
+    "single": "die Sprite [diː ʃpʁaɪ̯t]",
+    "plural": "die Sprites [diː ʃpʁaɪ̯ts]"
+  },
+  {
+    "german": "Spüle",
+    "gender": "die",
+    "ipa": "[ˈʃpyːlə]",
+    "cn": "（厨房）水槽；洗碗池",
+    "en": "sink [sɪŋk]",
+    "single": "die Spüle [diː ˈʃpyːlə]",
+    "plural": "die Spülen [diː ˈʃpyːlən]"
+  },
+  {
+    "german": "St. Petersburg",
+    "gender": "das",
+    "ipa": "[zaŋkt ˈpeːtɐsbʊʁk]",
+    "cn": "圣彼得堡",
+    "en": "St Petersburg [sənt ˈpiːtəzbɜːɡ]",
+    "single": "das St. Petersburg [das zaŋkt ˈpeːtɐsbʊʁk]",
+    "plural": "-"
+  },
+  {
+    "german": "Staatsoper",
+    "gender": "die",
+    "ipa": "[ˈʃtaːt͡sˌʔoːpɐ]",
+    "cn": "国家歌剧院",
+    "en": "state opera [steɪt ˈɒprə]",
+    "single": "die Staatsoper [diː ˈʃtaːt͡sˌʔoːpɐ]",
+    "plural": "die Staatsopern [diː ˈʃtaːt͡sˌʔoːpɐn]"
+  },
+  {
+    "german": "Stadt",
+    "gender": "die",
+    "ipa": "[ʃtat]",
+    "cn": "城市",
+    "en": "city [ˈsɪti]; town [taʊn]",
+    "single": "die Stadt [diː ʃtat]",
+    "plural": "die Städte [diː ˈʃtɛtə]"
+  },
+  {
+    "german": "Star",
+    "gender": "der",
+    "ipa": "[ʃtaːɐ̯]",
+    "cn": "明星",
+    "en": "star [stɑː]",
+    "single": "der Star [deːɐ̯ ʃtaːɐ̯]",
+    "plural": "die Stars [diː ʃtaːɐ̯s]"
+  },
+  {
+    "german": "Starbucks",
+    "gender": "der",
+    "ipa": "[ˈʃtaːʁbaks]",
+    "cn": "星巴克",
+    "en": "Starbucks [ˈstɑːbʌks]",
+    "single": "der Starbucks [deːɐ̯ ˈʃtaːʁbaks]",
+    "plural": "-"
+  },
+  {
+    "german": "Start",
+    "gender": "der",
+    "ipa": "[ʃtaʁt]",
+    "cn": "开始；起飞",
+    "en": "start [stɑːt]; take-off [ˈteɪk ɒf]",
+    "single": "der Start [deːɐ̯ ʃtaʁt]",
+    "plural": "die Starts [diː ʃtaʁt͡s]"
+  },
+  {
+    "german": "Stau",
+    "gender": "der",
+    "ipa": "[ʃtaʊ̯]",
+    "cn": "堵车；交通堵塞",
+    "en": "traffic jam [ˈtræfɪk dʒæm]",
+    "single": "der Stau [deːɐ̯ ʃtaʊ̯]",
+    "plural": "die Staus [diː ʃtaʊ̯s]"
+  },
+  {
+    "german": "Stehlampe",
+    "gender": "die",
+    "ipa": "[ˈʃteːlampə]",
+    "cn": "落地灯",
+    "en": "floor lamp [flɔː læmp]",
+    "single": "die Stehlampe [diː ˈʃteːlampə]",
+    "plural": "die Stehlampen [diː ˈʃteːlampən]"
+  },
+  {
+    "german": "Steinbach",
+    "gender": "das",
+    "ipa": "[ˈʃtaɪnˌbax]",
+    "cn": "施泰因巴赫",
+    "en": "Steinbach [ˈstaɪnbæk]",
+    "single": "das Steinbach [ˈʃtaɪnˌbax]",
+    "plural": "-"
+  },
+  {
+    "german": "Stichwort",
+    "gender": "das",
+    "ipa": "[ˈʃtɪçvɔʁt]",
+    "cn": "关键词；提示词",
+    "en": "keyword [ˈkiːwɜːd]; cue [kjuː]",
+    "single": "das Stichwort [das ˈʃtɪçvɔʁt]",
+    "plural": "die Stichwörter [diː ˈʃtɪçvœʁtɐ]"
+  },
+  {
+    "german": "Stock",
+    "gender": "der",
+    "ipa": "[ʃtɔk]",
+    "cn": "楼层",
+    "en": "floor [flɔː]; storey [ˈstɔːri]",
+    "single": "der Stock [deːɐ̯ ʃtɔk]",
+    "plural": "die Stöcke [diː ˈʃtœkə]"
+  },
+  {
+    "german": "Stockholm",
+    "gender": "das",
+    "ipa": "[ˈʃtɔkhɔlm]",
+    "cn": "斯德哥尔摩",
+    "en": "Stockholm [ˈstɒkhəʊm]",
+    "single": "das Stockholm [ˈʃtɔkhɔlm]",
+    "plural": "-"
+  },
+  {
+    "german": "Student",
+    "gender": "der",
+    "ipa": "[ʃtuˈdɛnt]",
+    "cn": "大学生（男）",
+    "en": "student [ˈstjuːdənt]",
+    "single": "der Student [deːɐ̯ ʃtuˈdɛnt]",
+    "plural": "die Studenten [diː ʃtuˈdɛntn̩]"
+  },
+  {
+    "german": "Studentenwohnheim",
+    "gender": "das",
+    "ipa": "[ʃtuˈdɛntn̩vɔnhaɪm]",
+    "cn": "学生宿舍",
+    "en": "student hall of residence [ˈstjuːdnt hɔːl ɒv ˈrezɪdəns]",
+    "single": "das Studentenwohnheim [das ʃtuˈdɛntn̩vɔnhaɪm]",
+    "plural": "die Studentenwohnheime [diː ʃtuˈdɛntn̩vɔnhaɪmə]"
+  },
+  {
+    "german": "Studentin",
+    "gender": "die",
+    "ipa": "[ʃtuˈdɛntɪn]",
+    "cn": "大学生（女）",
+    "en": "student [ˈstjuːdənt]",
+    "single": "die Studentin [diː ʃtuˈdɛntɪn]",
+    "plural": "die Studentinnen [diː ʃtuˈdɛntɪnən]"
+  },
+  {
+    "german": "Studio",
+    "gender": "das",
+    "ipa": "[ˈʃtuːdio]",
+    "cn": "工作室；演播室；（健身）工作室",
+    "en": "studio [ˈstjuːdiəʊ]",
+    "single": "das Studio [das ˈʃtuːdio]",
+    "plural": "die Studios [diː ˈʃtuːdioːs]"
+  },
+  {
+    "german": "Stuhl",
+    "gender": "der",
+    "ipa": "[ʃtuːl]",
+    "cn": "椅子",
+    "en": "chair [tʃeə]",
+    "single": "der Stuhl [deːɐ̯ ʃtuːl]",
+    "plural": "die Stühle [diː ˈʃtyːlə]"
+  },
+  {
+    "german": "Stunde",
+    "gender": "die",
+    "ipa": "[ˈʃtʊndə]",
+    "cn": "小时；课时",
+    "en": "hour [ˈaʊə]; lesson [ˈlesn]",
+    "single": "die Stunde [diː ˈʃtʊndə]",
+    "plural": "die Stunden [diː ˈʃtʊndən]"
+  },
+  {
+    "german": "Städtediktat",
+    "gender": "das",
+    "ipa": "[ˈʃtɛtəˌdɪktaːt]",
+    "cn": "城市名称听写",
+    "en": "city dictation [ˈsɪti dɪkˈteɪʃn]",
+    "single": "das Städtediktat [das ˈʃtɛtəˌdɪktaːt]",
+    "plural": "die Städtediktate [diː ˈʃtɛtəˌdɪktaːtə]"
+  },
+  {
+    "german": "Städtename",
+    "gender": "der",
+    "ipa": "[ˈʃtɛtəˌnaːmə]",
+    "cn": "城市名称",
+    "en": "city name [ˈsɪti neɪm]",
+    "single": "der Städtename [deːɐ̯ ˈʃtɛtəˌnaːmə]",
+    "plural": "die Städtenamen [diː ˈʃtɛtəˌnaːmən]"
+  },
+  {
+    "german": "Stück",
+    "gender": "das",
+    "ipa": "[ʃtʏk]",
+    "cn": "块；片；件",
+    "en": "piece [piːs]",
+    "single": "das Stück [das ʃtʏk]",
+    "plural": "die Stücke [diː ˈʃtʏkə]"
+  },
+  {
+    "german": "Sudan",
+    "gender": "der",
+    "ipa": "[zuˈdaːn]",
+    "cn": "苏丹",
+    "en": "Sudan [suːˈdɑːn]",
+    "single": "der Sudan [deːɐ̯ zuˈdaːn]",
+    "plural": "-"
+  },
+  {
+    "german": "Supermarkt",
+    "gender": "der",
+    "ipa": "[ˈzuːpɐˌmaʁkt]",
+    "cn": "超市",
+    "en": "supermarket [ˈsuːpəmɑːkɪt]",
+    "single": "der Supermarkt [deːɐ̯ ˈzuːpɐˌmaʁkt]",
+    "plural": "die Supermärkte [diː ˈzuːpɐˌmɛʁktə]"
+  },
+  {
+    "german": "Symbol",
+    "gender": "das",
+    "ipa": "[zʏmˈboːl]",
+    "cn": "象征；符号",
+    "en": "symbol [ˈsɪmbl]",
+    "single": "das Symbol [das zʏmˈboːl]",
+    "plural": "die Symbole [diː zʏmˈboːlə]"
+  },
+  {
+    "german": "Sängerin",
+    "gender": "die",
+    "ipa": "[ˈzɛŋəʁɪn]",
+    "cn": "女歌手",
+    "en": "singer [ˈsɪŋə]",
+    "single": "die Sängerin [diː ˈzɛŋəʁɪn]",
+    "plural": "die Sängerinnen [diː ˈzɛŋəʁɪnən]"
+  },
+  {
+    "german": "Südamerika",
+    "gender": "das",
+    "ipa": "[ˈzyːtˌaːmeːʁika]",
+    "cn": "南美洲",
+    "en": "South America [saʊθ əˈmerɪkə]",
+    "single": "das Südamerika [das ˈzyːtˌaːmeːʁika]",
+    "plural": "-"
+  },
+  {
+    "german": "Süden",
+    "gender": "der",
+    "ipa": "[ˈzyːdn̩]",
+    "cn": "南方",
+    "en": "south [saʊθ]",
+    "single": "der Süden [deːɐ ˈzyːdn̩]",
+    "plural": "-"
+  },
+  {
+    "german": "Südeuropa",
+    "gender": "das",
+    "ipa": "[zyːtʔɔʏ̯ˈʁoːpa]",
+    "cn": "南欧",
+    "en": "Southern Europe [ˈsʌðən ˈjʊərəp]",
+    "single": "das Südeuropa [das zyːtʔɔʏ̯ˈʁoːpa]",
+    "plural": "-"
+  },
+  {
+    "german": "Südkorea",
+    "gender": "das",
+    "ipa": "[zyːtkoˈʁeːa]",
+    "cn": "韩国",
+    "en": "South Korea [saʊθ kəˈrɪə]",
+    "single": "das Südkorea [das zyːtkoˈʁeːa]",
+    "plural": "-"
+  },
+  {
+    "german": "Südosten",
+    "gender": "der",
+    "ipa": "[zyːtˈʔɔstn̩]",
+    "cn": "东南方；东南部",
+    "en": "south-east [saʊθ iːst]",
+    "single": "der Südosten [deːɐ̯ zyːtˈʔɔstn̩]",
+    "plural": "-"
+  },
+  {
+    "german": "Südstadt",
+    "gender": "die",
+    "ipa": "[ˈzyːtʃtat]",
+    "cn": "南城；城市南部城区",
+    "en": "southern part of town [ˈsʌðən pɑːt ɒv taʊn]",
+    "single": "die Südstadt [diː ˈzyːtʃtat]",
+    "plural": "die Südstädte [diː ˈzyːtʃtɛtə]"
+  },
+  {
+    "german": "Tafel",
+    "gender": "die",
+    "ipa": "[ˈtaːfl̩]",
+    "cn": "黑板",
+    "en": "blackboard [ˈblækbɔːd]",
+    "single": "die Tafel [diː ˈtaːfl̩]",
+    "plural": "die Tafeln [diː ˈtaːfl̩n]"
+  },
+  {
+    "german": "Tafelwasser",
+    "gender": "das",
+    "ipa": "[ˈtaːfl̩vasɐ]",
+    "cn": "饮用水；佐餐水",
+    "en": "table water [ˈteɪbl ˈwɔːtə]",
+    "single": "das Tafelwasser [das ˈtaːfl̩vasɐ]",
+    "plural": "die Tafelwasser [diː ˈtaːfl̩vasɐ]"
+  },
+  {
+    "german": "Tamatave",
+    "gender": "das",
+    "ipa": "[ˈtamataːvə]",
+    "cn": "塔马塔夫",
+    "en": "Toamasina [ˌtəʊəməˈsiːnə]; Tamatave [ˈtæmətɑːv]",
+    "single": "das Tamatave [das ˈtamataːvə]",
+    "plural": "-"
+  },
+  {
+    "german": "Tankstelle",
+    "gender": "die",
+    "ipa": "[ˈtaŋkʃtɛlə]",
+    "cn": "加油站",
+    "en": "petrol station [ˈpetrəl ˈsteɪʃn]; gas station [ɡæs ˈsteɪʃn]",
+    "single": "die Tankstelle [diː ˈtaŋkʃtɛlə]",
+    "plural": "die Tankstellen [diː ˈtaŋkʃtɛlən]"
+  },
+  {
+    "german": "Tasche",
+    "gender": "die",
+    "ipa": "[ˈtaʃə]",
+    "cn": "包；口袋",
+    "en": "bag [bæɡ]; pocket [ˈpɒkɪt]",
+    "single": "die Tasche [diː ˈtaʃə]",
+    "plural": "die Taschen [diː ˈtaʃn̩]"
+  },
+  {
+    "german": "Technik",
+    "gender": "die",
+    "ipa": "[ˈtɛçnɪk]",
+    "cn": "技术",
+    "en": "technology [tekˈnɒlədʒi]; engineering [ˌendʒɪˈnɪərɪŋ]",
+    "single": "die Technik [diː ˈtɛçnɪk]",
+    "plural": "die Techniken [diː ˈtɛçnɪkn̩]"
+  },
+  {
+    "german": "Tee",
+    "gender": "der",
+    "ipa": "[teː]",
+    "cn": "茶",
+    "en": "tea [tiː]",
+    "single": "der Tee [deːɐ̯ teː]",
+    "plural": "die Tees [diː teːs]"
+  },
+  {
+    "german": "Telefon",
+    "gender": "das",
+    "ipa": "[teleˈfoːn]",
+    "cn": "电话",
+    "en": "telephone [ˈtelɪfəʊn]",
+    "single": "das Telefon [das teleˈfoːn]",
+    "plural": "die Telefone [diː teleˈfoːnə]"
+  },
+  {
+    "german": "Telefonnummer",
+    "gender": "die",
+    "ipa": "[teleˈfoːnnʊmɐ]",
+    "cn": "电话号码",
+    "en": "telephone number [ˈtelɪfəʊn ˈnʌmbə]",
+    "single": "die Telefonnummer [diː teleˈfoːnnʊmɐ]",
+    "plural": "die Telefonnummern [diː teleˈfoːnnʊmɐn]"
+  },
+  {
+    "german": "Telekom",
+    "gender": "die",
+    "ipa": "[ˈteːlekɔm]",
+    "cn": "德国电信",
+    "en": "Deutsche Telekom [ˈdɔɪtʃə ˈtelɪkɒm]",
+    "single": "die Telekom [diː ˈteːlekɔm]",
+    "plural": "-"
+  },
+  {
+    "german": "Tennisball",
+    "gender": "der",
+    "ipa": "[ˈtɛnɪsbal]",
+    "cn": "网球",
+    "en": "tennis ball [ˈtenɪs bɔːl]",
+    "single": "der Tennisball [deːɐ̯ ˈtɛnɪsbal]",
+    "plural": "die Tennisbälle [diː ˈtɛnɪsˌbɛlə]"
+  },
+  {
+    "german": "Teppich",
+    "gender": "der",
+    "ipa": "[ˈtɛpɪç]",
+    "cn": "地毯",
+    "en": "carpet [ˈkɑːpɪt]; rug [rʌɡ]",
+    "single": "der Teppich [deːɐ̯ ˈtɛpɪç]",
+    "plural": "die Teppiche [diː ˈtɛpɪçə]"
+  },
+  {
+    "german": "Termin",
+    "gender": "der",
+    "ipa": "[tɛʁˈmiːn]",
+    "cn": "预约；约见时间",
+    "en": "appointment [əˈpɔɪntmənt]",
+    "single": "der Termin [deːɐ̯ tɛʁˈmiːn]",
+    "plural": "die Termine [diː tɛʁˈmiːnə]"
+  },
+  {
+    "german": "Text",
+    "gender": "der",
+    "ipa": "[tɛkst]",
+    "cn": "文本；课文",
+    "en": "text [tekst]",
+    "single": "der Text [deːɐ̯ tɛkst]",
+    "plural": "die Texte [diː ˈtɛkstə]"
+  },
+  {
+    "german": "Theater",
+    "gender": "das",
+    "ipa": "[teˈaːtɐ]",
+    "cn": "剧院；戏剧",
+    "en": "theatre [ˈθɪətə]",
+    "single": "das Theater [das teˈaːtɐ]",
+    "plural": "die Theater [diː teˈaːtɐ]"
+  },
+  {
+    "german": "Thüringen",
+    "gender": "das",
+    "ipa": "[ˈtyːʁɪŋən]",
+    "cn": "图林根",
+    "en": "Thuringia [θʊˈrɪndʒiə]",
+    "single": "das Thüringen [ˈtyːʁɪŋən]",
+    "plural": "-"
+  },
+  {
+    "german": "Tisch",
+    "gender": "der",
+    "ipa": "[tɪʃ]",
+    "cn": "桌子",
+    "en": "table [ˈteɪbl]",
+    "single": "der Tisch [deːɐ̯ tɪʃ]",
+    "plural": "die Tische [diː ˈtɪʃə]"
+  },
+  {
+    "german": "Tochter",
+    "gender": "die",
+    "ipa": "[ˈtɔxtɐ]",
+    "cn": "女儿",
+    "en": "daughter [ˈdɔːtə]",
+    "single": "die Tochter [diː ˈtɔxtɐ]",
+    "plural": "die Töchter [diː ˈtœçtɐ]"
+  },
+  {
+    "german": "Toilette",
+    "gender": "die",
+    "ipa": "[toaˈlɛtə]",
+    "cn": "马桶；厕所",
+    "en": "toilet [ˈtɔɪlət]",
+    "single": "die Toilette [diː toaˈlɛtə]",
+    "plural": "die Toiletten [diː toaˈlɛtən]"
+  },
+  {
+    "german": "Tomatensaft",
+    "gender": "der",
+    "ipa": "[toˈmaːtn̩zaft]",
+    "cn": "番茄汁",
+    "en": "tomato juice [təˈmɑːtəʊ dʒuːs]",
+    "single": "der Tomatensaft [deːɐ̯ toˈmaːtn̩zaft]",
+    "plural": "die Tomatensäfte [diː toˈmaːtn̩zɛftə]"
+  },
+  {
+    "german": "Ton",
+    "gender": "der",
+    "ipa": "[toːn]",
+    "cn": "声音；音调",
+    "en": "sound [saʊnd]; tone [təʊn]",
+    "single": "der Ton [deːɐ̯ toːn]",
+    "plural": "die Töne [diː ˈtøːnə]"
+  },
+  {
+    "german": "Tongji",
+    "gender": "die",
+    "ipa": "[ˈtɔŋd͡ʒi]",
+    "cn": "同济（大学）",
+    "en": "Tongji [ˈtɒŋdʒiː]",
+    "single": "die Tongji [diː ˈtɔŋd͡ʒi]",
+    "plural": "-"
+  },
+  {
+    "german": "Top-Favorit",
+    "gender": "der",
+    "ipa": "[ˈtɔpfavoˌʁiːt]",
+    "cn": "顶级最爱",
+    "en": "top favourite [tɒp ˈfeɪvərɪt]",
+    "single": "der Top-Favorit [deːɐ̯ ˈtɔpfavoˌʁiːt]",
+    "plural": "die Top-Favoriten [diː ˈtɔpfavoˌʁiːtn̩]"
+  },
+  {
+    "german": "Top-Favoriten",
+    "gender": "der",
+    "ipa": "[ˈtɔpfavoˌʁiːtn̩]",
+    "cn": "顶级最爱（复数）",
+    "en": "top favourites [tɒp ˈfeɪvərɪts]",
+    "single": "der Top-Favorit [deːɐ̯ ˈtɔpfavoˌʁiːt]",
+    "plural": "die Top-Favoriten [diː ˈtɔpfavoˌʁiːtn̩]"
+  },
+  {
+    "german": "Tor",
+    "gender": "das",
+    "ipa": "[toːɐ̯]",
+    "cn": "球门；进球",
+    "en": "goal [ɡəʊl]",
+    "single": "das Tor [das toːɐ̯]",
+    "plural": "die Tore [diː ˈtoːʁə]"
+  },
+  {
+    "german": "Toronto",
+    "gender": "das",
+    "ipa": "[toˈʁɔnto]",
+    "cn": "多伦多",
+    "en": "Toronto [təˈrɒntəʊ]",
+    "single": "das Toronto [toˈʁɔnto]",
+    "plural": "-"
+  },
+  {
+    "german": "Tourist",
+    "gender": "der",
+    "ipa": "[tuˈʁɪst]",
+    "cn": "游客；旅游者",
+    "en": "tourist [ˈtʊərɪst]",
+    "single": "der Tourist [deːɐ̯ tuˈʁɪst]",
+    "plural": "die Touristen [diː tuˈʁɪstn̩]"
+  },
+  {
+    "german": "Tradition",
+    "gender": "die",
+    "ipa": "[tʁadiˈt͡si̯oːn]",
+    "cn": "传统",
+    "en": "tradition [trəˈdɪʃn]",
+    "single": "die Tradition [diː tʁadiˈt͡si̯oːn]",
+    "plural": "die Traditionen [diː tʁadiˈt͡si̯oːnən]"
+  },
+  {
+    "german": "Traum",
+    "gender": "der",
+    "ipa": "[tʁaʊ̯m]",
+    "cn": "梦；梦想；理想",
+    "en": "dream [driːm]",
+    "single": "der Traum [deːɐ̯ tʁaʊ̯m]",
+    "plural": "die Träume [diː ˈtʁɔɪ̯mə]"
+  },
+  {
+    "german": "Tschad",
+    "gender": "der",
+    "ipa": "[t͡ʃat]",
+    "cn": "乍得",
+    "en": "Chad [tʃæd]",
+    "single": "der Tschad [deːɐ̯ t͡ʃat]",
+    "plural": "-"
+  },
+  {
+    "german": "Tschechien",
+    "gender": "das",
+    "ipa": "[ˈtʃɛçi̯ən]",
+    "cn": "捷克",
+    "en": "Czechia [ˈtʃekiə]; Czech Republic [tʃek rɪˈpʌblɪk]",
+    "single": "das Tschechien [das ˈtʃɛçi̯ən]",
+    "plural": "-"
+  },
+  {
+    "german": "Tschechisch",
+    "gender": "das",
+    "ipa": "[ˈtʃɛçɪʃ]",
+    "cn": "捷克语",
+    "en": "Czech [tʃek]",
+    "single": "das Tschechisch [das ˈtʃɛçɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Tunesien",
+    "gender": "das",
+    "ipa": "[tuˈneːziən]",
+    "cn": "突尼斯",
+    "en": "Tunisia [tjuːˈnɪziə]",
+    "single": "das Tunesien [tuˈneːziən]",
+    "plural": "-"
+  },
+  {
+    "german": "TV",
+    "gender": "das",
+    "ipa": "[teːˈfaʊ̯]",
+    "cn": "电视",
+    "en": "TV [ˌtiː ˈviː]; television [ˈtelɪvɪʒn]",
+    "single": "das TV [das teːˈfaʊ̯]",
+    "plural": "die TVs [diː teːˈfaʊ̯s]"
+  },
+  {
+    "german": "Tür",
+    "gender": "die",
+    "ipa": "[tyːɐ̯]",
+    "cn": "门",
+    "en": "door [dɔː]",
+    "single": "die Tür [diː tyːɐ̯]",
+    "plural": "die Türen [diː ˈtyːʁən]"
+  },
+  {
+    "german": "Türke",
+    "gender": "der",
+    "ipa": "[ˈtʏʁkə]",
+    "cn": "土耳其人",
+    "en": "Turk [tɜːk]",
+    "single": "der Türke [deːɐ̯ ˈtʏʁkə]",
+    "plural": "die Türken [diː ˈtʏʁkn̩]"
+  },
+  {
+    "german": "Türkei",
+    "gender": "die",
+    "ipa": "[tʏʁˈkaɪ̯]",
+    "cn": "土耳其",
+    "en": "Turkey [ˈtɜːki]",
+    "single": "die Türkei [diː tʏʁˈkaɪ̯]",
+    "plural": "-"
+  },
+  {
+    "german": "Türkisch",
+    "gender": "das",
+    "ipa": "[ˈtʏʁkɪʃ]",
+    "cn": "土耳其语",
+    "en": "Turkish [ˈtɜːkɪʃ]",
+    "single": "das Türkisch [das ˈtʏʁkɪʃ]",
+    "plural": "-"
+  },
+  {
+    "german": "Uhr",
+    "gender": "die",
+    "ipa": "[uːɐ̯]",
+    "cn": "钟；表；点（时间）",
+    "en": "clock [klɒk]; watch [wɒtʃ]; o'clock [əˈklɒk]",
+    "single": "die Uhr [diː uːɐ̯]",
+    "plural": "die Uhren [diː ˈuːʁən]"
+  },
+  {
+    "german": "Ukraine",
+    "gender": "die",
+    "ipa": "[uˈkʁaɪ̯nə]",
+    "cn": "乌克兰",
+    "en": "Ukraine [juːˈkreɪn]",
+    "single": "die Ukraine [diː uˈkʁaɪ̯nə]",
+    "plural": "-"
+  },
+  {
+    "german": "Umzug",
+    "gender": "der",
+    "ipa": "[ˈʊmt͡suːk]",
+    "cn": "搬家；搬迁",
+    "en": "move [muːv]; relocation [ˌriːləʊˈkeɪʃn]",
+    "single": "der Umzug [deːɐ̯ ˈʊmt͡suːk]",
+    "plural": "die Umzüge [diː ˈʊmt͡syːɡə]"
+  },
+  {
+    "german": "Umzugskarton",
+    "gender": "der",
+    "ipa": "[ˈʊmt͡suːkskaʁtɔn]",
+    "cn": "搬家纸箱",
+    "en": "moving box [ˈmuːvɪŋ bɒks]",
+    "single": "der Umzugskarton [deːɐ̯ ˈʊmt͡suːkskaʁtɔn]",
+    "plural": "die Umzugskartons [diː ˈʊmt͡suːkskaʁtɔns]"
+  },
+  {
+    "german": "Ungarn",
+    "gender": "das",
+    "ipa": "[ˈʊŋɡaʁn]",
+    "cn": "匈牙利",
+    "en": "Hungary [ˈhʌŋɡəri]",
+    "single": "das Ungarn [ˈʊŋɡaʁn]",
+    "plural": "-"
+  },
+  {
+    "german": "Universität",
+    "gender": "die",
+    "ipa": "[univɛʁziˈtɛːt]",
+    "cn": "大学",
+    "en": "university [ˌjuːnɪˈvɜːsəti]",
+    "single": "die Universität [diː univɛʁziˈtɛːt]",
+    "plural": "die Universitäten [diː univɛʁziˈtɛːtn̩]"
+  },
+  {
+    "german": "Unterricht",
+    "gender": "der",
+    "ipa": "[ˈʊntɐʁɪçt]",
+    "cn": "课；课堂教学",
+    "en": "lesson [ˈlesn]; teaching [ˈtiːtʃɪŋ]",
+    "single": "der Unterricht [deːɐ̯ ˈʊntɐʁɪçt]",
+    "plural": "-"
+  },
+  {
+    "german": "USA",
+    "gender": "die",
+    "ipa": "[ˌuːʔɛsˈʔaː]",
+    "cn": "美国",
+    "en": "USA [ˌjuːesˈeɪ]",
+    "single": "die USA [diː ˌuːʔɛsˈʔaː]",
+    "plural": "die USA [diː ˌuːʔɛsˈʔaː]"
+  },
+  {
+    "german": "Variante",
+    "gender": "die",
+    "ipa": "[vaʁiˈantə]",
+    "cn": "变体；变式",
+    "en": "variant [ˈveəriənt]; variation [ˌveəriˈeɪʃn]",
+    "single": "die Variante [diː vaʁiˈantə]",
+    "plural": "die Varianten [diː vaʁiˈantən]"
+  },
+  {
+    "german": "Venedig",
+    "gender": "das",
+    "ipa": "[ˈveːnədɪç]",
+    "cn": "威尼斯",
+    "en": "Venice [ˈvenɪs]",
+    "single": "das Venedig [das ˈveːnədɪç]",
+    "plural": "-"
+  },
+  {
+    "german": "Verabschiedung",
+    "gender": "die",
+    "ipa": "[fɛɐ̯ˈapʃiːdʊŋ]",
+    "cn": "告别；道别",
+    "en": "farewell [ˌfeəˈwel]; goodbye [ˌɡʊdˈbaɪ]",
+    "single": "die Verabschiedung [diː fɛɐ̯ˈapʃiːdʊŋ]",
+    "plural": "die Verabschiedungen [diː fɛɐ̯ˈapʃiːdʊŋən]"
+  },
+  {
+    "german": "Vereinigten Arabischen Emirate",
+    "gender": "die",
+    "ipa": "-",
+    "cn": "阿拉伯联合酋长国",
+    "en": "United Arab Emirates [juˈnaɪtɪd ˈærəb ˈemɪrəts]",
+    "single": "die Vereinigten Arabischen Emirate [diː fɛɐ̯ˈaɪ̯nɪçtn̩ aˈʁaːbɪʃn̩ emiˈʁaːtə]",
+    "plural": "die Vereinigten Arabischen Emirate [diː fɛɐ̯ˈaɪ̯nɪçtn̩ aˈʁaːbɪʃn̩ emiˈʁaːtə]"
+  },
+  {
+    "german": "Verlag",
+    "gender": "der",
+    "ipa": "[fɛɐ̯ˈlaːk]",
+    "cn": "出版社",
+    "en": "publishing house [ˈpʌblɪʃɪŋ haʊs]; publisher [ˈpʌblɪʃə]",
+    "single": "der Verlag [deːɐ̯ fɛɐ̯ˈlaːk]",
+    "plural": "die Verlage [diː fɛɐ̯ˈlaːɡə]"
+  },
+  {
+    "german": "Verspätung",
+    "gender": "die",
+    "ipa": "[fɛɐ̯ˈʃpɛːtʊŋ]",
+    "cn": "迟到；晚点；延误",
+    "en": "delay [dɪˈleɪ]; lateness [ˈleɪtnəs]",
+    "single": "die Verspätung [diː fɛɐ̯ˈʃpɛːtʊŋ]",
+    "plural": "die Verspätungen [diː fɛɐ̯ˈʃpɛːtʊŋən]"
+  },
+  {
+    "german": "Video",
+    "gender": "das",
+    "ipa": "[ˈviːdeo]",
+    "cn": "视频；录像",
+    "en": "video [ˈvɪdiəʊ]",
+    "single": "das Video [das ˈviːdeo]",
+    "plural": "die Videos [diː ˈviːdeos]"
+  },
+  {
+    "german": "Viertel",
+    "gender": "das",
+    "ipa": "[ˈfɪʁtl̩]",
+    "cn": "四分之一；一刻钟",
+    "en": "quarter [ˈkwɔːtə]",
+    "single": "das Viertel [das ˈfɪʁtl̩]",
+    "plural": "die Viertel [diː ˈfɪʁtl̩]"
+  },
+  {
+    "german": "Vietnam",
+    "gender": "das",
+    "ipa": "[ˌviɛtˈnaːm]",
+    "cn": "越南",
+    "en": "Vietnam [ˌvjetˈnæm]",
+    "single": "das Vietnam [ˌviɛtˈnaːm]",
+    "plural": "-"
+  },
+  {
+    "german": "Violine",
+    "gender": "die",
+    "ipa": "[vi̯oˈliːnə]",
+    "cn": "小提琴",
+    "en": "violin [ˌvaɪəˈlɪn]",
+    "single": "die Violine [diː vi̯oˈliːnə]",
+    "plural": "die Violinen [diː vi̯oˈliːnən]"
+  },
+  {
+    "german": "Vokal",
+    "gender": "der",
+    "ipa": "[voˈkaːl]",
+    "cn": "元音",
+    "en": "vowel [ˈvaʊəl]",
+    "single": "der Vokal [deːɐ̯ voˈkaːl]",
+    "plural": "die Vokale [diː voˈkaːlə]"
+  },
+  {
+    "german": "Volkshochschule",
+    "gender": "die",
+    "ipa": "[ˈfɔlkshoːxʃuːlə]",
+    "cn": "成人业余大学",
+    "en": "adult education centre [ˈædʌlt ˌedʒuˈkeɪʃn ˈsentə]",
+    "single": "die Volkshochschule [diː ˈfɔlkshoːxʃuːlə]",
+    "plural": "die Volkshochschulen [diː ˈfɔlkshoːxʃuːlən]"
+  },
+  {
+    "german": "Volksrepublik",
+    "gender": "die",
+    "ipa": "[ˈfɔlksʁepuˌbliːk]",
+    "cn": "人民共和国",
+    "en": "people's republic [ˈpiːplz rɪˈpʌblɪk]",
+    "single": "die Volksrepublik [diː ˈfɔlksʁepuˌbliːk]",
+    "plural": "die Volksrepubliken [diː ˈfɔlksʁepuˌbliːkn̩]"
+  },
+  {
+    "german": "Vormittag",
+    "gender": "der",
+    "ipa": "[ˈfoːɐ̯mɪtaːk]",
+    "cn": "上午",
+    "en": "morning [ˈmɔːnɪŋ]; late morning [leɪt ˈmɔːnɪŋ]",
+    "single": "der Vormittag [deːɐ̯ ˈfoːɐ̯mɪtaːk]",
+    "plural": "die Vormittage [diː ˈfoːɐ̯mɪtaːɡə]"
+  },
+  {
+    "german": "Vorname",
+    "gender": "der",
+    "ipa": "[ˈfoːɐ̯ˌnaːmə]",
+    "cn": "名；名字",
+    "en": "first name [fɜːst neɪm]",
+    "single": "der Vorname [deːɐ̯ ˈfoːɐ̯ˌnaːmə]",
+    "plural": "die Vornamen [diː ˈfoːɐ̯ˌnaːmən]"
+  },
+  {
+    "german": "Vorwahl",
+    "gender": "die",
+    "ipa": "[ˈfoːɐ̯vaːl]",
+    "cn": "区号",
+    "en": "area code [ˈeəriə kəʊd]",
+    "single": "die Vorwahl [diː ˈfoːɐ̯vaːl]",
+    "plural": "die Vorwahlen [diː ˈfoːɐ̯vaːlən]"
+  },
+  {
+    "german": "Waschbecken",
+    "gender": "das",
+    "ipa": "[ˈvaʃbɛkən]",
+    "cn": "洗脸盆",
+    "en": "washbasin [ˈwɒʃbeɪsn]; sink [sɪŋk]",
+    "single": "das Waschbecken [das ˈvaʃbɛkən]",
+    "plural": "die Waschbecken [diː ˈvaʃbɛkən]"
+  },
+  {
+    "german": "Waschmaschine",
+    "gender": "die",
+    "ipa": "[ˈvaʃmaʃiːnə]",
+    "cn": "洗衣机",
+    "en": "washing machine [ˈwɒʃɪŋ məˈʃiːn]",
+    "single": "die Waschmaschine [diː ˈvaʃmaʃiːnə]",
+    "plural": "die Waschmaschinen [diː ˈvaʃmaʃiːnən]"
+  },
+  {
+    "german": "Wasser",
+    "gender": "das",
+    "ipa": "[ˈvasɐ]",
+    "cn": "水",
+    "en": "water [ˈwɔːtə]",
+    "single": "das Wasser [das ˈvasɐ]",
+    "plural": "die Wasser [diː ˈvasɐ]"
+  },
+  {
+    "german": "Weimar",
+    "gender": "das",
+    "ipa": "[ˈvaɪ̯maʁ]",
+    "cn": "魏玛",
+    "en": "Weimar [ˈvaɪmɑː]",
+    "single": "das Weimar [das ˈvaɪ̯maʁ]",
+    "plural": "-"
+  },
+  {
+    "german": "Wein",
+    "gender": "der",
+    "ipa": "[vaɪ̯n]",
+    "cn": "葡萄酒",
+    "en": "wine [waɪn]",
+    "single": "der Wein [deːɐ̯ vaɪ̯n]",
+    "plural": "die Weine [diː ˈvaɪ̯nə]"
+  },
+  {
+    "german": "Weißwein",
+    "gender": "der",
+    "ipa": "[ˈvaɪ̯svaɪ̯n]",
+    "cn": "白葡萄酒",
+    "en": "white wine [waɪt waɪn]",
+    "single": "der Weißwein [deːɐ̯ ˈvaɪ̯svaɪ̯n]",
+    "plural": "die Weißweine [diː ˈvaɪ̯svaɪ̯nə]"
+  },
+  {
+    "german": "Weltmeister",
+    "gender": "der",
+    "ipa": "[ˈvɛltmaɪ̯stɐ]",
+    "cn": "世界冠军",
+    "en": "world champion [wɜːld ˈtʃæmpiən]",
+    "single": "der Weltmeister [deːɐ̯ ˈvɛltmaɪ̯stɐ]",
+    "plural": "die Weltmeister [diː ˈvɛltmaɪ̯stɐ]"
+  },
+  {
+    "german": "Weltmeisterin",
+    "gender": "die",
+    "ipa": "[ˈvɛltmaɪ̯stəʁɪn]",
+    "cn": "女世界冠军",
+    "en": "world champion [wɜːld ˈtʃæmpiən]",
+    "single": "die Weltmeisterin [diː ˈvɛltmaɪ̯stəʁɪn]",
+    "plural": "die Weltmeisterinnen [diː ˈvɛltmaɪ̯stəʁɪnən]"
+  },
+  {
+    "german": "West",
+    "gender": "der",
+    "ipa": "[vɛst]",
+    "cn": "西；西部",
+    "en": "west [west]",
+    "single": "der West [deːɐ̯ vɛst]",
+    "plural": "-"
+  },
+  {
+    "german": "Westafrika",
+    "gender": "das",
+    "ipa": "[vɛstˈʔaːfʁika]",
+    "cn": "西非",
+    "en": "West Africa [west ˈæfrɪkə]",
+    "single": "das Westafrika [das vɛstˈʔaːfʁika]",
+    "plural": "-"
+  },
+  {
+    "german": "Westen",
+    "gender": "der",
+    "ipa": "[ˈvɛstn̩]",
+    "cn": "西方",
+    "en": "west [west]",
+    "single": "der Westen [deːɐ ˈvɛstn̩]",
+    "plural": "-"
+  },
+  {
+    "german": "WG",
+    "gender": "die",
+    "ipa": "[veːˈɡeː]",
+    "cn": "合租公寓",
+    "en": "flat share [flæt ʃeə]",
+    "single": "die WG [diː veːˈɡeː]",
+    "plural": "die WGs [diː veːˈɡeːs]"
+  },
+  {
+    "german": "Whiteboard",
+    "gender": "das",
+    "ipa": "[ˈvaɪ̯tbɔːɐ̯t]",
+    "cn": "白板",
+    "en": "whiteboard [ˈwaɪtbɔːd]",
+    "single": "das Whiteboard [das ˈvaɪ̯tbɔːɐ̯t]",
+    "plural": "die Whiteboards [diː ˈvaɪ̯tbɔːɐ̯ts]"
+  },
+  {
+    "german": "Wiedersehen",
+    "gender": "das",
+    "ipa": "[ˈviːdɐzeːən]",
+    "cn": "再见；重逢",
+    "en": "goodbye [ˌɡʊdˈbaɪ]; reunion [riːˈjuːniən]",
+    "single": "das Wiedersehen [das ˈviːdɐzeːən]",
+    "plural": "die Wiedersehen [diː ˈviːdɐzeːən]"
+  },
+  {
+    "german": "Wien",
+    "gender": "das",
+    "ipa": "[viːn]",
+    "cn": "维也纳",
+    "en": "Vienna [viˈenə]",
+    "single": "das Wien [viːn]",
+    "plural": "-"
+  },
+  {
+    "german": "Woche",
+    "gender": "die",
+    "ipa": "[ˈvɔxə]",
+    "cn": "星期；周",
+    "en": "week [wiːk]",
+    "single": "die Woche [diː ˈvɔxə]",
+    "plural": "die Wochen [diː ˈvɔxən]"
+  },
+  {
+    "german": "Wochenende",
+    "gender": "das",
+    "ipa": "[ˈvɔxənˌɛndə]",
+    "cn": "周末",
+    "en": "weekend [ˌwiːkˈend]",
+    "single": "das Wochenende [das ˈvɔxənˌɛndə]",
+    "plural": "die Wochenenden [diː ˈvɔxənˌɛndən]"
+  },
+  {
+    "german": "Wohngemeinschaft",
+    "gender": "die",
+    "ipa": "[ˈvoːnɡəˌmaɪ̯nʃaft]",
+    "cn": "合租公寓；合住团体",
+    "en": "flat share [flæt ʃeə]; shared apartment [ʃeəd əˈpɑːtmənt]",
+    "single": "die Wohngemeinschaft [diː ˈvoːnɡəˌmaɪ̯nʃaft]",
+    "plural": "die Wohngemeinschaften [diː ˈvoːnɡəˌmaɪ̯nʃaftn̩]"
+  },
+  {
+    "german": "Wohnheim",
+    "gender": "das",
+    "ipa": "[ˈvɔnhaɪm]",
+    "cn": "（集体）宿舍",
+    "en": "hall of residence [hɔːl ɒv ˈrezɪdəns]; hostel [ˈhɒstl]",
+    "single": "das Wohnheim [das ˈvɔnhaɪm]",
+    "plural": "die Wohnheime [diː ˈvɔnhaɪmə]"
+  },
+  {
+    "german": "Wohnküche",
+    "gender": "die",
+    "ipa": "[ˈvɔnkʏçə]",
+    "cn": "起居室兼厨房",
+    "en": "kitchen-living room [ˈkɪtʃɪn ˈlɪvɪŋ ruːm]",
+    "single": "die Wohnküche [diː ˈvɔnkʏçə]",
+    "plural": "die Wohnküchen [diː ˈvɔnkʏçən]"
+  },
+  {
+    "german": "Wohnung",
+    "gender": "die",
+    "ipa": "[ˈvɔnʊŋ]",
+    "cn": "公寓；住宅",
+    "en": "flat [flæt]; apartment [əˈpɑːtmənt]",
+    "single": "die Wohnung [diː ˈvɔnʊŋ]",
+    "plural": "die Wohnungen [diː ˈvɔnʊŋən]"
+  },
+  {
+    "german": "Wohnzimmer",
+    "gender": "das",
+    "ipa": "[ˈvɔnt͡sɪmɐ]",
+    "cn": "客厅；起居室",
+    "en": "living room [ˈlɪvɪŋ ruːm]",
+    "single": "das Wohnzimmer [das ˈvɔnt͡sɪmɐ]",
+    "plural": "die Wohnzimmer [diː ˈvɔnt͡sɪmɐ]"
+  },
+  {
+    "german": "Wohnzimmerschrank",
+    "gender": "der",
+    "ipa": "[ˈvɔnt͡sɪmɐʃʁaŋk]",
+    "cn": "客厅柜",
+    "en": "living room cabinet [ˈlɪvɪŋ ruːm ˈkæbɪnət]",
+    "single": "der Wohnzimmerschrank [deːɐ̯ ˈvɔnt͡sɪmɐʃʁaŋk]",
+    "plural": "die Wohnzimmerschränke [diː ˈvɔnt͡sɪmɐʃʁɛŋkə]"
+  },
+  {
+    "german": "Wort",
+    "gender": "das",
+    "ipa": "[vɔʁt]",
+    "cn": "词；单词",
+    "en": "word [wɜːd]",
+    "single": "das Wort [das vɔʁt]",
+    "plural": "die Wörter [diː ˈvœʁtɐ]"
+  },
+  {
+    "german": "Wörterbuch",
+    "gender": "das",
+    "ipa": "[ˈvœʁtɐbuːx]",
+    "cn": "词典",
+    "en": "dictionary [ˈdɪkʃənri]",
+    "single": "das Wörterbuch [das ˈvœʁtɐbuːx]",
+    "plural": "die Wörterbücher [diː ˈvœʁtɐˌbyːçɐ]"
+  },
+  {
+    "german": "Yoruba",
+    "gender": "das",
+    "ipa": "[ˈjɔːʁuba]",
+    "cn": "约鲁巴语",
+    "en": "Yoruba [ˈjɒrʊbə]",
+    "single": "das Yoruba [das ˈjɔːʁuba]",
+    "plural": "-"
+  },
+  {
+    "german": "Zahlungsmittel",
+    "gender": "das",
+    "ipa": "[ˈt͡saːlʊŋsmɪtl̩]",
+    "cn": "支付手段",
+    "en": "means of payment [miːnz ɒv ˈpeɪmənt]",
+    "single": "das Zahlungsmittel [das ˈt͡saːlʊŋsmɪtl̩]",
+    "plural": "die Zahlungsmittel [diː ˈt͡saːlʊŋsmɪtl̩]"
+  },
+  {
+    "german": "Zahnarzt",
+    "gender": "der",
+    "ipa": "[ˈtsaːnʔaʁt͡st]",
+    "cn": "牙医",
+    "en": "dentist [ˈdentɪst]",
+    "single": "der Zahnarzt [deːɐ̯ ˈtsaːnʔaʁt͡st]",
+    "plural": "die Zahnärzte [diː ˈtsaːnʔɛʁt͡stə]"
+  },
+  {
+    "german": "Zeitungscollage",
+    "gender": "die",
+    "ipa": "[ˈt͡saɪ̯tʊŋsˌkɔlaːʒə]",
+    "cn": "报纸拼贴",
+    "en": "newspaper collage [ˈnjuːzpeɪpə kəˈlɑːʒ]",
+    "single": "die Zeitungscollage [diː ˈt͡saɪ̯tʊŋsˌkɔlaːʒə]",
+    "plural": "die Zeitungscollagen [diː ˈt͡saɪ̯tʊŋsˌkɔlaːʒn̩]"
+  },
+  {
+    "german": "Zentralafrikanische Republik",
+    "gender": "die",
+    "ipa": "-",
+    "cn": "中非共和国",
+    "en": "Central African Republic [ˈsentrəl ˈæfrɪkən rɪˈpʌblɪk]",
+    "single": "die Zentralafrikanische Republik [diː t͡sɛnˈtʁaːlʔaːfʁikaːnɪʃə ʁepuˌbliːk]",
+    "plural": "-"
+  },
+  {
+    "german": "Zentrum",
+    "gender": "das",
+    "ipa": "[ˈt͡sɛntʁʊm]",
+    "cn": "中心；市中心",
+    "en": "centre [ˈsentə]; city centre [ˈsɪti ˈsentə]",
+    "single": "das Zentrum [das ˈt͡sɛntʁʊm]",
+    "plural": "die Zentren [diː ˈt͡sɛntʁən]"
+  },
+  {
+    "german": "Zentrum Paul Klee",
+    "gender": "das",
+    "ipa": "[ˈt͡sɛntʁʊm paʊ̯l kleː]",
+    "cn": "保罗·克利中心",
+    "en": "Zentrum Paul Klee [ˈtsɛntrʊm paʊl kleɪ]",
+    "single": "das Zentrum Paul Klee [das ˈt͡sɛntʁʊm paʊ̯l kleː]",
+    "plural": "-"
+  },
+  {
+    "german": "Zimmer",
+    "gender": "das",
+    "ipa": "[ˈt͡sɪmɐ]",
+    "cn": "房间",
+    "en": "room [ruːm]",
+    "single": "das Zimmer [das ˈt͡sɪmɐ]",
+    "plural": "die Zimmer [diː ˈt͡sɪmɐ]"
+  },
+  {
+    "german": "Zucker",
+    "gender": "der",
+    "ipa": "[ˈt͡sʊkɐ]",
+    "cn": "糖",
+    "en": "sugar [ˈʃʊɡə]",
+    "single": "der Zucker [deːɐ̯ ˈt͡sʊkɐ]",
+    "plural": "-"
+  },
+  {
+    "german": "Zweifel",
+    "gender": "der",
+    "ipa": "[ˈt͡svaɪ̯fl̩]",
+    "cn": "怀疑；疑问",
+    "en": "doubt [daʊt]",
+    "single": "der Zweifel [deːɐ̯ ˈt͡svaɪ̯fl̩]",
+    "plural": "die Zweifel [diː ˈt͡svaɪ̯fl̩]"
+  },
+  {
+    "german": "Zypern",
+    "gender": "das",
+    "ipa": "[ˈtsyːpɐn]",
+    "cn": "塞浦路斯",
+    "en": "Cyprus [ˈsaɪprəs]",
+    "single": "das Zypern [ˈtsyːpɐn]",
+    "plural": "-"
+  },
+  {
+    "german": "Zürich",
+    "gender": "das",
+    "ipa": "[ˈt͡syːʁɪç]",
+    "cn": "苏黎世",
+    "en": "Zurich [ˈzjʊərɪk]",
+    "single": "das Zürich [das ˈt͡syːʁɪç]",
+    "plural": "-"
+  },
+  {
+    "german": "Öffnungszeiten",
+    "gender": "die",
+    "ipa": "[ˈœfnʊŋsˌtsaɪ̯tən]",
+    "cn": "营业时间；开放时间",
+    "en": "opening hours [ˈəʊpənɪŋ ˈaʊəz]",
+    "single": "die Öffnungszeit [diː ˈœfnʊŋsˌtsaɪ̯t]",
+    "plural": "die Öffnungszeiten [diː ˈœfnʊŋsˌtsaɪ̯tən]"
+  },
+  {
+    "german": "Österreich",
+    "gender": "das",
+    "ipa": "[ˈøːstɐʁaɪ̯ç]",
+    "cn": "奥地利",
+    "en": "Austria [ˈɒstriə]",
+    "single": "das Österreich [ˈøːstɐʁaɪ̯ç]",
+    "plural": "-"
+  },
+  {
+    "german": "Übung",
+    "gender": "die",
+    "ipa": "[ˈyːbʊŋ]",
+    "cn": "练习；习题",
+    "en": "exercise [ˈeksəsaɪz]; practice [ˈpræktɪs]",
+    "single": "die Übung [diː ˈyːbʊŋ]",
+    "plural": "die Übungen [diː ˈyːbʊŋən]"
+  }
+]

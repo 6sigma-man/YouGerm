@@ -1,0 +1,470 @@
+[
+  {
+    "word": "Adresse",
+    "gender": "die",
+    "zh": "地址；住址",
+    "en": "address [əˈdʁɛs]"
+  },
+  {
+    "word": "Aerobic",
+    "gender": "das",
+    "zh": "有氧运动",
+    "en": "aerobics [ɛˈʁoːbɪks]"
+  },
+  {
+    "word": "Agentin",
+    "gender": "die",
+    "zh": "女代理人；女客服",
+    "en": "agent [ˈeɪdʒənt]"
+  },
+  {
+    "word": "Agentur",
+    "gender": "die",
+    "zh": "代理机构；局",
+    "en": "agency [ˈeɪdʒənsi]"
+  },
+  {
+    "word": "Animateure",
+    "gender": "die",
+    "zh": "娱乐教练；动画师（复数）",
+    "en": "animators [ˈænɪmeɪtəz]"
+  },
+  {
+    "word": "Arbeitsagentur",
+    "gender": "die",
+    "zh": "劳动局；职业介绍所",
+    "en": "employment agency [ɪmˈplɔɪmənt ˈeɪdʒənsi]"
+  },
+  {
+    "word": "Arbeitslose",
+    "gender": "die",
+    "zh": "失业者（复数）",
+    "en": "unemployed people [ˌʌnɪmˈplɔɪd ˈpiːpl̩]"
+  },
+  {
+    "word": "Arbeitslosigkeit",
+    "gender": "die",
+    "zh": "失业",
+    "en": "unemployment [ˌʌnɪmˈplɔɪmənt]"
+  },
+  {
+    "word": "Arbeitsplatz",
+    "gender": "der",
+    "zh": "工作岗位；工作地点",
+    "en": "workplace [ˈwɜːkpleɪs]; job [dʒɒb]"
+  },
+  {
+    "word": "Ausbildungen",
+    "gender": "die",
+    "zh": "培训；职业教育（复数）",
+    "en": "trainings [ˈtʁɛːnɪŋs]; educations [ˌɛdjuˈkeɪʃn̩z]"
+  },
+  {
+    "word": "Berufe",
+    "gender": "die",
+    "zh": "职业（复数）",
+    "en": "professions [pʁofɛsi̯oːnən]"
+  },
+  {
+    "word": "Berufsinformationszentren",
+    "gender": "die",
+    "zh": "职业信息中心（复数）",
+    "en": "career information centers [kəˈʁɪə ɪnfəˈmeɪʃn̩ ˈsɛntəz]"
+  },
+  {
+    "word": "Berufstätigen",
+    "gender": "die",
+    "zh": "职场人士；在职人员（复数）",
+    "en": "employed people [ɪmˈplɔɪd ˈpiːpl̩]"
+  },
+  {
+    "word": "Bundesagentur",
+    "gender": "die",
+    "zh": "联邦局（特指联邦劳动局）",
+    "en": "federal agency [ˈfɛdəʁəl ˈeɪdʒənsi]"
+  },
+  {
+    "word": "Call",
+    "gender": "der",
+    "zh": "呼叫；电话（英语外来词）",
+    "en": "call [kɔːl]"
+  },
+  {
+    "word": "Center",
+    "gender": "das",
+    "zh": "中心（英语外来词）",
+    "en": "center [ˈsɛntə]"
+  },
+  {
+    "word": "Chefin",
+    "gender": "die",
+    "zh": "女老板；女上司",
+    "en": "boss [bɒs]"
+  },
+  {
+    "word": "Computerprogramme",
+    "gender": "die",
+    "zh": "电脑程序（复数）",
+    "en": "computer programs [kəmˈpjuːtə ˈpʁoʊɡʁæmz]"
+  },
+  {
+    "word": "Fabrik",
+    "gender": "die",
+    "zh": "工厂",
+    "en": "factory [ˈfæktəʁi]"
+  },
+  {
+    "word": "Fitnesskaufmann",
+    "gender": "der",
+    "zh": "健身商务人员",
+    "en": "fitness businessman [ˈfɪtnəs ˈbɪznəsmæn]"
+  },
+  {
+    "word": "Florist",
+    "gender": "der",
+    "zh": "花店男老板；男花艺师",
+    "en": "florist [ˈflɒʁɪst]"
+  },
+  {
+    "word": "Floristin",
+    "gender": "die",
+    "zh": "花店女老板；女花艺师",
+    "en": "florist [ˈflɒʁɪst]"
+  },
+  {
+    "word": "Flugtickets",
+    "gender": "die",
+    "zh": "机票（复数）",
+    "en": "flight tickets [flaɪt ˈtɪkɪts]"
+  },
+  {
+    "word": "Flugzeiten",
+    "gender": "die",
+    "zh": "航班时间（复数）",
+    "en": "flight times [flaɪt taɪmz]"
+  },
+  {
+    "word": "Friseur",
+    "gender": "der",
+    "zh": "理发师",
+    "en": "hairdresser [ˈheədʁɛsə]"
+  },
+  {
+    "word": "Friseurin",
+    "gender": "die",
+    "zh": "女理发师",
+    "en": "hairdresser [ˈheədʁɛsə]"
+  },
+  {
+    "word": "Friseursalon",
+    "gender": "der",
+    "zh": "理发店",
+    "en": "hair salon [heə ˈsælɒn]"
+  },
+  {
+    "word": "Fußballtraining",
+    "gender": "das",
+    "zh": "足球训练",
+    "en": "football training [ˈfʊtbɔːl ˈtʁeɪnɪŋ]"
+  },
+  {
+    "word": "Haare",
+    "gender": "die",
+    "zh": "头发（复数）",
+    "en": "hair [heə]"
+  },
+  {
+    "word": "Handynummer",
+    "gender": "die",
+    "zh": "手机号码",
+    "en": "mobile number [ˈmoʊbəl ˈnʌmbə]"
+  },
+  {
+    "word": "Hausmann",
+    "gender": "der",
+    "zh": "全职家庭主夫",
+    "en": "househusband [ˈhaʊshʌzbənd]"
+  },
+  {
+    "word": "Heizung",
+    "gender": "die",
+    "zh": "暖气；供暖设备",
+    "en": "heating [ˈhiːtɪŋ]"
+  },
+  {
+    "word": "Honig",
+    "gender": "der",
+    "zh": "蜂蜜",
+    "en": "honey [ˈhʌni]"
+  },
+  {
+    "word": "Händen",
+    "gender": "die",
+    "zh": "手（复数第三格）",
+    "en": "hands [hændz]"
+  },
+  {
+    "word": "Informationen",
+    "gender": "die",
+    "zh": "信息（复数）",
+    "en": "information [ɪnfəˈmeɪʃn̩]"
+  },
+  {
+    "word": "Israel",
+    "gender": "das",
+    "zh": "以色列",
+    "en": "Israel [ˈɪzreɪl]"
+  },
+  {
+    "word": "Junge",
+    "gender": "der",
+    "zh": "男孩",
+    "en": "boy [bɔɪ]"
+  },
+  {
+    "word": "Kartoffeln",
+    "gender": "die",
+    "zh": "土豆（复数）",
+    "en": "potatoes [pəˈteɪtəʊz]"
+  },
+  {
+    "word": "Kindergarten",
+    "gender": "der",
+    "zh": "幼儿园",
+    "en": "kindergarten [ˈkɪndəɡɑːtn̩]"
+  },
+  {
+    "word": "Klasse",
+    "gender": "die",
+    "zh": "班级；年级；等级",
+    "en": "class [klɑːs]; grade [ɡreɪd]"
+  },
+  {
+    "word": "Klassenzimmer",
+    "gender": "das",
+    "zh": "教室",
+    "en": "classroom [ˈklɑːsruːm]"
+  },
+  {
+    "word": "Kleider",
+    "gender": "die",
+    "zh": "衣服（复数）；连衣裙（复数）",
+    "en": "clothes [kləʊðz]; dresses [ˈdresɪz]"
+  },
+  {
+    "word": "Kollege",
+    "gender": "der",
+    "zh": "同事；同行",
+    "en": "colleague [ˈkɒliːɡ]"
+  },
+  {
+    "word": "Komma",
+    "gender": "das",
+    "zh": "逗号",
+    "en": "comma [ˈkɒmə]"
+  },
+  {
+    "word": "Krankenkasse",
+    "gender": "die",
+    "zh": "医疗保险公司；医保机构",
+    "en": "health insurance company [hɛlθ ɪnˈʃʊəʁəns ˈkʌmpəni]"
+  },
+  {
+    "word": "Krankenschwester",
+    "gender": "die",
+    "zh": "女护士",
+    "en": "nurse [nɜːs]"
+  },
+  {
+    "word": "Kugelschreiber",
+    "gender": "der",
+    "zh": "圆珠笔",
+    "en": "ballpoint pen [ˈbɔːlpɔɪnt pen]"
+  },
+  {
+    "word": "Kurse",
+    "gender": "die",
+    "zh": "课程（复数）",
+    "en": "courses [ˈkɔːsɪz]"
+  },
+  {
+    "word": "Kälte",
+    "gender": "die",
+    "zh": "寒冷",
+    "en": "cold [kəʊld]; coldness [ˈkəʊldnəs]"
+  },
+  {
+    "word": "Liter",
+    "gender": "der",
+    "zh": "升（容量单位）",
+    "en": "litre [ˈliːtə]; liter [ˈliːtə]"
+  },
+  {
+    "word": "Mitglieder",
+    "gender": "die",
+    "zh": "成员；会员（复数）",
+    "en": "members [ˈmɛmbəz]"
+  },
+  {
+    "word": "Monate",
+    "gender": "die",
+    "zh": "月；月份（复数）",
+    "en": "months [mʌnθs]"
+  },
+  {
+    "word": "Patienten",
+    "gender": "die",
+    "zh": "病人（复数）",
+    "en": "patients [ˈpeɪʃnts]"
+  },
+  {
+    "word": "Pausen",
+    "gender": "die",
+    "zh": "休息；停顿（复数）",
+    "en": "breaks [bʁeɪks]"
+  },
+  {
+    "word": "Programm",
+    "gender": "das",
+    "zh": "程序；节目",
+    "en": "program [ˈpʁoʊɡʁæm]"
+  },
+  {
+    "word": "Programmierer",
+    "gender": "der",
+    "zh": "男程序员",
+    "en": "programmer [ˈpʁoʊɡʁæmə]"
+  },
+  {
+    "word": "Programmiererin",
+    "gender": "die",
+    "zh": "女程序员",
+    "en": "programmer [ˈpʁoʊɡʁæmə]"
+  },
+  {
+    "word": "Projektleitung",
+    "gender": "die",
+    "zh": "项目管理；项目负责人",
+    "en": "project management [ˈpʁɒdʒɛkt ˈmænɪdʒmənt]"
+  },
+  {
+    "word": "Schere",
+    "gender": "die",
+    "zh": "剪刀",
+    "en": "scissors [ˈsɪzəz]"
+  },
+  {
+    "word": "Schuhe",
+    "gender": "die",
+    "zh": "鞋（复数）",
+    "en": "shoes [ʃuːz]"
+  },
+  {
+    "word": "Schuhgeschäft",
+    "gender": "das",
+    "zh": "鞋店",
+    "en": "shoe shop [ʃuː ʃɒp]"
+  },
+  {
+    "word": "Schülerinnen",
+    "gender": "die",
+    "zh": "女学生（复数）",
+    "en": "female students [ˈfiːmeɪl ˈstjuːdənts]"
+  },
+  {
+    "word": "Sekretär",
+    "gender": "der",
+    "zh": "男秘书",
+    "en": "secretary [ˈsɛkʁətʁi]"
+  },
+  {
+    "word": "Soft",
+    "gender": "das",
+    "zh": "柔软的（常作构词成分，如 Software）",
+    "en": "soft [sɒft]"
+  },
+  {
+    "word": "Sportclub",
+    "gender": "der",
+    "zh": "体育俱乐部",
+    "en": "sports club [spɔːts klʌb]"
+  },
+  {
+    "word": "Sportgeräte",
+    "gender": "die",
+    "zh": "运动器材（复数）",
+    "en": "sports equipment [spɔːts ɪˈkwɪpmənt]"
+  },
+  {
+    "word": "Sportkurse",
+    "gender": "die",
+    "zh": "体育课程（复数）",
+    "en": "sports courses [spɔːts ˈkɔːsɪz]"
+  },
+  {
+    "word": "Straße",
+    "gender": "die",
+    "zh": "街道",
+    "en": "street [stʁiːt]"
+  },
+  {
+    "word": "Taxifahrer",
+    "gender": "der",
+    "zh": "出租车男司机",
+    "en": "taxi driver [ˈtæksi ˈdʁaɪvə]"
+  },
+  {
+    "word": "Taxifahrerin",
+    "gender": "die",
+    "zh": "出租车女司机",
+    "en": "taxi driver [ˈtæksi ˈdʁaɪvə]"
+  },
+  {
+    "word": "Team",
+    "gender": "das",
+    "zh": "团队",
+    "en": "team [tiːm]"
+  },
+  {
+    "word": "Tickets",
+    "gender": "die",
+    "zh": "票；入场券（复数）",
+    "en": "tickets [ˈtɪkɪts]"
+  },
+  {
+    "word": "Trainer",
+    "gender": "der",
+    "zh": "男教练",
+    "en": "coach [koʊtʃ]"
+  },
+  {
+    "word": "Trainerin",
+    "gender": "die",
+    "zh": "女教练",
+    "en": "coach [koʊtʃ]"
+  },
+  {
+    "word": "Traumberuf",
+    "gender": "der",
+    "zh": "梦想职业",
+    "en": "dream job [dʁiːm dʒɒb]"
+  },
+  {
+    "word": "Verkäufer",
+    "gender": "der",
+    "zh": "售货员；销售员",
+    "en": "salesperson [ˈseɪlzpɜːsn̩]"
+  },
+  {
+    "word": "Werkstatt",
+    "gender": "die",
+    "zh": "车间；修理厂",
+    "en": "workshop [ˈwɜːkʃɒp]"
+  },
+  {
+    "word": "Ärztin",
+    "gender": "die",
+    "zh": "女医生",
+    "en": "doctor [ˈdɒktə]"
+  }
+]

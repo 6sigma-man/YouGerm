@@ -1,0 +1,502 @@
+@import "tailwindcss";
+@import "./theme.css";
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+/* 全局背景：清爽浅渐变 + 细点阵纹理（所有页面共用；主题经 --t-* 变量整体换质感）。
+   注意：页面根容器不能再铺不透明底色，否则会遮住纹理与 AnimalDecor 动物装饰 */
+body {
+  font-family: "Segoe UI", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  background-color: var(--t-body-bg);
+  background-image:
+    radial-gradient(circle at 1px 1px, var(--t-dot-color) 1px, transparent 0),
+    var(--t-body-grad);
+  background-size:
+    var(--t-dot-size) var(--t-dot-size),
+    100% 100%;
+  background-attachment:
+    fixed,
+    fixed;
+  color: var(--t-body-ink);
+  color-scheme: light;
+}
+
+/* 自定义组件样式置于 @layer components：低于 Tailwind 的 utilities 层，
+   这样模块卡片上的 bg-blue-600 等工具类能覆盖 .yg-card 的白底。 */
+@layer components {
+  /* 卡片通用阴影圆角；半透白底让背景纹理隐约透出 */
+  .yg-card {
+    border-radius: 16px;
+    box-shadow: var(--t-card-shadow);
+    background: var(--t-card-bg);
+    border: 1px solid var(--t-card-bd);
+    transition: box-shadow 0.18s ease, transform 0.18s ease;
+  }
+  .yg-card:hover {
+    box-shadow: var(--t-card-shadow-h);
+  }
+
+  /* 选择区搜索卡：模块/场景选择与词条检索共用同一套封闭式容器与输入样式 */
+  .yg-search-card {
+    padding: 12px 14px;
+    border: 1px solid var(--t-card-bd);
+    border-radius: 14px;
+    background: var(--t-card-bg);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  }
+  .yg-search-card + .yg-search-card {
+    margin-top: 10px;
+  }
+  .yg-search-card__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .yg-search-card__title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--t-body-ink);
+  }
+  .yg-search-card__hint {
+    margin: 0 0 9px;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #64748b;
+  }
+  .yg-search-card__toolbar {
+    display: flex;
+    gap: 8px;
+  }
+  .yg-search-card__input {
+    flex: 1;
+    min-width: 0;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #fff;
+    font-size: 13px;
+    color: #0f172a;
+    outline: none;
+  }
+  .yg-search-card__input:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.2);
+  }
+  .yg-search-card__btn {
+    flex: none;
+    padding: 8px 13px;
+    border-radius: 9px;
+    background: #2563eb;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .yg-search-card__btn:disabled {
+    opacity: 0.55;
+  }
+
+  .yg-gender-der {
+    background: var(--gender-der);
+  }
+  .yg-gender-die {
+    background: var(--gender-die);
+  }
+  .yg-gender-das {
+    background: var(--gender-das);
+  }
+
+  /* 单词卡片信息胶囊：按词性上色的浅底（der红/die蓝/das绿，与实心 .yg-gender-* 同色系、白底上对比充足） */
+  .yg-form-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.9rem;
+    border-radius: 9999px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .yg-form-pill--der {
+    background: var(--der-bg);
+    color: var(--der-fg);
+    border: 1px solid var(--der-bd);
+  }
+  .yg-form-pill--die {
+    background: var(--die-bg);
+    color: var(--die-fg);
+    border: 1px solid var(--die-bd);
+  }
+  .yg-form-pill--das {
+    background: var(--das-bg);
+    color: var(--das-fg);
+    border: 1px solid var(--das-bd);
+  }
+
+  /* 点击反馈 */
+  .yg-press:active {
+    transform: scale(0.97);
+    transition: transform 0.1s ease;
+  }
+
+  /* 首页模块卡片悬浮轻抬升 */
+  .yg-press:hover {
+    transform: translateY(-2px);
+  }
+  .yg-press:active:hover {
+    transform: scale(0.97);
+  }
+
+  /* ---------- 首页 / 功能页玻璃磁贴（阶段39 视觉通透化） ----------
+     白玻底 + 模块色柔光（--mod 由模板注入）+ 悬停掠光；取代原「实心色块墙」。
+     注意：绝不能设 overflow:hidden（会裁掉右上角待复习红点角标），
+     掠光改用 background-position 动画在圆角内移动。 */
+  .yg-tile {
+    position: relative;
+    isolation: isolate;
+    border-radius: var(--t-tile-radius);
+    border: 1px solid var(--t-tile-bd);
+    background-image: var(--t-tile-bg);
+    box-shadow: var(--t-tile-shadow);
+    backdrop-filter: blur(var(--t-tile-blur)) saturate(1.18);
+    color: var(--t-tile-ink);
+    cursor: pointer;
+    /* backwards 而非 both：让动画结束后把 transform 交还给 hover 过渡 */
+    animation: yg-tile-in 0.5s cubic-bezier(0.22, 0.9, 0.3, 1) backwards;
+    animation-delay: calc(var(--i, 0) * 45ms);
+    transition:
+      transform 0.22s cubic-bezier(0.22, 0.9, 0.3, 1),
+      box-shadow 0.22s ease,
+      border-color 0.22s ease;
+  }
+  /* 模块色染色层：低不透明度叠在玻面上（不用 color-mix，兼容旧 WebView2） */
+  .yg-tile::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    z-index: -1;
+    background:
+      radial-gradient(120% 95% at 6% -10%, var(--mod, var(--t-accent)) 0%, transparent 62%),
+      radial-gradient(85% 75% at 105% 110%, var(--mod, var(--t-accent)) 0%, transparent 68%);
+    opacity: var(--t-tile-tint);
+    pointer-events: none;
+  }
+  /* 悬停掠光（一次扫过，不改变布局与色块面积）；z-index:-1 让光在字下走，不吃字 */
+  .yg-tile::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    z-index: -1;
+    background: linear-gradient(105deg, transparent 34%, var(--t-tile-sheen) 50%, transparent 66%);
+    background-size: 240% 100%;
+    background-position: 190% 0;
+    opacity: 0;
+    transition:
+      background-position 0.85s ease,
+      opacity 0.35s ease;
+    pointer-events: none;
+  }
+  .yg-tile:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--t-tile-shadow-h);
+    border-color: var(--t-tile-bd-h);
+  }
+  .yg-tile:hover::after {
+    opacity: var(--t-tile-sheen-o);
+    background-position: -60% 0;
+  }
+  .yg-tile:active {
+    transform: translateY(-1px) scale(0.985);
+  }
+  /* 图标方块：整卡唯一实色，面积小、够醒目，不失通透 */
+  .yg-tile__icon {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: var(--t-tile-icon-radius);
+    background: var(--mod, var(--t-accent));
+    color: #fff;
+    font-size: 1.35rem;
+    line-height: 1;
+    box-shadow:
+      0 8px 18px -10px var(--mod, var(--t-accent)),
+      inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  }
+  .yg-tile__label {
+    color: var(--t-tile-ink);
+  }
+  .yg-tile__sub {
+    color: var(--t-tile-sub);
+  }
+  /* 菜单区环境光：两团主题柔光垫在磁贴背后（纯装饰,不挡点击,不参与布局） */
+  .yg-aura {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    width: min(48rem, 100%);
+    height: min(32rem, 92%);
+    border-radius: 9999px;
+    filter: blur(48px);
+    background:
+      radial-gradient(58% 62% at 26% 32%, var(--t-aura-1), transparent 72%),
+      radial-gradient(56% 58% at 74% 68%, var(--t-aura-2), transparent 74%);
+    pointer-events: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .yg-tile {
+      animation: none;
+    }
+    .yg-tile::after {
+      display: none;
+    }
+  }
+
+  /* 登录/注册品牌标题：渐变字（主题经 --t-brand-grad 换渐变） */
+  .yg-brand {
+    font-weight: 800;
+    letter-spacing: 0.01em;
+    background: var(--t-brand-grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* 胶囊按钮（返回/语言/退出等统一样式） */
+  .yg-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 9999px;
+    background: var(--t-pill-bg);
+    border: 1px solid var(--t-pill-bd);
+    color: var(--t-pill-fg);
+    font-size: 0.85rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+    transition:
+      border-color 0.15s ease,
+      color 0.15s ease,
+      background 0.15s ease,
+      box-shadow 0.15s ease;
+    cursor: pointer;
+  }
+  .yg-pill:hover {
+    border-color: var(--t-pill-h-bd);
+    color: var(--t-pill-h-fg);
+    background: var(--t-pill-h-bg);
+    box-shadow: var(--t-pill-h-shadow);
+  }
+  .yg-pill:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+
+  /* 键盘可达性（阶段38）：Tab 遍历时焦点清晰可见（鼠标点击不出框） */
+  .yg-pill:focus-visible,
+  .yg-press:focus-visible,
+  .yg-tile:focus-visible,
+  .yg-card button:focus-visible,
+  button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  /* 快捷键角标（阶段38）：选项左上角提示 1/2/3 */
+  .yg-kbd {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 4px;
+    border-radius: 5px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+    color: #fff;
+    background: rgba(15, 23, 42, 0.42);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.25);
+    pointer-events: none;
+  }
+  /* 危险/终止动作胶囊（如「结束测试」）；须写在 .yg-pill:hover 之后以覆盖默认态 */
+  .yg-pill--danger {
+    background: var(--t-pill-danger);
+    border-color: var(--t-pill-danger);
+    color: #fff;
+    box-shadow: 0 3px 10px rgba(244, 63, 94, 0.25);
+  }
+  .yg-pill--danger:hover {
+    background: var(--t-pill-danger-h);
+    border-color: var(--t-pill-danger-h);
+    color: #fff;
+    box-shadow: 0 5px 14px rgba(225, 29, 72, 0.3);
+  }
+
+  /* 并列操作按钮：固定等高 + flex-1 等宽，避免同一行里一大一小 */
+  .yg-action {
+    display: inline-flex;
+    flex: 1 1 0;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 42px;
+    padding: 0 16px;
+    border-radius: 9999px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+      background 0.15s ease,
+      border-color 0.15s ease,
+      color 0.15s ease,
+      box-shadow 0.15s ease;
+  }
+  .yg-action--primary {
+    background: var(--t-ok);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.26);
+  }
+  .yg-action--primary:hover {
+    background: var(--t-ok-strong);
+  }
+  .yg-action--ghost {
+    background: rgba(255, 255, 255, 0.92);
+    border-color: var(--t-line);
+    color: var(--t-act-ghost-fg);
+  }
+  .yg-action--ghost:hover {
+    background: var(--t-act-ghost-h-bg);
+    border-color: var(--t-act-ghost-h-bd);
+  }
+
+  /* 错题左侧错选标记：紫罗兰圆徽——与 der红/die蓝/das绿 三者均不同色，
+     在白卡片与浅背景上都有足够对比度 */
+  .yg-mistake-badge {
+    flex: none;
+    width: 26px;
+    height: 26px;
+    display: grid;
+    place-items: center;
+    border-radius: 9999px;
+    background: var(--t-badge);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 1;
+  }
+
+  /* 正确/错选 色块：中性浅背景 + 彩色边框，使词性文字颜色不与背景碰撞 */
+  .yg-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 10px;
+    border-radius: 9999px;
+    font-size: 0.8rem;
+    background: var(--t-chip-bg);
+    border: 1px solid var(--t-chip-bd);
+  }
+  .yg-chip-mark {
+    display: grid;
+    place-items: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 9999px;
+    font-weight: 700;
+    font-size: 0.7rem;
+    line-height: 1;
+    color: #ffffff;
+  }
+  .yg-chip--ok {
+    border-color: var(--t-chip-ok-bd);
+  }
+  .yg-chip--ok .yg-chip-mark {
+    background: var(--t-chip-ok-mark);
+  }
+  .yg-chip--bad {
+    border-color: var(--t-chip-bad-bd);
+  }
+  .yg-chip--bad .yg-chip-mark {
+    background: var(--t-chip-bad-mark);
+  }
+
+  /* 测试计时脉搏小圆点（尺寸加大并加外圈光晕，让“在走时”一眼可见） */
+  .yg-timer-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 9999px;
+    background: var(--t-timer);
+    box-shadow: 0 0 0 0 var(--t-timer-glow);
+    animation: yg-pulse 1s ease-in-out infinite;
+  }
+}
+
+/* 磁贴入场（错峰上浮淡入；只用于首次挂载，不影响后续交互过渡） */
+@keyframes yg-tile-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes yg-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 0 0 var(--t-timer-glow);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.7);
+    box-shadow: 0 0 0 6px rgba(59, 130, 246, 0);
+  }
+}
+
+/* ---- 结算特效（阶段45 FxStage 与各场景组件）：全局 keyframes，供 scoped 组件按名引用 ----
+   五个特效各自的位移/旋转/扫射关键帧都在场景组件的 scoped style 里，这里只留跨特效共用的四个。 */
+
+/* 全屏炸点抖动：高潮与二段峰值各来一次，位移+微旋转做「屏幕被冲击波撞了一下」 */
+@keyframes yg-fx-shake {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  12% { transform: translate(-14px, 10px) rotate(-0.6deg); }
+  26% { transform: translate(12px, -9px) rotate(0.5deg); }
+  42% { transform: translate(-9px, -6px) rotate(-0.35deg); }
+  60% { transform: translate(7px, 5px) rotate(0.2deg); }
+  78% { transform: translate(-4px, 2px) rotate(-0.1deg); }
+  100% { transform: none; }
+}
+
+/* 闪白 / 标题砸入 / 进度条 */
+@keyframes yg-fx-flash {
+  from { opacity: 0.85; transform: scale(0.9); }
+  to { opacity: 0; transform: scale(1.25); }
+}
+@keyframes yg-fx-slam {
+  0% { opacity: 0; transform: translateX(-50%) scale(2.4); letter-spacing: 0.4em; }
+  70% { opacity: 1; transform: translateX(-50%) scale(0.94); }
+  100% { opacity: 1; transform: translateX(-50%) scale(1); }
+}
+@keyframes yg-fx-bar {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}

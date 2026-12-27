@@ -1,0 +1,638 @@
+[
+  {
+    "word": "Aktiengesellschaft",
+    "gender": "die",
+    "zh": "股份公司",
+    "en": "joint stock company [dʒɔɪnt stɒk ˈkʌmpəni]"
+  },
+  {
+    "word": "Antwort",
+    "gender": "die",
+    "zh": "回答;答案;回复",
+    "en": "answer [ˈɑːnsə]; reply [rɪˈplaɪ]"
+  },
+  {
+    "word": "Apotheker",
+    "gender": "der",
+    "zh": "药剂师",
+    "en": "pharmacist [ˈfɑːməsɪst]"
+  },
+  {
+    "word": "Artikelwort",
+    "gender": "das",
+    "zh": "冠词;限定词",
+    "en": "article word [ˈɑːtɪkəl wɜːd]; determiner [dɪˈtɜːmɪnə]"
+  },
+  {
+    "word": "Aufstieg",
+    "gender": "der",
+    "zh": "晋级;升级;上升",
+    "en": "promotion [prəˈməʊʃən]; rise [raɪz]"
+  },
+  {
+    "word": "Autor",
+    "gender": "der",
+    "zh": "作者;作家",
+    "en": "author [ˈɔːθə]"
+  },
+  {
+    "word": "Badegast",
+    "gender": "der",
+    "zh": "泳客;浴场客人",
+    "en": "bath guest [bɑːθ ɡest]"
+  },
+  {
+    "word": "Bademeister",
+    "gender": "der",
+    "zh": "救生员;泳池管理员",
+    "en": "lifeguard [ˈlaɪfɡɑːd]; pool attendant [puːl əˈtendənt]"
+  },
+  {
+    "word": "Bademeisterin",
+    "gender": "die",
+    "zh": "女救生员",
+    "en": "female lifeguard [ˈfiːmeɪl ˈlaɪfɡɑːd]"
+  },
+  {
+    "word": "Bakterie",
+    "gender": "die",
+    "zh": "细菌",
+    "en": "bacterium [bækˈtɪəriəm]; bacteria [bækˈtɪəriə]"
+  },
+  {
+    "word": "Beckenrand",
+    "gender": "der",
+    "zh": "泳池边缘",
+    "en": "pool edge [puːl edʒ]"
+  },
+  {
+    "word": "Berufsbild",
+    "gender": "das",
+    "zh": "职业概况",
+    "en": "job profile [dʒɒb ˈprəʊfaɪl]"
+  },
+  {
+    "word": "Bäderbetrieb",
+    "gender": "der",
+    "zh": "游泳场馆;浴场机构",
+    "en": "baths operator [bɑːðz ˈɒpəreɪtə]; public baths [ˈpʌblɪk bɑːðz]"
+  },
+  {
+    "word": "Computerprogramm",
+    "gender": "das",
+    "zh": "计算机程序",
+    "en": "computer program [kəmˈpjuːtə prəʊɡræm]"
+  },
+  {
+    "word": "Creme",
+    "gender": "die",
+    "zh": "乳霜;膏霜",
+    "en": "cream [kriːm]"
+  },
+  {
+    "word": "Cremedose",
+    "gender": "die",
+    "zh": "面霜罐;膏霜盒",
+    "en": "cream tin [kriːm tɪn]; cream jar [kriːm dʒɑː]"
+  },
+  {
+    "word": "Disziplin",
+    "gender": "die",
+    "zh": "体育项目;学科;纪律",
+    "en": "discipline [ˈdɪsɪplɪn]"
+  },
+  {
+    "word": "Drink",
+    "gender": "der",
+    "zh": "饮料;饮品",
+    "en": "drink [drɪŋk]"
+  },
+  {
+    "word": "Eishockey",
+    "gender": "das",
+    "zh": "冰球运动",
+    "en": "ice hockey [aɪs ˈhɒki]"
+  },
+  {
+    "word": "Eishockeyteam",
+    "gender": "das",
+    "zh": "冰球队",
+    "en": "ice hockey team [aɪs ˈhɒki tiːm]"
+  },
+  {
+    "word": "Emmentaler",
+    "gender": "der",
+    "zh": "埃曼塔尔奶酪",
+    "en": "Emmental cheese [ˈeməntəl tʃiːz]"
+  },
+  {
+    "word": "Endung",
+    "gender": "die",
+    "zh": "词尾;结尾",
+    "en": "ending [ˈendɪŋ]; suffix [ˈsʌfɪks]"
+  },
+  {
+    "word": "Energie",
+    "gender": "die",
+    "zh": "能量;能源;精力",
+    "en": "energy [ˈenədʒi]"
+  },
+  {
+    "word": "Erfahrung",
+    "gender": "die",
+    "zh": "经验;经历",
+    "en": "experience [ɪkˈspɪəriəns]"
+  },
+  {
+    "word": "Export",
+    "gender": "der",
+    "zh": "出口;输出",
+    "en": "export [ˈekspɔːt]"
+  },
+  {
+    "word": "Extremsportler",
+    "gender": "der",
+    "zh": "极限运动员",
+    "en": "extreme athlete [ɪkˈstriːm ˈæθliːt]; extreme sportsman [ɪkˈstriːm ˈspɔːtsmən]"
+  },
+  {
+    "word": "Fachangestellte",
+    "gender": "der",
+    "zh": "专职雇员",
+    "en": "skilled employee [skiːld ɪmˈplɔɪiː]; trained assistant [treɪnd əˈsɪstənt]"
+  },
+  {
+    "word": "Fahrplan",
+    "gender": "der",
+    "zh": "时刻表",
+    "en": "timetable [ˈtaɪmteɪbl]; schedule [ˈʃedjuːl]"
+  },
+  {
+    "word": "Ferne",
+    "gender": "die",
+    "zh": "远方;远处",
+    "en": "distance [ˈdɪstəns]; far away [fɑː əˈweɪ]"
+  },
+  {
+    "word": "Firmengeschichte",
+    "gender": "die",
+    "zh": "公司历史",
+    "en": "company history [ˈkʌmpəni ˈhɪstri]"
+  },
+  {
+    "word": "Firmensitz",
+    "gender": "der",
+    "zh": "公司总部",
+    "en": "company headquarters [ˈkʌmpəni ˈhedkwɔːtəz]"
+  },
+  {
+    "word": "Fitnesszentrum",
+    "gender": "das",
+    "zh": "健身中心",
+    "en": "fitness center [ˈfɪtnəs ˈsentə]; gym [dʒɪm]"
+  },
+  {
+    "word": "Flugticket",
+    "gender": "das",
+    "zh": "机票",
+    "en": "plane ticket [pleɪn ˈtɪkɪt]; flight ticket [flaɪt ˈtɪkɪt]"
+  },
+  {
+    "word": "Form",
+    "gender": "die",
+    "zh": "形状;形式",
+    "en": "form [fɔːm]; shape [ʃeɪp]"
+  },
+  {
+    "word": "Frische",
+    "gender": "die",
+    "zh": "新鲜;清爽",
+    "en": "freshness [ˈfreʃnəs]"
+  },
+  {
+    "word": "Fußballclub",
+    "gender": "der",
+    "zh": "足球俱乐部",
+    "en": "football club [ˈfʊtbɔːl klʌb]"
+  },
+  {
+    "word": "Goldmedaille",
+    "gender": "die",
+    "zh": "金牌",
+    "en": "gold medal [ɡəʊld ˈmedl]"
+  },
+  {
+    "word": "Hallenbad",
+    "gender": "das",
+    "zh": "室内游泳池",
+    "en": "indoor pool [ˈɪndɔː puːl]; indoor swimming pool [ˈɪndɔː ˈswɪmɪŋ puːl]"
+  },
+  {
+    "word": "Hautcreme",
+    "gender": "die",
+    "zh": "护肤霜",
+    "en": "skin cream [skɪn kriːm]"
+  },
+  {
+    "word": "Idee",
+    "gender": "die",
+    "zh": "想法;主意",
+    "en": "idea [aɪˈdɪə]"
+  },
+  {
+    "word": "Kanton",
+    "gender": "der",
+    "zh": "州",
+    "en": "canton [ˈkæntən]"
+  },
+  {
+    "word": "Kitesurfen",
+    "gender": "das",
+    "zh": "风筝冲浪",
+    "en": "kitesurfing [ˈkaɪtsɜːfɪŋ]"
+  },
+  {
+    "word": "Konferenz",
+    "gender": "die",
+    "zh": "会议",
+    "en": "conference [ˈkɒnfərəns]"
+  },
+  {
+    "word": "Kosmetik",
+    "gender": "die",
+    "zh": "化妆品;美容",
+    "en": "cosmetics [kɒzˈmetɪks]"
+  },
+  {
+    "word": "Kuhmilch",
+    "gender": "die",
+    "zh": "牛奶",
+    "en": "cow milk [kaʊ mɪlk]"
+  },
+  {
+    "word": "Käse",
+    "gender": "der",
+    "zh": "奶酪;干酪",
+    "en": "cheese [tʃiːz]"
+  },
+  {
+    "word": "Käsesorte",
+    "gender": "die",
+    "zh": "奶酪品种",
+    "en": "type of cheese [taɪp ɒv tʃiːz]"
+  },
+  {
+    "word": "Körperpflegemarke",
+    "gender": "die",
+    "zh": "身体护理品牌",
+    "en": "body care brand [ˈbɒdi keə brænd]"
+  },
+  {
+    "word": "Labor",
+    "gender": "das",
+    "zh": "实验室",
+    "en": "laboratory [ləˈbɒrətri]; lab [læb]"
+  },
+  {
+    "word": "Liga",
+    "gender": "die",
+    "zh": "联赛;联盟",
+    "en": "league [liːɡ]"
+  },
+  {
+    "word": "Loch",
+    "gender": "das",
+    "zh": "洞;孔",
+    "en": "hole [həʊl]"
+  },
+  {
+    "word": "Lotion",
+    "gender": "die",
+    "zh": "乳液;润肤露",
+    "en": "lotion [ˈləʊʃən]"
+  },
+  {
+    "word": "Läufer",
+    "gender": "der",
+    "zh": "跑步者;赛跑运动员",
+    "en": "runner [ˈrʌnə]"
+  },
+  {
+    "word": "Marke",
+    "gender": "die",
+    "zh": "品牌;商标",
+    "en": "brand [brænd]; trademark [ˈtreɪdmɑːk]"
+  },
+  {
+    "word": "Markt",
+    "gender": "der",
+    "zh": "市场;集市",
+    "en": "market [ˈmɑːkɪt]"
+  },
+  {
+    "word": "Maschine",
+    "gender": "die",
+    "zh": "机器",
+    "en": "machine [məˈʃiːn]"
+  },
+  {
+    "word": "Mitarbeiter",
+    "gender": "der",
+    "zh": "员工;同事",
+    "en": "employee [ɪmˈplɔɪiː]; staff member [stɑːf ˈmembə]"
+  },
+  {
+    "word": "Mitarbeiterin",
+    "gender": "die",
+    "zh": "女员工",
+    "en": "female employee [ˈfiːmeɪl ɪmˈplɔɪiː]"
+  },
+  {
+    "word": "Motorsport",
+    "gender": "der",
+    "zh": "赛车运动",
+    "en": "motorsport [ˈməʊtəspɔːt]"
+  },
+  {
+    "word": "Original",
+    "gender": "das",
+    "zh": "原件;正牌;原创",
+    "en": "original [əˈrɪdʒɪnəl]"
+  },
+  {
+    "word": "Patient",
+    "gender": "der",
+    "zh": "病人;患者",
+    "en": "patient [ˈpeɪʃənt]"
+  },
+  {
+    "word": "Produktion",
+    "gender": "die",
+    "zh": "生产;制造",
+    "en": "production [prəˈdʌkʃən]"
+  },
+  {
+    "word": "Qualitätskontrolle",
+    "gender": "die",
+    "zh": "质量检查;质量控制",
+    "en": "quality control [ˈkwɒləti kənˈtrəʊl]"
+  },
+  {
+    "word": "Reichsmark",
+    "gender": "die",
+    "zh": "帝国马克",
+    "en": "Reichsmark [ˈraɪʃmɑːk]; former German currency [ˈfɔːmə ˈdʒɜːməni ˈkʌrənsi]"
+  },
+  {
+    "word": "Reisebüro",
+    "gender": "das",
+    "zh": "旅行社",
+    "en": "travel agency [ˈtrævl ˈeɪdʒənsi]; travel bureau [ˈtrævl ˈbjʊərəʊ]"
+  },
+  {
+    "word": "Reisetrend",
+    "gender": "der",
+    "zh": "旅行趋势",
+    "en": "travel trend [ˈtrævl trend]"
+  },
+  {
+    "word": "Reiseverkehrskauffrau",
+    "gender": "die",
+    "zh": "女旅行社商务专员",
+    "en": "female travel agent [ˈfiːmeɪl ˈtrævl ˈeɪdʒənt]"
+  },
+  {
+    "word": "Reiseverkehrskaufmann",
+    "gender": "der",
+    "zh": "旅行社商务专员",
+    "en": "travel agent [ˈtrævl ˈeɪdʒənt]"
+  },
+  {
+    "word": "Rettungsschwimmer",
+    "gender": "der",
+    "zh": "救生员",
+    "en": "lifeguard [ˈlaɪfɡɑːd]; rescue swimmer [ˈreskjuː ˈswɪmə]"
+  },
+  {
+    "word": "Sauberkeit",
+    "gender": "die",
+    "zh": "清洁;整洁",
+    "en": "cleanliness [ˈklenlɪnəs]"
+  },
+  {
+    "word": "Schaf",
+    "gender": "das",
+    "zh": "绵羊",
+    "en": "sheep [ʃiːp]"
+  },
+  {
+    "word": "Schnee",
+    "gender": "der",
+    "zh": "雪",
+    "en": "snow [snəʊ]"
+  },
+  {
+    "word": "Schrift",
+    "gender": "die",
+    "zh": "文字;字体",
+    "en": "writing [ˈraɪtɪŋ]; font [fɒnt]"
+  },
+  {
+    "word": "Schuh",
+    "gender": "der",
+    "zh": "鞋;鞋子",
+    "en": "shoe [ʃuː]"
+  },
+  {
+    "word": "Schweizer",
+    "gender": "der",
+    "zh": "瑞士人",
+    "en": "Swiss man [swɪs mæn]; Swiss person [swɪs ˈpɜːsən]"
+  },
+  {
+    "word": "Schwimmmeister",
+    "gender": "der",
+    "zh": "游泳馆主管",
+    "en": "pool supervisor [puːl ˈsuːpəvaɪzə]; head lifeguard [hed ˈlaɪfɡɑːd]"
+  },
+  {
+    "word": "Schwimmunterricht",
+    "gender": "der",
+    "zh": "游泳课",
+    "en": "swimming lessons [ˈswɪmɪŋ ˈlesənz]; swimming instruction [ˈswɪmɪŋ ɪnˈstrʌkʃən]"
+  },
+  {
+    "word": "Sieg",
+    "gender": "der",
+    "zh": "胜利;获胜",
+    "en": "victory [ˈvɪktəri]; win [wɪn]"
+  },
+  {
+    "word": "Singular",
+    "gender": "der",
+    "zh": "单数",
+    "en": "singular [ˈsɪŋɡjʊlə]"
+  },
+  {
+    "word": "Skateboarden",
+    "gender": "das",
+    "zh": "滑板运动",
+    "en": "skateboarding [ˈskeɪtbɔːdɪŋ]"
+  },
+  {
+    "word": "Software",
+    "gender": "die",
+    "zh": "软件",
+    "en": "software [ˈsɒftweə]"
+  },
+  {
+    "word": "Speisekarte",
+    "gender": "die",
+    "zh": "菜单",
+    "en": "menu [ˈmenjuː]"
+  },
+  {
+    "word": "Spezialistin",
+    "gender": "die",
+    "zh": "女专家",
+    "en": "female specialist [ˈfiːmeɪl ˈspeʃəlɪst]"
+  },
+  {
+    "word": "Spezialschuh",
+    "gender": "der",
+    "zh": "专用鞋;特种运动鞋",
+    "en": "special shoe [ˈspeʃəl ʃuː]"
+  },
+  {
+    "word": "Sponsor",
+    "gender": "der",
+    "zh": "赞助商;赞助人",
+    "en": "sponsor [ˈspɒnsə]"
+  },
+  {
+    "word": "Sportartikel",
+    "gender": "der",
+    "zh": "体育用品",
+    "en": "sports article [spɔːts ˈɑːtɪkəl]; sports equipment [spɔːts ɪˈkwɪpmənt]"
+  },
+  {
+    "word": "Sportmanager",
+    "gender": "der",
+    "zh": "体育经理",
+    "en": "sports manager [spɔːts ˈmænɪdʒə]"
+  },
+  {
+    "word": "Streifen",
+    "gender": "der",
+    "zh": "条纹;条带",
+    "en": "stripe [straɪp]; strip [strɪp]"
+  },
+  {
+    "word": "Tagesablauf",
+    "gender": "der",
+    "zh": "一天流程;日常安排",
+    "en": "daily routine [ˈdeɪli ruːˈtiːn]"
+  },
+  {
+    "word": "Taxi",
+    "gender": "das",
+    "zh": "出租车",
+    "en": "taxi [ˈtæksi]; cab [kæb]"
+  },
+  {
+    "word": "Titel",
+    "gender": "der",
+    "zh": "头衔;冠军;标题",
+    "en": "title [ˈtaɪtl]; championship [ˈtʃæmpiənʃɪp]"
+  },
+  {
+    "word": "Tonne",
+    "gender": "die",
+    "zh": "桶;吨",
+    "en": "barrel [ˈbærəl]; ton [tʌn]"
+  },
+  {
+    "word": "Tour",
+    "gender": "die",
+    "zh": "旅程;旅行路线",
+    "en": "tour [tʊə]"
+  },
+  {
+    "word": "Touristikmesse",
+    "gender": "die",
+    "zh": "旅游博览会",
+    "en": "tourism fair [ˈtʊərɪzəm feə]"
+  },
+  {
+    "word": "Trainingsschuh",
+    "gender": "der",
+    "zh": "训练鞋",
+    "en": "training shoe [ˈtreɪnɪŋ ʃuː]"
+  },
+  {
+    "word": "Trekking",
+    "gender": "das",
+    "zh": "徒步旅行;远足",
+    "en": "trekking [ˈtrekɪŋ]; hiking [ˈhaɪkɪŋ]"
+  },
+  {
+    "word": "Trend",
+    "gender": "der",
+    "zh": "趋势;潮流",
+    "en": "trend [trend]"
+  },
+  {
+    "word": "Trip",
+    "gender": "der",
+    "zh": "短途旅行",
+    "en": "trip [trɪp]"
+  },
+  {
+    "word": "Verkehr",
+    "gender": "der",
+    "zh": "交通;运输",
+    "en": "traffic [ˈtræfɪk]; transport [ˈtrænspɔːt]"
+  },
+  {
+    "word": "Verlagsarbeit",
+    "gender": "die",
+    "zh": "出版社工作",
+    "en": "publishing work [ˈpʌblɪʃɪŋ wɜːk]"
+  },
+  {
+    "word": "Visitenkarte",
+    "gender": "die",
+    "zh": "名片",
+    "en": "business card [ˈbɪznəs kɑːd]"
+  },
+  {
+    "word": "Wasserqualität",
+    "gender": "die",
+    "zh": "水质",
+    "en": "water quality [ˈwɔːtə ˈkwɒləti]"
+  },
+  {
+    "word": "Wellness",
+    "gender": "das",
+    "zh": "养生;保健;水疗",
+    "en": "wellness [ˈwelnəs]"
+  },
+  {
+    "word": "Wörterbuchverlag",
+    "gender": "der",
+    "zh": "词典出版社",
+    "en": "dictionary publisher [ˈdɪkʃənri ˈpʌblɪʃə]"
+  },
+  {
+    "word": "Ziege",
+    "gender": "die",
+    "zh": "山羊",
+    "en": "goat [ɡəʊt]"
+  },
+  {
+    "word": "Öl",
+    "gender": "das",
+    "zh": "油",
+    "en": "oil [ɔɪl]"
+  }
+]

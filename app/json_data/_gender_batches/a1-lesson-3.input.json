@@ -1,0 +1,524 @@
+[
+  {
+    "word": "Arbeitsanweisung",
+    "gender": "die",
+    "zh": "工作指示",
+    "en": "work instruction [wɜːk ɪnˈstrʌkʃn]"
+  },
+  {
+    "word": "Artikel",
+    "gender": "der",
+    "zh": "文章；冠词",
+    "en": "article [ˈɑːtɪkl]"
+  },
+  {
+    "word": "Auto",
+    "gender": "das",
+    "zh": "汽车",
+    "en": "car [kɑː]"
+  },
+  {
+    "word": "Band",
+    "gender": "die",
+    "zh": "乐队",
+    "en": "band [bænd]"
+  },
+  {
+    "word": "Barcelona",
+    "gender": "das",
+    "zh": "巴塞罗那",
+    "en": "Barcelona [ˌbɑːsəˈləʊnə]"
+  },
+  {
+    "word": "Becher",
+    "gender": "der",
+    "zh": "杯子",
+    "en": "cup [kʌp]; mug [mʌɡ]"
+  },
+  {
+    "word": "Beethoven",
+    "gender": "der",
+    "zh": "贝多芬",
+    "en": "Beethoven [ˈbeɪtəʊvn̩]"
+  },
+  {
+    "word": "Biografie",
+    "gender": "die",
+    "zh": "传记",
+    "en": "biography [baɪˈɒɡrəfi]"
+  },
+  {
+    "word": "Brille",
+    "gender": "die",
+    "zh": "眼镜",
+    "en": "glasses [ˈɡlɑːsɪz]"
+  },
+  {
+    "word": "Bruder",
+    "gender": "der",
+    "zh": "兄弟；哥哥；弟弟",
+    "en": "brother [ˈbrʌðə]"
+  },
+  {
+    "word": "Brötchen",
+    "gender": "das",
+    "zh": "小面包",
+    "en": "bread roll [bred rəʊl]"
+  },
+  {
+    "word": "Buch",
+    "gender": "das",
+    "zh": "书",
+    "en": "book [bʊk]"
+  },
+  {
+    "word": "Buchstabe",
+    "gender": "der",
+    "zh": "字母",
+    "en": "letter [ˈletə]"
+  },
+  {
+    "word": "CD",
+    "gender": "die",
+    "zh": "CD光盘",
+    "en": "CD [ˌsiː ˈdiː]"
+  },
+  {
+    "word": "Chemie",
+    "gender": "die",
+    "zh": "化学",
+    "en": "chemistry [ˈkemɪstri]"
+  },
+  {
+    "word": "Englisch",
+    "gender": "das",
+    "zh": "英语",
+    "en": "English [ˈɪŋɡlɪʃ]"
+  },
+  {
+    "word": "Fahrrad",
+    "gender": "das",
+    "zh": "自行车",
+    "en": "bicycle [ˈbaɪsɪkl]; bike [baɪk]"
+  },
+  {
+    "word": "Family",
+    "gender": "die",
+    "zh": "家庭（英语借词）",
+    "en": "family [ˈfæməli]"
+  },
+  {
+    "word": "Fitness",
+    "gender": "die",
+    "zh": "健身",
+    "en": "fitness [ˈfɪtnəs]"
+  },
+  {
+    "word": "Flüchtling",
+    "gender": "der",
+    "zh": "难民",
+    "en": "refugee [ˌrefjuˈdʒiː]"
+  },
+  {
+    "word": "Formel",
+    "gender": "die",
+    "zh": "公式；方程式",
+    "en": "formula [ˈfɔːmjələ]"
+  },
+  {
+    "word": "Foto",
+    "gender": "das",
+    "zh": "照片",
+    "en": "photo [ˈfəʊtəʊ]"
+  },
+  {
+    "word": "Frau",
+    "gender": "die",
+    "zh": "女人；女士；妻子",
+    "en": "woman [ˈwʊmən]; Mrs [ˈmɪsɪz]; wife [waɪf]"
+  },
+  {
+    "word": "Freund",
+    "gender": "der",
+    "zh": "男朋友；朋友",
+    "en": "boyfriend [ˈbɔɪfrend]; friend [frend]"
+  },
+  {
+    "word": "Freundin",
+    "gender": "die",
+    "zh": "女朋友；女性朋友",
+    "en": "girlfriend [ˈɡɜːlfrend]; friend [frend]"
+  },
+  {
+    "word": "Fußball",
+    "gender": "der",
+    "zh": "足球",
+    "en": "football [ˈfʊtbɔːl]; soccer [ˈsɒkə]"
+  },
+  {
+    "word": "Fußballspielerin",
+    "gender": "die",
+    "zh": "女足球运动员",
+    "en": "footballer [ˈfʊtbɔːlə]; soccer player [ˈsɒkə ˈpleɪə]"
+  },
+  {
+    "word": "Füller",
+    "gender": "der",
+    "zh": "钢笔",
+    "en": "fountain pen [ˈfaʊntən pen]"
+  },
+  {
+    "word": "Gitarre",
+    "gender": "die",
+    "zh": "吉他",
+    "en": "guitar [ɡɪˈtɑː]"
+  },
+  {
+    "word": "Goethe",
+    "gender": "der",
+    "zh": "歌德（德国诗人）",
+    "en": "Goethe [ˈɡɜːtə]"
+  },
+  {
+    "word": "Grand",
+    "gender": "der",
+    "zh": "大的（法语借词，用于 Grand Prix）",
+    "en": "grand [ɡrænd]"
+  },
+  {
+    "word": "Grand Prix",
+    "gender": "der",
+    "zh": "大奖赛",
+    "en": "Grand Prix [ɡrænd priː]"
+  },
+  {
+    "word": "Handy",
+    "gender": "das",
+    "zh": "手机",
+    "en": "mobile phone [ˈməʊbaɪl fəʊn]; cell phone [sel fəʊn]"
+  },
+  {
+    "word": "Haus",
+    "gender": "das",
+    "zh": "房子；房屋",
+    "en": "house [haʊs]"
+  },
+  {
+    "word": "Heft",
+    "gender": "das",
+    "zh": "练习本",
+    "en": "exercise book [ˈeksəsaɪz bʊk]; notebook [ˈnəʊtbʊk]"
+  },
+  {
+    "word": "Heimat",
+    "gender": "die",
+    "zh": "家乡；故乡",
+    "en": "home [həʊm]; homeland [ˈhəʊmlænd]"
+  },
+  {
+    "word": "Institut",
+    "gender": "das",
+    "zh": "学院；研究所",
+    "en": "institute [ˈɪnstɪtjuːt]"
+  },
+  {
+    "word": "Kosovo",
+    "gender": "das",
+    "zh": "科索沃",
+    "en": "Kosovo [ˈkɒsəvəʊ]"
+  },
+  {
+    "word": "Kuli",
+    "gender": "der",
+    "zh": "圆珠笔",
+    "en": "ballpoint pen [ˈbɔːlpɔɪnt pen]"
+  },
+  {
+    "word": "Kursbuch",
+    "gender": "das",
+    "zh": "教材；课程用书",
+    "en": "coursebook [ˈkɔːsbʊk]"
+  },
+  {
+    "word": "Lampe",
+    "gender": "die",
+    "zh": "灯",
+    "en": "lamp [læmp]"
+  },
+  {
+    "word": "Landkarte",
+    "gender": "die",
+    "zh": "地图",
+    "en": "map [mæp]"
+  },
+  {
+    "word": "Leben",
+    "gender": "das",
+    "zh": "生活；生命",
+    "en": "life [laɪf]"
+  },
+  {
+    "word": "Lernplakat",
+    "gender": "das",
+    "zh": "学习海报",
+    "en": "learning poster [ˈlɜːnɪŋ ˈpəʊstə]"
+  },
+  {
+    "word": "Lotto-Zahl",
+    "gender": "die",
+    "zh": "彩票号码",
+    "en": "lottery number [ˈlɒtəri ˈnʌmbə]"
+  },
+  {
+    "word": "Magazin",
+    "gender": "das",
+    "zh": "杂志",
+    "en": "magazine [ˌmæɡəˈziːn]"
+  },
+  {
+    "word": "Melbourne",
+    "gender": "das",
+    "zh": "墨尔本",
+    "en": "Melbourne [ˈmelbən]"
+  },
+  {
+    "word": "Mexiko",
+    "gender": "das",
+    "zh": "墨西哥",
+    "en": "Mexico [ˈmeksɪkəʊ]"
+  },
+  {
+    "word": "Moment",
+    "gender": "der",
+    "zh": "瞬间；片刻",
+    "en": "moment [ˈməʊmənt]"
+  },
+  {
+    "word": "Motorrad",
+    "gender": "das",
+    "zh": "摩托车",
+    "en": "motorcycle [ˈməʊtəsaɪkl]"
+  },
+  {
+    "word": "Mountainbiking",
+    "gender": "das",
+    "zh": "山地自行车运动",
+    "en": "mountain biking [ˈmaʊntən ˈbaɪkɪŋ]"
+  },
+  {
+    "word": "Musical",
+    "gender": "das",
+    "zh": "音乐剧",
+    "en": "musical [ˈmjuːzɪkl]"
+  },
+  {
+    "word": "Nationalmannschaft",
+    "gender": "die",
+    "zh": "国家队",
+    "en": "national team [ˈnæʃnəl tiːm]"
+  },
+  {
+    "word": "Papier",
+    "gender": "das",
+    "zh": "纸",
+    "en": "paper [ˈpeɪpə]"
+  },
+  {
+    "word": "Pause",
+    "gender": "die",
+    "zh": "休息；暂停",
+    "en": "break [breɪk]; pause [pɔːz]"
+  },
+  {
+    "word": "Portugiesisch",
+    "gender": "das",
+    "zh": "葡萄牙语",
+    "en": "Portuguese [ˌpɔːtʃʊˈɡiːz]"
+  },
+  {
+    "word": "Prix",
+    "gender": "der",
+    "zh": "奖（法语借词，用于 Grand Prix）",
+    "en": "prize [praɪz]"
+  },
+  {
+    "word": "Problem",
+    "gender": "das",
+    "zh": "问题；麻烦",
+    "en": "problem [ˈprɒbləm]"
+  },
+  {
+    "word": "Radiergummi",
+    "gender": "der",
+    "zh": "橡皮",
+    "en": "eraser [ɪˈreɪzə]; rubber [ˈrʌbə]"
+  },
+  {
+    "word": "Radio",
+    "gender": "das",
+    "zh": "收音机；广播",
+    "en": "radio [ˈreɪdiəʊ]"
+  },
+  {
+    "word": "Rucksack",
+    "gender": "der",
+    "zh": "背包",
+    "en": "backpack [ˈbækpæk]; rucksack [ˈrʌksæk]"
+  },
+  {
+    "word": "Satz",
+    "gender": "der",
+    "zh": "句子",
+    "en": "sentence [ˈsentəns]"
+  },
+  {
+    "word": "Schubert",
+    "gender": "der",
+    "zh": "舒伯特",
+    "en": "Schubert [ˈʃuːbət]"
+  },
+  {
+    "word": "Schule",
+    "gender": "die",
+    "zh": "学校",
+    "en": "school [skuːl]"
+  },
+  {
+    "word": "Snowboard",
+    "gender": "das",
+    "zh": "单板滑雪板",
+    "en": "snowboard [ˈsnəʊbɔːd]"
+  },
+  {
+    "word": "Spaß",
+    "gender": "der",
+    "zh": "乐趣；趣味",
+    "en": "fun [fʌn]"
+  },
+  {
+    "word": "Sprache",
+    "gender": "die",
+    "zh": "语言",
+    "en": "language [ˈlæŋɡwɪdʒ]"
+  },
+  {
+    "word": "Star",
+    "gender": "der",
+    "zh": "明星",
+    "en": "star [stɑː]"
+  },
+  {
+    "word": "Stuhl",
+    "gender": "der",
+    "zh": "椅子",
+    "en": "chair [tʃeə]"
+  },
+  {
+    "word": "Sängerin",
+    "gender": "die",
+    "zh": "女歌手",
+    "en": "singer [ˈsɪŋə]"
+  },
+  {
+    "word": "Tafel",
+    "gender": "die",
+    "zh": "黑板",
+    "en": "blackboard [ˈblækbɔːd]"
+  },
+  {
+    "word": "Tasche",
+    "gender": "die",
+    "zh": "包；口袋",
+    "en": "bag [bæɡ]; pocket [ˈpɒkɪt]"
+  },
+  {
+    "word": "Technik",
+    "gender": "die",
+    "zh": "技术",
+    "en": "technology [tekˈnɒlədʒi]; engineering [ˌendʒɪˈnɪərɪŋ]"
+  },
+  {
+    "word": "Telekom",
+    "gender": "die",
+    "zh": "德国电信",
+    "en": "Deutsche Telekom [ˈdɔɪtʃə ˈtelɪkɒm]"
+  },
+  {
+    "word": "Tennisball",
+    "gender": "der",
+    "zh": "网球",
+    "en": "tennis ball [ˈtenɪs bɔːl]"
+  },
+  {
+    "word": "Tisch",
+    "gender": "der",
+    "zh": "桌子",
+    "en": "table [ˈteɪbl]"
+  },
+  {
+    "word": "Ton",
+    "gender": "der",
+    "zh": "声音；音调",
+    "en": "sound [saʊnd]; tone [təʊn]"
+  },
+  {
+    "word": "Tongji",
+    "gender": "die",
+    "zh": "同济（大学）",
+    "en": "Tongji [ˈtɒŋdʒiː]"
+  },
+  {
+    "word": "Tor",
+    "gender": "das",
+    "zh": "球门；进球",
+    "en": "goal [ɡəʊl]"
+  },
+  {
+    "word": "Tür",
+    "gender": "die",
+    "zh": "门",
+    "en": "door [dɔː]"
+  },
+  {
+    "word": "Türkisch",
+    "gender": "das",
+    "zh": "土耳其语",
+    "en": "Turkish [ˈtɜːkɪʃ]"
+  },
+  {
+    "word": "Volkshochschule",
+    "gender": "die",
+    "zh": "成人业余大学",
+    "en": "adult education centre [ˈædʌlt ˌedʒuˈkeɪʃn ˈsentə]"
+  },
+  {
+    "word": "Weltmeister",
+    "gender": "der",
+    "zh": "世界冠军",
+    "en": "world champion [wɜːld ˈtʃæmpiən]"
+  },
+  {
+    "word": "Weltmeisterin",
+    "gender": "die",
+    "zh": "女世界冠军",
+    "en": "world champion [wɜːld ˈtʃæmpiən]"
+  },
+  {
+    "word": "Whiteboard",
+    "gender": "das",
+    "zh": "白板",
+    "en": "whiteboard [ˈwaɪtbɔːd]"
+  },
+  {
+    "word": "Wörterbuch",
+    "gender": "das",
+    "zh": "词典",
+    "en": "dictionary [ˈdɪkʃənri]"
+  },
+  {
+    "word": "iPod",
+    "gender": "der",
+    "zh": "iPod（苹果音乐播放器）",
+    "en": "iPod [ˈaɪpɒd]"
+  }
+]

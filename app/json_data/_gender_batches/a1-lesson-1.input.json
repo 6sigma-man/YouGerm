@@ -1,0 +1,932 @@
+[
+  {
+    "word": "Abend",
+    "gender": "der",
+    "zh": "晚上；傍晚",
+    "en": "evening [ˈiːvnɪŋ]"
+  },
+  {
+    "word": "Abkürzung",
+    "gender": "die",
+    "zh": "缩写",
+    "en": "abbreviation [əˌbriːviˈeɪʃn]"
+  },
+  {
+    "word": "Afrika",
+    "gender": "das",
+    "zh": "非洲",
+    "en": "Africa [ˈæfrɪkə]"
+  },
+  {
+    "word": "Airbus",
+    "gender": "der",
+    "zh": "空中客车（飞机）",
+    "en": "Airbus [ˈeəbʌs]"
+  },
+  {
+    "word": "Airport",
+    "gender": "der",
+    "zh": "机场",
+    "en": "airport [ˈeəpɔːt]"
+  },
+  {
+    "word": "Alltag",
+    "gender": "der",
+    "zh": "日常生活",
+    "en": "everyday life [ˈevrideɪ laɪf]"
+  },
+  {
+    "word": "Alpen",
+    "gender": "die",
+    "zh": "阿尔卑斯山",
+    "en": "Alps [ælps]"
+  },
+  {
+    "word": "Alphabet",
+    "gender": "das",
+    "zh": "字母表",
+    "en": "alphabet [ˈælfəbet]"
+  },
+  {
+    "word": "Amerika",
+    "gender": "das",
+    "zh": "美洲; 美国",
+    "en": "America [əˈmerɪkə]"
+  },
+  {
+    "word": "Argentinien",
+    "gender": "das",
+    "zh": "阿根廷",
+    "en": "Argentina [ˌɑːdʒənˈtiːnə]"
+  },
+  {
+    "word": "Asien",
+    "gender": "das",
+    "zh": "亚洲",
+    "en": "Asia [ˈeɪʒə]"
+  },
+  {
+    "word": "Athen",
+    "gender": "das",
+    "zh": "雅典",
+    "en": "Athens [ˈæθɪnz]"
+  },
+  {
+    "word": "Atmosphäre",
+    "gender": "die",
+    "zh": "气氛；大气",
+    "en": "atmosphere [ˈætməsfɪə]"
+  },
+  {
+    "word": "Australien",
+    "gender": "das",
+    "zh": "澳大利亚; 大洋洲",
+    "en": "Australia [ɒˈstreɪliə]; Oceania [ˌəʊʃiˈɑːniə]"
+  },
+  {
+    "word": "Bad Homburg",
+    "gender": "das",
+    "zh": "巴特洪堡",
+    "en": "Bad Homburg [bæd ˈhɒmbɜːɡ]"
+  },
+  {
+    "word": "Beijing",
+    "gender": "das",
+    "zh": "北京",
+    "en": "Beijing [ˌbeɪˈdʒɪŋ]"
+  },
+  {
+    "word": "Belgien",
+    "gender": "das",
+    "zh": "比利时",
+    "en": "Belgium [ˈbeldʒəm]"
+  },
+  {
+    "word": "Bern",
+    "gender": "das",
+    "zh": "伯尔尼",
+    "en": "Bern [bɜːn]"
+  },
+  {
+    "word": "Brasilien",
+    "gender": "das",
+    "zh": "巴西",
+    "en": "Brazil [brəˈzɪl]"
+  },
+  {
+    "word": "Brüssel",
+    "gender": "das",
+    "zh": "布鲁塞尔",
+    "en": "Brussels [ˈbrʌsl̩z]"
+  },
+  {
+    "word": "Budapest",
+    "gender": "das",
+    "zh": "布达佩斯",
+    "en": "Budapest [ˈbuːdəpest]"
+  },
+  {
+    "word": "Büro",
+    "gender": "das",
+    "zh": "办公室",
+    "en": "office [ˈɒfɪs]"
+  },
+  {
+    "word": "China",
+    "gender": "das",
+    "zh": "中国",
+    "en": "China [ˈtʃaɪnə]"
+  },
+  {
+    "word": "Computer",
+    "gender": "der",
+    "zh": "电脑；计算机",
+    "en": "computer [kəmˈpjuːtə]"
+  },
+  {
+    "word": "Deutsch",
+    "gender": "das",
+    "zh": "德语",
+    "en": "German [ˈdʒɜːmən]"
+  },
+  {
+    "word": "Deutschland",
+    "gender": "das",
+    "zh": "德国",
+    "en": "Germany [ˈdʒɜːməni]"
+  },
+  {
+    "word": "Dialog",
+    "gender": "der",
+    "zh": "对话",
+    "en": "dialogue [ˈdaɪəlɒɡ]"
+  },
+  {
+    "word": "Diphthong",
+    "gender": "der",
+    "zh": "双元音",
+    "en": "diphthong [ˈdɪfθɒŋ]"
+  },
+  {
+    "word": "Donau",
+    "gender": "die",
+    "zh": "多瑙河",
+    "en": "Danube [ˈdænjuːb]"
+  },
+  {
+    "word": "Dänemark",
+    "gender": "das",
+    "zh": "丹麦",
+    "en": "Denmark [ˈdenmɑːk]"
+  },
+  {
+    "word": "Ecuador",
+    "gender": "das",
+    "zh": "厄瓜多尔",
+    "en": "Ecuador [ˈekwədɔː]"
+  },
+  {
+    "word": "Elektronikingenieurin",
+    "gender": "die",
+    "zh": "电子工程师（女）",
+    "en": "electronics engineer [ɪlekˈtrɒnɪks ˌendʒɪˈnɪə]"
+  },
+  {
+    "word": "Ensemble",
+    "gender": "das",
+    "zh": "乐团；合奏团",
+    "en": "ensemble [ɒnˈsɒmbl]"
+  },
+  {
+    "word": "Erding",
+    "gender": "das",
+    "zh": "埃尔丁",
+    "en": "Erding [ˈɜːdɪŋ]"
+  },
+  {
+    "word": "Euro",
+    "gender": "der",
+    "zh": "欧元",
+    "en": "euro [ˈjʊərəʊ]"
+  },
+  {
+    "word": "Eurocity",
+    "gender": "der",
+    "zh": "欧洲城际列车",
+    "en": "EuroCity [ˈjʊərəʊ ˈsɪti]"
+  },
+  {
+    "word": "Familie",
+    "gender": "die",
+    "zh": "家庭；家人",
+    "en": "family [ˈfæməli]"
+  },
+  {
+    "word": "Familienname",
+    "gender": "der",
+    "zh": "姓；姓氏",
+    "en": "surname [ˈsɜːneɪm]; family name [ˈfæməli neɪm]"
+  },
+  {
+    "word": "Fernsehen",
+    "gender": "das",
+    "zh": "电视",
+    "en": "television [ˈtelɪvɪʒn]"
+  },
+  {
+    "word": "Frankfurt",
+    "gender": "das",
+    "zh": "法兰克福",
+    "en": "Frankfurt [ˈfræŋkfət]"
+  },
+  {
+    "word": "Frankreich",
+    "gender": "das",
+    "zh": "法国",
+    "en": "France [frɑːns]"
+  },
+  {
+    "word": "Griechenland",
+    "gender": "das",
+    "zh": "希腊",
+    "en": "Greece [ɡriːs]"
+  },
+  {
+    "word": "Großbritannien",
+    "gender": "das",
+    "zh": "英国",
+    "en": "Great Britain [ˌɡreɪt ˈbrɪtn̩]"
+  },
+  {
+    "word": "Guangzhou",
+    "gender": "das",
+    "zh": "广州",
+    "en": "Guangzhou [ˈɡwæŋˈdʒəʊ]"
+  },
+  {
+    "word": "Harbin",
+    "gender": "das",
+    "zh": "哈尔滨",
+    "en": "Harbin [hɑːˈbiːn]"
+  },
+  {
+    "word": "Henan",
+    "gender": "das",
+    "zh": "河南",
+    "en": "Henan [həˈnæn]"
+  },
+  {
+    "word": "Hobby",
+    "gender": "das",
+    "zh": "爱好；业余爱好",
+    "en": "hobby [ˈhɒbi]"
+  },
+  {
+    "word": "Honduras",
+    "gender": "das",
+    "zh": "洪都拉斯",
+    "en": "Honduras [hɒnˈdjʊərəs]"
+  },
+  {
+    "word": "Indien",
+    "gender": "das",
+    "zh": "印度",
+    "en": "India [ˈɪndiə]"
+  },
+  {
+    "word": "Inhalt",
+    "gender": "der",
+    "zh": "内容",
+    "en": "content [ˈkɒntent]"
+  },
+  {
+    "word": "Italien",
+    "gender": "das",
+    "zh": "意大利",
+    "en": "Italy [ˈɪtəli]"
+  },
+  {
+    "word": "Jahr",
+    "gender": "das",
+    "zh": "年；年份",
+    "en": "year [jɪə]"
+  },
+  {
+    "word": "Japan",
+    "gender": "das",
+    "zh": "日本",
+    "en": "Japan [dʒəˈpæn]"
+  },
+  {
+    "word": "Jena",
+    "gender": "das",
+    "zh": "耶拿",
+    "en": "Jena [ˈjeɪnə]"
+  },
+  {
+    "word": "Job",
+    "gender": "der",
+    "zh": "工作；职业",
+    "en": "job [dʒɒb]"
+  },
+  {
+    "word": "Kanada",
+    "gender": "das",
+    "zh": "加拿大",
+    "en": "Canada [ˈkænədə]"
+  },
+  {
+    "word": "Kasachstan",
+    "gender": "das",
+    "zh": "哈萨克斯坦",
+    "en": "Kazakhstan [ˈkæzəkstæn]"
+  },
+  {
+    "word": "Kasse",
+    "gender": "die",
+    "zh": "收银台；售票处",
+    "en": "cash desk [kæʃ desk]; ticket office [ˈtɪkɪt ˈɒfɪs]"
+  },
+  {
+    "word": "Kenia",
+    "gender": "das",
+    "zh": "肯尼亚",
+    "en": "Kenya [ˈkenjə]"
+  },
+  {
+    "word": "Koch",
+    "gender": "der",
+    "zh": "厨师（男）",
+    "en": "cook [kʊk]; chef [ʃef]"
+  },
+  {
+    "word": "Kommunikation",
+    "gender": "die",
+    "zh": "交流；沟通",
+    "en": "communication [kəˌmjuːnɪˈkeɪʃn]"
+  },
+  {
+    "word": "Konsonant",
+    "gender": "der",
+    "zh": "辅音",
+    "en": "consonant [ˈkɒnsənənt]"
+  },
+  {
+    "word": "Konzert",
+    "gender": "das",
+    "zh": "音乐会；演唱会",
+    "en": "concert [ˈkɒnsət]"
+  },
+  {
+    "word": "Krakau",
+    "gender": "das",
+    "zh": "克拉科夫",
+    "en": "Kraków [ˈkrækaʊ]"
+  },
+  {
+    "word": "Kronberg",
+    "gender": "das",
+    "zh": "克罗嫩贝格",
+    "en": "Kronberg [ˈkrɒnbɜːɡ]"
+  },
+  {
+    "word": "Kuba",
+    "gender": "das",
+    "zh": "古巴",
+    "en": "Cuba [ˈkjuːbə]"
+  },
+  {
+    "word": "Kurs",
+    "gender": "der",
+    "zh": "课程；培训班",
+    "en": "course [kɔːs]"
+  },
+  {
+    "word": "Kursparty",
+    "gender": "die",
+    "zh": "课程聚会",
+    "en": "course party [kɔːs ˈpɑːti]"
+  },
+  {
+    "word": "Köchin",
+    "gender": "die",
+    "zh": "厨师（女）",
+    "en": "cook [kʊk]; chef [ʃef]"
+  },
+  {
+    "word": "Köln",
+    "gender": "das",
+    "zh": "科隆",
+    "en": "Cologne [kəˈləʊn]"
+  },
+  {
+    "word": "Lehrer",
+    "gender": "der",
+    "zh": "老师（男）",
+    "en": "teacher [ˈtiːtʃə]"
+  },
+  {
+    "word": "Lehrerin",
+    "gender": "die",
+    "zh": "老师（女）",
+    "en": "teacher [ˈtiːtʃə]"
+  },
+  {
+    "word": "London",
+    "gender": "das",
+    "zh": "伦敦",
+    "en": "London [ˈlʌndən]"
+  },
+  {
+    "word": "Lufthansa",
+    "gender": "die",
+    "zh": "汉莎航空",
+    "en": "Lufthansa [ˈlʊfthanzə]"
+  },
+  {
+    "word": "Luxemburg",
+    "gender": "das",
+    "zh": "卢森堡",
+    "en": "Luxembourg [ˈlʌksəmbɜːɡ]"
+  },
+  {
+    "word": "Madrid",
+    "gender": "das",
+    "zh": "马德里",
+    "en": "Madrid [məˈdrɪd]"
+  },
+  {
+    "word": "Main",
+    "gender": "der",
+    "zh": "美因河",
+    "en": "Main [maɪn]"
+  },
+  {
+    "word": "Marokko",
+    "gender": "das",
+    "zh": "摩洛哥",
+    "en": "Morocco [məˈrɒkəʊ]"
+  },
+  {
+    "word": "Medizintechnologie",
+    "gender": "die",
+    "zh": "医疗技术",
+    "en": "medical technology [ˈmedɪkl tekˈnɒlədʒi]"
+  },
+  {
+    "word": "Mensch",
+    "gender": "der",
+    "zh": "人；人类",
+    "en": "human being [ˈhjuːmən ˈbiːɪŋ]; person [ˈpɜːsn]"
+  },
+  {
+    "word": "Minute",
+    "gender": "die",
+    "zh": "分钟",
+    "en": "minute [ˈmɪnɪt]"
+  },
+  {
+    "word": "Mitteleuropa",
+    "gender": "das",
+    "zh": "中欧",
+    "en": "Central Europe [ˈsentrəl ˈjʊərəp]"
+  },
+  {
+    "word": "Morgen",
+    "gender": "der",
+    "zh": "早晨；上午",
+    "en": "morning [ˈmɔːnɪŋ]"
+  },
+  {
+    "word": "Moskau",
+    "gender": "das",
+    "zh": "莫斯科",
+    "en": "Moscow [ˈmɒskəʊ]"
+  },
+  {
+    "word": "Musik",
+    "gender": "die",
+    "zh": "音乐",
+    "en": "music [ˈmjuːzɪk]"
+  },
+  {
+    "word": "Musikerin",
+    "gender": "die",
+    "zh": "音乐家（女）",
+    "en": "musician [mjuˈzɪʃn]"
+  },
+  {
+    "word": "München",
+    "gender": "das",
+    "zh": "慕尼黑",
+    "en": "Munich [ˈmjuːnɪk]"
+  },
+  {
+    "word": "Name",
+    "gender": "der",
+    "zh": "名字；名称",
+    "en": "name [neɪm]"
+  },
+  {
+    "word": "Nanjing",
+    "gender": "das",
+    "zh": "南京",
+    "en": "Nanjing [ˌnænˈdʒɪŋ]"
+  },
+  {
+    "word": "Natur",
+    "gender": "die",
+    "zh": "自然；大自然",
+    "en": "nature [ˈneɪtʃə]"
+  },
+  {
+    "word": "Nitra",
+    "gender": "das",
+    "zh": "尼特拉",
+    "en": "Nitra [ˈniːtrə]"
+  },
+  {
+    "word": "Norden",
+    "gender": "der",
+    "zh": "北方",
+    "en": "north [nɔːθ]"
+  },
+  {
+    "word": "Norwegen",
+    "gender": "das",
+    "zh": "挪威",
+    "en": "Norway [ˈnɔːweɪ]"
+  },
+  {
+    "word": "Oman",
+    "gender": "das",
+    "zh": "阿曼",
+    "en": "Oman [əʊˈmɑːn]"
+  },
+  {
+    "word": "Oper",
+    "gender": "die",
+    "zh": "歌剧；歌剧院",
+    "en": "opera [ˈɒprə]"
+  },
+  {
+    "word": "Osten",
+    "gender": "der",
+    "zh": "东方",
+    "en": "east [iːst]"
+  },
+  {
+    "word": "Paris",
+    "gender": "das",
+    "zh": "巴黎",
+    "en": "Paris [ˈpærɪs]"
+  },
+  {
+    "word": "Parlament",
+    "gender": "das",
+    "zh": "议会；国会",
+    "en": "parliament [ˈpɑːləmənt]"
+  },
+  {
+    "word": "Partner",
+    "gender": "der",
+    "zh": "伙伴；搭档",
+    "en": "partner [ˈpɑːtnə]"
+  },
+  {
+    "word": "Personalangaben",
+    "gender": "die",
+    "zh": "个人信息（复数）",
+    "en": "personal details [ˈpɜːsənl ˈdiːteɪlz]"
+  },
+  {
+    "word": "Phonetikvorkurs",
+    "gender": "der",
+    "zh": "语音预备课程",
+    "en": "phonetics preparatory course [fəˈnetɪks prɪˈpærətri kɔːs]"
+  },
+  {
+    "word": "Pilot",
+    "gender": "der",
+    "zh": "飞行员",
+    "en": "pilot [ˈpaɪlət]"
+  },
+  {
+    "word": "Pizza",
+    "gender": "die",
+    "zh": "披萨",
+    "en": "pizza [ˈpiːtsə]"
+  },
+  {
+    "word": "Polen",
+    "gender": "das",
+    "zh": "波兰",
+    "en": "Poland [ˈpəʊlənd]"
+  },
+  {
+    "word": "Punkt",
+    "gender": "der",
+    "zh": "点；句号；分数",
+    "en": "point [pɔɪnt]; dot [dɒt]; full stop [fʊl stɒp]"
+  },
+  {
+    "word": "Reichstag",
+    "gender": "der",
+    "zh": "帝国大厦；德国国会大厦",
+    "en": "Reichstag [ˈraɪçstɑːk]"
+  },
+  {
+    "word": "Restaurant",
+    "gender": "das",
+    "zh": "餐馆；饭店",
+    "en": "restaurant [ˈrestrɒnt]"
+  },
+  {
+    "word": "Rhein",
+    "gender": "der",
+    "zh": "莱茵河",
+    "en": "Rhine [raɪn]"
+  },
+  {
+    "word": "Rhein-Main-Airport",
+    "gender": "der",
+    "zh": "莱茵-美因机场",
+    "en": "Rhine-Main Airport [raɪn maɪn ˈeəpɔːt]"
+  },
+  {
+    "word": "Rom",
+    "gender": "das",
+    "zh": "罗马",
+    "en": "Rome [rəʊm]"
+  },
+  {
+    "word": "Russland",
+    "gender": "das",
+    "zh": "俄罗斯",
+    "en": "Russia [ˈrʌʃə]"
+  },
+  {
+    "word": "Schauspieler",
+    "gender": "der",
+    "zh": "演员（男）",
+    "en": "actor [ˈæktə]"
+  },
+  {
+    "word": "Schauspielerin",
+    "gender": "die",
+    "zh": "演员（女）",
+    "en": "actress [ˈæktrəs]"
+  },
+  {
+    "word": "Schweden",
+    "gender": "das",
+    "zh": "瑞典",
+    "en": "Sweden [ˈswiːdn̩]"
+  },
+  {
+    "word": "Semester",
+    "gender": "das",
+    "zh": "学期",
+    "en": "semester [sɪˈmestə]"
+  },
+  {
+    "word": "Shanghai",
+    "gender": "das",
+    "zh": "上海",
+    "en": "Shanghai [ʃæŋˈhaɪ]"
+  },
+  {
+    "word": "Siemens",
+    "gender": "das",
+    "zh": "西门子",
+    "en": "Siemens [ˈziːmənz]"
+  },
+  {
+    "word": "Singapur",
+    "gender": "das",
+    "zh": "新加坡",
+    "en": "Singapore [ˈsɪŋəpɔː]"
+  },
+  {
+    "word": "Ski",
+    "gender": "der",
+    "zh": "滑雪板；滑雪",
+    "en": "ski [skiː]"
+  },
+  {
+    "word": "Sommer",
+    "gender": "der",
+    "zh": "夏天",
+    "en": "summer [ˈsʌmə]"
+  },
+  {
+    "word": "Spanien",
+    "gender": "das",
+    "zh": "西班牙",
+    "en": "Spain [speɪn]"
+  },
+  {
+    "word": "Spezialität",
+    "gender": "die",
+    "zh": "特产；特色菜",
+    "en": "speciality [ˌspeʃiˈæləti]"
+  },
+  {
+    "word": "Spiel",
+    "gender": "das",
+    "zh": "游戏；比赛",
+    "en": "game [ɡeɪm]; match [mætʃ]"
+  },
+  {
+    "word": "Spieler",
+    "gender": "der",
+    "zh": "玩家；运动员",
+    "en": "player [ˈpleɪə]"
+  },
+  {
+    "word": "Staatsoper",
+    "gender": "die",
+    "zh": "国家歌剧院",
+    "en": "state opera [steɪt ˈɒprə]"
+  },
+  {
+    "word": "Stadt",
+    "gender": "die",
+    "zh": "城市",
+    "en": "city [ˈsɪti]; town [taʊn]"
+  },
+  {
+    "word": "Start",
+    "gender": "der",
+    "zh": "开始；起飞",
+    "en": "start [stɑːt]; take-off [ˈteɪk ɒf]"
+  },
+  {
+    "word": "Steinbach",
+    "gender": "das",
+    "zh": "施泰因巴赫",
+    "en": "Steinbach [ˈstaɪnbæk]"
+  },
+  {
+    "word": "Stockholm",
+    "gender": "das",
+    "zh": "斯德哥尔摩",
+    "en": "Stockholm [ˈstɒkhəʊm]"
+  },
+  {
+    "word": "Student",
+    "gender": "der",
+    "zh": "大学生（男）",
+    "en": "student [ˈstjuːdənt]"
+  },
+  {
+    "word": "Studentin",
+    "gender": "die",
+    "zh": "大学生（女）",
+    "en": "student [ˈstjuːdənt]"
+  },
+  {
+    "word": "Städtediktat",
+    "gender": "das",
+    "zh": "城市名称听写",
+    "en": "city dictation [ˈsɪti dɪkˈteɪʃn]"
+  },
+  {
+    "word": "Städtename",
+    "gender": "der",
+    "zh": "城市名称",
+    "en": "city name [ˈsɪti neɪm]"
+  },
+  {
+    "word": "Supermarkt",
+    "gender": "der",
+    "zh": "超市",
+    "en": "supermarket [ˈsuːpəmɑːkɪt]"
+  },
+  {
+    "word": "Süden",
+    "gender": "der",
+    "zh": "南方",
+    "en": "south [saʊθ]"
+  },
+  {
+    "word": "Telefon",
+    "gender": "das",
+    "zh": "电话",
+    "en": "telephone [ˈtelɪfəʊn]"
+  },
+  {
+    "word": "Text",
+    "gender": "der",
+    "zh": "文本；课文",
+    "en": "text [tekst]"
+  },
+  {
+    "word": "Thüringen",
+    "gender": "das",
+    "zh": "图林根",
+    "en": "Thuringia [θʊˈrɪndʒiə]"
+  },
+  {
+    "word": "Toronto",
+    "gender": "das",
+    "zh": "多伦多",
+    "en": "Toronto [təˈrɒntəʊ]"
+  },
+  {
+    "word": "Tourist",
+    "gender": "der",
+    "zh": "游客；旅游者",
+    "en": "tourist [ˈtʊərɪst]"
+  },
+  {
+    "word": "Tunesien",
+    "gender": "das",
+    "zh": "突尼斯",
+    "en": "Tunisia [tjuːˈnɪziə]"
+  },
+  {
+    "word": "Uhr",
+    "gender": "die",
+    "zh": "钟；表；点（时间）",
+    "en": "clock [klɒk]; watch [wɒtʃ]; o'clock [əˈklɒk]"
+  },
+  {
+    "word": "Ungarn",
+    "gender": "das",
+    "zh": "匈牙利",
+    "en": "Hungary [ˈhʌŋɡəri]"
+  },
+  {
+    "word": "Universität",
+    "gender": "die",
+    "zh": "大学",
+    "en": "university [ˌjuːnɪˈvɜːsəti]"
+  },
+  {
+    "word": "Vietnam",
+    "gender": "das",
+    "zh": "越南",
+    "en": "Vietnam [ˌvjetˈnæm]"
+  },
+  {
+    "word": "Violine",
+    "gender": "die",
+    "zh": "小提琴",
+    "en": "violin [ˌvaɪəˈlɪn]"
+  },
+  {
+    "word": "Vokal",
+    "gender": "der",
+    "zh": "元音",
+    "en": "vowel [ˈvaʊəl]"
+  },
+  {
+    "word": "Vorname",
+    "gender": "der",
+    "zh": "名；名字",
+    "en": "first name [fɜːst neɪm]"
+  },
+  {
+    "word": "Westen",
+    "gender": "der",
+    "zh": "西方",
+    "en": "west [west]"
+  },
+  {
+    "word": "Wien",
+    "gender": "das",
+    "zh": "维也纳",
+    "en": "Vienna [viˈenə]"
+  },
+  {
+    "word": "Wort",
+    "gender": "das",
+    "zh": "词；单词",
+    "en": "word [wɜːd]"
+  },
+  {
+    "word": "Zeitungscollage",
+    "gender": "die",
+    "zh": "报纸拼贴",
+    "en": "newspaper collage [ˈnjuːzpeɪpə kəˈlɑːʒ]"
+  },
+  {
+    "word": "Zypern",
+    "gender": "das",
+    "zh": "塞浦路斯",
+    "en": "Cyprus [ˈsaɪprəs]"
+  },
+  {
+    "word": "Österreich",
+    "gender": "das",
+    "zh": "奥地利",
+    "en": "Austria [ˈɒstriə]"
+  },
+  {
+    "word": "Übung",
+    "gender": "die",
+    "zh": "练习；习题",
+    "en": "exercise [ˈeksəsaɪz]; practice [ˈpræktɪs]"
+  }
+]

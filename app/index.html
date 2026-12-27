@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouGerm</title>
+    <style>
+      /* 启动占位:消除 WebView 首帧与 JS bundle 加载期的白屏。
+         Vue 挂载到 #app 后会整体替换下方占位;底色对齐默认主题基底 --t-body-bg(#f7fafd),
+         非默认主题在 main.ts 挂载前已套 data-theme,挂载后 body 背景随之更新。
+         ⚠ 底色只能挂 body、不能挂 html:html 无背景时 body 背景会被提升到 canvas(最底层),
+         z-index:-1 的主题装饰层(ThemeDecor/SeasonDecor/custombg)才能叠在底色之上正常显示;
+         一旦给 html 铺不透明背景,会阻断该提升,使 body 背景盖住装饰层→主题背景消失。 */
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+      body {
+        background-color: #f7fafd;
+      }
+      #app {
+        min-height: 100vh;
+      }
+      .yg-boot {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        font-family: "Segoe UI", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+      }
+      .yg-boot-mark {
+        width: 64px;
+        height: 64px;
+        border-radius: 16px;
+        display: grid;
+        place-items: center;
+        font-size: 34px;
+        font-weight: 800;
+        color: #fff;
+        background: linear-gradient(135deg, #2563eb, #10b981);
+        box-shadow: 0 8px 24px rgba(37, 99, 235, 0.25);
+        animation: yg-boot-pulse 1.4s ease-in-out infinite;
+      }
+      .yg-boot-name {
+        font-size: 15px;
+        font-weight: 700;
+        color: #64748b;
+        letter-spacing: 0.06em;
+      }
+      @keyframes yg-boot-pulse {
+        0%,
+        100% {
+          transform: scale(1);
+          opacity: 1;
+        }
+        50% {
+          transform: scale(0.9);
+          opacity: 0.65;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="app">
+      <div class="yg-boot">
+        <div class="yg-boot-mark">Y</div>
+        <div class="yg-boot-name">YouGerm</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,836 @@
+[
+  {
+    "word": "April",
+    "gender": "der",
+    "zh": "四月",
+    "en": "April [ˈeɪprəl]"
+  },
+  {
+    "word": "Arbeitszeit",
+    "gender": "die",
+    "zh": "工作时间",
+    "en": "working hours [ˈwɜːrkɪŋ ˈaʊərz]"
+  },
+  {
+    "word": "Aufgabe",
+    "gender": "die",
+    "zh": "任务；职责",
+    "en": "task [tæsk]; duty [ˈdjuːti]"
+  },
+  {
+    "word": "August",
+    "gender": "der",
+    "zh": "八月",
+    "en": "August [ˈɔːɡəst]"
+  },
+  {
+    "word": "Ausgang",
+    "gender": "der",
+    "zh": "出口",
+    "en": "exit [ˈeksɪt]"
+  },
+  {
+    "word": "Autowerkstatt",
+    "gender": "die",
+    "zh": "汽车修理厂",
+    "en": "car workshop [kɑːr ˈwɜːrkʃɒp]"
+  },
+  {
+    "word": "Azubi",
+    "gender": "der",
+    "zh": "学徒",
+    "en": "apprentice [əˈprentɪs]"
+  },
+  {
+    "word": "Bahn",
+    "gender": "die",
+    "zh": "火车；铁路",
+    "en": "train [treɪn]; railway [ˈreɪlweɪ]"
+  },
+  {
+    "word": "Berliner",
+    "gender": "der",
+    "zh": "柏林人；柏林果酱包",
+    "en": "Berliner [bɜːrˈlɪnər]"
+  },
+  {
+    "word": "Besprechung",
+    "gender": "die",
+    "zh": "会议；商谈",
+    "en": "meeting [ˈmiːtɪŋ]; discussion [dɪˈskʌʃn]"
+  },
+  {
+    "word": "Bibliothekarin",
+    "gender": "die",
+    "zh": "女图书管理员",
+    "en": "librarian [laɪˈbreəriən]"
+  },
+  {
+    "word": "Bild",
+    "gender": "das",
+    "zh": "图片；画",
+    "en": "picture [ˈpɪktʃər]"
+  },
+  {
+    "word": "Bremen",
+    "gender": "das",
+    "zh": "不来梅（德国地名）",
+    "en": "Bremen [ˈbreɪmən]"
+  },
+  {
+    "word": "Buchmesse",
+    "gender": "die",
+    "zh": "书展",
+    "en": "book fair [bʊk feər]"
+  },
+  {
+    "word": "Bücherfreund",
+    "gender": "der",
+    "zh": "书迷；爱书之人",
+    "en": "book lover [bʊk ˈlʌvər]"
+  },
+  {
+    "word": "Büroarbeit",
+    "gender": "die",
+    "zh": "办公室工作",
+    "en": "office work [ˈɒfɪs wɜːrk]"
+  },
+  {
+    "word": "Cafeteria",
+    "gender": "die",
+    "zh": "咖啡厅；自助餐厅",
+    "en": "cafeteria [ˌkæfəˈtɪəriə]"
+  },
+  {
+    "word": "Chef",
+    "gender": "der",
+    "zh": "老板；上司",
+    "en": "boss [bɒs]; chef [ʃef]"
+  },
+  {
+    "word": "Chor",
+    "gender": "der",
+    "zh": "合唱团",
+    "en": "choir [ˈkwaɪər]"
+  },
+  {
+    "word": "Dame",
+    "gender": "die",
+    "zh": "女士",
+    "en": "lady [ˈleɪdi]"
+  },
+  {
+    "word": "Dank",
+    "gender": "der",
+    "zh": "感谢",
+    "en": "thanks [θæŋks]"
+  },
+  {
+    "word": "Dezember",
+    "gender": "der",
+    "zh": "十二月",
+    "en": "December [dɪˈsembər]"
+  },
+  {
+    "word": "Diagnose",
+    "gender": "die",
+    "zh": "诊断",
+    "en": "diagnosis [ˌdaɪəɡˈnoʊsɪs]"
+  },
+  {
+    "word": "Diskussion",
+    "gender": "die",
+    "zh": "讨论；争论",
+    "en": "discussion [dɪˈskʌʃn]; argument [ˈɑːrɡjumənt]"
+  },
+  {
+    "word": "Drucker",
+    "gender": "der",
+    "zh": "打印机",
+    "en": "printer [ˈprɪntər]"
+  },
+  {
+    "word": "Einkaufspassage",
+    "gender": "die",
+    "zh": "购物长廊",
+    "en": "shopping arcade [ˈʃɒpɪŋ ɑːrˈkeɪd]"
+  },
+  {
+    "word": "Emden",
+    "gender": "das",
+    "zh": "埃姆登（德国地名）",
+    "en": "Emden [ˈɛmdən]"
+  },
+  {
+    "word": "Erde",
+    "gender": "die",
+    "zh": "地球；土地",
+    "en": "earth [ɜːrθ]; soil [sɔɪl]"
+  },
+  {
+    "word": "Erdgeschoss",
+    "gender": "das",
+    "zh": "底层；一楼",
+    "en": "ground floor [ɡraʊnd flɔːr]"
+  },
+  {
+    "word": "Etage",
+    "gender": "die",
+    "zh": "楼层",
+    "en": "floor [flɔːr]"
+  },
+  {
+    "word": "Fax",
+    "gender": "das",
+    "zh": "传真",
+    "en": "fax [fæks]"
+  },
+  {
+    "word": "Februar",
+    "gender": "der",
+    "zh": "二月",
+    "en": "February [ˈfebruəri]"
+  },
+  {
+    "word": "Feiertag",
+    "gender": "der",
+    "zh": "节日；假日",
+    "en": "holiday [ˈhɒlədeɪ]"
+  },
+  {
+    "word": "Fenster",
+    "gender": "das",
+    "zh": "窗户",
+    "en": "window [ˈwɪndoʊ]"
+  },
+  {
+    "word": "Fest",
+    "gender": "das",
+    "zh": "节日；庆祝活动",
+    "en": "festival [ˈfestɪvl]; party [ˈpɑːrti]"
+  },
+  {
+    "word": "Fliege",
+    "gender": "die",
+    "zh": "苍蝇",
+    "en": "fly [flaɪ]"
+  },
+  {
+    "word": "Flug",
+    "gender": "der",
+    "zh": "航班；飞行",
+    "en": "flight [flaɪt]"
+  },
+  {
+    "word": "Frankfurter",
+    "gender": "der",
+    "zh": "法兰克福人；法兰克福香肠",
+    "en": "Frankfurter [ˈfræŋkfərtər]"
+  },
+  {
+    "word": "Fremdsprachenkenntnis",
+    "gender": "die",
+    "zh": "外语知识",
+    "en": "foreign language skills [ˈfɒrən ˈlæŋɡwɪdʒ skɪlz]"
+  },
+  {
+    "word": "Fuß",
+    "gender": "der",
+    "zh": "脚",
+    "en": "foot [fʊt]"
+  },
+  {
+    "word": "Garage",
+    "gender": "die",
+    "zh": "车库",
+    "en": "garage [ɡəˈrɑːʒ]"
+  },
+  {
+    "word": "Garderobe",
+    "gender": "die",
+    "zh": "衣帽间",
+    "en": "cloakroom [ˈkloʊkruːm]"
+  },
+  {
+    "word": "Gast",
+    "gender": "der",
+    "zh": "客人",
+    "en": "guest [ɡest]"
+  },
+  {
+    "word": "Geburtstag",
+    "gender": "der",
+    "zh": "生日",
+    "en": "birthday [ˈbɜːrθdeɪ]"
+  },
+  {
+    "word": "Geschäftspartner",
+    "gender": "der",
+    "zh": "商务合作伙伴",
+    "en": "business partner [ˈbɪznəs ˈpɑːrtnər]"
+  },
+  {
+    "word": "Geschäftsreise",
+    "gender": "die",
+    "zh": "商务旅行",
+    "en": "business trip [ˈbɪznəs trɪp]"
+  },
+  {
+    "word": "Gewandhaus",
+    "gender": "das",
+    "zh": "布商大厦（音乐厅）",
+    "en": "Gewandhaus [ɡəˈvantˌhaʊ̯s]"
+  },
+  {
+    "word": "Giengen",
+    "gender": "das",
+    "zh": "金根（德国地名）",
+    "en": "Giengen [ˈɡɪŋən]"
+  },
+  {
+    "word": "Grammatik",
+    "gender": "die",
+    "zh": "语法",
+    "en": "grammar [ˈɡræmər]"
+  },
+  {
+    "word": "Großstadt",
+    "gender": "die",
+    "zh": "大城市",
+    "en": "big city [bɪɡ ˈsɪti]; metropolis [məˈtrɒpəlɪs]"
+  },
+  {
+    "word": "Gruppenarbeitsraum",
+    "gender": "der",
+    "zh": "小组工作间",
+    "en": "group work room [ɡruːp wɜːrk ruːm]"
+  },
+  {
+    "word": "Gruppenraum",
+    "gender": "der",
+    "zh": "小组讨论室",
+    "en": "group room [ɡruːp ruːm]"
+  },
+  {
+    "word": "Hauptbahnhof",
+    "gender": "der",
+    "zh": "火车总站；中央车站",
+    "en": "main station [meɪn ˈsteɪʃn]"
+  },
+  {
+    "word": "Haushalt",
+    "gender": "der",
+    "zh": "家务；家庭",
+    "en": "household [ˈhaʊshoʊld]; housework [ˈhaʊswɜːrk]"
+  },
+  {
+    "word": "Hotelzimmer",
+    "gender": "das",
+    "zh": "酒店房间",
+    "en": "hotel room [hoʊˈtel ruːm]"
+  },
+  {
+    "word": "Industriestadt",
+    "gender": "die",
+    "zh": "工业城市",
+    "en": "industrial city [ɪnˈdʌstriəl ˈsɪti]"
+  },
+  {
+    "word": "Information",
+    "gender": "die",
+    "zh": "信息；问讯处",
+    "en": "information [ˌɪnfərˈmeɪʃn]"
+  },
+  {
+    "word": "Internetseite",
+    "gender": "die",
+    "zh": "网页；网站",
+    "en": "website [ˈwebsaɪt]"
+  },
+  {
+    "word": "Januar",
+    "gender": "der",
+    "zh": "一月",
+    "en": "January [ˈdʒænjuəri]"
+  },
+  {
+    "word": "Juli",
+    "gender": "der",
+    "zh": "七月",
+    "en": "July [dʒuˈlaɪ]"
+  },
+  {
+    "word": "Juni",
+    "gender": "der",
+    "zh": "六月",
+    "en": "June [dʒuːn]"
+  },
+  {
+    "word": "Kaffeetasse",
+    "gender": "die",
+    "zh": "咖啡杯",
+    "en": "coffee cup [ˈkɔːfi kʌp]"
+  },
+  {
+    "word": "Kalender",
+    "gender": "der",
+    "zh": "日历",
+    "en": "calendar [ˈkælɪndər]"
+  },
+  {
+    "word": "Kantor",
+    "gender": "der",
+    "zh": "领唱；教堂乐长",
+    "en": "cantor [ˈkæntɔːr]; choir director [ˈkwaɪər dəˈrektər]"
+  },
+  {
+    "word": "Karriere",
+    "gender": "die",
+    "zh": "职业生涯",
+    "en": "career [kəˈrɪər]"
+  },
+  {
+    "word": "Karte",
+    "gender": "die",
+    "zh": "卡片；地图；票",
+    "en": "card [kɑːrd]; map [mæp]; ticket [ˈtɪkɪt]"
+  },
+  {
+    "word": "Katalog",
+    "gender": "der",
+    "zh": "目录",
+    "en": "catalog [ˈkætəlɒɡ]"
+  },
+  {
+    "word": "Kosten",
+    "gender": "die",
+    "zh": "费用；成本",
+    "en": "costs [kɒsts]"
+  },
+  {
+    "word": "Krankenhaus",
+    "gender": "das",
+    "zh": "医院",
+    "en": "hospital [ˈhɒspɪtl]"
+  },
+  {
+    "word": "Kunde",
+    "gender": "der",
+    "zh": "客户；顾客",
+    "en": "customer [ˈkʌstəmər]; client [ˈklaɪənt]"
+  },
+  {
+    "word": "Leiter",
+    "gender": "der",
+    "zh": "领导者；指挥",
+    "en": "leader [ˈliːdər]; director [dəˈrektər]"
+  },
+  {
+    "word": "Lesesaal",
+    "gender": "der",
+    "zh": "阅览室",
+    "en": "reading room [ˈriːdɪŋ ruːm]"
+  },
+  {
+    "word": "Mai",
+    "gender": "der",
+    "zh": "五月",
+    "en": "May [meɪ]"
+  },
+  {
+    "word": "Maus",
+    "gender": "die",
+    "zh": "鼠标；老鼠",
+    "en": "mouse [maʊs]"
+  },
+  {
+    "word": "Mechatroniker",
+    "gender": "der",
+    "zh": "机电技师",
+    "en": "mechatronics technician [ˌmekəˈtrɒnɪks tekˈnɪʃn]"
+  },
+  {
+    "word": "Medium",
+    "gender": "das",
+    "zh": "媒体",
+    "en": "medium [ˈmiːdiəm]"
+  },
+  {
+    "word": "Meister",
+    "gender": "der",
+    "zh": "师傅；技工长",
+    "en": "master [ˈmæstər]; foreman [ˈfɔːrmən]"
+  },
+  {
+    "word": "Messe",
+    "gender": "die",
+    "zh": "博览会；集市",
+    "en": "fair [feər]; trade fair [treɪd feər]"
+  },
+  {
+    "word": "Modell",
+    "gender": "das",
+    "zh": "车型；模型",
+    "en": "model [ˈmɒdl]"
+  },
+  {
+    "word": "Monat",
+    "gender": "der",
+    "zh": "月份",
+    "en": "month [mʌnθ]"
+  },
+  {
+    "word": "Monitor",
+    "gender": "der",
+    "zh": "显示器",
+    "en": "monitor [ˈmɒnɪtər]"
+  },
+  {
+    "word": "Motor",
+    "gender": "der",
+    "zh": "发动机；马达",
+    "en": "engine [ˈendʒɪn]; motor [ˈmoʊtər]"
+  },
+  {
+    "word": "Museum",
+    "gender": "das",
+    "zh": "博物馆",
+    "en": "museum [mjuˈziːəm]"
+  },
+  {
+    "word": "Musikfan",
+    "gender": "der",
+    "zh": "音乐迷",
+    "en": "music fan [ˈmjuːzɪk fæn]"
+  },
+  {
+    "word": "März",
+    "gender": "der",
+    "zh": "三月",
+    "en": "March [mɑːrtʃ]"
+  },
+  {
+    "word": "Nikolaischule",
+    "gender": "die",
+    "zh": "尼古拉学校",
+    "en": "Nikolai School [ˈnɪkolaɪ skuːl]"
+  },
+  {
+    "word": "Notizblock",
+    "gender": "der",
+    "zh": "记事本",
+    "en": "notepad [ˈnoʊtpæd]"
+  },
+  {
+    "word": "November",
+    "gender": "der",
+    "zh": "十一月",
+    "en": "November [noʊˈvembər]"
+  },
+  {
+    "word": "Oktober",
+    "gender": "der",
+    "zh": "十月",
+    "en": "October [ɒkˈtoʊbər]"
+  },
+  {
+    "word": "Oma",
+    "gender": "die",
+    "zh": "奶奶；外婆",
+    "en": "grandma [ˈɡrænmɑː]"
+  },
+  {
+    "word": "Ordner",
+    "gender": "der",
+    "zh": "文件夹",
+    "en": "folder [ˈfoʊldər]"
+  },
+  {
+    "word": "Organisation",
+    "gender": "die",
+    "zh": "组织；组织能力",
+    "en": "organization [ˌɔːrɡənaɪˈzeɪʃn]"
+  },
+  {
+    "word": "Orientierung",
+    "gender": "die",
+    "zh": "定位；方向",
+    "en": "orientation [ˌɔːriənˈteɪʃn]"
+  },
+  {
+    "word": "Papierkorb",
+    "gender": "der",
+    "zh": "废纸篓；垃圾桶",
+    "en": "wastepaper basket [ˈweɪstpeɪpər ˈbɑːskɪt]"
+  },
+  {
+    "word": "Paradies",
+    "gender": "das",
+    "zh": "天堂",
+    "en": "paradise [ˈpærədaɪs]"
+  },
+  {
+    "word": "Passau",
+    "gender": "das",
+    "zh": "帕绍（德国地名）",
+    "en": "Passau [ˈpæsaʊ]"
+  },
+  {
+    "word": "Pflanze",
+    "gender": "die",
+    "zh": "植物",
+    "en": "plant [plænt]"
+  },
+  {
+    "word": "Porsche",
+    "gender": "der",
+    "zh": "保时捷",
+    "en": "Porsche [ˈpɔːrʃə]"
+  },
+  {
+    "word": "Post",
+    "gender": "die",
+    "zh": "邮政；邮件",
+    "en": "mail [meɪl]; post office [poʊst ˈɒfɪs]"
+  },
+  {
+    "word": "Preis",
+    "gender": "der",
+    "zh": "价格；奖项",
+    "en": "price [praɪs]; prize [praɪz]"
+  },
+  {
+    "word": "Prinz",
+    "gender": "der",
+    "zh": "王子",
+    "en": "prince [prɪns]"
+  },
+  {
+    "word": "Protokoll",
+    "gender": "das",
+    "zh": "会议记录",
+    "en": "minutes [ˈmɪnɪts]; protocol [ˈproʊtəkɒl]"
+  },
+  {
+    "word": "Regal",
+    "gender": "das",
+    "zh": "架子；书架",
+    "en": "shelf [ʃelf]"
+  },
+  {
+    "word": "Reparatur",
+    "gender": "die",
+    "zh": "维修；修理",
+    "en": "repair [rɪˈpeər]"
+  },
+  {
+    "word": "Sandwich",
+    "gender": "das",
+    "zh": "三明治",
+    "en": "sandwich [ˈsænwɪtʃ]"
+  },
+  {
+    "word": "Schüler",
+    "gender": "der",
+    "zh": "学生（男）",
+    "en": "pupil [ˈpjuːpl]; student [ˈstjuːdnt]"
+  },
+  {
+    "word": "Sekretariat",
+    "gender": "das",
+    "zh": "秘书处",
+    "en": "secretariat [ˌsekrəˈteəriət]"
+  },
+  {
+    "word": "September",
+    "gender": "der",
+    "zh": "九月",
+    "en": "September [sepˈtembər]"
+  },
+  {
+    "word": "Service",
+    "gender": "der",
+    "zh": "服务",
+    "en": "service [ˈsɜːrvɪs]"
+  },
+  {
+    "word": "Sevilla",
+    "gender": "das",
+    "zh": "塞维利亚",
+    "en": "Seville [səˈvɪl]"
+  },
+  {
+    "word": "Shopping",
+    "gender": "das",
+    "zh": "购物",
+    "en": "shopping [ˈʃɒpɪŋ]"
+  },
+  {
+    "word": "Sprachkurs",
+    "gender": "der",
+    "zh": "语言课",
+    "en": "language course [ˈlæŋɡwɪdʒ kɔːrs]"
+  },
+  {
+    "word": "Stadtverkehr",
+    "gender": "der",
+    "zh": "城市交通",
+    "en": "city traffic [ˈsɪti ˈtræfɪk]"
+  },
+  {
+    "word": "Stadtzentrum",
+    "gender": "das",
+    "zh": "市中心",
+    "en": "city center [ˈsɪti ˈsentər]"
+  },
+  {
+    "word": "Stift",
+    "gender": "der",
+    "zh": "笔",
+    "en": "pen [pen]; pencil [ˈpensl]"
+  },
+  {
+    "word": "Stofftier",
+    "gender": "das",
+    "zh": "毛绒玩具",
+    "en": "stuffed animal [stʌft ˈænɪml]"
+  },
+  {
+    "word": "Straßenbahn",
+    "gender": "die",
+    "zh": "有轨电车",
+    "en": "tram [træm]"
+  },
+  {
+    "word": "Suppe",
+    "gender": "die",
+    "zh": "汤",
+    "en": "soup [suːp]"
+  },
+  {
+    "word": "Südvorstadt",
+    "gender": "die",
+    "zh": "南城（城区名）",
+    "en": "South Suburb [saʊθ ˈsʌbɜːrb]"
+  },
+  {
+    "word": "Tastatur",
+    "gender": "die",
+    "zh": "键盘",
+    "en": "keyboard [ˈkiːbɔːrd]"
+  },
+  {
+    "word": "Teddybär",
+    "gender": "der",
+    "zh": "泰迪熊",
+    "en": "teddy bear [ˈtedi beər]"
+  },
+  {
+    "word": "Telefonat",
+    "gender": "das",
+    "zh": "电话通话",
+    "en": "phone call [foʊn kɔːl]"
+  },
+  {
+    "word": "Thailand",
+    "gender": "das",
+    "zh": "泰国",
+    "en": "Thailand [ˈtaɪlænd]"
+  },
+  {
+    "word": "Thomanerchor",
+    "gender": "der",
+    "zh": "圣托马斯合唱团",
+    "en": "St. Thomas Choir [seɪnt ˈtɒməs kwaɪər]"
+  },
+  {
+    "word": "Thomaskirche",
+    "gender": "die",
+    "zh": "圣托马斯教堂",
+    "en": "St. Thomas Church [seɪnt ˈtɒməs tʃɜːrtʃ]"
+  },
+  {
+    "word": "Tipp",
+    "gender": "der",
+    "zh": "建议；提示",
+    "en": "tip [tɪp]; advice [ədˈvaɪs]"
+  },
+  {
+    "word": "U-Bahn",
+    "gender": "die",
+    "zh": "地铁",
+    "en": "subway [ˈsʌbweɪ]"
+  },
+  {
+    "word": "Urlaubsfoto",
+    "gender": "das",
+    "zh": "度假照片",
+    "en": "vacation photo [vəˈkeɪʃn ˈfoʊtoʊ]"
+  },
+  {
+    "word": "Verwaltung",
+    "gender": "die",
+    "zh": "行政处；管理部门",
+    "en": "administration [ədˌmɪnɪˈstreɪʃn]"
+  },
+  {
+    "word": "Viertelstunde",
+    "gender": "die",
+    "zh": "一刻钟；十五分钟",
+    "en": "quarter of an hour [ˈkwɔːrtər əv ən ˈaʊər]"
+  },
+  {
+    "word": "Wand",
+    "gender": "die",
+    "zh": "墙壁",
+    "en": "wall [wɔːl]"
+  },
+  {
+    "word": "Warschau",
+    "gender": "das",
+    "zh": "华沙（波兰首都）",
+    "en": "Warsaw [ˈwɔːrsɔː]"
+  },
+  {
+    "word": "Weg",
+    "gender": "der",
+    "zh": "路；道路",
+    "en": "way [weɪ]; path [pæθ]"
+  },
+  {
+    "word": "Welt",
+    "gender": "die",
+    "zh": "世界",
+    "en": "world [wɜːrld]"
+  },
+  {
+    "word": "Werbung",
+    "gender": "die",
+    "zh": "广告",
+    "en": "advertisement [ədˈvɜːrtɪsmənt]"
+  },
+  {
+    "word": "Wetter",
+    "gender": "das",
+    "zh": "天气",
+    "en": "weather [ˈweðər]"
+  },
+  {
+    "word": "Zeitung",
+    "gender": "die",
+    "zh": "报纸",
+    "en": "newspaper [ˈnuːzpeɪpər]"
+  },
+  {
+    "word": "Zug",
+    "gender": "der",
+    "zh": "火车",
+    "en": "train [treɪn]"
+  },
+  {
+    "word": "Zungenbrecher",
+    "gender": "der",
+    "zh": "绕口令",
+    "en": "tongue twister [tʌŋ ˈtwɪstər]"
+  }
+]

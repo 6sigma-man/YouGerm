@@ -1,0 +1,506 @@
+[
+  {
+    "word": "Ananas",
+    "gender": "die",
+    "zh": "菠萝;凤梨",
+    "en": "pineapple [ˈpaɪnæpəl]"
+  },
+  {
+    "word": "Apfel",
+    "gender": "der",
+    "zh": "苹果",
+    "en": "apple [ˈæpəl]"
+  },
+  {
+    "word": "Apfelkuchen",
+    "gender": "der",
+    "zh": "苹果蛋糕",
+    "en": "apple cake [ˈæpəl keɪk]"
+  },
+  {
+    "word": "Appetit",
+    "gender": "der",
+    "zh": "食欲;胃口",
+    "en": "appetite [ˈæpɪtaɪt]"
+  },
+  {
+    "word": "Auflauf",
+    "gender": "der",
+    "zh": "焗菜;砂锅烤菜",
+    "en": "casserole [kəˈsɛroʊl]"
+  },
+  {
+    "word": "Backofen",
+    "gender": "der",
+    "zh": "烤箱",
+    "en": "oven [ˈʌvən]"
+  },
+  {
+    "word": "Banane",
+    "gender": "die",
+    "zh": "香蕉",
+    "en": "banana [bəˈnænə]"
+  },
+  {
+    "word": "Bestellung",
+    "gender": "die",
+    "zh": "订单;订购;点单",
+    "en": "order [ˈɔːdə];ordering [ˈɔːdərɪŋ]"
+  },
+  {
+    "word": "Bratwurst",
+    "gender": "die",
+    "zh": "油煎香肠;煎肠",
+    "en": "bratwurst [ˈbrɑːtwʊrst]; grilled sausage [ɡrɪld ˈsɑːsɪdʒ]"
+  },
+  {
+    "word": "Bund",
+    "gender": "der",
+    "zh": "联盟;联邦;束;捆",
+    "en": "federation [ˌfedəˈreɪʃn];alliance [əˈlaɪəns];bunch [bʌntʃ];bundle [ˈbʌndl]"
+  },
+  {
+    "word": "Butter",
+    "gender": "die",
+    "zh": "黄油",
+    "en": "butter [ˈbʌtər]"
+  },
+  {
+    "word": "Cent",
+    "gender": "der",
+    "zh": "欧分;分币",
+    "en": "cent [sɛnt]"
+  },
+  {
+    "word": "Currywurst",
+    "gender": "die",
+    "zh": "咖喱香肠;咖喱肠",
+    "en": "currywurst [ˈkɜːrivɜːrst]; curried sausage [ˈkɜːrid ˈsɑːsɪdʒ]"
+  },
+  {
+    "word": "Dessertvariation",
+    "gender": "die",
+    "zh": "甜点品种;各式甜点",
+    "en": "dessert variation [dɪˈzɜːrt ˌvɛriˈeɪʃən]"
+  },
+  {
+    "word": "Döner",
+    "gender": "der",
+    "zh": "土耳其烤肉;土耳其肉夹馍",
+    "en": "doner kebab [ˈdɒnə kəˈbæb]"
+  },
+  {
+    "word": "Ei",
+    "gender": "das",
+    "zh": "鸡蛋;蛋",
+    "en": "egg [ɛɡ]"
+  },
+  {
+    "word": "Eis",
+    "gender": "das",
+    "zh": "冰淇淋;冰",
+    "en": "ice cream [ˌaɪs ˈkriːm]; ice [aɪs]"
+  },
+  {
+    "word": "Erdbeere",
+    "gender": "die",
+    "zh": "草莓",
+    "en": "strawberry [ˈstrɔːbɛri]"
+  },
+  {
+    "word": "Ergebnis",
+    "gender": "das",
+    "zh": "结果;成果",
+    "en": "result [rɪˈzʌlt]"
+  },
+  {
+    "word": "Fisch",
+    "gender": "der",
+    "zh": "鱼;鱼肉",
+    "en": "fish [fɪʃ]"
+  },
+  {
+    "word": "Fleisch",
+    "gender": "das",
+    "zh": "肉;肉类",
+    "en": "meat [miːt]"
+  },
+  {
+    "word": "Fleischerei",
+    "gender": "die",
+    "zh": "肉店;肉铺",
+    "en": "butcher shop [ˈbʊtʃər ʃɑːp]"
+  },
+  {
+    "word": "Fleischgericht",
+    "gender": "das",
+    "zh": "肉类菜肴;肉菜",
+    "en": "meat dish [miːt dɪʃ]"
+  },
+  {
+    "word": "Frucht",
+    "gender": "die",
+    "zh": "水果;果实",
+    "en": "fruit [fruːt]"
+  },
+  {
+    "word": "Gemüse",
+    "gender": "das",
+    "zh": "蔬菜",
+    "en": "vegetables [ˈvɛdʒtəbəlz]"
+  },
+  {
+    "word": "Gouda",
+    "gender": "der",
+    "zh": "高达奶酪",
+    "en": "gouda [ˈɡaʊdə]"
+  },
+  {
+    "word": "Grad",
+    "gender": "der",
+    "zh": "度;度数",
+    "en": "degree [dɪˈɡriː]"
+  },
+  {
+    "word": "Gurke",
+    "gender": "die",
+    "zh": "黄瓜",
+    "en": "cucumber [ˈkjuːkʌmbər]"
+  },
+  {
+    "word": "Hamburger",
+    "gender": "der",
+    "zh": "汉堡包",
+    "en": "hamburger [ˈhæmbɜːrɡər]"
+  },
+  {
+    "word": "Hauptmahlzeit",
+    "gender": "die",
+    "zh": "主餐;正餐",
+    "en": "main meal [meɪn miːl]"
+  },
+  {
+    "word": "Haushaltstipp",
+    "gender": "der",
+    "zh": "家务小窍门;生活小妙招",
+    "en": "household tip [ˈhaʊ̯shoʊld tɪp]"
+  },
+  {
+    "word": "Hähnchen",
+    "gender": "das",
+    "zh": "童子鸡;烤鸡;鸡肉",
+    "en": "chicken [ˈtʃɪkɪn]"
+  },
+  {
+    "word": "Info",
+    "gender": "die",
+    "zh": "信息;消息",
+    "en": "info [ˈɪnfoʊ]; information [ˌɪnfərˈmeɪʃən]"
+  },
+  {
+    "word": "Joghurt",
+    "gender": "der",
+    "zh": "酸奶;酸乳",
+    "en": "yogurt [ˈjoʊɡərt]"
+  },
+  {
+    "word": "Kalorie",
+    "gender": "die",
+    "zh": "卡路里;卡",
+    "en": "calorie [ˈkæləri]"
+  },
+  {
+    "word": "Kantine",
+    "gender": "die",
+    "zh": "食堂;员工餐厅",
+    "en": "canteen [kænˈtiːn]"
+  },
+  {
+    "word": "Kantinenbesucher",
+    "gender": "der",
+    "zh": "食堂就餐者;食堂常客",
+    "en": "canteen visitor [kænˈtiːn ˈvɪzɪtər]"
+  },
+  {
+    "word": "Kantinenessen",
+    "gender": "das",
+    "zh": "食堂饭菜;食堂的餐食",
+    "en": "canteen food [kænˈtiːn fuːd]"
+  },
+  {
+    "word": "Kartoffel",
+    "gender": "die",
+    "zh": "土豆;马铃薯",
+    "en": "potato [pəˈteɪtoʊ]"
+  },
+  {
+    "word": "Kellner",
+    "gender": "der",
+    "zh": "服务员;侍者",
+    "en": "waiter [ˈweɪtər]"
+  },
+  {
+    "word": "Ketchup",
+    "gender": "das",
+    "zh": "番茄酱",
+    "en": "ketchup [ˈkɛtʃəp]"
+  },
+  {
+    "word": "Kohl",
+    "gender": "der",
+    "zh": "卷心菜;甘蓝",
+    "en": "cabbage [ˈkæbɪdʒ]"
+  },
+  {
+    "word": "Kuchen",
+    "gender": "der",
+    "zh": "蛋糕;糕点",
+    "en": "cake [keɪk]"
+  },
+  {
+    "word": "Kugel",
+    "gender": "die",
+    "zh": "球;球体;一球冰淇淋",
+    "en": "ball [bɔːl]; scoop [skuːp]"
+  },
+  {
+    "word": "Lieblingsessen",
+    "gender": "das",
+    "zh": "最喜欢的食物",
+    "en": "favorite food [ˈfeɪvərɪt fuːd]"
+  },
+  {
+    "word": "Lokal",
+    "gender": "das",
+    "zh": "餐馆;饭店",
+    "en": "restaurant [ˈrɛstrɑːnt]; eatery [ˈiːtəri]"
+  },
+  {
+    "word": "Mango",
+    "gender": "die",
+    "zh": "芒果",
+    "en": "mango [ˈmæŋɡoʊ]"
+  },
+  {
+    "word": "Möhre",
+    "gender": "die",
+    "zh": "胡萝卜",
+    "en": "carrot [ˈkærət]"
+  },
+  {
+    "word": "Müsli",
+    "gender": "das",
+    "zh": "麦片;什锦谷物",
+    "en": "muesli [ˈmjuːzli]"
+  },
+  {
+    "word": "Nudel",
+    "gender": "die",
+    "zh": "面条;面食",
+    "en": "noodle [ˈnuːdəl]; pasta [ˈpɑːstə]"
+  },
+  {
+    "word": "Orange",
+    "gender": "die",
+    "zh": "橙子;甜橙",
+    "en": "orange [ˈɔːrɪndʒ]"
+  },
+  {
+    "word": "Paprika",
+    "gender": "die",
+    "zh": "甜椒;红灯笼椒",
+    "en": "bell pepper [bɛl ˈpɛpər]"
+  },
+  {
+    "word": "Pfanne",
+    "gender": "die",
+    "zh": "平底锅;煎锅",
+    "en": "frying pan [ˈfraɪɪŋ pæn]; pan [pæn]"
+  },
+  {
+    "word": "Pfeffer",
+    "gender": "der",
+    "zh": "胡椒;胡椒粉",
+    "en": "pepper [ˈpepər]"
+  },
+  {
+    "word": "Pommes frites",
+    "gender": "die",
+    "zh": "炸薯条;薯条",
+    "en": "fries [fraɪz]; French fries [ˌfrɛntʃ ˈfraɪz]"
+  },
+  {
+    "word": "Prozent",
+    "gender": "das",
+    "zh": "百分比;百分数",
+    "en": "percent [pərˈsɛnt]"
+  },
+  {
+    "word": "Rechnung",
+    "gender": "die",
+    "zh": "账单;发票;计算",
+    "en": "bill [bɪl];invoice [ˈɪnvɔɪs];calculation [ˌkælkjuˈleɪʃn]"
+  },
+  {
+    "word": "Reis",
+    "gender": "der",
+    "zh": "米饭;大米",
+    "en": "rice [raɪs]"
+  },
+  {
+    "word": "Rest",
+    "gender": "der",
+    "zh": "剩余;剩余物",
+    "en": "rest [rɛst]; leftover [ˈleftoʊvər]"
+  },
+  {
+    "word": "Rosine",
+    "gender": "die",
+    "zh": "葡萄干",
+    "en": "raisin [ˈreɪzɪn]"
+  },
+  {
+    "word": "Saft",
+    "gender": "der",
+    "zh": "果汁;汁",
+    "en": "juice [dʒuːs]"
+  },
+  {
+    "word": "Sahne",
+    "gender": "die",
+    "zh": "奶油;鲜奶油",
+    "en": "cream [kriːm]"
+  },
+  {
+    "word": "Salami",
+    "gender": "die",
+    "zh": "萨拉米香肠",
+    "en": "salami [səˈlɑːmi]"
+  },
+  {
+    "word": "Salz",
+    "gender": "das",
+    "zh": "盐;食盐",
+    "en": "salt [sɔːlt]"
+  },
+  {
+    "word": "Sauerkraut",
+    "gender": "das",
+    "zh": "酸菜;德式酸菜",
+    "en": "sauerkraut [ˈsaʊ̯ərkraʊ̯t]"
+  },
+  {
+    "word": "Schinken",
+    "gender": "der",
+    "zh": "火腿",
+    "en": "ham [hæm]"
+  },
+  {
+    "word": "Schnitzel",
+    "gender": "das",
+    "zh": "炸肉排",
+    "en": "schnitzel [ˈʃnɪtsəl]; cutlet [ˈkʌtlət]"
+  },
+  {
+    "word": "Schokoladentorte",
+    "gender": "die",
+    "zh": "巧克力蛋糕",
+    "en": "chocolate cake [ˈtʃɑːklət keɪk]"
+  },
+  {
+    "word": "Schwarzbrot",
+    "gender": "das",
+    "zh": "黑面包;黑麦面包",
+    "en": "dark bread [dɑːrk brɛd]; rye bread [raɪ brɛd]"
+  },
+  {
+    "word": "Schweinefleisch",
+    "gender": "das",
+    "zh": "猪肉",
+    "en": "pork [pɔːrk]"
+  },
+  {
+    "word": "Spaghetti",
+    "gender": "die",
+    "zh": "意大利细面条",
+    "en": "spaghetti [spəˈɡɛti]"
+  },
+  {
+    "word": "Tofu",
+    "gender": "der",
+    "zh": "豆腐",
+    "en": "tofu [ˈtoʊfuː]"
+  },
+  {
+    "word": "Tomate",
+    "gender": "die",
+    "zh": "番茄;西红柿",
+    "en": "tomato [təˈmɑːtoʊ]"
+  },
+  {
+    "word": "Tomatensoße",
+    "gender": "die",
+    "zh": "番茄酱汁",
+    "en": "tomato sauce [təˈmɑːtoʊ sɔːs]"
+  },
+  {
+    "word": "Tüte",
+    "gender": "die",
+    "zh": "袋子;纸袋",
+    "en": "bag [bæɡ]"
+  },
+  {
+    "word": "Umfrage",
+    "gender": "die",
+    "zh": "问卷调查;民意调查",
+    "en": "survey [ˈsɜːrveɪ]; poll [poʊl]"
+  },
+  {
+    "word": "Vanille",
+    "gender": "die",
+    "zh": "香草",
+    "en": "vanilla [vəˈnɪlə]"
+  },
+  {
+    "word": "Vegetarier",
+    "gender": "der",
+    "zh": "素食者;素食主义者",
+    "en": "vegetarian [ˌvedʒəˈteəriən]"
+  },
+  {
+    "word": "Vegetarierin",
+    "gender": "die",
+    "zh": "女素食者",
+    "en": "female vegetarian [ˈfiːmeɪl ˌvɛdʒəˈtɛriən]"
+  },
+  {
+    "word": "Weißbrot",
+    "gender": "das",
+    "zh": "白面包",
+    "en": "white bread [waɪt brɛd]"
+  },
+  {
+    "word": "Wurst",
+    "gender": "die",
+    "zh": "香肠",
+    "en": "sausage [ˈsɑːsɪdʒ]"
+  },
+  {
+    "word": "Würfel",
+    "gender": "der",
+    "zh": "小方块;骰子",
+    "en": "cube [kjuːb]; dice [daɪs]"
+  },
+  {
+    "word": "Zutat",
+    "gender": "die",
+    "zh": "配料;原料",
+    "en": "ingredient [ɪnˈɡriːdiənt]"
+  },
+  {
+    "word": "Zwiebel",
+    "gender": "die",
+    "zh": "洋葱",
+    "en": "onion [ˈʌnjən]"
+  }
+]

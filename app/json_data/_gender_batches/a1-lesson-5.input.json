@@ -1,0 +1,548 @@
+[
+  {
+    "word": "Aleksandra",
+    "gender": "die",
+    "zh": "亚历山德拉（女子名）",
+    "en": "Aleksandra [ˌælɪkˈsɑːndrə]"
+  },
+  {
+    "word": "Anfang",
+    "gender": "der",
+    "zh": "开始；开端",
+    "en": "beginning [bɪˈɡɪnɪŋ]; start [stɑːt]"
+  },
+  {
+    "word": "Anglistik",
+    "gender": "die",
+    "zh": "英美语言文学",
+    "en": "English studies [ˈɪŋɡlɪʃ ˈstʌdiz]"
+  },
+  {
+    "word": "Angst",
+    "gender": "die",
+    "zh": "害怕；恐惧",
+    "en": "fear [fɪə]; anxiety [æŋˈzaɪəti]"
+  },
+  {
+    "word": "Arzt",
+    "gender": "der",
+    "zh": "医生",
+    "en": "doctor [ˈdɒktə]"
+  },
+  {
+    "word": "Bahamas",
+    "gender": "die",
+    "zh": "巴哈马",
+    "en": "Bahamas [bəˈhɑːməz]"
+  },
+  {
+    "word": "Bahnhof",
+    "gender": "der",
+    "zh": "火车站",
+    "en": "train station [treɪn ˈsteɪʃn]"
+  },
+  {
+    "word": "Begrüßung",
+    "gender": "die",
+    "zh": "问候；打招呼",
+    "en": "greeting [ˈɡriːtɪŋ]"
+  },
+  {
+    "word": "Beispiel",
+    "gender": "das",
+    "zh": "例子；榜样",
+    "en": "example [ɪɡˈzɑːmpl]"
+  },
+  {
+    "word": "Bekannte",
+    "gender": "der",
+    "zh": "熟人；认识的人",
+    "en": "acquaintance [əˈkweɪntəns]"
+  },
+  {
+    "word": "Benzin",
+    "gender": "das",
+    "zh": "汽油",
+    "en": "petrol [ˈpetrəl]; gasoline [ˈɡæsəliːn]"
+  },
+  {
+    "word": "Bergmannstraße",
+    "gender": "die",
+    "zh": "贝格曼街（柏林街道名）",
+    "en": "Bergmannstrasse [ˈbɜːɡmənʃtrɑːsə]"
+  },
+  {
+    "word": "Beruf",
+    "gender": "der",
+    "zh": "职业；行业",
+    "en": "profession [prəˈfeʃn]; occupation [ˌɒkjuˈpeɪʃn]"
+  },
+  {
+    "word": "Bibliothek",
+    "gender": "die",
+    "zh": "图书馆",
+    "en": "library [ˈlaɪbrəri]"
+  },
+  {
+    "word": "Bier",
+    "gender": "das",
+    "zh": "啤酒",
+    "en": "beer [bɪə]"
+  },
+  {
+    "word": "Biologie",
+    "gender": "die",
+    "zh": "生物学",
+    "en": "biology [baɪˈɒlədʒi]"
+  },
+  {
+    "word": "Bleistift",
+    "gender": "der",
+    "zh": "铅笔",
+    "en": "pencil [ˈpensl]"
+  },
+  {
+    "word": "Brot",
+    "gender": "das",
+    "zh": "面包",
+    "en": "bread [bred]"
+  },
+  {
+    "word": "Bundesrepublik",
+    "gender": "die",
+    "zh": "联邦共和国",
+    "en": "federal republic [ˈfedərəl rɪˈpʌblɪk]"
+  },
+  {
+    "word": "Deutschunterricht",
+    "gender": "der",
+    "zh": "德语课",
+    "en": "German lesson [ˈdʒɜːmən ˈlesn]"
+  },
+  {
+    "word": "Ding",
+    "gender": "das",
+    "zh": "东西；事情",
+    "en": "thing [θɪŋ]"
+  },
+  {
+    "word": "Dominikanische Republik",
+    "gender": "die",
+    "zh": "多米尼加共和国",
+    "en": "Dominican Republic [dəˈmɪnɪkən rɪˈpʌblɪk]"
+  },
+  {
+    "word": "Durst",
+    "gender": "der",
+    "zh": "口渴",
+    "en": "thirst [θɜːst]"
+  },
+  {
+    "word": "E-Mail",
+    "gender": "die",
+    "zh": "电子邮件",
+    "en": "email [ˈiːmeɪl]"
+  },
+  {
+    "word": "Ecke",
+    "gender": "die",
+    "zh": "街角；角落",
+    "en": "corner [ˈkɔːnə]"
+  },
+  {
+    "word": "Emirate",
+    "gender": "die",
+    "zh": "酋长国（复数）",
+    "en": "emirates [ˈemɪrəts]"
+  },
+  {
+    "word": "England",
+    "gender": "das",
+    "zh": "英格兰；（口语中常泛指）英国",
+    "en": "England [ˈɪŋɡlənd]"
+  },
+  {
+    "word": "Europa",
+    "gender": "das",
+    "zh": "欧洲",
+    "en": "Europe [ˈjʊərəp]"
+  },
+  {
+    "word": "Farbe",
+    "gender": "die",
+    "zh": "颜色；颜料",
+    "en": "colour [ˈkʌlə]; paint [peɪnt]"
+  },
+  {
+    "word": "Fell",
+    "gender": "das",
+    "zh": "皮毛；兽皮",
+    "en": "fur [fɜː]; coat [kəʊt]"
+  },
+  {
+    "word": "Firma",
+    "gender": "die",
+    "zh": "公司；商号",
+    "en": "company [ˈkʌmpəni]; firm [fɜːm]"
+  },
+  {
+    "word": "Flasche",
+    "gender": "die",
+    "zh": "瓶子",
+    "en": "bottle [ˈbɒtl]"
+  },
+  {
+    "word": "Frage",
+    "gender": "die",
+    "zh": "问题；疑问",
+    "en": "question [ˈkwestʃən]"
+  },
+  {
+    "word": "Franzose",
+    "gender": "der",
+    "zh": "法国人（男）",
+    "en": "Frenchman [ˈfrentʃmən]"
+  },
+  {
+    "word": "Französin",
+    "gender": "die",
+    "zh": "法国人（女）",
+    "en": "Frenchwoman [ˈfrentʃwʊmən]"
+  },
+  {
+    "word": "Fremdsprache",
+    "gender": "die",
+    "zh": "外语",
+    "en": "foreign language [ˈfɒrən ˈlæŋɡwɪdʒ]"
+  },
+  {
+    "word": "Freude",
+    "gender": "die",
+    "zh": "快乐；喜悦",
+    "en": "joy [dʒɔɪ]; pleasure [ˈpleʒə]"
+  },
+  {
+    "word": "Freunde",
+    "gender": "die",
+    "zh": "朋友（复数）",
+    "en": "friends [frendz]"
+  },
+  {
+    "word": "Friedrichshain",
+    "gender": "der",
+    "zh": "腓特烈斯海因（柏林城区）",
+    "en": "Friedrichshain [ˈfriːdrɪçshaɪn]"
+  },
+  {
+    "word": "Geduld",
+    "gender": "die",
+    "zh": "耐心",
+    "en": "patience [ˈpeɪʃns]"
+  },
+  {
+    "word": "Gemüseladen",
+    "gender": "der",
+    "zh": "蔬菜店",
+    "en": "greengrocer [ˈɡriːnɡrəʊsə]"
+  },
+  {
+    "word": "Germanistik",
+    "gender": "die",
+    "zh": "日耳曼语言文学",
+    "en": "German studies [ˈdʒɜːmən ˈstʌdiz]"
+  },
+  {
+    "word": "Hand",
+    "gender": "die",
+    "zh": "手",
+    "en": "hand [hænd]"
+  },
+  {
+    "word": "Humboldt",
+    "gender": "der",
+    "zh": "洪堡",
+    "en": "Humboldt [ˈhʌmbəʊlt]"
+  },
+  {
+    "word": "Hund",
+    "gender": "der",
+    "zh": "狗",
+    "en": "dog [dɒɡ]"
+  },
+  {
+    "word": "Hunger",
+    "gender": "der",
+    "zh": "饥饿",
+    "en": "hunger [ˈhʌŋɡə]"
+  },
+  {
+    "word": "Indischer Ozean",
+    "gender": "der",
+    "zh": "印度洋",
+    "en": "Indian Ocean [ˈɪndiən ˈəʊʃn]"
+  },
+  {
+    "word": "Ingenieur",
+    "gender": "der",
+    "zh": "工程师",
+    "en": "engineer [ˌendʒɪˈnɪə]"
+  },
+  {
+    "word": "Internet",
+    "gender": "das",
+    "zh": "互联网；网络",
+    "en": "internet [ˈɪntənet]"
+  },
+  {
+    "word": "Irak",
+    "gender": "der",
+    "zh": "伊拉克",
+    "en": "Iraq [ɪˈrɑːk]"
+  },
+  {
+    "word": "Iran",
+    "gender": "der",
+    "zh": "伊朗",
+    "en": "Iran [ɪˈrɑːn]"
+  },
+  {
+    "word": "Japanerin",
+    "gender": "die",
+    "zh": "日本人（女）",
+    "en": "Japanese woman [ˌdʒæpəˈniːz ˈwʊmən]"
+  },
+  {
+    "word": "Jemen",
+    "gender": "der",
+    "zh": "也门",
+    "en": "Yemen [ˈjemən]"
+  },
+  {
+    "word": "Journal",
+    "gender": "das",
+    "zh": "期刊；杂志",
+    "en": "journal [ˈdʒɜːnl]"
+  },
+  {
+    "word": "Judo",
+    "gender": "das",
+    "zh": "柔道",
+    "en": "judo [ˈdʒuːdəʊ]"
+  },
+  {
+    "word": "Katze",
+    "gender": "die",
+    "zh": "猫",
+    "en": "cat [kæt]"
+  },
+  {
+    "word": "Kaufhaus",
+    "gender": "das",
+    "zh": "百货商场",
+    "en": "department store [dɪˈpɑːtmənt stɔː]"
+  },
+  {
+    "word": "Kleidung",
+    "gender": "die",
+    "zh": "衣服；服装",
+    "en": "clothing [ˈkləʊðɪŋ]; clothes [kləʊðz]"
+  },
+  {
+    "word": "Kochstraße",
+    "gender": "die",
+    "zh": "科赫街（柏林街道名）",
+    "en": "Kochstrasse [ˈkɒkʃtrɑːsə]"
+  },
+  {
+    "word": "Koffer",
+    "gender": "der",
+    "zh": "行李箱；箱子",
+    "en": "suitcase [ˈsuːtkeɪs]"
+  },
+  {
+    "word": "Kollegin",
+    "gender": "die",
+    "zh": "女同事",
+    "en": "colleague [ˈkɒliːɡ]"
+  },
+  {
+    "word": "Komoren",
+    "gender": "die",
+    "zh": "科摩罗",
+    "en": "Comoros [ˈkɒmərəʊz]"
+  },
+  {
+    "word": "Kongo",
+    "gender": "der",
+    "zh": "刚果",
+    "en": "Congo [ˈkɒŋɡəʊ]"
+  },
+  {
+    "word": "Lehrbuch",
+    "gender": "das",
+    "zh": "教科书；课本",
+    "en": "textbook [ˈtekstbʊk]"
+  },
+  {
+    "word": "Leute",
+    "gender": "die",
+    "zh": "人们；人（复数）",
+    "en": "people [ˈpiːpl]"
+  },
+  {
+    "word": "Leuten",
+    "gender": "die",
+    "zh": "人们（与格复数）",
+    "en": "people (dative plural) [ˈpiːpl]"
+  },
+  {
+    "word": "Libanon",
+    "gender": "der",
+    "zh": "黎巴嫩",
+    "en": "Lebanon [ˈlebənən]"
+  },
+  {
+    "word": "Madagaskar",
+    "gender": "das",
+    "zh": "马达加斯加",
+    "en": "Madagascar [ˌmædəˈɡæskə]"
+  },
+  {
+    "word": "Madagassisch",
+    "gender": "das",
+    "zh": "马达加斯加语",
+    "en": "Malagasy [ˌmæləˈɡæsi]"
+  },
+  {
+    "word": "Malediven",
+    "gender": "die",
+    "zh": "马尔代夫",
+    "en": "Maldives [ˈmɔːldiːvz]"
+  },
+  {
+    "word": "Mathematik",
+    "gender": "die",
+    "zh": "数学",
+    "en": "mathematics [ˌmæθəˈmætɪks]"
+  },
+  {
+    "word": "Medizin",
+    "gender": "die",
+    "zh": "医学；药物",
+    "en": "medicine [ˈmedsn]"
+  },
+  {
+    "word": "Philosophie",
+    "gender": "die",
+    "zh": "哲学",
+    "en": "philosophy [fəˈlɒsəfi]"
+  },
+  {
+    "word": "Praktikum",
+    "gender": "das",
+    "zh": "实习",
+    "en": "internship [ˈɪntɜːnʃɪp]"
+  },
+  {
+    "word": "Projekt",
+    "gender": "das",
+    "zh": "项目；专题作业",
+    "en": "project [ˈprɒdʒekt]"
+  },
+  {
+    "word": "Radfahren",
+    "gender": "das",
+    "zh": "骑自行车",
+    "en": "cycling [ˈsaɪklɪŋ]"
+  },
+  {
+    "word": "Regel",
+    "gender": "die",
+    "zh": "规则；规矩",
+    "en": "rule [ruːl]"
+  },
+  {
+    "word": "Seminar",
+    "gender": "das",
+    "zh": "研讨课；专题课",
+    "en": "seminar [ˈsemɪnɑː]"
+  },
+  {
+    "word": "Sprachinstitut",
+    "gender": "das",
+    "zh": "语言学院；语言培训学校",
+    "en": "language institute [ˈlæŋɡwɪdʒ ˈɪnstɪtjuːt]"
+  },
+  {
+    "word": "Studio",
+    "gender": "das",
+    "zh": "工作室；演播室；（健身）工作室",
+    "en": "studio [ˈstjuːdiəʊ]"
+  },
+  {
+    "word": "Stunde",
+    "gender": "die",
+    "zh": "小时；课时",
+    "en": "hour [ˈaʊə]; lesson [ˈlesn]"
+  },
+  {
+    "word": "Südamerika",
+    "gender": "das",
+    "zh": "南美洲",
+    "en": "South America [saʊθ əˈmerɪkə]"
+  },
+  {
+    "word": "Tamatave",
+    "gender": "das",
+    "zh": "塔马塔夫",
+    "en": "Toamasina [ˌtəʊəməˈsiːnə]; Tamatave [ˈtæmətɑːv]"
+  },
+  {
+    "word": "Theater",
+    "gender": "das",
+    "zh": "剧院；戏剧",
+    "en": "theatre [ˈθɪətə]"
+  },
+  {
+    "word": "Unterricht",
+    "gender": "der",
+    "zh": "课；课堂教学",
+    "en": "lesson [ˈlesn]; teaching [ˈtiːtʃɪŋ]"
+  },
+  {
+    "word": "Variante",
+    "gender": "die",
+    "zh": "变体；变式",
+    "en": "variant [ˈveəriənt]; variation [ˌveəriˈeɪʃn]"
+  },
+  {
+    "word": "Verabschiedung",
+    "gender": "die",
+    "zh": "告别；道别",
+    "en": "farewell [ˌfeəˈwel]; goodbye [ˌɡʊdˈbaɪ]"
+  },
+  {
+    "word": "Verlag",
+    "gender": "der",
+    "zh": "出版社",
+    "en": "publishing house [ˈpʌblɪʃɪŋ haʊs]; publisher [ˈpʌblɪʃə]"
+  },
+  {
+    "word": "Video",
+    "gender": "das",
+    "zh": "视频；录像",
+    "en": "video [ˈvɪdiəʊ]"
+  },
+  {
+    "word": "Woche",
+    "gender": "die",
+    "zh": "星期；周",
+    "en": "week [wiːk]"
+  },
+  {
+    "word": "Wochenende",
+    "gender": "das",
+    "zh": "周末",
+    "en": "weekend [ˌwiːkˈend]"
+  }
+]

@@ -1,0 +1,404 @@
+[
+  {
+    "word": "Arbeitskraft",
+    "gender": "die",
+    "zh": "劳动力",
+    "en": "labor [ˈleɪbə]"
+  },
+  {
+    "word": "Au-pair",
+    "gender": "das",
+    "zh": "互惠生",
+    "en": "au pair [oʊ ˈpeər]"
+  },
+  {
+    "word": "Aufenthalt",
+    "gender": "der",
+    "zh": "停留;逗留",
+    "en": "stay [steɪ]"
+  },
+  {
+    "word": "Babysitting",
+    "gender": "das",
+    "zh": "照看婴儿",
+    "en": "babysitting [ˈbeɪbisɪtɪŋ]"
+  },
+  {
+    "word": "Blumenstrauß",
+    "gender": "der",
+    "zh": "花束",
+    "en": "bouquet [buˈkeɪ]"
+  },
+  {
+    "word": "Cousin",
+    "gender": "der",
+    "zh": "堂兄弟;表兄弟",
+    "en": "cousin [ˈkʌzn]"
+  },
+  {
+    "word": "Cousine",
+    "gender": "die",
+    "zh": "堂姐妹;表姐妹",
+    "en": "cousin [ˈkʌzn]"
+  },
+  {
+    "word": "Einladung",
+    "gender": "die",
+    "zh": "邀请",
+    "en": "invitation [ˌɪnvɪˈteɪʃn]"
+  },
+  {
+    "word": "Einzelkind",
+    "gender": "das",
+    "zh": "独生子女",
+    "en": "only child [ˈəʊnli tʃaɪld]"
+  },
+  {
+    "word": "Einzug",
+    "gender": "der",
+    "zh": "迁入;搬入",
+    "en": "moving in [ˈmuːvɪŋ ɪn]"
+  },
+  {
+    "word": "Enkel",
+    "gender": "der",
+    "zh": "孙子;外孙",
+    "en": "grandson [ˈɡrænsʌn]"
+  },
+  {
+    "word": "Enkelin",
+    "gender": "die",
+    "zh": "孙女;外孙女",
+    "en": "granddaughter [ˈɡrændɔːtə]"
+  },
+  {
+    "word": "Enkelkind",
+    "gender": "das",
+    "zh": "孙子;孙女;外孙;外孙女",
+    "en": "grandchild [ˈɡræntʃaɪld]"
+  },
+  {
+    "word": "Familiengeschichte",
+    "gender": "die",
+    "zh": "家族史;家庭故事",
+    "en": "family history [ˈfæməli ˈhɪstri]"
+  },
+  {
+    "word": "Fotobuch",
+    "gender": "das",
+    "zh": "相册;照片书",
+    "en": "photo book [ˈfəʊtəʊ bʊk]"
+  },
+  {
+    "word": "Franken",
+    "gender": "der",
+    "zh": "法郎",
+    "en": "franc [fræŋk]"
+  },
+  {
+    "word": "Friedensallee",
+    "gender": "die",
+    "zh": "和平大道",
+    "en": "Peace Avenue [piːs ˈævənjuː]"
+  },
+  {
+    "word": "Gaststätte",
+    "gender": "die",
+    "zh": "餐馆;饭店",
+    "en": "restaurant [ˈrestrɒnt]"
+  },
+  {
+    "word": "Geburtsjahr",
+    "gender": "das",
+    "zh": "出生年份",
+    "en": "year of birth [jɪə əv bɜːθ]"
+  },
+  {
+    "word": "Geburtstagsfeier",
+    "gender": "die",
+    "zh": "生日聚会",
+    "en": "birthday party [ˈbɜːθdeɪ ˈpɑːti]"
+  },
+  {
+    "word": "Georgien",
+    "gender": "das",
+    "zh": "格鲁吉亚",
+    "en": "Georgia [ˈdʒɔːdʒə]"
+  },
+  {
+    "word": "Geschwister",
+    "gender": "die",
+    "zh": "兄弟姐妹",
+    "en": "siblings [ˈsɪblɪŋz]"
+  },
+  {
+    "word": "Glückwunsch",
+    "gender": "der",
+    "zh": "祝贺;祝福",
+    "en": "congratulation [kənˌɡrætʃuˈleɪʃn]"
+  },
+  {
+    "word": "Großeltern",
+    "gender": "die",
+    "zh": "祖父母",
+    "en": "grandparents [ˈɡrænpeərənts]"
+  },
+  {
+    "word": "Großmutter",
+    "gender": "die",
+    "zh": "祖母",
+    "en": "grandmother [ˈɡrænmʌðə]"
+  },
+  {
+    "word": "Gruß",
+    "gender": "der",
+    "zh": "问候",
+    "en": "greeting [ˈɡriːtɪŋ]"
+  },
+  {
+    "word": "Hausarbeit",
+    "gender": "die",
+    "zh": "家务",
+    "en": "housework [ˈhaʊswɜːk]"
+  },
+  {
+    "word": "Heimweh",
+    "gender": "das",
+    "zh": "思乡;想家",
+    "en": "homesickness [ˈhəʊmsɪknəs]"
+  },
+  {
+    "word": "Hippie",
+    "gender": "der",
+    "zh": "嬉皮士",
+    "en": "hippie [ˈhɪpi]"
+  },
+  {
+    "word": "Hochzeit",
+    "gender": "die",
+    "zh": "婚礼",
+    "en": "wedding [ˈwedɪŋ]"
+  },
+  {
+    "word": "Hälfte",
+    "gender": "die",
+    "zh": "一半",
+    "en": "half [hɑːf]"
+  },
+  {
+    "word": "Informatik",
+    "gender": "die",
+    "zh": "计算机科学",
+    "en": "computer science [kəmˈpjuːtə ˈsaɪəns]"
+  },
+  {
+    "word": "Kindererziehung",
+    "gender": "die",
+    "zh": "儿童教育",
+    "en": "child-rearing [tʃaɪld ˈrɪərɪŋ]"
+  },
+  {
+    "word": "Liste",
+    "gender": "die",
+    "zh": "名单;列表",
+    "en": "list [lɪst]"
+  },
+  {
+    "word": "Luisenstraße",
+    "gender": "die",
+    "zh": "路易森大街",
+    "en": "Luisen Street [luˈiːzn striːt]"
+  },
+  {
+    "word": "Mutter",
+    "gender": "die",
+    "zh": "母亲",
+    "en": "mother [ˈmʌðə]"
+  },
+  {
+    "word": "Neffe",
+    "gender": "der",
+    "zh": "侄子;外甥",
+    "en": "nephew [ˈnefjuː]"
+  },
+  {
+    "word": "Nichte",
+    "gender": "die",
+    "zh": "侄女;外甥女",
+    "en": "niece [niːs]"
+  },
+  {
+    "word": "Onkel",
+    "gender": "der",
+    "zh": "叔叔;舅舅;伯父;姑父",
+    "en": "uncle [ˈʌŋkl]"
+  },
+  {
+    "word": "Opa",
+    "gender": "der",
+    "zh": "爷爷;外公",
+    "en": "grandpa [ˈɡrænpɑː]"
+  },
+  {
+    "word": "Ordnung",
+    "gender": "die",
+    "zh": "秩序;整洁",
+    "en": "order [ˈɔːdə]"
+  },
+  {
+    "word": "Partnerin",
+    "gender": "die",
+    "zh": "女伴侣;女搭档",
+    "en": "female partner [ˈfiːmeɪl ˈpɑːtnə]"
+  },
+  {
+    "word": "Peterskirche",
+    "gender": "die",
+    "zh": "圣彼得教堂",
+    "en": "St. Peter's Church [seɪnt ˈpiːtəz tʃɜːtʃ]"
+  },
+  {
+    "word": "Pfote",
+    "gender": "die",
+    "zh": "爪子;脚掌",
+    "en": "paw [pɔː]"
+  },
+  {
+    "word": "Reisekosten",
+    "gender": "die",
+    "zh": "旅行费用",
+    "en": "travel costs [ˈtrævl kɒsts]"
+  },
+  {
+    "word": "Ruppertstraße",
+    "gender": "die",
+    "zh": "鲁佩特大街",
+    "en": "Ruppert Street [ˈruːpət striːt]"
+  },
+  {
+    "word": "Rätsel",
+    "gender": "das",
+    "zh": "谜;谜团",
+    "en": "puzzle [ˈpʌzl]"
+  },
+  {
+    "word": "Schulfreund",
+    "gender": "der",
+    "zh": "校友;同学",
+    "en": "school friend [skuːl frend]"
+  },
+  {
+    "word": "Schwager",
+    "gender": "der",
+    "zh": "姐夫;妹夫;大伯子;小叔子",
+    "en": "brother-in-law [ˈbrʌðər ɪn lɔː]"
+  },
+  {
+    "word": "Schwiegereltern",
+    "gender": "die",
+    "zh": "岳父母;公婆",
+    "en": "parents-in-law [ˈpeərənts ɪn lɔː]"
+  },
+  {
+    "word": "Schwiegersohn",
+    "gender": "der",
+    "zh": "女婿",
+    "en": "son-in-law [ˈsʌn ɪn lɔː]"
+  },
+  {
+    "word": "Schwiegertochter",
+    "gender": "die",
+    "zh": "儿媳",
+    "en": "daughter-in-law [ˈdɔːtər ɪn lɔː]"
+  },
+  {
+    "word": "Sohn",
+    "gender": "der",
+    "zh": "儿子",
+    "en": "son [sʌn]"
+  },
+  {
+    "word": "Sonnenbrille",
+    "gender": "die",
+    "zh": "太阳镜;墨镜",
+    "en": "sunglasses [ˈsʌnɡlɑːsɪz]"
+  },
+  {
+    "word": "Sorge",
+    "gender": "die",
+    "zh": "担忧;担心",
+    "en": "worry [ˈwʌri]"
+  },
+  {
+    "word": "Sprachkursteilnehmer",
+    "gender": "der",
+    "zh": "语言课程参与者",
+    "en": "language course participant [ˈlæŋɡwɪdʒ kɔːs pɑːˈtɪsɪpənt]"
+  },
+  {
+    "word": "Standesamt",
+    "gender": "das",
+    "zh": "户籍登记处;婚姻登记处",
+    "en": "registry office [ˈredʒɪstri ˈɒfɪs]"
+  },
+  {
+    "word": "Studentenzeit",
+    "gender": "die",
+    "zh": "大学时代;学生时期",
+    "en": "student days [ˈstjuːdnt deɪz]"
+  },
+  {
+    "word": "Tante",
+    "gender": "die",
+    "zh": "阿姨;姑姑;舅妈;伯母",
+    "en": "aunt [ɑːnt]"
+  },
+  {
+    "word": "Taschengeld",
+    "gender": "das",
+    "zh": "零花钱",
+    "en": "pocket money [ˈpɒkɪt ˈmʌni]"
+  },
+  {
+    "word": "Taufe",
+    "gender": "die",
+    "zh": "洗礼",
+    "en": "baptism [ˈbæptɪzəm]"
+  },
+  {
+    "word": "Theatercafé",
+    "gender": "das",
+    "zh": "剧院咖啡馆",
+    "en": "theater cafe [ˈθɪətə kæˈfeɪ]"
+  },
+  {
+    "word": "Unfallversicherung",
+    "gender": "die",
+    "zh": "意外保险",
+    "en": "accident insurance [ˈæksɪdənt ɪnˈʃʊərəns]"
+  },
+  {
+    "word": "Unterkunft",
+    "gender": "die",
+    "zh": "住宿",
+    "en": "accommodation [əˌkɒməˈdeɪʃn]"
+  },
+  {
+    "word": "Urgroßeltern",
+    "gender": "die",
+    "zh": "曾祖父母",
+    "en": "great-grandparents [ɡreɪt ˈɡrænpeərənts]"
+  },
+  {
+    "word": "Vermittlung",
+    "gender": "die",
+    "zh": "中介;介绍",
+    "en": "placement [ˈpleɪsmənt]"
+  },
+  {
+    "word": "Verpflegung",
+    "gender": "die",
+    "zh": "伙食;饮食",
+    "en": "catering [ˈkeɪtərɪŋ]"
+  }
+]

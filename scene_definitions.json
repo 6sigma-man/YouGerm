@@ -1,0 +1,2978 @@
+{
+  "people_family_g1": {
+    "zh": "收录人物与亲属关系主类下与“亲属称谓与家庭婚姻关系”语义直接相关的表达（典型：alleinernährer、alleinerziehende、angehörige、beziehung、bruder）；排除同主类中属于国籍地域与居民访客身份、年龄阶段与社会人物类型等分支的词；适用于人物与亲属关系语境中描述亲属称谓与家庭婚姻关系的场景。",
+    "en": "Covers expressions related to 亲属称谓与家庭婚姻关系 within People and Family (typical: alleinernährer、alleinerziehende、angehörige、beziehung、bruder); excludes sibling branches 国籍地域与居民访客身份、年龄阶段与社会人物类型.",
+    "de": "Umfasst Ausdrücke zu 亲属称谓与家庭婚姻关系 im Bereich Personen und Familie (typisch: alleinernährer、alleinerziehende、angehörige、beziehung、bruder); schließt Schwesterbereiche 国籍地域与居民访客身份、年龄阶段与社会人物类型 aus.",
+    "core": "亲属称谓与家庭婚姻关系",
+    "main_id": "people_family",
+    "keywords": [
+      "alleinernährer",
+      "alleinerziehende",
+      "angehörige",
+      "beziehung",
+      "bruder",
+      "cousin",
+      "cousine",
+      "ehe"
+    ],
+    "samples": [
+      "alleinernährer",
+      "alleinerziehende",
+      "angehörige",
+      "beziehung",
+      "bruder"
+    ]
+  },
+  "people_family_g2": {
+    "zh": "收录人物与亲属关系主类下与“国籍地域与居民访客身份”语义直接相关的表达（典型：ausländer、auswanderer、autourlauber、badegast、bayerin）；排除同主类中属于亲属称谓与家庭婚姻关系、年龄阶段与社会人物类型等分支的词；适用于人物与亲属关系语境中描述国籍地域与居民访客身份的场景。",
+    "en": "Covers expressions related to 国籍地域与居民访客身份 within People and Family (typical: ausländer、auswanderer、autourlauber、badegast、bayerin); excludes sibling branches 亲属称谓与家庭婚姻关系、年龄阶段与社会人物类型.",
+    "de": "Umfasst Ausdrücke zu 国籍地域与居民访客身份 im Bereich Personen und Familie (typisch: ausländer、auswanderer、autourlauber、badegast、bayerin); schließt Schwesterbereiche 亲属称谓与家庭婚姻关系、年龄阶段与社会人物类型 aus.",
+    "core": "国籍地域与居民访客身份",
+    "main_id": "people_family",
+    "keywords": [
+      "ausländer",
+      "auswanderer",
+      "autourlauber",
+      "badegast",
+      "bayerin",
+      "berliner",
+      "bewohner",
+      "deutsche"
+    ],
+    "samples": [
+      "ausländer",
+      "auswanderer",
+      "autourlauber",
+      "badegast",
+      "bayerin"
+    ]
+  },
+  "people_family_g3": {
+    "zh": "收录人物与亲属关系主类下与“年龄阶段与社会人物类型”语义直接相关的表达（典型：aleksandra、ausgezeichnete、außenseiter、baby、babyboomer）；排除同主类中属于亲属称谓与家庭婚姻关系、国籍地域与居民访客身份等分支的词；适用于人物与亲属关系语境中描述年龄阶段与社会人物类型的场景。",
+    "en": "Covers expressions related to 年龄阶段与社会人物类型 within People and Family (typical: aleksandra、ausgezeichnete、außenseiter、baby、babyboomer); excludes sibling branches 亲属称谓与家庭婚姻关系、国籍地域与居民访客身份.",
+    "de": "Umfasst Ausdrücke zu 年龄阶段与社会人物类型 im Bereich Personen und Familie (typisch: aleksandra、ausgezeichnete、außenseiter、baby、babyboomer); schließt Schwesterbereiche 亲属称谓与家庭婚姻关系、国籍地域与居民访客身份 aus.",
+    "core": "年龄阶段与社会人物类型",
+    "main_id": "people_family",
+    "keywords": [
+      "aleksandra",
+      "ausgezeichnete",
+      "außenseiter",
+      "baby",
+      "babyboomer",
+      "bedürftige",
+      "begleiter",
+      "bekannte"
+    ],
+    "samples": [
+      "aleksandra",
+      "ausgezeichnete",
+      "außenseiter",
+      "baby",
+      "babyboomer"
+    ]
+  },
+  "occupations_professions_g1": {
+    "zh": "收录职业与专业身份主类下与“职业概念与职场通用身份”语义直接相关的表达（典型：angestellte、angestellter、arbeitgeber、arbeitnehmer、arbeitslose）；排除同主类中属于医疗护理与教育咨询社工、工农技术手艺与交通运输、商业服务与文化传媒等分支的词；适用于职业与专业身份语境中描述职业概念与职场通用身份的场景。",
+    "en": "Covers expressions related to 职业概念与职场通用身份 within Occupations and Professions (typical: angestellte、angestellter、arbeitgeber、arbeitnehmer、arbeitslose); excludes sibling branches 医疗护理与教育咨询社工、工农技术手艺与交通运输、商业服务与文化传媒.",
+    "de": "Umfasst Ausdrücke zu 职业概念与职场通用身份 im Bereich Berufe und Professionen (typisch: angestellte、angestellter、arbeitgeber、arbeitnehmer、arbeitslose); schließt Schwesterbereiche 医疗护理与教育咨询社工、工农技术手艺与交通运输、商业服务与文化传媒 aus.",
+    "core": "职业概念与职场通用身份",
+    "main_id": "occupations_professions",
+    "keywords": [
+      "angestellte",
+      "angestellter",
+      "arbeitgeber",
+      "arbeitnehmer",
+      "arbeitslose",
+      "assistent",
+      "au-pair",
+      "aushilfe"
+    ],
+    "samples": [
+      "angestellte",
+      "angestellter",
+      "arbeitgeber",
+      "arbeitnehmer",
+      "arbeitslose"
+    ]
+  },
+  "occupations_professions_g2": {
+    "zh": "收录职业与专业身份主类下与“医疗护理与教育咨询社工”语义直接相关的表达（典型：akademiker、altenpfleger、altenpflegerin、apotheker、arzt）；排除同主类中属于职业概念与职场通用身份、工农技术手艺与交通运输、商业服务与文化传媒等分支的词；适用于职业与专业身份语境中描述医疗护理与教育咨询社工的场景。",
+    "en": "Covers expressions related to 医疗护理与教育咨询社工 within Occupations and Professions (typical: akademiker、altenpfleger、altenpflegerin、apotheker、arzt); excludes sibling branches 职业概念与职场通用身份、工农技术手艺与交通运输、商业服务与文化传媒.",
+    "de": "Umfasst Ausdrücke zu 医疗护理与教育咨询社工 im Bereich Berufe und Professionen (typisch: akademiker、altenpfleger、altenpflegerin、apotheker、arzt); schließt Schwesterbereiche 职业概念与职场通用身份、工农技术手艺与交通运输、商业服务与文化传媒 aus.",
+    "core": "医疗护理与教育咨询社工",
+    "main_id": "occupations_professions",
+    "keywords": [
+      "akademiker",
+      "altenpfleger",
+      "altenpflegerin",
+      "apotheker",
+      "arzt",
+      "arzthelferin",
+      "babysitter",
+      "betreuer"
+    ],
+    "samples": [
+      "akademiker",
+      "altenpfleger",
+      "altenpflegerin",
+      "apotheker",
+      "arzt"
+    ]
+  },
+  "occupations_professions_g3": {
+    "zh": "收录职业与专业身份主类下与“工农技术手艺与交通运输”语义直接相关的表达（典型：arbeiter、architekt、architektin、autofahrer、bauarbeiter）；排除同主类中属于职业概念与职场通用身份、医疗护理与教育咨询社工、商业服务与文化传媒等分支的词；适用于职业与专业身份语境中描述工农技术手艺与交通运输的场景。",
+    "en": "Covers expressions related to 工农技术手艺与交通运输 within Occupations and Professions (typical: arbeiter、architekt、architektin、autofahrer、bauarbeiter); excludes sibling branches 职业概念与职场通用身份、医疗护理与教育咨询社工、商业服务与文化传媒.",
+    "de": "Umfasst Ausdrücke zu 工农技术手艺与交通运输 im Bereich Berufe und Professionen (typisch: arbeiter、architekt、architektin、autofahrer、bauarbeiter); schließt Schwesterbereiche 职业概念与职场通用身份、医疗护理与教育咨询社工、商业服务与文化传媒 aus.",
+    "core": "工农技术手艺与交通运输",
+    "main_id": "occupations_professions",
+    "keywords": [
+      "arbeiter",
+      "architekt",
+      "architektin",
+      "autofahrer",
+      "bauarbeiter",
+      "bauer",
+      "bauingenieur",
+      "bergarbeiter"
+    ],
+    "samples": [
+      "arbeiter",
+      "architekt",
+      "architektin",
+      "autofahrer",
+      "bauarbeiter"
+    ]
+  },
+  "occupations_professions_g4": {
+    "zh": "收录职业与专业身份主类下与“商业服务与文化传媒”语义直接相关的表达（典型：abwart、abwartin、agentin、animateure、animateuren）；排除同主类中属于职业概念与职场通用身份、医疗护理与教育咨询社工、工农技术手艺与交通运输等分支的词；适用于职业与专业身份语境中描述商业服务与文化传媒的场景。",
+    "en": "Covers expressions related to 商业服务与文化传媒 within Occupations and Professions (typical: abwart、abwartin、agentin、animateure、animateuren); excludes sibling branches 职业概念与职场通用身份、医疗护理与教育咨询社工、工农技术手艺与交通运输.",
+    "de": "Umfasst Ausdrücke zu 商业服务与文化传媒 im Bereich Berufe und Professionen (typisch: abwart、abwartin、agentin、animateure、animateuren); schließt Schwesterbereiche 职业概念与职场通用身份、医疗护理与教育咨询社工、工农技术手艺与交通运输 aus.",
+    "core": "商业服务与文化传媒",
+    "main_id": "occupations_professions",
+    "keywords": [
+      "abwart",
+      "abwartin",
+      "agentin",
+      "animateure",
+      "animateuren",
+      "anwalt",
+      "anwältin",
+      "autor"
+    ],
+    "samples": [
+      "abwart",
+      "abwartin",
+      "agentin",
+      "animateure",
+      "animateuren"
+    ]
+  },
+  "education_learning_g1": {
+    "zh": "收录教育学习与考核主类下与“师生与教育工作者”语义直接相关的表达（典型：asta、ausgebildet、austauschschüler、auszubildende、deutschlehrerin）；排除同主类中属于学校机构与教学设施、课程与学习活动、考试考核与学位证书等分支的词；适用于教育学习与考核语境中描述师生与教育工作者的场景。",
+    "en": "Covers expressions related to 师生与教育工作者 within Education and Learning (typical: asta、ausgebildet、austauschschüler、auszubildende、deutschlehrerin); excludes sibling branches 学校机构与教学设施、课程与学习活动、考试考核与学位证书.",
+    "de": "Umfasst Ausdrücke zu 师生与教育工作者 im Bereich Bildung und Lernen (typisch: asta、ausgebildet、austauschschüler、auszubildende、deutschlehrerin); schließt Schwesterbereiche 学校机构与教学设施、课程与学习活动、考试考核与学位证书 aus.",
+    "core": "师生与教育工作者",
+    "main_id": "education_learning",
+    "keywords": [
+      "asta",
+      "ausgebildet",
+      "austauschschüler",
+      "auszubildende",
+      "deutschlehrerin",
+      "diplomkaufmann",
+      "dozent",
+      "dozentin"
+    ],
+    "samples": [
+      "asta",
+      "ausgebildet",
+      "austauschschüler",
+      "auszubildende",
+      "deutschlehrerin"
+    ]
+  },
+  "education_learning_g2": {
+    "zh": "收录教育学习与考核主类下与“学校机构与教学设施”语义直接相关的表达（典型：akademie、allgemeinbildend、ausbildungsplatz、berufsbildend、berufsfachschule）；排除同主类中属于师生与教育工作者、课程与学习活动、考试考核与学位证书等分支的词；适用于教育学习与考核语境中描述学校机构与教学设施的场景。",
+    "en": "Covers expressions related to 学校机构与教学设施 within Education and Learning (typical: akademie、allgemeinbildend、ausbildungsplatz、berufsbildend、berufsfachschule); excludes sibling branches 师生与教育工作者、课程与学习活动、考试考核与学位证书.",
+    "de": "Umfasst Ausdrücke zu 学校机构与教学设施 im Bereich Bildung und Lernen (typisch: akademie、allgemeinbildend、ausbildungsplatz、berufsbildend、berufsfachschule); schließt Schwesterbereiche 师生与教育工作者、课程与学习活动、考试考核与学位证书 aus.",
+    "core": "学校机构与教学设施",
+    "main_id": "education_learning",
+    "keywords": [
+      "akademie",
+      "allgemeinbildend",
+      "ausbildungsplatz",
+      "berufsbildend",
+      "berufsfachschule",
+      "berufsschule",
+      "bezirksschule",
+      "bibliothek"
+    ],
+    "samples": [
+      "akademie",
+      "allgemeinbildend",
+      "ausbildungsplatz",
+      "berufsbildend",
+      "berufsfachschule"
+    ]
+  },
+  "education_learning_g3": {
+    "zh": "收录教育学习与考核主类下与“课程与学习活动”语义直接相关的表达（典型：analphabetismus、anglistik、anmelden、anmeldung、arbeitsgemeinschaft）；排除同主类中属于师生与教育工作者、学校机构与教学设施、考试考核与学位证书等分支的词；适用于教育学习与考核语境中描述课程与学习活动的场景。",
+    "en": "Covers expressions related to 课程与学习活动 within Education and Learning (typical: analphabetismus、anglistik、anmelden、anmeldung、arbeitsgemeinschaft); excludes sibling branches 师生与教育工作者、学校机构与教学设施、考试考核与学位证书.",
+    "de": "Umfasst Ausdrücke zu 课程与学习活动 im Bereich Bildung und Lernen (typisch: analphabetismus、anglistik、anmelden、anmeldung、arbeitsgemeinschaft); schließt Schwesterbereiche 师生与教育工作者、学校机构与教学设施、考试考核与学位证书 aus.",
+    "core": "课程与学习活动",
+    "main_id": "education_learning",
+    "keywords": [
+      "analphabetismus",
+      "anglistik",
+      "anmelden",
+      "anmeldung",
+      "arbeitsgemeinschaft",
+      "aufklärungsarbeit",
+      "ausbildung",
+      "ausbildungsangebot"
+    ],
+    "samples": [
+      "analphabetismus",
+      "anglistik",
+      "anmelden",
+      "anmeldung",
+      "arbeitsgemeinschaft"
+    ]
+  },
+  "education_learning_g4": {
+    "zh": "收录教育学习与考核主类下与“考试考核与学位证书”语义直接相关的表达（典型：abitur、abschluss、abschlussprüfung、abschreiben、absolvieren）；排除同主类中属于师生与教育工作者、学校机构与教学设施、课程与学习活动等分支的词；适用于教育学习与考核语境中描述考试考核与学位证书的场景。",
+    "en": "Covers expressions related to 考试考核与学位证书 within Education and Learning (typical: abitur、abschluss、abschlussprüfung、abschreiben、absolvieren); excludes sibling branches 师生与教育工作者、学校机构与教学设施、课程与学习活动.",
+    "de": "Umfasst Ausdrücke zu 考试考核与学位证书 im Bereich Bildung und Lernen (typisch: abitur、abschluss、abschlussprüfung、abschreiben、absolvieren); schließt Schwesterbereiche 师生与教育工作者、学校机构与教学设施、课程与学习活动 aus.",
+    "core": "考试考核与学位证书",
+    "main_id": "education_learning",
+    "keywords": [
+      "abitur",
+      "abschluss",
+      "abschlussprüfung",
+      "abschreiben",
+      "absolvieren",
+      "antwortbogen",
+      "ausbildungsabschluss",
+      "ausbildungsjahr"
+    ],
+    "samples": [
+      "abitur",
+      "abschluss",
+      "abschlussprüfung",
+      "abschreiben",
+      "absolvieren"
+    ]
+  },
+  "workplace_office_g1": {
+    "zh": "收录职场办公与行政主类下与“职场人事与组织运作”语义直接相关的表达（典型：abteilung、anstellen、anwerben、anwesenheitszeit、arbeit）；排除同主类中属于办公行政与文书会务等分支的词；适用于职场办公与行政语境中描述职场人事与组织运作的场景。",
+    "en": "Covers expressions related to 职场人事与组织运作 within Workplace and Office (typical: abteilung、anstellen、anwerben、anwesenheitszeit、arbeit); excludes sibling branches 办公行政与文书会务.",
+    "de": "Umfasst Ausdrücke zu 职场人事与组织运作 im Bereich Arbeitsplatz und Büro (typisch: abteilung、anstellen、anwerben、anwesenheitszeit、arbeit); schließt Schwesterbereiche 办公行政与文书会务 aus.",
+    "core": "职场人事与组织运作",
+    "main_id": "workplace_office",
+    "keywords": [
+      "abteilung",
+      "anstellen",
+      "anwerben",
+      "anwesenheitszeit",
+      "arbeit",
+      "arbeitsagentur",
+      "arbeitsalltag",
+      "arbeitsatmosphäre"
+    ],
+    "samples": [
+      "abteilung",
+      "anstellen",
+      "anwerben",
+      "anwesenheitszeit",
+      "arbeit"
+    ]
+  },
+  "workplace_office_g2": {
+    "zh": "收录职场办公与行政主类下与“办公行政与文书会务”语义直接相关的表达（典型：agentur、akte、amt、amtlich、anforderung）；排除同主类中属于职场人事与组织运作等分支的词；适用于职场办公与行政语境中描述办公行政与文书会务的场景。",
+    "en": "Covers expressions related to 办公行政与文书会务 within Workplace and Office (typical: agentur、akte、amt、amtlich、anforderung); excludes sibling branches 职场人事与组织运作.",
+    "de": "Umfasst Ausdrücke zu 办公行政与文书会务 im Bereich Arbeitsplatz und Büro (typisch: agentur、akte、amt、amtlich、anforderung); schließt Schwesterbereiche 职场人事与组织运作 aus.",
+    "core": "办公行政与文书会务",
+    "main_id": "workplace_office",
+    "keywords": [
+      "agentur",
+      "akte",
+      "amt",
+      "amtlich",
+      "anforderung",
+      "anhang",
+      "anleitung",
+      "antrag"
+    ],
+    "samples": [
+      "agentur",
+      "akte",
+      "amt",
+      "amtlich",
+      "anforderung"
+    ]
+  },
+  "economy_finance_g1": {
+    "zh": "收录经济金融与商贸主类下与“货币金融与银行支付”语义直接相关的表达（典型：abwerten、angelegt、aufwerten、ausgeben、auszahlen）；排除同主类中属于企业经营与产业组织、消费市场与零售营销、贸易流通与进出口等分支的词；适用于经济金融与商贸语境中描述货币金融与银行支付的场景。",
+    "en": "Covers expressions related to 货币金融与银行支付 within Economy, Finance and Trade (typical: abwerten、angelegt、aufwerten、ausgeben、auszahlen); excludes sibling branches 企业经营与产业组织、消费市场与零售营销、贸易流通与进出口.",
+    "de": "Umfasst Ausdrücke zu 货币金融与银行支付 im Bereich Wirtschaft, Finanzen und Handel (typisch: abwerten、angelegt、aufwerten、ausgeben、auszahlen); schließt Schwesterbereiche 企业经营与产业组织、消费市场与零售营销、贸易流通与进出口 aus.",
+    "core": "货币金融与银行支付",
+    "main_id": "economy_finance",
+    "keywords": [
+      "abwerten",
+      "angelegt",
+      "aufwerten",
+      "ausgeben",
+      "auszahlen",
+      "bancomat",
+      "bank",
+      "bankleitzahl"
+    ],
+    "samples": [
+      "abwerten",
+      "angelegt",
+      "aufwerten",
+      "ausgeben",
+      "auszahlen"
+    ]
+  },
+  "economy_finance_g2": {
+    "zh": "收录经济金融与商贸主类下与“企业经营与产业组织”语义直接相关的表达（典型：aktiengesellschaft、autobauer、autohersteller、autoindustrie、automobilhersteller）；排除同主类中属于货币金融与银行支付、消费市场与零售营销、贸易流通与进出口等分支的词；适用于经济金融与商贸语境中描述企业经营与产业组织的场景。",
+    "en": "Covers expressions related to 企业经营与产业组织 within Economy, Finance and Trade (typical: aktiengesellschaft、autobauer、autohersteller、autoindustrie、automobilhersteller); excludes sibling branches 货币金融与银行支付、消费市场与零售营销、贸易流通与进出口.",
+    "de": "Umfasst Ausdrücke zu 企业经营与产业组织 im Bereich Wirtschaft, Finanzen und Handel (typisch: aktiengesellschaft、autobauer、autohersteller、autoindustrie、automobilhersteller); schließt Schwesterbereiche 货币金融与银行支付、消费市场与零售营销、贸易流通与进出口 aus.",
+    "core": "企业经营与产业组织",
+    "main_id": "economy_finance",
+    "keywords": [
+      "aktiengesellschaft",
+      "autobauer",
+      "autohersteller",
+      "autoindustrie",
+      "automobilhersteller",
+      "bankrott",
+      "baufirma",
+      "beratungsgesellschaft"
+    ],
+    "samples": [
+      "aktiengesellschaft",
+      "autobauer",
+      "autohersteller",
+      "autoindustrie",
+      "automobilhersteller"
+    ]
+  },
+  "economy_finance_g3": {
+    "zh": "收录经济金融与商贸主类下与“消费市场与零售营销”语义直接相关的表达（典型：abnehmer、abonnement、angebot、angebotserstellung、ankaufen）；排除同主类中属于货币金融与银行支付、企业经营与产业组织、贸易流通与进出口等分支的词；适用于经济金融与商贸语境中描述消费市场与零售营销的场景。",
+    "en": "Covers expressions related to 消费市场与零售营销 within Economy, Finance and Trade (typical: abnehmer、abonnement、angebot、angebotserstellung、ankaufen); excludes sibling branches 货币金融与银行支付、企业经营与产业组织、贸易流通与进出口.",
+    "de": "Umfasst Ausdrücke zu 消费市场与零售营销 im Bereich Wirtschaft, Finanzen und Handel (typisch: abnehmer、abonnement、angebot、angebotserstellung、ankaufen); schließt Schwesterbereiche 货币金融与银行支付、企业经营与产业组织、贸易流通与进出口 aus.",
+    "core": "消费市场与零售营销",
+    "main_id": "economy_finance",
+    "keywords": [
+      "abnehmer",
+      "abonnement",
+      "angebot",
+      "angebotserstellung",
+      "ankaufen",
+      "anschaffen",
+      "auftrag",
+      "beschaffen"
+    ],
+    "samples": [
+      "abnehmer",
+      "abonnement",
+      "angebot",
+      "angebotserstellung",
+      "ankaufen"
+    ]
+  },
+  "economy_finance_g4": {
+    "zh": "收录经济金融与商贸主类下与“贸易流通与进出口”语义直接相关的表达（典型：anbieter、aussteller、außenhandel、binnenmarkt、buchhandelskette）；排除同主类中属于货币金融与银行支付、企业经营与产业组织、消费市场与零售营销等分支的词；适用于经济金融与商贸语境中描述贸易流通与进出口的场景。",
+    "en": "Covers expressions related to 贸易流通与进出口 within Economy, Finance and Trade (typical: anbieter、aussteller、außenhandel、binnenmarkt、buchhandelskette); excludes sibling branches 货币金融与银行支付、企业经营与产业组织、消费市场与零售营销.",
+    "de": "Umfasst Ausdrücke zu 贸易流通与进出口 im Bereich Wirtschaft, Finanzen und Handel (typisch: anbieter、aussteller、außenhandel、binnenmarkt、buchhandelskette); schließt Schwesterbereiche 货币金融与银行支付、企业经营与产业组织、消费市场与零售营销 aus.",
+    "core": "贸易流通与进出口",
+    "main_id": "economy_finance",
+    "keywords": [
+      "anbieter",
+      "aussteller",
+      "außenhandel",
+      "binnenmarkt",
+      "buchhandelskette",
+      "deal",
+      "einfuhr",
+      "einführen"
+    ],
+    "samples": [
+      "anbieter",
+      "aussteller",
+      "außenhandel",
+      "binnenmarkt",
+      "buchhandelskette"
+    ]
+  },
+  "economy_finance_g5": {
+    "zh": "收录经济金融与商贸主类下与“就业收入与财税社保”语义直接相关的表达（典型：abgabenfrei、arbeitskraft、arbeitslohn、arbeitslosigkeit、arbeitsmarkt）；排除同主类中属于货币金融与银行支付、企业经营与产业组织、消费市场与零售营销等分支的词；适用于经济金融与商贸语境中描述就业收入与财税社保的场景。",
+    "en": "Covers expressions related to 就业收入与财税社保 within Economy, Finance and Trade (typical: abgabenfrei、arbeitskraft、arbeitslohn、arbeitslosigkeit、arbeitsmarkt); excludes sibling branches 货币金融与银行支付、企业经营与产业组织、消费市场与零售营销.",
+    "de": "Umfasst Ausdrücke zu 就业收入与财税社保 im Bereich Wirtschaft, Finanzen und Handel (typisch: abgabenfrei、arbeitskraft、arbeitslohn、arbeitslosigkeit、arbeitsmarkt); schließt Schwesterbereiche 货币金融与银行支付、企业经营与产业组织、消费市场与零售营销 aus.",
+    "core": "就业收入与财税社保",
+    "main_id": "economy_finance",
+    "keywords": [
+      "abgabenfrei",
+      "arbeitskraft",
+      "arbeitslohn",
+      "arbeitslosigkeit",
+      "arbeitsmarkt",
+      "arbeitsmigration",
+      "arm-reich-gefälle",
+      "armut"
+    ],
+    "samples": [
+      "abgabenfrei",
+      "arbeitskraft",
+      "arbeitslohn",
+      "arbeitslosigkeit",
+      "arbeitsmarkt"
+    ]
+  },
+  "law_politics_g1": {
+    "zh": "收录法律政治与治理主类下与“国家政体与政府机构”语义直接相关的表达（典型：amtsinhaberin、aristokratie、auslandsamt、ausschuss、autokratisch）；排除同主类中属于民主选举与政治社会、法律法规与司法程序、犯罪执法与军事冲突等分支的词；适用于法律政治与治理语境中描述国家政体与政府机构的场景。",
+    "en": "Covers expressions related to 国家政体与政府机构 within Law, Politics and Governance (typical: amtsinhaberin、aristokratie、auslandsamt、ausschuss、autokratisch); excludes sibling branches 民主选举与政治社会、法律法规与司法程序、犯罪执法与军事冲突.",
+    "de": "Umfasst Ausdrücke zu 国家政体与政府机构 im Bereich Recht, Politik und Verwaltung (typisch: amtsinhaberin、aristokratie、auslandsamt、ausschuss、autokratisch); schließt Schwesterbereiche 民主选举与政治社会、法律法规与司法程序、犯罪执法与军事冲突 aus.",
+    "core": "国家政体与政府机构",
+    "main_id": "law_politics",
+    "keywords": [
+      "amtsinhaberin",
+      "aristokratie",
+      "auslandsamt",
+      "ausschuss",
+      "autokratisch",
+      "außenpolitik",
+      "beamte",
+      "beamtin"
+    ],
+    "samples": [
+      "amtsinhaberin",
+      "aristokratie",
+      "auslandsamt",
+      "ausschuss",
+      "autokratisch"
+    ]
+  },
+  "law_politics_g2": {
+    "zh": "收录法律政治与治理主类下与“民主选举与政治社会”语义直接相关的表达（典型：abgeordnete、abstimmen、abstimmung、amtszeit、asyl）；排除同主类中属于国家政体与政府机构、法律法规与司法程序、犯罪执法与军事冲突等分支的词；适用于法律政治与治理语境中描述民主选举与政治社会的场景。",
+    "en": "Covers expressions related to 民主选举与政治社会 within Law, Politics and Governance (typical: abgeordnete、abstimmen、abstimmung、amtszeit、asyl); excludes sibling branches 国家政体与政府机构、法律法规与司法程序、犯罪执法与军事冲突.",
+    "de": "Umfasst Ausdrücke zu 民主选举与政治社会 im Bereich Recht, Politik und Verwaltung (typisch: abgeordnete、abstimmen、abstimmung、amtszeit、asyl); schließt Schwesterbereiche 国家政体与政府机构、法律法规与司法程序、犯罪执法与军事冲突 aus.",
+    "core": "民主选举与政治社会",
+    "main_id": "law_politics",
+    "keywords": [
+      "abgeordnete",
+      "abstimmen",
+      "abstimmung",
+      "amtszeit",
+      "asyl",
+      "atomdebatte",
+      "befreien",
+      "bewegungsfreiheit"
+    ],
+    "samples": [
+      "abgeordnete",
+      "abstimmen",
+      "abstimmung",
+      "amtszeit",
+      "asyl"
+    ]
+  },
+  "law_politics_g3": {
+    "zh": "收录法律政治与治理主类下与“法律法规与司法程序”语义直接相关的表达（典型：anspruch、arbeitserlaubnis、bann、befolgen、befugnis）；排除同主类中属于国家政体与政府机构、民主选举与政治社会、犯罪执法与军事冲突等分支的词；适用于法律政治与治理语境中描述法律法规与司法程序的场景。",
+    "en": "Covers expressions related to 法律法规与司法程序 within Law, Politics and Governance (typical: anspruch、arbeitserlaubnis、bann、befolgen、befugnis); excludes sibling branches 国家政体与政府机构、民主选举与政治社会、犯罪执法与军事冲突.",
+    "de": "Umfasst Ausdrücke zu 法律法规与司法程序 im Bereich Recht, Politik und Verwaltung (typisch: anspruch、arbeitserlaubnis、bann、befolgen、befugnis); schließt Schwesterbereiche 国家政体与政府机构、民主选举与政治社会、犯罪执法与军事冲突 aus.",
+    "core": "法律法规与司法程序",
+    "main_id": "law_politics",
+    "keywords": [
+      "anspruch",
+      "arbeitserlaubnis",
+      "bann",
+      "befolgen",
+      "befugnis",
+      "beschuldigen",
+      "bußgeld",
+      "einspeisegesetz"
+    ],
+    "samples": [
+      "anspruch",
+      "arbeitserlaubnis",
+      "bann",
+      "befolgen",
+      "befugnis"
+    ]
+  },
+  "law_politics_g4": {
+    "zh": "收录法律政治与治理主类下与“犯罪执法与军事冲突”语义直接相关的表达（典型：abschieben、abschotten、absperren、absperrung、abzug）；排除同主类中属于国家政体与政府机构、民主选举与政治社会、法律法规与司法程序等分支的词；适用于法律政治与治理语境中描述犯罪执法与军事冲突的场景。",
+    "en": "Covers expressions related to 犯罪执法与军事冲突 within Law, Politics and Governance (typical: abschieben、abschotten、absperren、absperrung、abzug); excludes sibling branches 国家政体与政府机构、民主选举与政治社会、法律法规与司法程序.",
+    "de": "Umfasst Ausdrücke zu 犯罪执法与军事冲突 im Bereich Recht, Politik und Verwaltung (typisch: abschieben、abschotten、absperren、absperrung、abzug); schließt Schwesterbereiche 国家政体与政府机构、民主选举与政治社会、法律法规与司法程序 aus.",
+    "core": "犯罪执法与军事冲突",
+    "main_id": "law_politics",
+    "keywords": [
+      "abschieben",
+      "abschotten",
+      "absperren",
+      "absperrung",
+      "abzug",
+      "alarm",
+      "alarmieren",
+      "angriff"
+    ],
+    "samples": [
+      "abschieben",
+      "abschotten",
+      "absperren",
+      "absperrung",
+      "abzug"
+    ]
+  },
+  "social_community_g1": {
+    "zh": "收录社会生活与社群主类下与“节庆假日与习俗礼仪”语义直接相关的表达（典型：abschied、abschiedsszene、advent、adventskranz、beerdigen）；排除同主类中属于社群组织与团体成员、人口家庭与人际关系等分支的词；适用于社会生活与社群语境中描述节庆假日与习俗礼仪的场景。",
+    "en": "Covers expressions related to 节庆假日与习俗礼仪 within Social Life and Community (typical: abschied、abschiedsszene、advent、adventskranz、beerdigen); excludes sibling branches 社群组织与团体成员、人口家庭与人际关系.",
+    "de": "Umfasst Ausdrücke zu 节庆假日与习俗礼仪 im Bereich Sozialleben und Gemeinschaft (typisch: abschied、abschiedsszene、advent、adventskranz、beerdigen); schließt Schwesterbereiche 社群组织与团体成员、人口家庭与人际关系 aus.",
+    "core": "节庆假日与习俗礼仪",
+    "main_id": "social_community",
+    "keywords": [
+      "abschied",
+      "abschiedsszene",
+      "advent",
+      "adventskranz",
+      "beerdigen",
+      "brauch",
+      "christkind",
+      "dorfeste"
+    ],
+    "samples": [
+      "abschied",
+      "abschiedsszene",
+      "advent",
+      "adventskranz",
+      "beerdigen"
+    ]
+  },
+  "social_community_g2": {
+    "zh": "收录社会生活与社群主类下与“社群组织与团体成员”语义直接相关的表达（典型：apfelfans、autofans、club、disko、ehrenamtlich）；排除同主类中属于节庆假日与习俗礼仪、人口家庭与人际关系等分支的词；适用于社会生活与社群语境中描述社群组织与团体成员的场景。",
+    "en": "Covers expressions related to 社群组织与团体成员 within Social Life and Community (typical: apfelfans、autofans、club、disko、ehrenamtlich); excludes sibling branches 节庆假日与习俗礼仪、人口家庭与人际关系.",
+    "de": "Umfasst Ausdrücke zu 社群组织与团体成员 im Bereich Sozialleben und Gemeinschaft (typisch: apfelfans、autofans、club、disko、ehrenamtlich); schließt Schwesterbereiche 节庆假日与习俗礼仪、人口家庭与人际关系 aus.",
+    "core": "社群组织与团体成员",
+    "main_id": "social_community",
+    "keywords": [
+      "apfelfans",
+      "autofans",
+      "club",
+      "disko",
+      "ehrenamtlich",
+      "gemeinde",
+      "gemeinschaft",
+      "gesellschaft"
+    ],
+    "samples": [
+      "apfelfans",
+      "autofans",
+      "club",
+      "disko",
+      "ehrenamtlich"
+    ]
+  },
+  "social_community_g3": {
+    "zh": "收录社会生活与社群主类下与“人口家庭与人际关系”语义直接相关的表达（典型：alltag、alltagsszene、altenquotient、alterservice、altersstruktur）；排除同主类中属于节庆假日与习俗礼仪、社群组织与团体成员等分支的词；适用于社会生活与社群语境中描述人口家庭与人际关系的场景。",
+    "en": "Covers expressions related to 人口家庭与人际关系 within Social Life and Community (typical: alltag、alltagsszene、altenquotient、alterservice、altersstruktur); excludes sibling branches 节庆假日与习俗礼仪、社群组织与团体成员.",
+    "de": "Umfasst Ausdrücke zu 人口家庭与人际关系 im Bereich Sozialleben und Gemeinschaft (typisch: alltag、alltagsszene、altenquotient、alterservice、altersstruktur); schließt Schwesterbereiche 节庆假日与习俗礼仪、社群组织与团体成员 aus.",
+    "core": "人口家庭与人际关系",
+    "main_id": "social_community",
+    "keywords": [
+      "alltag",
+      "alltagsszene",
+      "altenquotient",
+      "alterservice",
+      "altersstruktur",
+      "anwohner",
+      "auswanderung",
+      "bekanntschaft"
+    ],
+    "samples": [
+      "alltag",
+      "alltagsszene",
+      "altenquotient",
+      "alterservice",
+      "altersstruktur"
+    ]
+  },
+  "food_drinking_g1": {
+    "zh": "收录饮食烹饪与餐饮主类下与“果蔬食材与饮食营养”语义直接相关的表达（典型：ananas、apfel、appetit、aprikose、banane）；排除同主类中属于咖啡茶饮与酒水、面包糕点甜食与乳品、肉鱼荤菜与酱汁等分支的词；适用于饮食烹饪与餐饮语境中描述果蔬食材与饮食营养的场景。",
+    "en": "Covers expressions related to 果蔬食材与饮食营养 within Food, Cooking and Dining (typical: ananas、apfel、appetit、aprikose、banane); excludes sibling branches 咖啡茶饮与酒水、面包糕点甜食与乳品、肉鱼荤菜与酱汁.",
+    "de": "Umfasst Ausdrücke zu 果蔬食材与饮食营养 im Bereich Essen, Kochen und Gastronomie (typisch: ananas、apfel、appetit、aprikose、banane); schließt Schwesterbereiche 咖啡茶饮与酒水、面包糕点甜食与乳品、肉鱼荤菜与酱汁 aus.",
+    "core": "果蔬食材与饮食营养",
+    "main_id": "food_drinking",
+    "keywords": [
+      "ananas",
+      "apfel",
+      "appetit",
+      "aprikose",
+      "banane",
+      "barelle",
+      "basilikum",
+      "bio"
+    ],
+    "samples": [
+      "ananas",
+      "apfel",
+      "appetit",
+      "aprikose",
+      "banane"
+    ]
+  },
+  "food_drinking_g2": {
+    "zh": "收录饮食烹饪与餐饮主类下与“咖啡茶饮与酒水”语义直接相关的表达（典型：alkohol、alkoholfrei、apfelsaft、apfelsaftschorle、bananensaft）；排除同主类中属于果蔬食材与饮食营养、面包糕点甜食与乳品、肉鱼荤菜与酱汁等分支的词；适用于饮食烹饪与餐饮语境中描述咖啡茶饮与酒水的场景。",
+    "en": "Covers expressions related to 咖啡茶饮与酒水 within Food, Cooking and Dining (typical: alkohol、alkoholfrei、apfelsaft、apfelsaftschorle、bananensaft); excludes sibling branches 果蔬食材与饮食营养、面包糕点甜食与乳品、肉鱼荤菜与酱汁.",
+    "de": "Umfasst Ausdrücke zu 咖啡茶饮与酒水 im Bereich Essen, Kochen und Gastronomie (typisch: alkohol、alkoholfrei、apfelsaft、apfelsaftschorle、bananensaft); schließt Schwesterbereiche 果蔬食材与饮食营养、面包糕点甜食与乳品、肉鱼荤菜与酱汁 aus.",
+    "core": "咖啡茶饮与酒水",
+    "main_id": "food_drinking",
+    "keywords": [
+      "alkohol",
+      "alkoholfrei",
+      "apfelsaft",
+      "apfelsaftschorle",
+      "bananensaft",
+      "bier",
+      "bierchen",
+      "cappuccini"
+    ],
+    "samples": [
+      "alkohol",
+      "alkoholfrei",
+      "apfelsaft",
+      "apfelsaftschorle",
+      "bananensaft"
+    ]
+  },
+  "food_drinking_g3": {
+    "zh": "收录饮食烹饪与餐饮主类下与“面包糕点甜食与乳品”语义直接相关的表达（典型：apfelkuchen、apfelstrudel、backpulver、blockschokolade、bonbon）；排除同主类中属于果蔬食材与饮食营养、咖啡茶饮与酒水、肉鱼荤菜与酱汁等分支的词；适用于饮食烹饪与餐饮语境中描述面包糕点甜食与乳品的场景。",
+    "en": "Covers expressions related to 面包糕点甜食与乳品 within Food, Cooking and Dining (typical: apfelkuchen、apfelstrudel、backpulver、blockschokolade、bonbon); excludes sibling branches 果蔬食材与饮食营养、咖啡茶饮与酒水、肉鱼荤菜与酱汁.",
+    "de": "Umfasst Ausdrücke zu 面包糕点甜食与乳品 im Bereich Essen, Kochen und Gastronomie (typisch: apfelkuchen、apfelstrudel、backpulver、blockschokolade、bonbon); schließt Schwesterbereiche 果蔬食材与饮食营养、咖啡茶饮与酒水、肉鱼荤菜与酱汁 aus.",
+    "core": "面包糕点甜食与乳品",
+    "main_id": "food_drinking",
+    "keywords": [
+      "apfelkuchen",
+      "apfelstrudel",
+      "backpulver",
+      "blockschokolade",
+      "bonbon",
+      "bonbons",
+      "bratapfel",
+      "brezel"
+    ],
+    "samples": [
+      "apfelkuchen",
+      "apfelstrudel",
+      "backpulver",
+      "blockschokolade",
+      "bonbon"
+    ]
+  },
+  "food_drinking_g4": {
+    "zh": "收录饮食烹饪与餐饮主类下与“肉鱼荤菜与酱汁”语义直接相关的表达（典型：auflauf、backen、bauernbratwurst、bauernsalat、braten）；排除同主类中属于果蔬食材与饮食营养、咖啡茶饮与酒水、面包糕点甜食与乳品等分支的词；适用于饮食烹饪与餐饮语境中描述肉鱼荤菜与酱汁的场景。",
+    "en": "Covers expressions related to 肉鱼荤菜与酱汁 within Food, Cooking and Dining (typical: auflauf、backen、bauernbratwurst、bauernsalat、braten); excludes sibling branches 果蔬食材与饮食营养、咖啡茶饮与酒水、面包糕点甜食与乳品.",
+    "de": "Umfasst Ausdrücke zu 肉鱼荤菜与酱汁 im Bereich Essen, Kochen und Gastronomie (typisch: auflauf、backen、bauernbratwurst、bauernsalat、braten); schließt Schwesterbereiche 果蔬食材与饮食营养、咖啡茶饮与酒水、面包糕点甜食与乳品 aus.",
+    "core": "肉鱼荤菜与酱汁",
+    "main_id": "food_drinking",
+    "keywords": [
+      "auflauf",
+      "backen",
+      "bauernbratwurst",
+      "bauernsalat",
+      "braten",
+      "bratkartoffel",
+      "bratwurst",
+      "burger"
+    ],
+    "samples": [
+      "auflauf",
+      "backen",
+      "bauernbratwurst",
+      "bauernsalat",
+      "braten"
+    ]
+  },
+  "food_drinking_g5": {
+    "zh": "收录饮食烹饪与餐饮主类下与“餐饮场所与烹饪饮食”语义直接相关的表达（典型：abendessen、anbraten、arbeitessen、aufessen、auffressen）；排除同主类中属于果蔬食材与饮食营养、咖啡茶饮与酒水、面包糕点甜食与乳品等分支的词；适用于饮食烹饪与餐饮语境中描述餐饮场所与烹饪饮食的场景。",
+    "en": "Covers expressions related to 餐饮场所与烹饪饮食 within Food, Cooking and Dining (typical: abendessen、anbraten、arbeitessen、aufessen、auffressen); excludes sibling branches 果蔬食材与饮食营养、咖啡茶饮与酒水、面包糕点甜食与乳品.",
+    "de": "Umfasst Ausdrücke zu 餐饮场所与烹饪饮食 im Bereich Essen, Kochen und Gastronomie (typisch: abendessen、anbraten、arbeitessen、aufessen、auffressen); schließt Schwesterbereiche 果蔬食材与饮食营养、咖啡茶饮与酒水、面包糕点甜食与乳品 aus.",
+    "core": "餐饮场所与烹饪饮食",
+    "main_id": "food_drinking",
+    "keywords": [
+      "abendessen",
+      "anbraten",
+      "arbeitessen",
+      "aufessen",
+      "auffressen",
+      "backofen",
+      "bar",
+      "becher"
+    ],
+    "samples": [
+      "abendessen",
+      "anbraten",
+      "arbeitessen",
+      "aufessen",
+      "auffressen"
+    ]
+  },
+  "body_health_life_g1": {
+    "zh": "收录身体生活与健康医疗主类下与“身体结构与生理机能”语义直接相关的表达（典型：armlänge、atem、atmen、atmung、auge）；排除同主类中属于睡眠休息与日常起居、疾病症状与身心损伤、医疗诊治与护理服务等分支的词；适用于身体生活与健康医疗语境中描述身体结构与生理机能的场景。",
+    "en": "Covers expressions related to 身体结构与生理机能 within Body, Daily Life and Health (typical: armlänge、atem、atmen、atmung、auge); excludes sibling branches 睡眠休息与日常起居、疾病症状与身心损伤、医疗诊治与护理服务.",
+    "de": "Umfasst Ausdrücke zu 身体结构与生理机能 im Bereich Körper, Alltag und Gesundheit (typisch: armlänge、atem、atmen、atmung、auge); schließt Schwesterbereiche 睡眠休息与日常起居、疾病症状与身心损伤、医疗诊治与护理服务 aus.",
+    "core": "身体结构与生理机能",
+    "main_id": "body_health_life",
+    "keywords": [
+      "armlänge",
+      "atem",
+      "atmen",
+      "atmung",
+      "auge",
+      "augenbraue",
+      "bart",
+      "bauch"
+    ],
+    "samples": [
+      "armlänge",
+      "atem",
+      "atmen",
+      "atmung",
+      "auge"
+    ]
+  },
+  "body_health_life_g2": {
+    "zh": "收录身体生活与健康医疗主类下与“睡眠休息与日常起居”语义直接相关的表达（典型：abtrocknen、albtraum、aufwachen、ausgeruht、ausruhen）；排除同主类中属于身体结构与生理机能、疾病症状与身心损伤、医疗诊治与护理服务等分支的词；适用于身体生活与健康医疗语境中描述睡眠休息与日常起居的场景。",
+    "en": "Covers expressions related to 睡眠休息与日常起居 within Body, Daily Life and Health (typical: abtrocknen、albtraum、aufwachen、ausgeruht、ausruhen); excludes sibling branches 身体结构与生理机能、疾病症状与身心损伤、医疗诊治与护理服务.",
+    "de": "Umfasst Ausdrücke zu 睡眠休息与日常起居 im Bereich Körper, Alltag und Gesundheit (typisch: abtrocknen、albtraum、aufwachen、ausgeruht、ausruhen); schließt Schwesterbereiche 身体结构与生理机能、疾病症状与身心损伤、医疗诊治与护理服务 aus.",
+    "core": "睡眠休息与日常起居",
+    "main_id": "body_health_life",
+    "keywords": [
+      "abtrocknen",
+      "albtraum",
+      "aufwachen",
+      "ausgeruht",
+      "ausruhen",
+      "ausschlafen",
+      "baden",
+      "büroschlaf"
+    ],
+    "samples": [
+      "abtrocknen",
+      "albtraum",
+      "aufwachen",
+      "ausgeruht",
+      "ausruhen"
+    ]
+  },
+  "body_health_life_g3": {
+    "zh": "收录身体生活与健康医疗主类下与“疾病症状与身心损伤”语义直接相关的表达（典型：akut、allergie、alzheimer、anfällig、angina）；排除同主类中属于身体结构与生理机能、睡眠休息与日常起居、医疗诊治与护理服务等分支的词；适用于身体生活与健康医疗语境中描述疾病症状与身心损伤的场景。",
+    "en": "Covers expressions related to 疾病症状与身心损伤 within Body, Daily Life and Health (typical: akut、allergie、alzheimer、anfällig、angina); excludes sibling branches 身体结构与生理机能、睡眠休息与日常起居、医疗诊治与护理服务.",
+    "de": "Umfasst Ausdrücke zu 疾病症状与身心损伤 im Bereich Körper, Alltag und Gesundheit (typisch: akut、allergie、alzheimer、anfällig、angina); schließt Schwesterbereiche 身体结构与生理机能、睡眠休息与日常起居、医疗诊治与护理服务 aus.",
+    "core": "疾病症状与身心损伤",
+    "main_id": "body_health_life",
+    "keywords": [
+      "akut",
+      "allergie",
+      "alzheimer",
+      "anfällig",
+      "angina",
+      "ansteckend",
+      "antibiotika-resistent",
+      "arbeitsunfall"
+    ],
+    "samples": [
+      "akut",
+      "allergie",
+      "alzheimer",
+      "anfällig",
+      "angina"
+    ]
+  },
+  "body_health_life_g4": {
+    "zh": "收录身体生活与健康医疗主类下与“医疗诊治与护理服务”语义直接相关的表达（典型：ambulant、ambulante、ambulanten、amputieren、apotheke）；排除同主类中属于身体结构与生理机能、睡眠休息与日常起居、疾病症状与身心损伤等分支的词；适用于身体生活与健康医疗语境中描述医疗诊治与护理服务的场景。",
+    "en": "Covers expressions related to 医疗诊治与护理服务 within Body, Daily Life and Health (typical: ambulant、ambulante、ambulanten、amputieren、apotheke); excludes sibling branches 身体结构与生理机能、睡眠休息与日常起居、疾病症状与身心损伤.",
+    "de": "Umfasst Ausdrücke zu 医疗诊治与护理服务 im Bereich Körper, Alltag und Gesundheit (typisch: ambulant、ambulante、ambulanten、amputieren、apotheke); schließt Schwesterbereiche 身体结构与生理机能、睡眠休息与日常起居、疾病症状与身心损伤 aus.",
+    "core": "医疗诊治与护理服务",
+    "main_id": "body_health_life",
+    "keywords": [
+      "ambulant",
+      "ambulante",
+      "ambulanten",
+      "amputieren",
+      "apotheke",
+      "arztpraxis",
+      "aspirin",
+      "behandlung"
+    ],
+    "samples": [
+      "ambulant",
+      "ambulante",
+      "ambulanten",
+      "amputieren",
+      "apotheke"
+    ]
+  },
+  "body_health_life_g5": {
+    "zh": "收录身体生活与健康医疗主类下与“生命历程与身心健康”语义直接相关的表达（典型：absterben、alkoholismus、altern、alternd、alterung）；排除同主类中属于身体结构与生理机能、睡眠休息与日常起居、疾病症状与身心损伤等分支的词；适用于身体生活与健康医疗语境中描述生命历程与身心健康的场景。",
+    "en": "Covers expressions related to 生命历程与身心健康 within Body, Daily Life and Health (typical: absterben、alkoholismus、altern、alternd、alterung); excludes sibling branches 身体结构与生理机能、睡眠休息与日常起居、疾病症状与身心损伤.",
+    "de": "Umfasst Ausdrücke zu 生命历程与身心健康 im Bereich Körper, Alltag und Gesundheit (typisch: absterben、alkoholismus、altern、alternd、alterung); schließt Schwesterbereiche 身体结构与生理机能、睡眠休息与日常起居、疾病症状与身心损伤 aus.",
+    "core": "生命历程与身心健康",
+    "main_id": "body_health_life",
+    "keywords": [
+      "absterben",
+      "alkoholismus",
+      "altern",
+      "alternd",
+      "alterung",
+      "angeboren",
+      "arm",
+      "aufmerksamkeitsstörung"
+    ],
+    "samples": [
+      "absterben",
+      "alkoholismus",
+      "altern",
+      "alternd",
+      "alterung"
+    ]
+  },
+  "clothing_personal_g1": {
+    "zh": "收录服饰与个人用品主类下与“服装鞋帽与穿戴”语义直接相关的表达（典型：anhaben、anprobe、anprobieren、anziehen、anzug）；排除同主类中属于个人护理与随身配件等分支的词；适用于服饰与个人用品语境中描述服装鞋帽与穿戴的场景。",
+    "en": "Covers expressions related to 服装鞋帽与穿戴 within Clothing and Personal Items (typical: anhaben、anprobe、anprobieren、anziehen、anzug); excludes sibling branches 个人护理与随身配件.",
+    "de": "Umfasst Ausdrücke zu 服装鞋帽与穿戴 im Bereich Kleidung und persönliche Gegenstände (typisch: anhaben、anprobe、anprobieren、anziehen、anzug); schließt Schwesterbereiche 个人护理与随身配件 aus.",
+    "core": "服装鞋帽与穿戴",
+    "main_id": "clothing_personal",
+    "keywords": [
+      "anhaben",
+      "anprobe",
+      "anprobieren",
+      "anziehen",
+      "anzug",
+      "ausziehen",
+      "baumwolle",
+      "bekleidung"
+    ],
+    "samples": [
+      "anhaben",
+      "anprobe",
+      "anprobieren",
+      "anziehen",
+      "anzug"
+    ]
+  },
+  "clothing_personal_g2": {
+    "zh": "收录服饰与个人用品主类下与“个人护理与随身配件”语义直接相关的表达（典型：accessoire、badeschaum、baumwolltasche、brieftasche、brille）；排除同主类中属于服装鞋帽与穿戴等分支的词；适用于服饰与个人用品语境中描述个人护理与随身配件的场景。",
+    "en": "Covers expressions related to 个人护理与随身配件 within Clothing and Personal Items (typical: accessoire、badeschaum、baumwolltasche、brieftasche、brille); excludes sibling branches 服装鞋帽与穿戴.",
+    "de": "Umfasst Ausdrücke zu 个人护理与随身配件 im Bereich Kleidung und persönliche Gegenstände (typisch: accessoire、badeschaum、baumwolltasche、brieftasche、brille); schließt Schwesterbereiche 服装鞋帽与穿戴 aus.",
+    "core": "个人护理与随身配件",
+    "main_id": "clothing_personal",
+    "keywords": [
+      "accessoire",
+      "badeschaum",
+      "baumwolltasche",
+      "brieftasche",
+      "brille",
+      "creme",
+      "eincremen",
+      "frisur"
+    ],
+    "samples": [
+      "accessoire",
+      "badeschaum",
+      "baumwolltasche",
+      "brieftasche",
+      "brille"
+    ]
+  },
+  "home_household_g1": {
+    "zh": "收录家居住宅与家务主类下与“住宅空间与居住起居”语义直接相关的表达（典型：altbauwohnung、apartment、arbeitszimmer、bad、badezimmer）；排除同主类中属于家具家电与家务清洁等分支的词；适用于家居住宅与家务语境中描述住宅空间与居住起居的场景。",
+    "en": "Covers expressions related to 住宅空间与居住起居 within Home and Household (typical: altbauwohnung、apartment、arbeitszimmer、bad、badezimmer); excludes sibling branches 家具家电与家务清洁.",
+    "de": "Umfasst Ausdrücke zu 住宅空间与居住起居 im Bereich Wohnen und Haushalt (typisch: altbauwohnung、apartment、arbeitszimmer、bad、badezimmer); schließt Schwesterbereiche 家具家电与家务清洁 aus.",
+    "core": "住宅空间与居住起居",
+    "main_id": "home_household",
+    "keywords": [
+      "altbauwohnung",
+      "apartment",
+      "arbeitszimmer",
+      "bad",
+      "badezimmer",
+      "balkon",
+      "bauernhof",
+      "besenkammer"
+    ],
+    "samples": [
+      "altbauwohnung",
+      "apartment",
+      "arbeitszimmer",
+      "bad",
+      "badezimmer"
+    ]
+  },
+  "home_household_g2": {
+    "zh": "收录家居住宅与家务主类下与“家具家电与家务清洁”语义直接相关的表达（典型：abfalleimer、abräumen、abwaschen、aufräumen、babysitting）；排除同主类中属于住宅空间与居住起居等分支的词；适用于家居住宅与家务语境中描述家具家电与家务清洁的场景。",
+    "en": "Covers expressions related to 家具家电与家务清洁 within Home and Household (typical: abfalleimer、abräumen、abwaschen、aufräumen、babysitting); excludes sibling branches 住宅空间与居住起居.",
+    "de": "Umfasst Ausdrücke zu 家具家电与家务清洁 im Bereich Wohnen und Haushalt (typisch: abfalleimer、abräumen、abwaschen、aufräumen、babysitting); schließt Schwesterbereiche 住宅空间与居住起居 aus.",
+    "core": "家具家电与家务清洁",
+    "main_id": "home_household",
+    "keywords": [
+      "abfalleimer",
+      "abräumen",
+      "abwaschen",
+      "aufräumen",
+      "babysitting",
+      "badewanne",
+      "bett",
+      "bettlaken"
+    ],
+    "samples": [
+      "abfalleimer",
+      "abräumen",
+      "abwaschen",
+      "aufräumen",
+      "babysitting"
+    ]
+  },
+  "built_environment_g1": {
+    "zh": "收录建筑城市与设施主类下与“建筑构件与营造修缮”语义直接相关的表达（典型：absturzbauwerk、altbau、aquädukt、architektur、aufzug）；排除同主类中属于城市街区与地标景观、生产商业与公共服务设施等分支的词；适用于建筑城市与设施语境中描述建筑构件与营造修缮的场景。",
+    "en": "Covers expressions related to 建筑构件与营造修缮 within Buildings, Cities and Facilities (typical: absturzbauwerk、altbau、aquädukt、architektur、aufzug); excludes sibling branches 城市街区与地标景观、生产商业与公共服务设施.",
+    "de": "Umfasst Ausdrücke zu 建筑构件与营造修缮 im Bereich Gebäude, Städte und Anlagen (typisch: absturzbauwerk、altbau、aquädukt、architektur、aufzug); schließt Schwesterbereiche 城市街区与地标景观、生产商业与公共服务设施 aus.",
+    "core": "建筑构件与营造修缮",
+    "main_id": "built_environment",
+    "keywords": [
+      "absturzbauwerk",
+      "altbau",
+      "aquädukt",
+      "architektur",
+      "aufzug",
+      "ausbauen",
+      "ausgang",
+      "bau"
+    ],
+    "samples": [
+      "absturzbauwerk",
+      "altbau",
+      "aquädukt",
+      "architektur",
+      "aufzug"
+    ]
+  },
+  "built_environment_g2": {
+    "zh": "收录建筑城市与设施主类下与“城市街区与地标景观”语义直接相关的表达（典型：akropolis、alexanderplatz、altstadt、bergarbeitersiedlung、bergmannstraße）；排除同主类中属于建筑构件与营造修缮、生产商业与公共服务设施等分支的词；适用于建筑城市与设施语境中描述城市街区与地标景观的场景。",
+    "en": "Covers expressions related to 城市街区与地标景观 within Buildings, Cities and Facilities (typical: akropolis、alexanderplatz、altstadt、bergarbeitersiedlung、bergmannstraße); excludes sibling branches 建筑构件与营造修缮、生产商业与公共服务设施.",
+    "de": "Umfasst Ausdrücke zu 城市街区与地标景观 im Bereich Gebäude, Städte und Anlagen (typisch: akropolis、alexanderplatz、altstadt、bergarbeitersiedlung、bergmannstraße); schließt Schwesterbereiche 建筑构件与营造修缮、生产商业与公共服务设施 aus.",
+    "core": "城市街区与地标景观",
+    "main_id": "built_environment",
+    "keywords": [
+      "akropolis",
+      "alexanderplatz",
+      "altstadt",
+      "bergarbeitersiedlung",
+      "bergmannstraße",
+      "bezirk",
+      "big ben",
+      "blaue moschee"
+    ],
+    "samples": [
+      "akropolis",
+      "alexanderplatz",
+      "altstadt",
+      "bergarbeitersiedlung",
+      "bergmannstraße"
+    ]
+  },
+  "built_environment_g3": {
+    "zh": "收录建筑城市与设施主类下与“生产商业与公共服务设施”语义直接相关的表达（典型：altenheim、altersheim、anlage、architekturbüro、arena）；排除同主类中属于建筑构件与营造修缮、城市街区与地标景观等分支的词；适用于建筑城市与设施语境中描述生产商业与公共服务设施的场景。",
+    "en": "Covers expressions related to 生产商业与公共服务设施 within Buildings, Cities and Facilities (typical: altenheim、altersheim、anlage、architekturbüro、arena); excludes sibling branches 建筑构件与营造修缮、城市街区与地标景观.",
+    "de": "Umfasst Ausdrücke zu 生产商业与公共服务设施 im Bereich Gebäude, Städte und Anlagen (typisch: altenheim、altersheim、anlage、architekturbüro、arena); schließt Schwesterbereiche 建筑构件与营造修缮、城市街区与地标景观 aus.",
+    "core": "生产商业与公共服务设施",
+    "main_id": "built_environment",
+    "keywords": [
+      "altenheim",
+      "altersheim",
+      "anlage",
+      "architekturbüro",
+      "arena",
+      "atomkraftwerk",
+      "bahnbrücke",
+      "basar"
+    ],
+    "samples": [
+      "altenheim",
+      "altersheim",
+      "anlage",
+      "architekturbüro",
+      "arena"
+    ]
+  },
+  "transport_travel_g1": {
+    "zh": "收录交通出行与旅游主类下与“道路驾驶与车辆”语义直接相关的表达（典型：abfahren、ampel、ampelprinzip、arbeitsweg、ausfahrt）；排除同主类中属于客运交通与票务、旅行观光与住宿等分支的词；适用于交通出行与旅游语境中描述道路驾驶与车辆的场景。",
+    "en": "Covers expressions related to 道路驾驶与车辆 within Transport and Travel (typical: abfahren、ampel、ampelprinzip、arbeitsweg、ausfahrt); excludes sibling branches 客运交通与票务、旅行观光与住宿.",
+    "de": "Umfasst Ausdrücke zu 道路驾驶与车辆 im Bereich Verkehr und Reisen (typisch: abfahren、ampel、ampelprinzip、arbeitsweg、ausfahrt); schließt Schwesterbereiche 客运交通与票务、旅行观光与住宿 aus.",
+    "core": "道路驾驶与车辆",
+    "main_id": "transport_travel",
+    "keywords": [
+      "abfahren",
+      "ampel",
+      "ampelprinzip",
+      "arbeitsweg",
+      "ausfahrt",
+      "auto",
+      "autobahn",
+      "automobil"
+    ],
+    "samples": [
+      "abfahren",
+      "ampel",
+      "ampelprinzip",
+      "arbeitsweg",
+      "ausfahrt"
+    ]
+  },
+  "transport_travel_g2": {
+    "zh": "收录交通出行与旅游主类下与“客运交通与票务”语义直接相关的表达（典型：absteigen、airbus、airport、anschluss、anschlusszug）；排除同主类中属于道路驾驶与车辆、旅行观光与住宿等分支的词；适用于交通出行与旅游语境中描述客运交通与票务的场景。",
+    "en": "Covers expressions related to 客运交通与票务 within Transport and Travel (typical: absteigen、airbus、airport、anschluss、anschlusszug); excludes sibling branches 道路驾驶与车辆、旅行观光与住宿.",
+    "de": "Umfasst Ausdrücke zu 客运交通与票务 im Bereich Verkehr und Reisen (typisch: absteigen、airbus、airport、anschluss、anschlusszug); schließt Schwesterbereiche 道路驾驶与车辆、旅行观光与住宿 aus.",
+    "core": "客运交通与票务",
+    "main_id": "transport_travel",
+    "keywords": [
+      "absteigen",
+      "airbus",
+      "airport",
+      "anschluss",
+      "anschlusszug",
+      "bahn",
+      "bahncard",
+      "bahnhof"
+    ],
+    "samples": [
+      "absteigen",
+      "airbus",
+      "airport",
+      "anschluss",
+      "anschlusszug"
+    ]
+  },
+  "transport_travel_g3": {
+    "zh": "收录交通出行与旅游主类下与“旅行观光与住宿”语义直接相关的表达（典型：abenteuerurlaub、abfahrt、abreise、abreisen、ankommen）；排除同主类中属于道路驾驶与车辆、客运交通与票务等分支的词；适用于交通出行与旅游语境中描述旅行观光与住宿的场景。",
+    "en": "Covers expressions related to 旅行观光与住宿 within Transport and Travel (typical: abenteuerurlaub、abfahrt、abreise、abreisen、ankommen); excludes sibling branches 道路驾驶与车辆、客运交通与票务.",
+    "de": "Umfasst Ausdrücke zu 旅行观光与住宿 im Bereich Verkehr und Reisen (typisch: abenteuerurlaub、abfahrt、abreise、abreisen、ankommen); schließt Schwesterbereiche 道路驾驶与车辆、客运交通与票务 aus.",
+    "core": "旅行观光与住宿",
+    "main_id": "transport_travel",
+    "keywords": [
+      "abenteuerurlaub",
+      "abfahrt",
+      "abreise",
+      "abreisen",
+      "ankommen",
+      "ankunft",
+      "anreise",
+      "anreisen"
+    ],
+    "samples": [
+      "abenteuerurlaub",
+      "abfahrt",
+      "abreise",
+      "abreisen",
+      "ankommen"
+    ]
+  },
+  "nature_geography_g1": {
+    "zh": "收录自然地理与环境主类下与“国家与大洲地名”语义直接相关的表达（典型：afrika、amerika、antarktis、argentinien、asien）；排除同主类中属于城市与地方地名、地形地貌与区域、天气气候与天象等分支的词；适用于自然地理与环境语境中描述国家与大洲地名的场景。",
+    "en": "Covers expressions related to 国家与大洲地名 within Nature, Geography and Environment (typical: afrika、amerika、antarktis、argentinien、asien); excludes sibling branches 城市与地方地名、地形地貌与区域、天气气候与天象.",
+    "de": "Umfasst Ausdrücke zu 国家与大洲地名 im Bereich Natur, Geographie und Umwelt (typisch: afrika、amerika、antarktis、argentinien、asien); schließt Schwesterbereiche 城市与地方地名、地形地貌与区域、天气气候与天象 aus.",
+    "core": "国家与大洲地名",
+    "main_id": "nature_geography",
+    "keywords": [
+      "afrika",
+      "amerika",
+      "antarktis",
+      "argentinien",
+      "asien",
+      "australien",
+      "bahamas",
+      "belgien"
+    ],
+    "samples": [
+      "afrika",
+      "amerika",
+      "antarktis",
+      "argentinien",
+      "asien"
+    ]
+  },
+  "nature_geography_g2": {
+    "zh": "收录自然地理与环境主类下与“城市与地方地名”语义直接相关的表达（典型：amsterdam、ankara、aschersleben、athen、ausland）；排除同主类中属于国家与大洲地名、地形地貌与区域、天气气候与天象等分支的词；适用于自然地理与环境语境中描述城市与地方地名的场景。",
+    "en": "Covers expressions related to 城市与地方地名 within Nature, Geography and Environment (typical: amsterdam、ankara、aschersleben、athen、ausland); excludes sibling branches 国家与大洲地名、地形地貌与区域、天气气候与天象.",
+    "de": "Umfasst Ausdrücke zu 城市与地方地名 im Bereich Natur, Geographie und Umwelt (typisch: amsterdam、ankara、aschersleben、athen、ausland); schließt Schwesterbereiche 国家与大洲地名、地形地貌与区域、天气气候与天象 aus.",
+    "core": "城市与地方地名",
+    "main_id": "nature_geography",
+    "keywords": [
+      "amsterdam",
+      "ankara",
+      "aschersleben",
+      "athen",
+      "ausland",
+      "bad homburg",
+      "barcelona",
+      "bayrischzell"
+    ],
+    "samples": [
+      "amsterdam",
+      "ankara",
+      "aschersleben",
+      "athen",
+      "ausland"
+    ]
+  },
+  "nature_geography_g3": {
+    "zh": "收录自然地理与环境主类下与“地形地貌与区域”语义直接相关的表达（典型：allgäu、alpen、aussicht、badesee、bayern）；排除同主类中属于国家与大洲地名、城市与地方地名、天气气候与天象等分支的词；适用于自然地理与环境语境中描述地形地貌与区域的场景。",
+    "en": "Covers expressions related to 地形地貌与区域 within Nature, Geography and Environment (typical: allgäu、alpen、aussicht、badesee、bayern); excludes sibling branches 国家与大洲地名、城市与地方地名、天气气候与天象.",
+    "de": "Umfasst Ausdrücke zu 地形地貌与区域 im Bereich Natur, Geographie und Umwelt (typisch: allgäu、alpen、aussicht、badesee、bayern); schließt Schwesterbereiche 国家与大洲地名、城市与地方地名、天气气候与天象 aus.",
+    "core": "地形地貌与区域",
+    "main_id": "nature_geography",
+    "keywords": [
+      "allgäu",
+      "alpen",
+      "aussicht",
+      "badesee",
+      "bayern",
+      "berg",
+      "bergkuppe",
+      "bergwiesen"
+    ],
+    "samples": [
+      "allgäu",
+      "alpen",
+      "aussicht",
+      "badesee",
+      "bayern"
+    ]
+  },
+  "nature_geography_g4": {
+    "zh": "收录自然地理与环境主类下与“天气气候与天象”语义直接相关的表达（典型：april、august、bewölkt、blitz、blitzen）；排除同主类中属于国家与大洲地名、城市与地方地名、地形地貌与区域等分支的词；适用于自然地理与环境语境中描述天气气候与天象的场景。",
+    "en": "Covers expressions related to 天气气候与天象 within Nature, Geography and Environment (typical: april、august、bewölkt、blitz、blitzen); excludes sibling branches 国家与大洲地名、城市与地方地名、地形地貌与区域.",
+    "de": "Umfasst Ausdrücke zu 天气气候与天象 im Bereich Natur, Geographie und Umwelt (typisch: april、august、bewölkt、blitz、blitzen); schließt Schwesterbereiche 国家与大洲地名、城市与地方地名、地形地貌与区域 aus.",
+    "core": "天气气候与天象",
+    "main_id": "nature_geography",
+    "keywords": [
+      "april",
+      "august",
+      "bewölkt",
+      "blitz",
+      "blitzen",
+      "dezember",
+      "donner",
+      "donnern"
+    ],
+    "samples": [
+      "april",
+      "august",
+      "bewölkt",
+      "blitz",
+      "blitzen"
+    ]
+  },
+  "nature_geography_g5": {
+    "zh": "收录自然地理与环境主类下与“能源燃料与电力”语义直接相关的表达（典型：atomenergie、atomkraft、atomüllbildung、benzin、biomasse）；排除同主类中属于国家与大洲地名、城市与地方地名、地形地貌与区域等分支的词；适用于自然地理与环境语境中描述能源燃料与电力的场景。",
+    "en": "Covers expressions related to 能源燃料与电力 within Nature, Geography and Environment (typical: atomenergie、atomkraft、atomüllbildung、benzin、biomasse); excludes sibling branches 国家与大洲地名、城市与地方地名、地形地貌与区域.",
+    "de": "Umfasst Ausdrücke zu 能源燃料与电力 im Bereich Natur, Geographie und Umwelt (typisch: atomenergie、atomkraft、atomüllbildung、benzin、biomasse); schließt Schwesterbereiche 国家与大洲地名、城市与地方地名、地形地貌与区域 aus.",
+    "core": "能源燃料与电力",
+    "main_id": "nature_geography",
+    "keywords": [
+      "atomenergie",
+      "atomkraft",
+      "atomüllbildung",
+      "benzin",
+      "biomasse",
+      "braunkohle",
+      "braunkohlerevier",
+      "brennen"
+    ],
+    "samples": [
+      "atomenergie",
+      "atomkraft",
+      "atomüllbildung",
+      "benzin",
+      "biomasse"
+    ]
+  },
+  "nature_geography_g6": {
+    "zh": "收录自然地理与环境主类下与“污染环境与灾害”语义直接相关的表达（典型：abfall、abfallwirtschaft、abgas、abraumhalde、biomüll）；排除同主类中属于国家与大洲地名、城市与地方地名、地形地貌与区域等分支的词；适用于自然地理与环境语境中描述污染环境与灾害的场景。",
+    "en": "Covers expressions related to 污染环境与灾害 within Nature, Geography and Environment (typical: abfall、abfallwirtschaft、abgas、abraumhalde、biomüll); excludes sibling branches 国家与大洲地名、城市与地方地名、地形地貌与区域.",
+    "de": "Umfasst Ausdrücke zu 污染环境与灾害 im Bereich Natur, Geographie und Umwelt (typisch: abfall、abfallwirtschaft、abgas、abraumhalde、biomüll); schließt Schwesterbereiche 国家与大洲地名、城市与地方地名、地形地貌与区域 aus.",
+    "core": "污染环境与灾害",
+    "main_id": "nature_geography",
+    "keywords": [
+      "abfall",
+      "abfallwirtschaft",
+      "abgas",
+      "abraumhalde",
+      "biomüll",
+      "bodenverseuchung",
+      "brauchwasser",
+      "erdbeben"
+    ],
+    "samples": [
+      "abfall",
+      "abfallwirtschaft",
+      "abgas",
+      "abraumhalde",
+      "biomüll"
+    ]
+  },
+  "animals_plants_g1": {
+    "zh": "收录动植物与生物界主类下与“动物生命与自然生态”语义直接相关的表达（典型：adler、affe、ameisen、anophelesmücke、aquarium）；排除同主类中属于农林牧渔与种植养殖等分支的词；适用于动植物与生物界语境中描述动物生命与自然生态的场景。",
+    "en": "Covers expressions related to 动物生命与自然生态 within Animals and Plants (typical: adler、affe、ameisen、anophelesmücke、aquarium); excludes sibling branches 农林牧渔与种植养殖.",
+    "de": "Umfasst Ausdrücke zu 动物生命与自然生态 im Bereich Tiere und Pflanzen (typisch: adler、affe、ameisen、anophelesmücke、aquarium); schließt Schwesterbereiche 农林牧渔与种植养殖 aus.",
+    "core": "动物生命与自然生态",
+    "main_id": "animals_plants",
+    "keywords": [
+      "adler",
+      "affe",
+      "ameisen",
+      "anophelesmücke",
+      "aquarium",
+      "artgenosse",
+      "aussterben",
+      "aussterbend"
+    ],
+    "samples": [
+      "adler",
+      "affe",
+      "ameisen",
+      "anophelesmücke",
+      "aquarium"
+    ]
+  },
+  "animals_plants_g2": {
+    "zh": "收录动植物与生物界主类下与“农林牧渔与种植养殖”语义直接相关的表达（典型：acker、agrarland、agrarprodukt、almabtrieb、anbauen）；排除同主类中属于动物生命与自然生态等分支的词；适用于动植物与生物界语境中描述农林牧渔与种植养殖的场景。",
+    "en": "Covers expressions related to 农林牧渔与种植养殖 within Animals and Plants (typical: acker、agrarland、agrarprodukt、almabtrieb、anbauen); excludes sibling branches 动物生命与自然生态.",
+    "de": "Umfasst Ausdrücke zu 农林牧渔与种植养殖 im Bereich Tiere und Pflanzen (typisch: acker、agrarland、agrarprodukt、almabtrieb、anbauen); schließt Schwesterbereiche 动物生命与自然生态 aus.",
+    "core": "农林牧渔与种植养殖",
+    "main_id": "animals_plants",
+    "keywords": [
+      "acker",
+      "agrarland",
+      "agrarprodukt",
+      "almabtrieb",
+      "anbauen",
+      "apfelbäumchen",
+      "ausreifen",
+      "baum"
+    ],
+    "samples": [
+      "acker",
+      "agrarland",
+      "agrarprodukt",
+      "almabtrieb",
+      "anbauen"
+    ]
+  },
+  "materials_objects_g1": {
+    "zh": "收录材料物品与器具主类下与“原材料与物质”语义直接相关的表达（典型：aluminium、baustein、betonplatte、blei、brennholz）；排除同主类中属于器具与制成品等分支的词；适用于材料物品与器具语境中描述原材料与物质的场景。",
+    "en": "Covers expressions related to 原材料与物质 within Materials, Objects and Tools (typical: aluminium、baustein、betonplatte、blei、brennholz); excludes sibling branches 器具与制成品.",
+    "de": "Umfasst Ausdrücke zu 原材料与物质 im Bereich Materialien, Gegenstände und Werkzeuge (typisch: aluminium、baustein、betonplatte、blei、brennholz); schließt Schwesterbereiche 器具与制成品 aus.",
+    "core": "原材料与物质",
+    "main_id": "materials_objects",
+    "keywords": [
+      "aluminium",
+      "baustein",
+      "betonplatte",
+      "blei",
+      "brennholz",
+      "chemikalie",
+      "diamant",
+      "eisen"
+    ],
+    "samples": [
+      "aluminium",
+      "baustein",
+      "betonplatte",
+      "blei",
+      "brennholz"
+    ]
+  },
+  "materials_objects_g2": {
+    "zh": "收录材料物品与器具主类下与“器具与制成品”语义直接相关的表达（典型：aufschrift、ausstattung、autoschlüssel、behältnis、beutel）；排除同主类中属于原材料与物质等分支的词；适用于材料物品与器具语境中描述器具与制成品的场景。",
+    "en": "Covers expressions related to 器具与制成品 within Materials, Objects and Tools (typical: aufschrift、ausstattung、autoschlüssel、behältnis、beutel); excludes sibling branches 原材料与物质.",
+    "de": "Umfasst Ausdrücke zu 器具与制成品 im Bereich Materialien, Gegenstände und Werkzeuge (typisch: aufschrift、ausstattung、autoschlüssel、behältnis、beutel); schließt Schwesterbereiche 原材料与物质 aus.",
+    "core": "器具与制成品",
+    "main_id": "materials_objects",
+    "keywords": [
+      "aufschrift",
+      "ausstattung",
+      "autoschlüssel",
+      "behältnis",
+      "beutel",
+      "biotonne",
+      "bleistift",
+      "bogen"
+    ],
+    "samples": [
+      "aufschrift",
+      "ausstattung",
+      "autoschlüssel",
+      "behältnis",
+      "beutel"
+    ]
+  },
+  "time_calendar_g1": {
+    "zh": "收录时间历法与频率主类下与“时间单位与日历时令”语义直接相关的表达（典型：abend、abends、ankunftsabend、blütezeit、datieren）；排除同主类中属于时序时点与频率、时间概念与时段状态等分支的词；适用于时间历法与频率语境中描述时间单位与日历时令的场景。",
+    "en": "Covers expressions related to 时间单位与日历时令 within Time, Calendar and Frequency (typical: abend、abends、ankunftsabend、blütezeit、datieren); excludes sibling branches 时序时点与频率、时间概念与时段状态.",
+    "de": "Umfasst Ausdrücke zu 时间单位与日历时令 im Bereich Zeit, Kalender und Häufigkeit (typisch: abend、abends、ankunftsabend、blütezeit、datieren); schließt Schwesterbereiche 时序时点与频率、时间概念与时段状态 aus.",
+    "core": "时间单位与日历时令",
+    "main_id": "time_calendar",
+    "keywords": [
+      "abend",
+      "abends",
+      "ankunftsabend",
+      "blütezeit",
+      "datieren",
+      "datum",
+      "dienstag",
+      "dienstagvormittag"
+    ],
+    "samples": [
+      "abend",
+      "abends",
+      "ankunftsabend",
+      "blütezeit",
+      "datieren"
+    ]
+  },
+  "time_calendar_g2": {
+    "zh": "收录时间历法与频率主类下与“时序时点与频率”语义直接相关的表达（典型：abwechselnd、aktuell、alltäglich、anfangs、augenblick）；排除同主类中属于时间单位与日历时令、时间概念与时段状态等分支的词；适用于时间历法与频率语境中描述时序时点与频率的场景。",
+    "en": "Covers expressions related to 时序时点与频率 within Time, Calendar and Frequency (typical: abwechselnd、aktuell、alltäglich、anfangs、augenblick); excludes sibling branches 时间单位与日历时令、时间概念与时段状态.",
+    "de": "Umfasst Ausdrücke zu 时序时点与频率 im Bereich Zeit, Kalender und Häufigkeit (typisch: abwechselnd、aktuell、alltäglich、anfangs、augenblick); schließt Schwesterbereiche 时间单位与日历时令、时间概念与时段状态 aus.",
+    "core": "时序时点与频率",
+    "main_id": "time_calendar",
+    "keywords": [
+      "abwechselnd",
+      "aktuell",
+      "alltäglich",
+      "anfangs",
+      "augenblick",
+      "bald",
+      "bereits",
+      "chronologie"
+    ],
+    "samples": [
+      "abwechselnd",
+      "aktuell",
+      "alltäglich",
+      "anfangs",
+      "augenblick"
+    ]
+  },
+  "time_calendar_g3": {
+    "zh": "收录时间历法与频率主类下与“时间概念与时段状态”语义直接相关的表达（典型：ablaufen、alter、anhaltend、antike、arbeitstag）；排除同主类中属于时间单位与日历时令、时序时点与频率等分支的词；适用于时间历法与频率语境中描述时间概念与时段状态的场景。",
+    "en": "Covers expressions related to 时间概念与时段状态 within Time, Calendar and Frequency (typical: ablaufen、alter、anhaltend、antike、arbeitstag); excludes sibling branches 时间单位与日历时令、时序时点与频率.",
+    "de": "Umfasst Ausdrücke zu 时间概念与时段状态 im Bereich Zeit, Kalender und Häufigkeit (typisch: ablaufen、alter、anhaltend、antike、arbeitstag); schließt Schwesterbereiche 时间单位与日历时令、时序时点与频率 aus.",
+    "core": "时间概念与时段状态",
+    "main_id": "time_calendar",
+    "keywords": [
+      "ablaufen",
+      "alter",
+      "anhaltend",
+      "antike",
+      "arbeitstag",
+      "arbeitszeit",
+      "auftakt",
+      "ausbleibend"
+    ],
+    "samples": [
+      "ablaufen",
+      "alter",
+      "anhaltend",
+      "antike",
+      "arbeitstag"
+    ]
+  },
+  "space_direction_g1": {
+    "zh": "收录空间处所与方位主类下与“空间处所与地理方位”语义直接相关的表达（典型：abschnitt、abstand、adresse、anschrift、ausgangsposition）；排除同主类中属于相对方位与运动指向等分支的词；适用于空间处所与方位语境中描述空间处所与地理方位的场景。",
+    "en": "Covers expressions related to 空间处所与地理方位 within Space, Location and Direction (typical: abschnitt、abstand、adresse、anschrift、ausgangsposition); excludes sibling branches 相对方位与运动指向.",
+    "de": "Umfasst Ausdrücke zu 空间处所与地理方位 im Bereich Raum, Ort und Richtung (typisch: abschnitt、abstand、adresse、anschrift、ausgangsposition); schließt Schwesterbereiche 相对方位与运动指向 aus.",
+    "core": "空间处所与地理方位",
+    "main_id": "space_direction",
+    "keywords": [
+      "abschnitt",
+      "abstand",
+      "adresse",
+      "anschrift",
+      "ausgangsposition",
+      "bereich",
+      "bildhälfte",
+      "bildrand"
+    ],
+    "samples": [
+      "abschnitt",
+      "abstand",
+      "adresse",
+      "anschrift",
+      "ausgangsposition"
+    ]
+  },
+  "space_direction_g2": {
+    "zh": "收录空间处所与方位主类下与“相对方位与运动指向”语义直接相关的表达（典型：abwärts、aufwärts、außen、außerhalb、da）；排除同主类中属于空间处所与地理方位等分支的词；适用于空间处所与方位语境中描述相对方位与运动指向的场景。",
+    "en": "Covers expressions related to 相对方位与运动指向 within Space, Location and Direction (typical: abwärts、aufwärts、außen、außerhalb、da); excludes sibling branches 空间处所与地理方位.",
+    "de": "Umfasst Ausdrücke zu 相对方位与运动指向 im Bereich Raum, Ort und Richtung (typisch: abwärts、aufwärts、außen、außerhalb、da); schließt Schwesterbereiche 空间处所与地理方位 aus.",
+    "core": "相对方位与运动指向",
+    "main_id": "space_direction",
+    "keywords": [
+      "abwärts",
+      "aufwärts",
+      "außen",
+      "außerhalb",
+      "da",
+      "dahin",
+      "dahinter",
+      "daneben"
+    ],
+    "samples": [
+      "abwärts",
+      "aufwärts",
+      "außen",
+      "außerhalb",
+      "da"
+    ]
+  },
+  "quantity_measure_g1": {
+    "zh": "收录数量计量与程度主类下与“基数序数与倍数分数”语义直接相关的表达（典型：acht、achte、achten、achtundzwanzigste、achtzehn）；排除同主类中属于计量单位与测量、程度强弱与极限、数量增减与统计等分支的词；适用于数量计量与程度语境中描述基数序数与倍数分数的场景。",
+    "en": "Covers expressions related to 基数序数与倍数分数 within Quantity, Measurement and Degree (typical: acht、achte、achten、achtundzwanzigste、achtzehn); excludes sibling branches 计量单位与测量、程度强弱与极限、数量增减与统计.",
+    "de": "Umfasst Ausdrücke zu 基数序数与倍数分数 im Bereich Menge, Maß und Grad (typisch: acht、achte、achten、achtundzwanzigste、achtzehn); schließt Schwesterbereiche 计量单位与测量、程度强弱与极限、数量增减与统计 aus.",
+    "core": "基数序数与倍数分数",
+    "main_id": "quantity_measure",
+    "keywords": [
+      "acht",
+      "achte",
+      "achten",
+      "achtundzwanzigste",
+      "achtzehn",
+      "achtzehnte",
+      "achtzig",
+      "achtzigste"
+    ],
+    "samples": [
+      "acht",
+      "achte",
+      "achten",
+      "achtundzwanzigste",
+      "achtzehn"
+    ]
+  },
+  "quantity_measure_g2": {
+    "zh": "收录数量计量与程度主类下与“计量单位与测量”语义直接相关的表达（典型：berechnen、breite、durchmesser、durchwahl、fläche）；排除同主类中属于基数序数与倍数分数、程度强弱与极限、数量增减与统计等分支的词；适用于数量计量与程度语境中描述计量单位与测量的场景。",
+    "en": "Covers expressions related to 计量单位与测量 within Quantity, Measurement and Degree (typical: berechnen、breite、durchmesser、durchwahl、fläche); excludes sibling branches 基数序数与倍数分数、程度强弱与极限、数量增减与统计.",
+    "de": "Umfasst Ausdrücke zu 计量单位与测量 im Bereich Menge, Maß und Grad (typisch: berechnen、breite、durchmesser、durchwahl、fläche); schließt Schwesterbereiche 基数序数与倍数分数、程度强弱与极限、数量增减与统计 aus.",
+    "core": "计量单位与测量",
+    "main_id": "quantity_measure",
+    "keywords": [
+      "berechnen",
+      "breite",
+      "durchmesser",
+      "durchwahl",
+      "fläche",
+      "geschwindigkeit",
+      "gewicht",
+      "grad"
+    ],
+    "samples": [
+      "berechnen",
+      "breite",
+      "durchmesser",
+      "durchwahl",
+      "fläche"
+    ]
+  },
+  "quantity_measure_g3": {
+    "zh": "收录数量计量与程度主类下与“程度强弱与极限”语义直接相关的表达（典型：allzu、ausreichen、begrenzt、beinahe、beschränkt）；排除同主类中属于基数序数与倍数分数、计量单位与测量、数量增减与统计等分支的词；适用于数量计量与程度语境中描述程度强弱与极限的场景。",
+    "en": "Covers expressions related to 程度强弱与极限 within Quantity, Measurement and Degree (typical: allzu、ausreichen、begrenzt、beinahe、beschränkt); excludes sibling branches 基数序数与倍数分数、计量单位与测量、数量增减与统计.",
+    "de": "Umfasst Ausdrücke zu 程度强弱与极限 im Bereich Menge, Maß und Grad (typisch: allzu、ausreichen、begrenzt、beinahe、beschränkt); schließt Schwesterbereiche 基数序数与倍数分数、计量单位与测量、数量增减与统计 aus.",
+    "core": "程度强弱与极限",
+    "main_id": "quantity_measure",
+    "keywords": [
+      "allzu",
+      "ausreichen",
+      "begrenzt",
+      "beinahe",
+      "beschränkt",
+      "bezifferbar",
+      "ca.",
+      "circa"
+    ],
+    "samples": [
+      "allzu",
+      "ausreichen",
+      "begrenzt",
+      "beinahe",
+      "beschränkt"
+    ]
+  },
+  "quantity_measure_g4": {
+    "zh": "收录数量计量与程度主类下与“数量增减与统计”语义直接相关的表达（典型：anteil、anzahl、ausländerquote、betragen、bevölkerungswachstum）；排除同主类中属于基数序数与倍数分数、计量单位与测量、程度强弱与极限等分支的词；适用于数量计量与程度语境中描述数量增减与统计的场景。",
+    "en": "Covers expressions related to 数量增减与统计 within Quantity, Measurement and Degree (typical: anteil、anzahl、ausländerquote、betragen、bevölkerungswachstum); excludes sibling branches 基数序数与倍数分数、计量单位与测量、程度强弱与极限.",
+    "de": "Umfasst Ausdrücke zu 数量增减与统计 im Bereich Menge, Maß und Grad (typisch: anteil、anzahl、ausländerquote、betragen、bevölkerungswachstum); schließt Schwesterbereiche 基数序数与倍数分数、计量单位与测量、程度强弱与极限 aus.",
+    "core": "数量增减与统计",
+    "main_id": "quantity_measure",
+    "keywords": [
+      "anteil",
+      "anzahl",
+      "ausländerquote",
+      "betragen",
+      "bevölkerungswachstum",
+      "bisschen",
+      "drei- bis viermal",
+      "dreimal"
+    ],
+    "samples": [
+      "anteil",
+      "anzahl",
+      "ausländerquote",
+      "betragen",
+      "bevölkerungswachstum"
+    ]
+  },
+  "language_linguistics_g1": {
+    "zh": "收录语言文字与语言学主类下与“语言种类与变体”语义直接相关的表达（典型：allerweltsprache、alltagssprache、amerikanisch、amtssprache、arbeitssprache）；排除同主类中属于语法与句法结构、词汇文字与语音等分支的词；适用于语言文字与语言学语境中描述语言种类与变体的场景。",
+    "en": "Covers expressions related to 语言种类与变体 within Language, Writing and Linguistics (typical: allerweltsprache、alltagssprache、amerikanisch、amtssprache、arbeitssprache); excludes sibling branches 语法与句法结构、词汇文字与语音.",
+    "de": "Umfasst Ausdrücke zu 语言种类与变体 im Bereich Sprache, Schrift und Linguistik (typisch: allerweltsprache、alltagssprache、amerikanisch、amtssprache、arbeitssprache); schließt Schwesterbereiche 语法与句法结构、词汇文字与语音 aus.",
+    "core": "语言种类与变体",
+    "main_id": "language_linguistics",
+    "keywords": [
+      "allerweltsprache",
+      "alltagssprache",
+      "amerikanisch",
+      "amtssprache",
+      "arbeitssprache",
+      "bilingual",
+      "chinesisch",
+      "denglish"
+    ],
+    "samples": [
+      "allerweltsprache",
+      "alltagssprache",
+      "amerikanisch",
+      "amtssprache",
+      "arbeitssprache"
+    ]
+  },
+  "language_linguistics_g2": {
+    "zh": "收录语言文字与语言学主类下与“语法与句法结构”语义直接相关的表达（典型：adjektiv、akkusativ、akkusativergänzung、aktiv、angabe）；排除同主类中属于语言种类与变体、词汇文字与语音等分支的词；适用于语言文字与语言学语境中描述语法与句法结构的场景。",
+    "en": "Covers expressions related to 语法与句法结构 within Language, Writing and Linguistics (typical: adjektiv、akkusativ、akkusativergänzung、aktiv、angabe); excludes sibling branches 语言种类与变体、词汇文字与语音.",
+    "de": "Umfasst Ausdrücke zu 语法与句法结构 im Bereich Sprache, Schrift und Linguistik (typisch: adjektiv、akkusativ、akkusativergänzung、aktiv、angabe); schließt Schwesterbereiche 语言种类与变体、词汇文字与语音 aus.",
+    "core": "语法与句法结构",
+    "main_id": "language_linguistics",
+    "keywords": [
+      "adjektiv",
+      "akkusativ",
+      "akkusativergänzung",
+      "aktiv",
+      "angabe",
+      "artikel",
+      "dativ",
+      "dativergänzung"
+    ],
+    "samples": [
+      "adjektiv",
+      "akkusativ",
+      "akkusativergänzung",
+      "aktiv",
+      "angabe"
+    ]
+  },
+  "language_linguistics_g3": {
+    "zh": "收录语言文字与语言学主类下与“词汇文字与语音”语义直接相关的表达（典型：abkürzung、alphabet、aussprache、aussprechen、bedeutungsnuance）；排除同主类中属于语言种类与变体、语法与句法结构等分支的词；适用于语言文字与语言学语境中描述词汇文字与语音的场景。",
+    "en": "Covers expressions related to 词汇文字与语音 within Language, Writing and Linguistics (typical: abkürzung、alphabet、aussprache、aussprechen、bedeutungsnuance); excludes sibling branches 语言种类与变体、语法与句法结构.",
+    "de": "Umfasst Ausdrücke zu 词汇文字与语音 im Bereich Sprache, Schrift und Linguistik (typisch: abkürzung、alphabet、aussprache、aussprechen、bedeutungsnuance); schließt Schwesterbereiche 语言种类与变体、语法与句法结构 aus.",
+    "core": "词汇文字与语音",
+    "main_id": "language_linguistics",
+    "keywords": [
+      "abkürzung",
+      "alphabet",
+      "aussprache",
+      "aussprechen",
+      "bedeutungsnuance",
+      "bedeutungsverlust",
+      "betonung",
+      "bezeichnung"
+    ],
+    "samples": [
+      "abkürzung",
+      "alphabet",
+      "aussprache",
+      "aussprechen",
+      "bedeutungsnuance"
+    ]
+  },
+  "grammar_function_words_g1": {
+    "zh": "收录语法功能词与虚词主类下与“冠词代词与限定词”语义直接相关的表达（典型：all、alle、allem、aller、alles）；排除同主类中属于介词与方位关系词、连词情态与交际用语等分支的词；适用于语法功能词与虚词语境中描述冠词代词与限定词的场景。",
+    "en": "Covers expressions related to 冠词代词与限定词 within Grammatical Function Words (typical: all、alle、allem、aller、alles); excludes sibling branches 介词与方位关系词、连词情态与交际用语.",
+    "de": "Umfasst Ausdrücke zu 冠词代词与限定词 im Bereich Grammatische Funktionswörter (typisch: all、alle、allem、aller、alles); schließt Schwesterbereiche 介词与方位关系词、连词情态与交际用语 aus.",
+    "core": "冠词代词与限定词",
+    "main_id": "grammar_function_words",
+    "keywords": [
+      "all",
+      "alle",
+      "allem",
+      "aller",
+      "alles",
+      "ander-",
+      "artikelwort",
+      "das"
+    ],
+    "samples": [
+      "all",
+      "alle",
+      "allem",
+      "aller",
+      "alles"
+    ]
+  },
+  "grammar_function_words_g2": {
+    "zh": "收录语法功能词与虚词主类下与“介词与方位关系词”语义直接相关的表达（典型：ab、abgesehen、am、an、aneinander）；排除同主类中属于冠词代词与限定词、连词情态与交际用语等分支的词；适用于语法功能词与虚词语境中描述介词与方位关系词的场景。",
+    "en": "Covers expressions related to 介词与方位关系词 within Grammatical Function Words (typical: ab、abgesehen、am、an、aneinander); excludes sibling branches 冠词代词与限定词、连词情态与交际用语.",
+    "de": "Umfasst Ausdrücke zu 介词与方位关系词 im Bereich Grammatische Funktionswörter (typisch: ab、abgesehen、am、an、aneinander); schließt Schwesterbereiche 冠词代词与限定词、连词情态与交际用语 aus.",
+    "core": "介词与方位关系词",
+    "main_id": "grammar_function_words",
+    "keywords": [
+      "ab",
+      "abgesehen",
+      "am",
+      "an",
+      "aneinander",
+      "anhand",
+      "anlässlich",
+      "ans"
+    ],
+    "samples": [
+      "ab",
+      "abgesehen",
+      "am",
+      "an",
+      "aneinander"
+    ]
+  },
+  "grammar_function_words_g3": {
+    "zh": "收录语法功能词与虚词主类下与“连词情态与交际用语”语义直接相关的表达（典型：aber、achtung、als、angenommen、anrede）；排除同主类中属于冠词代词与限定词、介词与方位关系词等分支的词；适用于语法功能词与虚词语境中描述连词情态与交际用语的场景。",
+    "en": "Covers expressions related to 连词情态与交际用语 within Grammatical Function Words (typical: aber、achtung、als、angenommen、anrede); excludes sibling branches 冠词代词与限定词、介词与方位关系词.",
+    "de": "Umfasst Ausdrücke zu 连词情态与交际用语 im Bereich Grammatische Funktionswörter (typisch: aber、achtung、als、angenommen、anrede); schließt Schwesterbereiche 冠词代词与限定词、介词与方位关系词 aus.",
+    "core": "连词情态与交际用语",
+    "main_id": "grammar_function_words",
+    "keywords": [
+      "aber",
+      "achtung",
+      "als",
+      "angenommen",
+      "anrede",
+      "auf wiedersehen",
+      "basta",
+      "bevor"
+    ],
+    "samples": [
+      "aber",
+      "achtung",
+      "als",
+      "angenommen",
+      "anrede"
+    ]
+  },
+  "discourse_adverbs_g1": {
+    "zh": "收录语气副词与话语连接主类下与“话语连接与逻辑关系”语义直接相关的表达（典型：abschließend、allerdings、also、alternativ、andererseits）；排除同主类中属于语气情态与程度评价等分支的词；适用于语气副词与话语连接语境中描述话语连接与逻辑关系的场景。",
+    "en": "Covers expressions related to 话语连接与逻辑关系 within Discourse and Modal Adverbs (typical: abschließend、allerdings、also、alternativ、andererseits); excludes sibling branches 语气情态与程度评价.",
+    "de": "Umfasst Ausdrücke zu 话语连接与逻辑关系 im Bereich Diskurs- und Modaladverbien (typisch: abschließend、allerdings、also、alternativ、andererseits); schließt Schwesterbereiche 语气情态与程度评价 aus.",
+    "core": "话语连接与逻辑关系",
+    "main_id": "discourse_adverbs",
+    "keywords": [
+      "abschließend",
+      "allerdings",
+      "also",
+      "alternativ",
+      "andererseits",
+      "andernfalls",
+      "andersherum",
+      "anschließend"
+    ],
+    "samples": [
+      "abschließend",
+      "allerdings",
+      "also",
+      "alternativ",
+      "andererseits"
+    ]
+  },
+  "discourse_adverbs_g2": {
+    "zh": "收录语气副词与话语连接主类下与“语气情态与程度评价”语义直接相关的表达（典型：absolut、ausgerechnet、ausschließlich、besonders、betont）；排除同主类中属于话语连接与逻辑关系等分支的词；适用于语气副词与话语连接语境中描述语气情态与程度评价的场景。",
+    "en": "Covers expressions related to 语气情态与程度评价 within Discourse and Modal Adverbs (typical: absolut、ausgerechnet、ausschließlich、besonders、betont); excludes sibling branches 话语连接与逻辑关系.",
+    "de": "Umfasst Ausdrücke zu 语气情态与程度评价 im Bereich Diskurs- und Modaladverbien (typisch: absolut、ausgerechnet、ausschließlich、besonders、betont); schließt Schwesterbereiche 话语连接与逻辑关系 aus.",
+    "core": "语气情态与程度评价",
+    "main_id": "discourse_adverbs",
+    "keywords": [
+      "absolut",
+      "ausgerechnet",
+      "ausschließlich",
+      "besonders",
+      "betont",
+      "bloß",
+      "buchstäblich",
+      "deutlich"
+    ],
+    "samples": [
+      "absolut",
+      "ausgerechnet",
+      "ausschließlich",
+      "besonders",
+      "betont"
+    ]
+  },
+  "cognition_perception_g1": {
+    "zh": "收录认知思维与感知主类下与“感知觉察与专注”语义直接相关的表达（典型：abgelenkt、ablenken、ablenkung、ablesen、acht）；排除同主类中属于思考理解与知识记忆、判断决策与观点信念等分支的词；适用于认知思维与感知语境中描述感知觉察与专注的场景。",
+    "en": "Covers expressions related to 感知觉察与专注 within Cognition and Perception (typical: abgelenkt、ablenken、ablenkung、ablesen、acht); excludes sibling branches 思考理解与知识记忆、判断决策与观点信念.",
+    "de": "Umfasst Ausdrücke zu 感知觉察与专注 im Bereich Kognition und Wahrnehmung (typisch: abgelenkt、ablenken、ablenkung、ablesen、acht); schließt Schwesterbereiche 思考理解与知识记忆、判断决策与观点信念 aus.",
+    "core": "感知觉察与专注",
+    "main_id": "cognition_perception",
+    "keywords": [
+      "abgelenkt",
+      "ablenken",
+      "ablenkung",
+      "ablesen",
+      "acht",
+      "achten",
+      "angefühlt",
+      "anhören"
+    ],
+    "samples": [
+      "abgelenkt",
+      "ablenken",
+      "ablenkung",
+      "ablesen",
+      "acht"
+    ]
+  },
+  "cognition_perception_g2": {
+    "zh": "收录认知思维与感知主类下与“思考理解与知识记忆”语义直接相关的表达（典型：ableiten、analysieren、analytisch、auskennen、auslandserfahrung）；排除同主类中属于感知觉察与专注、判断决策与观点信念等分支的词；适用于认知思维与感知语境中描述思考理解与知识记忆的场景。",
+    "en": "Covers expressions related to 思考理解与知识记忆 within Cognition and Perception (typical: ableiten、analysieren、analytisch、auskennen、auslandserfahrung); excludes sibling branches 感知觉察与专注、判断决策与观点信念.",
+    "de": "Umfasst Ausdrücke zu 思考理解与知识记忆 im Bereich Kognition und Wahrnehmung (typisch: ableiten、analysieren、analytisch、auskennen、auslandserfahrung); schließt Schwesterbereiche 感知觉察与专注、判断决策与观点信念 aus.",
+    "core": "思考理解与知识记忆",
+    "main_id": "cognition_perception",
+    "keywords": [
+      "ableiten",
+      "analysieren",
+      "analytisch",
+      "auskennen",
+      "auslandserfahrung",
+      "auswendig",
+      "auswerten",
+      "bedenken"
+    ],
+    "samples": [
+      "ableiten",
+      "analysieren",
+      "analytisch",
+      "auskennen",
+      "auslandserfahrung"
+    ]
+  },
+  "cognition_perception_g3": {
+    "zh": "收录认知思维与感知主类下与“判断决策与观点信念”语义直接相关的表达（典型：abwägen、ahnen、ahnung、ansicht、argument）；排除同主类中属于感知觉察与专注、思考理解与知识记忆等分支的词；适用于认知思维与感知语境中描述判断决策与观点信念的场景。",
+    "en": "Covers expressions related to 判断决策与观点信念 within Cognition and Perception (typical: abwägen、ahnen、ahnung、ansicht、argument); excludes sibling branches 感知觉察与专注、思考理解与知识记忆.",
+    "de": "Umfasst Ausdrücke zu 判断决策与观点信念 im Bereich Kognition und Wahrnehmung (typisch: abwägen、ahnen、ahnung、ansicht、argument); schließt Schwesterbereiche 感知觉察与专注、思考理解与知识记忆 aus.",
+    "core": "判断决策与观点信念",
+    "main_id": "cognition_perception",
+    "keywords": [
+      "abwägen",
+      "ahnen",
+      "ahnung",
+      "ansicht",
+      "argument",
+      "auffassung",
+      "aussuchen",
+      "auswählen"
+    ],
+    "samples": [
+      "abwägen",
+      "ahnen",
+      "ahnung",
+      "ansicht",
+      "argument"
+    ]
+  },
+  "emotion_attitude_g1": {
+    "zh": "收录情感情绪与态度主类下与“喜悦幸福与热爱”语义直接相关的表达（典型：amourös、angenehm、angeregt、beeindruckend、begehren）；排除同主类中属于恐惧焦虑与惊诧、愤怒厌烦与憎恶、情绪心绪与态度等分支的词；适用于情感情绪与态度语境中描述喜悦幸福与热爱的场景。",
+    "en": "Covers expressions related to 喜悦幸福与热爱 within Emotions and Attitudes (typical: amourös、angenehm、angeregt、beeindruckend、begehren); excludes sibling branches 恐惧焦虑与惊诧、愤怒厌烦与憎恶、情绪心绪与态度.",
+    "de": "Umfasst Ausdrücke zu 喜悦幸福与热爱 im Bereich Gefühle und Einstellungen (typisch: amourös、angenehm、angeregt、beeindruckend、begehren); schließt Schwesterbereiche 恐惧焦虑与惊诧、愤怒厌烦与憎恶、情绪心绪与态度 aus.",
+    "core": "喜悦幸福与热爱",
+    "main_id": "emotion_attitude",
+    "keywords": [
+      "amourös",
+      "angenehm",
+      "angeregt",
+      "beeindruckend",
+      "begehren",
+      "begeistern",
+      "begeistert",
+      "begeisterung"
+    ],
+    "samples": [
+      "amourös",
+      "angenehm",
+      "angeregt",
+      "beeindruckend",
+      "begehren"
+    ]
+  },
+  "emotion_attitude_g2": {
+    "zh": "收录情感情绪与态度主类下与“恐惧焦虑与惊诧”语义直接相关的表达（典型：abschrecken、angst、aufgeregt、aufregen、aufregung）；排除同主类中属于喜悦幸福与热爱、愤怒厌烦与憎恶、情绪心绪与态度等分支的词；适用于情感情绪与态度语境中描述恐惧焦虑与惊诧的场景。",
+    "en": "Covers expressions related to 恐惧焦虑与惊诧 within Emotions and Attitudes (typical: abschrecken、angst、aufgeregt、aufregen、aufregung); excludes sibling branches 喜悦幸福与热爱、愤怒厌烦与憎恶、情绪心绪与态度.",
+    "de": "Umfasst Ausdrücke zu 恐惧焦虑与惊诧 im Bereich Gefühle und Einstellungen (typisch: abschrecken、angst、aufgeregt、aufregen、aufregung); schließt Schwesterbereiche 喜悦幸福与热爱、愤怒厌烦与憎恶、情绪心绪与态度 aus.",
+    "core": "恐惧焦虑与惊诧",
+    "main_id": "emotion_attitude",
+    "keywords": [
+      "abschrecken",
+      "angst",
+      "aufgeregt",
+      "aufregen",
+      "aufregung",
+      "aufsehen",
+      "ausgeliefert",
+      "bammel"
+    ],
+    "samples": [
+      "abschrecken",
+      "angst",
+      "aufgeregt",
+      "aufregen",
+      "aufregung"
+    ]
+  },
+  "emotion_attitude_g3": {
+    "zh": "收录情感情绪与态度主类下与“愤怒厌烦与憎恶”语义直接相关的表达（典型：aggression、antipathie、böse、eifersucht、eifersüchtig）；排除同主类中属于喜悦幸福与热爱、恐惧焦虑与惊诧、情绪心绪与态度等分支的词；适用于情感情绪与态度语境中描述愤怒厌烦与憎恶的场景。",
+    "en": "Covers expressions related to 愤怒厌烦与憎恶 within Emotions and Attitudes (typical: aggression、antipathie、böse、eifersucht、eifersüchtig); excludes sibling branches 喜悦幸福与热爱、恐惧焦虑与惊诧、情绪心绪与态度.",
+    "de": "Umfasst Ausdrücke zu 愤怒厌烦与憎恶 im Bereich Gefühle und Einstellungen (typisch: aggression、antipathie、böse、eifersucht、eifersüchtig); schließt Schwesterbereiche 喜悦幸福与热爱、恐惧焦虑与惊诧、情绪心绪与态度 aus.",
+    "core": "愤怒厌烦与憎恶",
+    "main_id": "emotion_attitude",
+    "keywords": [
+      "aggression",
+      "antipathie",
+      "böse",
+      "eifersucht",
+      "eifersüchtig",
+      "ekel",
+      "eklig",
+      "empörung"
+    ],
+    "samples": [
+      "aggression",
+      "antipathie",
+      "böse",
+      "eifersucht",
+      "eifersüchtig"
+    ]
+  },
+  "emotion_attitude_g4": {
+    "zh": "收录情感情绪与态度主类下与“情绪心绪与态度”语义直接相关的表达（典型：aushalten、beileid、bereuen、demotiviert、depressiv）；排除同主类中属于喜悦幸福与热爱、恐惧焦虑与惊诧、愤怒厌烦与憎恶等分支的词；适用于情感情绪与态度语境中描述情绪心绪与态度的场景。",
+    "en": "Covers expressions related to 情绪心绪与态度 within Emotions and Attitudes (typical: aushalten、beileid、bereuen、demotiviert、depressiv); excludes sibling branches 喜悦幸福与热爱、恐惧焦虑与惊诧、愤怒厌烦与憎恶.",
+    "de": "Umfasst Ausdrücke zu 情绪心绪与态度 im Bereich Gefühle und Einstellungen (typisch: aushalten、beileid、bereuen、demotiviert、depressiv); schließt Schwesterbereiche 喜悦幸福与热爱、恐惧焦虑与惊诧、愤怒厌烦与憎恶 aus.",
+    "core": "情绪心绪与态度",
+    "main_id": "emotion_attitude",
+    "keywords": [
+      "aushalten",
+      "beileid",
+      "bereuen",
+      "demotiviert",
+      "depressiv",
+      "deprimierend",
+      "desinteresse",
+      "einsam"
+    ],
+    "samples": [
+      "aushalten",
+      "beileid",
+      "bereuen",
+      "demotiviert",
+      "depressiv"
+    ]
+  },
+  "personality_traits_g1": {
+    "zh": "收录性格特质与心理状态主类下与“才智与专业能力”语义直接相关的表达（典型：achtlos、begabend、begabt、begabung、blöd）；排除同主类中属于意志力与行事风格、社交情感与心理状态等分支的词；适用于性格特质与心理状态语境中描述才智与专业能力的场景。",
+    "en": "Covers expressions related to 才智与专业能力 within Personality and Mental Traits (typical: achtlos、begabend、begabt、begabung、blöd); excludes sibling branches 意志力与行事风格、社交情感与心理状态.",
+    "de": "Umfasst Ausdrücke zu 才智与专业能力 im Bereich Persönlichkeit und psychische Merkmale (typisch: achtlos、begabend、begabt、begabung、blöd); schließt Schwesterbereiche 意志力与行事风格、社交情感与心理状态 aus.",
+    "core": "才智与专业能力",
+    "main_id": "personality_traits",
+    "keywords": [
+      "achtlos",
+      "begabend",
+      "begabt",
+      "begabung",
+      "blöd",
+      "clever",
+      "dumm",
+      "durchsetzungsvermögen"
+    ],
+    "samples": [
+      "achtlos",
+      "begabend",
+      "begabt",
+      "begabung",
+      "blöd"
+    ]
+  },
+  "personality_traits_g2": {
+    "zh": "收录性格特质与心理状态主类下与“意志力与行事风格”语义直接相关的表达（典型：abenteuerlust、aktiv、anpassungsfähig、ausdauernd、autonom）；排除同主类中属于才智与专业能力、社交情感与心理状态等分支的词；适用于性格特质与心理状态语境中描述意志力与行事风格的场景。",
+    "en": "Covers expressions related to 意志力与行事风格 within Personality and Mental Traits (typical: abenteuerlust、aktiv、anpassungsfähig、ausdauernd、autonom); excludes sibling branches 才智与专业能力、社交情感与心理状态.",
+    "de": "Umfasst Ausdrücke zu 意志力与行事风格 im Bereich Persönlichkeit und psychische Merkmale (typisch: abenteuerlust、aktiv、anpassungsfähig、ausdauernd、autonom); schließt Schwesterbereiche 才智与专业能力、社交情感与心理状态 aus.",
+    "core": "意志力与行事风格",
+    "main_id": "personality_traits",
+    "keywords": [
+      "abenteuerlust",
+      "aktiv",
+      "anpassungsfähig",
+      "ausdauernd",
+      "autonom",
+      "bemüht",
+      "bereitschaft",
+      "bockig"
+    ],
+    "samples": [
+      "abenteuerlust",
+      "aktiv",
+      "anpassungsfähig",
+      "ausdauernd",
+      "autonom"
+    ]
+  },
+  "personality_traits_g3": {
+    "zh": "收录性格特质与心理状态主类下与“社交情感与心理状态”语义直接相关的表达（典型：aggressiv、angespannt、arrogant、aufgeschlossen、aufmerksam）；排除同主类中属于才智与专业能力、意志力与行事风格等分支的词；适用于性格特质与心理状态语境中描述社交情感与心理状态的场景。",
+    "en": "Covers expressions related to 社交情感与心理状态 within Personality and Mental Traits (typical: aggressiv、angespannt、arrogant、aufgeschlossen、aufmerksam); excludes sibling branches 才智与专业能力、意志力与行事风格.",
+    "de": "Umfasst Ausdrücke zu 社交情感与心理状态 im Bereich Persönlichkeit und psychische Merkmale (typisch: aggressiv、angespannt、arrogant、aufgeschlossen、aufmerksam); schließt Schwesterbereiche 才智与专业能力、意志力与行事风格 aus.",
+    "core": "社交情感与心理状态",
+    "main_id": "personality_traits",
+    "keywords": [
+      "aggressiv",
+      "angespannt",
+      "arrogant",
+      "aufgeschlossen",
+      "aufmerksam",
+      "ausgeglichen",
+      "benehmen",
+      "charakter"
+    ],
+    "samples": [
+      "aggressiv",
+      "angespannt",
+      "arrogant",
+      "aufgeschlossen",
+      "aufmerksam"
+    ]
+  },
+  "communication_speech_g1": {
+    "zh": "收录言语表达与交流主类下与“话语表达与陈述说明”语义直接相关的表达（典型：abbilden、angeben、ankündigen、anmerken、ansage）；排除同主类中属于社交互动与应答评价、非语言与媒介传递等分支的词；适用于言语表达与交流语境中描述话语表达与陈述说明的场景。",
+    "en": "Covers expressions related to 话语表达与陈述说明 within Speech and Communication (typical: abbilden、angeben、ankündigen、anmerken、ansage); excludes sibling branches 社交互动与应答评价、非语言与媒介传递.",
+    "de": "Umfasst Ausdrücke zu 话语表达与陈述说明 im Bereich Rede und Kommunikation (typisch: abbilden、angeben、ankündigen、anmerken、ansage); schließt Schwesterbereiche 社交互动与应答评价、非语言与媒介传递 aus.",
+    "core": "话语表达与陈述说明",
+    "main_id": "communication_speech",
+    "keywords": [
+      "abbilden",
+      "angeben",
+      "ankündigen",
+      "anmerken",
+      "ansage",
+      "ansprache",
+      "anzeigen",
+      "aufweisen"
+    ],
+    "samples": [
+      "abbilden",
+      "angeben",
+      "ankündigen",
+      "anmerken",
+      "ansage"
+    ]
+  },
+  "communication_speech_g2": {
+    "zh": "收录言语表达与交流主类下与“社交互动与应答评价”语义直接相关的表达（典型：anfauchen、anpreisen、anschreien、ansprechen、antwort）；排除同主类中属于话语表达与陈述说明、非语言与媒介传递等分支的词；适用于言语表达与交流语境中描述社交互动与应答评价的场景。",
+    "en": "Covers expressions related to 社交互动与应答评价 within Speech and Communication (typical: anfauchen、anpreisen、anschreien、ansprechen、antwort); excludes sibling branches 话语表达与陈述说明、非语言与媒介传递.",
+    "de": "Umfasst Ausdrücke zu 社交互动与应答评价 im Bereich Rede und Kommunikation (typisch: anfauchen、anpreisen、anschreien、ansprechen、antwort); schließt Schwesterbereiche 话语表达与陈述说明、非语言与媒介传递 aus.",
+    "core": "社交互动与应答评价",
+    "main_id": "communication_speech",
+    "keywords": [
+      "anfauchen",
+      "anpreisen",
+      "anschreien",
+      "ansprechen",
+      "antwort",
+      "antworten",
+      "aufforderung",
+      "aufrufen"
+    ],
+    "samples": [
+      "anfauchen",
+      "anpreisen",
+      "anschreien",
+      "ansprechen",
+      "antwort"
+    ]
+  },
+  "communication_speech_g3": {
+    "zh": "收录言语表达与交流主类下与“非语言与媒介传递”语义直接相关的表达（典型：absender、anruf、anrufen、anrufer、anschreiben）；排除同主类中属于话语表达与陈述说明、社交互动与应答评价等分支的词；适用于言语表达与交流语境中描述非语言与媒介传递的场景。",
+    "en": "Covers expressions related to 非语言与媒介传递 within Speech and Communication (typical: absender、anruf、anrufen、anrufer、anschreiben); excludes sibling branches 话语表达与陈述说明、社交互动与应答评价.",
+    "de": "Umfasst Ausdrücke zu 非语言与媒介传递 im Bereich Rede und Kommunikation (typisch: absender、anruf、anrufen、anrufer、anschreiben); schließt Schwesterbereiche 话语表达与陈述说明、社交互动与应答评价 aus.",
+    "core": "非语言与媒介传递",
+    "main_id": "communication_speech",
+    "keywords": [
+      "absender",
+      "anruf",
+      "anrufen",
+      "anrufer",
+      "anschreiben",
+      "aufschreiben",
+      "aufzeichnen",
+      "augenkontakt"
+    ],
+    "samples": [
+      "absender",
+      "anruf",
+      "anrufen",
+      "anrufer",
+      "anschreiben"
+    ]
+  },
+  "media_publishing_g1": {
+    "zh": "收录媒体出版与新闻传播主类下与“印刷出版与广告宣传”语义直接相关的表达（典型：abo、abonnieren、annonce、anzeige、ausgabe）；排除同主类中属于新闻传播与视听新媒体等分支的词；适用于媒体出版与新闻传播语境中描述印刷出版与广告宣传的场景。",
+    "en": "Covers expressions related to 印刷出版与广告宣传 within Media and Publishing (typical: abo、abonnieren、annonce、anzeige、ausgabe); excludes sibling branches 新闻传播与视听新媒体.",
+    "de": "Umfasst Ausdrücke zu 印刷出版与广告宣传 im Bereich Medien und Verlagswesen (typisch: abo、abonnieren、annonce、anzeige、ausgabe); schließt Schwesterbereiche 新闻传播与视听新媒体 aus.",
+    "core": "印刷出版与广告宣传",
+    "main_id": "media_publishing",
+    "keywords": [
+      "abo",
+      "abonnieren",
+      "annonce",
+      "anzeige",
+      "ausgabe",
+      "bestseller",
+      "book",
+      "broschüre"
+    ],
+    "samples": [
+      "abo",
+      "abonnieren",
+      "annonce",
+      "anzeige",
+      "ausgabe"
+    ]
+  },
+  "media_publishing_g2": {
+    "zh": "收录媒体出版与新闻传播主类下与“新闻传播与视听新媒体”语义直接相关的表达（典型：abspielen、archivfoto、beitrag、bericht、blog）；排除同主类中属于印刷出版与广告宣传等分支的词；适用于媒体出版与新闻传播语境中描述新闻传播与视听新媒体的场景。",
+    "en": "Covers expressions related to 新闻传播与视听新媒体 within Media and Publishing (typical: abspielen、archivfoto、beitrag、bericht、blog); excludes sibling branches 印刷出版与广告宣传.",
+    "de": "Umfasst Ausdrücke zu 新闻传播与视听新媒体 im Bereich Medien und Verlagswesen (typisch: abspielen、archivfoto、beitrag、bericht、blog); schließt Schwesterbereiche 印刷出版与广告宣传 aus.",
+    "core": "新闻传播与视听新媒体",
+    "main_id": "media_publishing",
+    "keywords": [
+      "abspielen",
+      "archivfoto",
+      "beitrag",
+      "bericht",
+      "blog",
+      "bloggen",
+      "eurobarometer-studie",
+      "fernschauen"
+    ],
+    "samples": [
+      "abspielen",
+      "archivfoto",
+      "beitrag",
+      "bericht",
+      "blog"
+    ]
+  },
+  "arts_culture_g1": {
+    "zh": "收录文学艺术与文化主类下与“文学叙事与作家”语义直接相关的表达（典型：autorin、biografie、biografisches、bücherfreund、dichter）；排除同主类中属于音乐演唱与乐团、影视戏剧与舞台、视觉艺术与展馆等分支的词；适用于文学艺术与文化语境中描述文学叙事与作家的场景。",
+    "en": "Covers expressions related to 文学叙事与作家 within Arts, Literature and Culture (typical: autorin、biografie、biografisches、bücherfreund、dichter); excludes sibling branches 音乐演唱与乐团、影视戏剧与舞台、视觉艺术与展馆.",
+    "de": "Umfasst Ausdrücke zu 文学叙事与作家 im Bereich Kunst, Literatur und Kultur (typisch: autorin、biografie、biografisches、bücherfreund、dichter); schließt Schwesterbereiche 音乐演唱与乐团、影视戏剧与舞台、视觉艺术与展馆 aus.",
+    "core": "文学叙事与作家",
+    "main_id": "arts_culture",
+    "keywords": [
+      "autorin",
+      "biografie",
+      "biografisches",
+      "bücherfreund",
+      "dichter",
+      "drama",
+      "dramatisieren",
+      "erlkönig"
+    ],
+    "samples": [
+      "autorin",
+      "biografie",
+      "biografisches",
+      "bücherfreund",
+      "dichter"
+    ]
+  },
+  "arts_culture_g2": {
+    "zh": "收录文学艺术与文化主类下与“音乐演唱与乐团”语义直接相关的表达（典型：aufnahme、aufnehmen、band、beatles、beethoven）；排除同主类中属于文学叙事与作家、影视戏剧与舞台、视觉艺术与展馆等分支的词；适用于文学艺术与文化语境中描述音乐演唱与乐团的场景。",
+    "en": "Covers expressions related to 音乐演唱与乐团 within Arts, Literature and Culture (typical: aufnahme、aufnehmen、band、beatles、beethoven); excludes sibling branches 文学叙事与作家、影视戏剧与舞台、视觉艺术与展馆.",
+    "de": "Umfasst Ausdrücke zu 音乐演唱与乐团 im Bereich Kunst, Literatur und Kultur (typisch: aufnahme、aufnehmen、band、beatles、beethoven); schließt Schwesterbereiche 文学叙事与作家、影视戏剧与舞台、视觉艺术与展馆 aus.",
+    "core": "音乐演唱与乐团",
+    "main_id": "arts_culture",
+    "keywords": [
+      "aufnahme",
+      "aufnehmen",
+      "band",
+      "beatles",
+      "beethoven",
+      "blasmusik",
+      "cello",
+      "chor"
+    ],
+    "samples": [
+      "aufnahme",
+      "aufnehmen",
+      "band",
+      "beatles",
+      "beethoven"
+    ]
+  },
+  "arts_culture_g3": {
+    "zh": "收录文学艺术与文化主类下与“影视戏剧与舞台”语义直接相关的表达（典型：abendkasse、actionfilm、aufführen、auftreten、auftritt）；排除同主类中属于文学叙事与作家、音乐演唱与乐团、视觉艺术与展馆等分支的词；适用于文学艺术与文化语境中描述影视戏剧与舞台的场景。",
+    "en": "Covers expressions related to 影视戏剧与舞台 within Arts, Literature and Culture (typical: abendkasse、actionfilm、aufführen、auftreten、auftritt); excludes sibling branches 文学叙事与作家、音乐演唱与乐团、视觉艺术与展馆.",
+    "de": "Umfasst Ausdrücke zu 影视戏剧与舞台 im Bereich Kunst, Literatur und Kultur (typisch: abendkasse、actionfilm、aufführen、auftreten、auftritt); schließt Schwesterbereiche 文学叙事与作家、音乐演唱与乐团、视觉艺术与展馆 aus.",
+    "core": "影视戏剧与舞台",
+    "main_id": "arts_culture",
+    "keywords": [
+      "abendkasse",
+      "actionfilm",
+      "aufführen",
+      "auftreten",
+      "auftritt",
+      "ballerina",
+      "ballett",
+      "bauchtanz"
+    ],
+    "samples": [
+      "abendkasse",
+      "actionfilm",
+      "aufführen",
+      "auftreten",
+      "auftritt"
+    ]
+  },
+  "arts_culture_g4": {
+    "zh": "收录文学艺术与文化主类下与“视觉艺术与展馆”语义直接相关的表达（典型：abbild、abbildung、ausstellen、ausstellung、ausstellungsraum）；排除同主类中属于文学叙事与作家、音乐演唱与乐团、影视戏剧与舞台等分支的词；适用于文学艺术与文化语境中描述视觉艺术与展馆的场景。",
+    "en": "Covers expressions related to 视觉艺术与展馆 within Arts, Literature and Culture (typical: abbild、abbildung、ausstellen、ausstellung、ausstellungsraum); excludes sibling branches 文学叙事与作家、音乐演唱与乐团、影视戏剧与舞台.",
+    "de": "Umfasst Ausdrücke zu 视觉艺术与展馆 im Bereich Kunst, Literatur und Kultur (typisch: abbild、abbildung、ausstellen、ausstellung、ausstellungsraum); schließt Schwesterbereiche 文学叙事与作家、音乐演唱与乐团、影视戏剧与舞台 aus.",
+    "core": "视觉艺术与展馆",
+    "main_id": "arts_culture",
+    "keywords": [
+      "abbild",
+      "abbildung",
+      "ausstellen",
+      "ausstellung",
+      "ausstellungsraum",
+      "bauhaus",
+      "bauhaus-museum",
+      "bauhausmuseum"
+    ],
+    "samples": [
+      "abbild",
+      "abbildung",
+      "ausstellen",
+      "ausstellung",
+      "ausstellungsraum"
+    ]
+  },
+  "sports_leisure_g1": {
+    "zh": "收录体育竞技与休闲主类下与“竞技赛事与体育组织”语义直接相关的表达（典型：abseits、abstieg、aufstieg、betriebsmannschaft、bewegung）；排除同主类中属于运动项目与健身锻炼、休闲娱乐与户外游憩等分支的词；适用于体育竞技与休闲语境中描述竞技赛事与体育组织的场景。",
+    "en": "Covers expressions related to 竞技赛事与体育组织 within Sports and Leisure (typical: abseits、abstieg、aufstieg、betriebsmannschaft、bewegung); excludes sibling branches 运动项目与健身锻炼、休闲娱乐与户外游憩.",
+    "de": "Umfasst Ausdrücke zu 竞技赛事与体育组织 im Bereich Sport und Freizeit (typisch: abseits、abstieg、aufstieg、betriebsmannschaft、bewegung); schließt Schwesterbereiche 运动项目与健身锻炼、休闲娱乐与户外游憩 aus.",
+    "core": "竞技赛事与体育组织",
+    "main_id": "sports_leisure",
+    "keywords": [
+      "abseits",
+      "abstieg",
+      "aufstieg",
+      "betriebsmannschaft",
+      "bewegung",
+      "bundesliga",
+      "disqualifizieren",
+      "disziplin"
+    ],
+    "samples": [
+      "abseits",
+      "abstieg",
+      "aufstieg",
+      "betriebsmannschaft",
+      "bewegung"
+    ]
+  },
+  "sports_leisure_g2": {
+    "zh": "收录体育竞技与休闲主类下与“运动项目与健身锻炼”语义直接相关的表达（典型：aerobic、armtechnik、ball、ballsportarten、basketball）；排除同主类中属于竞技赛事与体育组织、休闲娱乐与户外游憩等分支的词；适用于体育竞技与休闲语境中描述运动项目与健身锻炼的场景。",
+    "en": "Covers expressions related to 运动项目与健身锻炼 within Sports and Leisure (typical: aerobic、armtechnik、ball、ballsportarten、basketball); excludes sibling branches 竞技赛事与体育组织、休闲娱乐与户外游憩.",
+    "de": "Umfasst Ausdrücke zu 运动项目与健身锻炼 im Bereich Sport und Freizeit (typisch: aerobic、armtechnik、ball、ballsportarten、basketball); schließt Schwesterbereiche 竞技赛事与体育组织、休闲娱乐与户外游憩 aus.",
+    "core": "运动项目与健身锻炼",
+    "main_id": "sports_leisure",
+    "keywords": [
+      "aerobic",
+      "armtechnik",
+      "ball",
+      "ballsportarten",
+      "basketball",
+      "bergklettern",
+      "bergsport",
+      "bergsteigen"
+    ],
+    "samples": [
+      "aerobic",
+      "armtechnik",
+      "ball",
+      "ballsportarten",
+      "basketball"
+    ]
+  },
+  "sports_leisure_g3": {
+    "zh": "收录体育竞技与休闲主类下与“休闲娱乐与户外游憩”语义直接相关的表达（典型：abenteuer、abenteuerlich、achterbahn、amüsieren、angel）；排除同主类中属于竞技赛事与体育组织、运动项目与健身锻炼等分支的词；适用于体育竞技与休闲语境中描述休闲娱乐与户外游憩的场景。",
+    "en": "Covers expressions related to 休闲娱乐与户外游憩 within Sports and Leisure (typical: abenteuer、abenteuerlich、achterbahn、amüsieren、angel); excludes sibling branches 竞技赛事与体育组织、运动项目与健身锻炼.",
+    "de": "Umfasst Ausdrücke zu 休闲娱乐与户外游憩 im Bereich Sport und Freizeit (typisch: abenteuer、abenteuerlich、achterbahn、amüsieren、angel); schließt Schwesterbereiche 竞技赛事与体育组织、运动项目与健身锻炼 aus.",
+    "core": "休闲娱乐与户外游憩",
+    "main_id": "sports_leisure",
+    "keywords": [
+      "abenteuer",
+      "abenteuerlich",
+      "achterbahn",
+      "amüsieren",
+      "angel",
+      "aquapark",
+      "auszeit",
+      "beckenrand"
+    ],
+    "samples": [
+      "abenteuer",
+      "abenteuerlich",
+      "achterbahn",
+      "amüsieren",
+      "angel"
+    ]
+  },
+  "science_research_g1": {
+    "zh": "收录科学研究与探索主类下与“科学研究与探索”语义直接相关的表达（典型：angewandt、archäologie、astronomein、atomkern、ausprobiert）；排除同主类中属于同主类其他分支等分支的词；适用于科学研究与探索语境中描述科学研究与探索的场景。",
+    "en": "Covers expressions related to 科学研究与探索 within Science and Research (typical: angewandt、archäologie、astronomein、atomkern、ausprobiert); excludes sibling branches 同主类其他分支.",
+    "de": "Umfasst Ausdrücke zu 科学研究与探索 im Bereich Wissenschaft und Forschung (typisch: angewandt、archäologie、astronomein、atomkern、ausprobiert); schließt Schwesterbereiche 同主类其他分支 aus.",
+    "core": "科学研究与探索",
+    "main_id": "science_research",
+    "keywords": [
+      "angewandt",
+      "archäologie",
+      "astronomein",
+      "atomkern",
+      "ausprobiert",
+      "austesten",
+      "bioartifiziell",
+      "biochemisch"
+    ],
+    "samples": [
+      "angewandt",
+      "archäologie",
+      "astronomein",
+      "atomkern",
+      "ausprobiert"
+    ]
+  },
+  "technology_digital_g1": {
+    "zh": "收录工业技术与数字科技主类下与“数字科技与网络空间”语义直接相关的表达（典型：abspeichern、aktivierung、aktualisieren、analog、anklicken）；排除同主类中属于工业制造与机械动力、电子电气与能源通信等分支的词；适用于工业技术与数字科技语境中描述数字科技与网络空间的场景。",
+    "en": "Covers expressions related to 数字科技与网络空间 within Technology and Digital World (typical: abspeichern、aktivierung、aktualisieren、analog、anklicken); excludes sibling branches 工业制造与机械动力、电子电气与能源通信.",
+    "de": "Umfasst Ausdrücke zu 数字科技与网络空间 im Bereich Technik und digitale Welt (typisch: abspeichern、aktivierung、aktualisieren、analog、anklicken); schließt Schwesterbereiche 工业制造与机械动力、电子电气与能源通信 aus.",
+    "core": "数字科技与网络空间",
+    "main_id": "technology_digital",
+    "keywords": [
+      "abspeichern",
+      "aktivierung",
+      "aktualisieren",
+      "analog",
+      "anklicken",
+      "ausdrucken",
+      "benutzerkonto",
+      "bildschirm"
+    ],
+    "samples": [
+      "abspeichern",
+      "aktivierung",
+      "aktualisieren",
+      "analog",
+      "anklicken"
+    ]
+  },
+  "technology_digital_g2": {
+    "zh": "收录工业技术与数字科技主类下与“工业制造与机械动力”语义直接相关的表达（典型：3d-drucker、adaptation、antriebskraft、automat、automatisch）；排除同主类中属于数字科技与网络空间、电子电气与能源通信等分支的词；适用于工业技术与数字科技语境中描述工业制造与机械动力的场景。",
+    "en": "Covers expressions related to 工业制造与机械动力 within Technology and Digital World (typical: 3d-drucker、adaptation、antriebskraft、automat、automatisch); excludes sibling branches 数字科技与网络空间、电子电气与能源通信.",
+    "de": "Umfasst Ausdrücke zu 工业制造与机械动力 im Bereich Technik und digitale Welt (typisch: 3d-drucker、adaptation、antriebskraft、automat、automatisch); schließt Schwesterbereiche 数字科技与网络空间、电子电气与能源通信 aus.",
+    "core": "工业制造与机械动力",
+    "main_id": "technology_digital",
+    "keywords": [
+      "3d-drucker",
+      "adaptation",
+      "antriebskraft",
+      "automat",
+      "automatisch",
+      "bedienungsanleitung",
+      "buchdruck",
+      "buchdruckkunst"
+    ],
+    "samples": [
+      "3d-drucker",
+      "adaptation",
+      "antriebskraft",
+      "automat",
+      "automatisch"
+    ]
+  },
+  "technology_digital_g3": {
+    "zh": "收录工业技术与数字科技主类下与“电子电气与能源通信”语义直接相关的表达（典型：akku、anrufbeantworter、apparat、atommeiler、batterie）；排除同主类中属于数字科技与网络空间、工业制造与机械动力等分支的词；适用于工业技术与数字科技语境中描述电子电气与能源通信的场景。",
+    "en": "Covers expressions related to 电子电气与能源通信 within Technology and Digital World (typical: akku、anrufbeantworter、apparat、atommeiler、batterie); excludes sibling branches 数字科技与网络空间、工业制造与机械动力.",
+    "de": "Umfasst Ausdrücke zu 电子电气与能源通信 im Bereich Technik und digitale Welt (typisch: akku、anrufbeantworter、apparat、atommeiler、batterie); schließt Schwesterbereiche 数字科技与网络空间、工业制造与机械动力 aus.",
+    "core": "电子电气与能源通信",
+    "main_id": "technology_digital",
+    "keywords": [
+      "akku",
+      "anrufbeantworter",
+      "apparat",
+      "atommeiler",
+      "batterie",
+      "bluetooth",
+      "brennstab",
+      "bürgersolaranlage"
+    ],
+    "samples": [
+      "akku",
+      "anrufbeantworter",
+      "apparat",
+      "atommeiler",
+      "batterie"
+    ]
+  },
+  "actions_motion_g1": {
+    "zh": "收录身体动作与位移主类下与“位移与行进移动”语义直接相关的表达（典型：abbiegen、abstürzen、antreten、aufbruch、aufgehen）；排除同主类中属于肢体动作与姿态等分支的词；适用于身体动作与位移语境中描述位移与行进移动的场景。",
+    "en": "Covers expressions related to 位移与行进移动 within Motion and Movement (typical: abbiegen、abstürzen、antreten、aufbruch、aufgehen); excludes sibling branches 肢体动作与姿态.",
+    "de": "Umfasst Ausdrücke zu 位移与行进移动 im Bereich Bewegung und Fortbewegung (typisch: abbiegen、abstürzen、antreten、aufbruch、aufgehen); schließt Schwesterbereiche 肢体动作与姿态 aus.",
+    "core": "位移与行进移动",
+    "main_id": "actions_motion",
+    "keywords": [
+      "abbiegen",
+      "abstürzen",
+      "antreten",
+      "aufbruch",
+      "aufgehen",
+      "aufkommen",
+      "aufsteigen",
+      "auftauchen"
+    ],
+    "samples": [
+      "abbiegen",
+      "abstürzen",
+      "antreten",
+      "aufbruch",
+      "aufgehen"
+    ]
+  },
+  "actions_motion_g2": {
+    "zh": "收录身体动作与位移主类下与“肢体动作与姿态”语义直接相关的表达（典型：abholen、anschließen、anstoßen、anwinkeln、aufstehen）；排除同主类中属于位移与行进移动等分支的词；适用于身体动作与位移语境中描述肢体动作与姿态的场景。",
+    "en": "Covers expressions related to 肢体动作与姿态 within Motion and Movement (typical: abholen、anschließen、anstoßen、anwinkeln、aufstehen); excludes sibling branches 位移与行进移动.",
+    "de": "Umfasst Ausdrücke zu 肢体动作与姿态 im Bereich Bewegung und Fortbewegung (typisch: abholen、anschließen、anstoßen、anwinkeln、aufstehen); schließt Schwesterbereiche 位移与行进移动 aus.",
+    "core": "肢体动作与姿态",
+    "main_id": "actions_motion",
+    "keywords": [
+      "abholen",
+      "anschließen",
+      "anstoßen",
+      "anwinkeln",
+      "aufstehen",
+      "ausbremsen",
+      "beißen",
+      "bücken"
+    ],
+    "samples": [
+      "abholen",
+      "anschließen",
+      "anstoßen",
+      "anwinkeln",
+      "aufstehen"
+    ]
+  },
+  "actions_handling_g1": {
+    "zh": "收录操作制作与加工主类下与“建造制作与材料加工”语义直接相关的表达（典型：abschneiden、anfertigen、aufbauen、aufbereiten、aufladen）；排除同主类中属于取放移动与装配开合、拆除破坏与清洁修整等分支的词；适用于操作制作与加工语境中描述建造制作与材料加工的场景。",
+    "en": "Covers expressions related to 建造制作与材料加工 within Handling, Making and Processing (typical: abschneiden、anfertigen、aufbauen、aufbereiten、aufladen); excludes sibling branches 取放移动与装配开合、拆除破坏与清洁修整.",
+    "de": "Umfasst Ausdrücke zu 建造制作与材料加工 im Bereich Handhabung, Herstellung und Verarbeitung (typisch: abschneiden、anfertigen、aufbauen、aufbereiten、aufladen); schließt Schwesterbereiche 取放移动与装配开合、拆除破坏与清洁修整 aus.",
+    "core": "建造制作与材料加工",
+    "main_id": "actions_handling",
+    "keywords": [
+      "abschneiden",
+      "anfertigen",
+      "aufbauen",
+      "aufbereiten",
+      "aufladen",
+      "aufreiben",
+      "aufstellen",
+      "auftanken"
+    ],
+    "samples": [
+      "abschneiden",
+      "anfertigen",
+      "aufbauen",
+      "aufbereiten",
+      "aufladen"
+    ]
+  },
+  "actions_handling_g2": {
+    "zh": "收录操作制作与加工主类下与“取放移动与装配开合”语义直接相关的表达（典型：abgelegt、abheben、ablegen、abmachen、abnehmen）；排除同主类中属于建造制作与材料加工、拆除破坏与清洁修整等分支的词；适用于操作制作与加工语境中描述取放移动与装配开合的场景。",
+    "en": "Covers expressions related to 取放移动与装配开合 within Handling, Making and Processing (typical: abgelegt、abheben、ablegen、abmachen、abnehmen); excludes sibling branches 建造制作与材料加工、拆除破坏与清洁修整.",
+    "de": "Umfasst Ausdrücke zu 取放移动与装配开合 im Bereich Handhabung, Herstellung und Verarbeitung (typisch: abgelegt、abheben、ablegen、abmachen、abnehmen); schließt Schwesterbereiche 建造制作与材料加工、拆除破坏与清洁修整 aus.",
+    "core": "取放移动与装配开合",
+    "main_id": "actions_handling",
+    "keywords": [
+      "abgelegt",
+      "abheben",
+      "ablegen",
+      "abmachen",
+      "abnehmen",
+      "anfassen",
+      "anfügen",
+      "anhängen"
+    ],
+    "samples": [
+      "abgelegt",
+      "abheben",
+      "ablegen",
+      "abmachen",
+      "abnehmen"
+    ]
+  },
+  "actions_handling_g3": {
+    "zh": "收录操作制作与加工主类下与“拆除破坏与清洁修整”语义直接相关的表达（典型：abbau、abbauen、abreißen、abtrennen、aufreißen）；排除同主类中属于建造制作与材料加工、取放移动与装配开合等分支的词；适用于操作制作与加工语境中描述拆除破坏与清洁修整的场景。",
+    "en": "Covers expressions related to 拆除破坏与清洁修整 within Handling, Making and Processing (typical: abbau、abbauen、abreißen、abtrennen、aufreißen); excludes sibling branches 建造制作与材料加工、取放移动与装配开合.",
+    "de": "Umfasst Ausdrücke zu 拆除破坏与清洁修整 im Bereich Handhabung, Herstellung und Verarbeitung (typisch: abbau、abbauen、abreißen、abtrennen、aufreißen); schließt Schwesterbereiche 建造制作与材料加工、取放移动与装配开合 aus.",
+    "core": "拆除破坏与清洁修整",
+    "main_id": "actions_handling",
+    "keywords": [
+      "abbau",
+      "abbauen",
+      "abreißen",
+      "abtrennen",
+      "aufreißen",
+      "aufsaugen",
+      "auseinanderreißen",
+      "ausgewechselt"
+    ],
+    "samples": [
+      "abbau",
+      "abbauen",
+      "abreißen",
+      "abtrennen",
+      "aufreißen"
+    ]
+  },
+  "actions_general_g1": {
+    "zh": "收录一般行为与处置主类下与“行为的发起实施与完成”语义直接相关的表达（典型：abschließen、abwarten、action、ahmen、aktion）；排除同主类中属于状态变化与增减调控、获取使用与分配处置、事件发生因果与阻碍损益等分支的词；适用于一般行为与处置语境中描述行为的发起实施与完成的场景。",
+    "en": "Covers expressions related to 行为的发起实施与完成 within General Actions and Operations (typical: abschließen、abwarten、action、ahmen、aktion); excludes sibling branches 状态变化与增减调控、获取使用与分配处置、事件发生因果与阻碍损益.",
+    "de": "Umfasst Ausdrücke zu 行为的发起实施与完成 im Bereich Allgemeine Handlungen und Operationen (typisch: abschließen、abwarten、action、ahmen、aktion); schließt Schwesterbereiche 状态变化与增减调控、获取使用与分配处置、事件发生因果与阻碍损益 aus.",
+    "core": "行为的发起实施与完成",
+    "main_id": "actions_general",
+    "keywords": [
+      "abschließen",
+      "abwarten",
+      "action",
+      "ahmen",
+      "aktion",
+      "aktivieren",
+      "aktivität",
+      "andauern"
+    ],
+    "samples": [
+      "abschließen",
+      "abwarten",
+      "action",
+      "ahmen",
+      "aktion"
+    ]
+  },
+  "actions_general_g2": {
+    "zh": "收录一般行为与处置主类下与“状态变化与增减调控”语义直接相关的表达（典型：ablösen、abschwächen、absetzen、absichern、angleichen）；排除同主类中属于行为的发起实施与完成、获取使用与分配处置、事件发生因果与阻碍损益等分支的词；适用于一般行为与处置语境中描述状态变化与增减调控的场景。",
+    "en": "Covers expressions related to 状态变化与增减调控 within General Actions and Operations (typical: ablösen、abschwächen、absetzen、absichern、angleichen); excludes sibling branches 行为的发起实施与完成、获取使用与分配处置、事件发生因果与阻碍损益.",
+    "de": "Umfasst Ausdrücke zu 状态变化与增减调控 im Bereich Allgemeine Handlungen und Operationen (typisch: ablösen、abschwächen、absetzen、absichern、angleichen); schließt Schwesterbereiche 行为的发起实施与完成、获取使用与分配处置、事件发生因果与阻碍损益 aus.",
+    "core": "状态变化与增减调控",
+    "main_id": "actions_general",
+    "keywords": [
+      "ablösen",
+      "abschwächen",
+      "absetzen",
+      "absichern",
+      "angleichen",
+      "anhäufen",
+      "anpassen",
+      "anwachsen"
+    ],
+    "samples": [
+      "ablösen",
+      "abschwächen",
+      "absetzen",
+      "absichern",
+      "angleichen"
+    ]
+  },
+  "actions_general_g3": {
+    "zh": "收录一般行为与处置主类下与“获取使用与分配处置”语义直接相关的表达（典型：abziehen、ansammeln、anvisieren、anwenden、aufbrauchen）；排除同主类中属于行为的发起实施与完成、状态变化与增减调控、事件发生因果与阻碍损益等分支的词；适用于一般行为与处置语境中描述获取使用与分配处置的场景。",
+    "en": "Covers expressions related to 获取使用与分配处置 within General Actions and Operations (typical: abziehen、ansammeln、anvisieren、anwenden、aufbrauchen); excludes sibling branches 行为的发起实施与完成、状态变化与增减调控、事件发生因果与阻碍损益.",
+    "de": "Umfasst Ausdrücke zu 获取使用与分配处置 im Bereich Allgemeine Handlungen und Operationen (typisch: abziehen、ansammeln、anvisieren、anwenden、aufbrauchen); schließt Schwesterbereiche 行为的发起实施与完成、状态变化与增减调控、事件发生因果与阻碍损益 aus.",
+    "core": "获取使用与分配处置",
+    "main_id": "actions_general",
+    "keywords": [
+      "abziehen",
+      "ansammeln",
+      "anvisieren",
+      "anwenden",
+      "aufbrauchen",
+      "aufteilen",
+      "aufteilung",
+      "auskommen"
+    ],
+    "samples": [
+      "abziehen",
+      "ansammeln",
+      "anvisieren",
+      "anwenden",
+      "aufbrauchen"
+    ]
+  },
+  "actions_general_g4": {
+    "zh": "收录一般行为与处置主类下与“事件发生因果与阻碍损益”语义直接相关的表达（典型：abgewöhnen、abhängen、absehen、abstellen、anfallen）；排除同主类中属于行为的发起实施与完成、状态变化与增减调控、获取使用与分配处置等分支的词；适用于一般行为与处置语境中描述事件发生因果与阻碍损益的场景。",
+    "en": "Covers expressions related to 事件发生因果与阻碍损益 within General Actions and Operations (typical: abgewöhnen、abhängen、absehen、abstellen、anfallen); excludes sibling branches 行为的发起实施与完成、状态变化与增减调控、获取使用与分配处置.",
+    "de": "Umfasst Ausdrücke zu 事件发生因果与阻碍损益 im Bereich Allgemeine Handlungen und Operationen (typisch: abgewöhnen、abhängen、absehen、abstellen、anfallen); schließt Schwesterbereiche 行为的发起实施与完成、状态变化与增减调控、获取使用与分配处置 aus.",
+    "core": "事件发生因果与阻碍损益",
+    "main_id": "actions_general",
+    "keywords": [
+      "abgewöhnen",
+      "abhängen",
+      "absehen",
+      "abstellen",
+      "anfallen",
+      "anhalten",
+      "anrichten",
+      "aufgeben"
+    ],
+    "samples": [
+      "abgewöhnen",
+      "abhängen",
+      "absehen",
+      "abstellen",
+      "anfallen"
+    ]
+  },
+  "social_actions_g1": {
+    "zh": "收录社会交往与组织行为主类下与“组织管理与团队协作”语义直接相关的表达（典型：abgeben、abwälzen、anführen、ansiedeln、austragen）；排除同主类中属于协商约定与冲突对抗、人际互助与情感交往等分支的词；适用于社会交往与组织行为语境中描述组织管理与团队协作的场景。",
+    "en": "Covers expressions related to 组织管理与团队协作 within Social and Organizational Actions (typical: abgeben、abwälzen、anführen、ansiedeln、austragen); excludes sibling branches 协商约定与冲突对抗、人际互助与情感交往.",
+    "de": "Umfasst Ausdrücke zu 组织管理与团队协作 im Bereich Soziale und organisatorische Handlungen (typisch: abgeben、abwälzen、anführen、ansiedeln、austragen); schließt Schwesterbereiche 协商约定与冲突对抗、人际互助与情感交往 aus.",
+    "core": "组织管理与团队协作",
+    "main_id": "social_actions",
+    "keywords": [
+      "abgeben",
+      "abwälzen",
+      "anführen",
+      "ansiedeln",
+      "austragen",
+      "auszeichnen",
+      "avancieren",
+      "bedienen"
+    ],
+    "samples": [
+      "abgeben",
+      "abwälzen",
+      "anführen",
+      "ansiedeln",
+      "austragen"
+    ]
+  },
+  "social_actions_g2": {
+    "zh": "收录社会交往与组织行为主类下与“协商约定与冲突对抗”语义直接相关的表达（典型：ablehnen、ablehnung、absage、absagen、absprache）；排除同主类中属于组织管理与团队协作、人际互助与情感交往等分支的词；适用于社会交往与组织行为语境中描述协商约定与冲突对抗的场景。",
+    "en": "Covers expressions related to 协商约定与冲突对抗 within Social and Organizational Actions (typical: ablehnen、ablehnung、absage、absagen、absprache); excludes sibling branches 组织管理与团队协作、人际互助与情感交往.",
+    "de": "Umfasst Ausdrücke zu 协商约定与冲突对抗 im Bereich Soziale und organisatorische Handlungen (typisch: ablehnen、ablehnung、absage、absagen、absprache); schließt Schwesterbereiche 组织管理与团队协作、人际互助与情感交往 aus.",
+    "core": "协商约定与冲突对抗",
+    "main_id": "social_actions",
+    "keywords": [
+      "ablehnen",
+      "ablehnung",
+      "absage",
+      "absagen",
+      "absprache",
+      "akzeptieren",
+      "anerkennen",
+      "anfachen"
+    ],
+    "samples": [
+      "ablehnen",
+      "ablehnung",
+      "absage",
+      "absagen",
+      "absprache"
+    ]
+  },
+  "social_actions_g3": {
+    "zh": "收录社会交往与组织行为主类下与“人际互助与情感交往”语义直接相关的表达（典型：anbieten、anknüpfen、anlaufstelle、anlocken、ausleihen）；排除同主类中属于组织管理与团队协作、协商约定与冲突对抗等分支的词；适用于社会交往与组织行为语境中描述人际互助与情感交往的场景。",
+    "en": "Covers expressions related to 人际互助与情感交往 within Social and Organizational Actions (typical: anbieten、anknüpfen、anlaufstelle、anlocken、ausleihen); excludes sibling branches 组织管理与团队协作、协商约定与冲突对抗.",
+    "de": "Umfasst Ausdrücke zu 人际互助与情感交往 im Bereich Soziale und organisatorische Handlungen (typisch: anbieten、anknüpfen、anlaufstelle、anlocken、ausleihen); schließt Schwesterbereiche 组织管理与团队协作、协商约定与冲突对抗 aus.",
+    "core": "人际互助与情感交往",
+    "main_id": "social_actions",
+    "keywords": [
+      "anbieten",
+      "anknüpfen",
+      "anlaufstelle",
+      "anlocken",
+      "ausleihen",
+      "austausch",
+      "austauschen",
+      "austeilen"
+    ],
+    "samples": [
+      "anbieten",
+      "anknüpfen",
+      "anlaufstelle",
+      "anlocken",
+      "ausleihen"
+    ]
+  },
+  "properties_physical_g1": {
+    "zh": "收录物理性质与外观主类下与“色彩光影与形体外观”语义直接相关的表达（典型：auffällig、augenschein、ausbuchtung、ausgebreitet、ausgestreckt）；排除同主类中属于质地触感与物理状态、声音气味与新旧缓急等分支的词；适用于物理性质与外观语境中描述色彩光影与形体外观的场景。",
+    "en": "Covers expressions related to 色彩光影与形体外观 within Physical Properties and Appearance (typical: auffällig、augenschein、ausbuchtung、ausgebreitet、ausgestreckt); excludes sibling branches 质地触感与物理状态、声音气味与新旧缓急.",
+    "de": "Umfasst Ausdrücke zu 色彩光影与形体外观 im Bereich Physikalische Eigenschaften und Aussehen (typisch: auffällig、augenschein、ausbuchtung、ausgebreitet、ausgestreckt); schließt Schwesterbereiche 质地触感与物理状态、声音气味与新旧缓急 aus.",
+    "core": "色彩光影与形体外观",
+    "main_id": "properties_physical",
+    "keywords": [
+      "auffällig",
+      "augenschein",
+      "ausbuchtung",
+      "ausgebreitet",
+      "ausgestreckt",
+      "aussehen",
+      "beige",
+      "black"
+    ],
+    "samples": [
+      "auffällig",
+      "augenschein",
+      "ausbuchtung",
+      "ausgebreitet",
+      "ausgestreckt"
+    ]
+  },
+  "properties_physical_g2": {
+    "zh": "收录物理性质与外观主类下与“质地触感与物理状态”语义直接相关的表达（典型：abgekühlt、abgerissen、abgetropft、aufklappbar、bedeckt）；排除同主类中属于色彩光影与形体外观、声音气味与新旧缓急等分支的词；适用于物理性质与外观语境中描述质地触感与物理状态的场景。",
+    "en": "Covers expressions related to 质地触感与物理状态 within Physical Properties and Appearance (typical: abgekühlt、abgerissen、abgetropft、aufklappbar、bedeckt); excludes sibling branches 色彩光影与形体外观、声音气味与新旧缓急.",
+    "de": "Umfasst Ausdrücke zu 质地触感与物理状态 im Bereich Physikalische Eigenschaften und Aussehen (typisch: abgekühlt、abgerissen、abgetropft、aufklappbar、bedeckt); schließt Schwesterbereiche 色彩光影与形体外观、声音气味与新旧缓急 aus.",
+    "core": "质地触感与物理状态",
+    "main_id": "properties_physical",
+    "keywords": [
+      "abgekühlt",
+      "abgerissen",
+      "abgetropft",
+      "aufklappbar",
+      "bedeckt",
+      "beschichtet",
+      "bruch",
+      "dampfend"
+    ],
+    "samples": [
+      "abgekühlt",
+      "abgerissen",
+      "abgetropft",
+      "aufklappbar",
+      "bedeckt"
+    ]
+  },
+  "properties_physical_g3": {
+    "zh": "收录物理性质与外观主类下与“声音气味与新旧缓急”语义直接相关的表达（典型：akustisch、alt、altmodisch、antik、bitter）；排除同主类中属于色彩光影与形体外观、质地触感与物理状态等分支的词；适用于物理性质与外观语境中描述声音气味与新旧缓急的场景。",
+    "en": "Covers expressions related to 声音气味与新旧缓急 within Physical Properties and Appearance (typical: akustisch、alt、altmodisch、antik、bitter); excludes sibling branches 色彩光影与形体外观、质地触感与物理状态.",
+    "de": "Umfasst Ausdrücke zu 声音气味与新旧缓急 im Bereich Physikalische Eigenschaften und Aussehen (typisch: akustisch、alt、altmodisch、antik、bitter); schließt Schwesterbereiche 色彩光影与形体外观、质地触感与物理状态 aus.",
+    "core": "声音气味与新旧缓急",
+    "main_id": "properties_physical",
+    "keywords": [
+      "akustisch",
+      "alt",
+      "altmodisch",
+      "antik",
+      "bitter",
+      "drehend",
+      "dröhnen",
+      "duft"
+    ],
+    "samples": [
+      "akustisch",
+      "alt",
+      "altmodisch",
+      "antik",
+      "bitter"
+    ]
+  },
+  "properties_evaluative_g1": {
+    "zh": "收录评价判断与价值属性主类下与“美好品质与魅力”语义直接相关的表达（典型：abwechslungsreich、allerbest、angesehen、anmutend、anregend）；排除同主类中属于缺陷风险与负面评价、规范判断与价值尺度等分支的词；适用于评价判断与价值属性语境中描述美好品质与魅力的场景。",
+    "en": "Covers expressions related to 美好品质与魅力 within Evaluation and Value Properties (typical: abwechslungsreich、allerbest、angesehen、anmutend、anregend); excludes sibling branches 缺陷风险与负面评价、规范判断与价值尺度.",
+    "de": "Umfasst Ausdrücke zu 美好品质与魅力 im Bereich Bewertende Eigenschaften und Werte (typisch: abwechslungsreich、allerbest、angesehen、anmutend、anregend); schließt Schwesterbereiche 缺陷风险与负面评价、规范判断与价值尺度 aus.",
+    "core": "美好品质与魅力",
+    "main_id": "properties_evaluative",
+    "keywords": [
+      "abwechslungsreich",
+      "allerbest",
+      "angesehen",
+      "anmutend",
+      "anregend",
+      "atemberaubend",
+      "attraktiv",
+      "aufregend"
+    ],
+    "samples": [
+      "abwechslungsreich",
+      "allerbest",
+      "angesehen",
+      "anmutend",
+      "anregend"
+    ]
+  },
+  "properties_evaluative_g2": {
+    "zh": "收录评价判断与价值属性主类下与“缺陷风险与负面评价”语义直接相关的表达（典型：abwegig、anstrengend、arm、bedroht、befremdlich）；排除同主类中属于美好品质与魅力、规范判断与价值尺度等分支的词；适用于评价判断与价值属性语境中描述缺陷风险与负面评价的场景。",
+    "en": "Covers expressions related to 缺陷风险与负面评价 within Evaluation and Value Properties (typical: abwegig、anstrengend、arm、bedroht、befremdlich); excludes sibling branches 美好品质与魅力、规范判断与价值尺度.",
+    "de": "Umfasst Ausdrücke zu 缺陷风险与负面评价 im Bereich Bewertende Eigenschaften und Werte (typisch: abwegig、anstrengend、arm、bedroht、befremdlich); schließt Schwesterbereiche 美好品质与魅力、规范判断与价值尺度 aus.",
+    "core": "缺陷风险与负面评价",
+    "main_id": "properties_evaluative",
+    "keywords": [
+      "abwegig",
+      "anstrengend",
+      "arm",
+      "bedroht",
+      "befremdlich",
+      "belanglos",
+      "billig",
+      "chaotisch"
+    ],
+    "samples": [
+      "abwegig",
+      "anstrengend",
+      "arm",
+      "bedroht",
+      "befremdlich"
+    ]
+  },
+  "properties_evaluative_g3": {
+    "zh": "收录评价判断与价值属性主类下与“规范判断与价值尺度”语义直接相关的表达（典型：akzeptabel、allgültig、anerkannt、angemessen、anspruchsvoll）；排除同主类中属于美好品质与魅力、缺陷风险与负面评价等分支的词；适用于评价判断与价值属性语境中描述规范判断与价值尺度的场景。",
+    "en": "Covers expressions related to 规范判断与价值尺度 within Evaluation and Value Properties (typical: akzeptabel、allgültig、anerkannt、angemessen、anspruchsvoll); excludes sibling branches 美好品质与魅力、缺陷风险与负面评价.",
+    "de": "Umfasst Ausdrücke zu 规范判断与价值尺度 im Bereich Bewertende Eigenschaften und Werte (typisch: akzeptabel、allgültig、anerkannt、angemessen、anspruchsvoll); schließt Schwesterbereiche 美好品质与魅力、缺陷风险与负面评价 aus.",
+    "core": "规范判断与价值尺度",
+    "main_id": "properties_evaluative",
+    "keywords": [
+      "akzeptabel",
+      "allgültig",
+      "anerkannt",
+      "angemessen",
+      "anspruchsvoll",
+      "atypisch",
+      "ausgewogen",
+      "aussagekräftig"
+    ],
+    "samples": [
+      "akzeptabel",
+      "allgültig",
+      "anerkannt",
+      "angemessen",
+      "anspruchsvoll"
+    ]
+  },
+  "properties_status_g1": {
+    "zh": "收录状态与可能属性主类下与“认知确定性与可能性”语义直接相关的表达（典型：allgemein、angeblich、anormal、ausgeprägt、ausgesprochen）；排除同主类中属于完备可用与物理状态、人事身份与生活处境等分支的词；适用于状态与可能属性语境中描述认知确定性与可能性的场景。",
+    "en": "Covers expressions related to 认知确定性与可能性 within Status, State and Modality (typical: allgemein、angeblich、anormal、ausgeprägt、ausgesprochen); excludes sibling branches 完备可用与物理状态、人事身份与生活处境.",
+    "de": "Umfasst Ausdrücke zu 认知确定性与可能性 im Bereich Zustand, Status und Modalität (typisch: allgemein、angeblich、anormal、ausgeprägt、ausgesprochen); schließt Schwesterbereiche 完备可用与物理状态、人事身份与生活处境 aus.",
+    "core": "认知确定性与可能性",
+    "main_id": "properties_status",
+    "keywords": [
+      "allgemein",
+      "angeblich",
+      "anormal",
+      "ausgeprägt",
+      "ausgesprochen",
+      "bekannt",
+      "bestimmt",
+      "denkbar"
+    ],
+    "samples": [
+      "allgemein",
+      "angeblich",
+      "anormal",
+      "ausgeprägt",
+      "ausgesprochen"
+    ]
+  },
+  "properties_status_g2": {
+    "zh": "收录状态与可能属性主类下与“完备可用与物理状态”语义直接相关的表达（典型：abgeschlossen、abgeschlossene、allgegenwärtig、angelehnt、ausgefallen）；排除同主类中属于认知确定性与可能性、人事身份与生活处境等分支的词；适用于状态与可能属性语境中描述完备可用与物理状态的场景。",
+    "en": "Covers expressions related to 完备可用与物理状态 within Status, State and Modality (typical: abgeschlossen、abgeschlossene、allgegenwärtig、angelehnt、ausgefallen); excludes sibling branches 认知确定性与可能性、人事身份与生活处境.",
+    "de": "Umfasst Ausdrücke zu 完备可用与物理状态 im Bereich Zustand, Status und Modalität (typisch: abgeschlossen、abgeschlossene、allgegenwärtig、angelehnt、ausgefallen); schließt Schwesterbereiche 认知确定性与可能性、人事身份与生活处境 aus.",
+    "core": "完备可用与物理状态",
+    "main_id": "properties_status",
+    "keywords": [
+      "abgeschlossen",
+      "abgeschlossene",
+      "allgegenwärtig",
+      "angelehnt",
+      "ausgefallen",
+      "ausgereift",
+      "ausverkauft",
+      "balance"
+    ],
+    "samples": [
+      "abgeschlossen",
+      "abgeschlossene",
+      "allgegenwärtig",
+      "angelehnt",
+      "ausgefallen"
+    ]
+  },
+  "properties_status_g3": {
+    "zh": "收录状态与可能属性主类下与“人事身份与生活处境”语义直接相关的表达（典型：abhängig、abwesend、allein、alleine、angestellt）；排除同主类中属于认知确定性与可能性、完备可用与物理状态等分支的词；适用于状态与可能属性语境中描述人事身份与生活处境的场景。",
+    "en": "Covers expressions related to 人事身份与生活处境 within Status, State and Modality (typical: abhängig、abwesend、allein、alleine、angestellt); excludes sibling branches 认知确定性与可能性、完备可用与物理状态.",
+    "de": "Umfasst Ausdrücke zu 人事身份与生活处境 im Bereich Zustand, Status und Modalität (typisch: abhängig、abwesend、allein、alleine、angestellt); schließt Schwesterbereiche 认知确定性与可能性、完备可用与物理状态 aus.",
+    "core": "人事身份与生活处境",
+    "main_id": "properties_status",
+    "keywords": [
+      "abhängig",
+      "abwesend",
+      "allein",
+      "alleine",
+      "angestellt",
+      "angewiesen",
+      "anwesend",
+      "anwesenheit"
+    ],
+    "samples": [
+      "abhängig",
+      "abwesend",
+      "allein",
+      "alleine",
+      "angestellt"
+    ]
+  },
+  "properties_relational_g1": {
+    "zh": "收录领域与关系属性主类下与“身份归属与文化地域”语义直接相关的表达（典型：afghane、afrikanisch、american、angelsächsisch、arabisch）；排除同主类中属于关系范围与状态属性等分支的词；适用于领域与关系属性语境中描述身份归属与文化地域的场景。",
+    "en": "Covers expressions related to 身份归属与文化地域 within Domain and Relational Properties (typical: afghane、afrikanisch、american、angelsächsisch、arabisch); excludes sibling branches 关系范围与状态属性.",
+    "de": "Umfasst Ausdrücke zu 身份归属与文化地域 im Bereich Bereichs- und Beziehungsmerkmale (typisch: afghane、afrikanisch、american、angelsächsisch、arabisch); schließt Schwesterbereiche 关系范围与状态属性 aus.",
+    "core": "身份归属与文化地域",
+    "main_id": "properties_relational",
+    "keywords": [
+      "afghane",
+      "afrikanisch",
+      "american",
+      "angelsächsisch",
+      "arabisch",
+      "ausländisch",
+      "baltisch",
+      "bayerisch"
+    ],
+    "samples": [
+      "afghane",
+      "afrikanisch",
+      "american",
+      "angelsächsisch",
+      "arabisch"
+    ]
+  },
+  "properties_relational_g2": {
+    "zh": "收录领域与关系属性主类下与“关系范围与状态属性”语义直接相关的表达（典型：abteilungsübergreifend、agrarisch、allgemeine、ander、anderes）；排除同主类中属于身份归属与文化地域等分支的词；适用于领域与关系属性语境中描述关系范围与状态属性的场景。",
+    "en": "Covers expressions related to 关系范围与状态属性 within Domain and Relational Properties (typical: abteilungsübergreifend、agrarisch、allgemeine、ander、anderes); excludes sibling branches 身份归属与文化地域.",
+    "de": "Umfasst Ausdrücke zu 关系范围与状态属性 im Bereich Bereichs- und Beziehungsmerkmale (typisch: abteilungsübergreifend、agrarisch、allgemeine、ander、anderes); schließt Schwesterbereiche 身份归属与文化地域 aus.",
+    "core": "关系范围与状态属性",
+    "main_id": "properties_relational",
+    "keywords": [
+      "abteilungsübergreifend",
+      "agrarisch",
+      "allgemeine",
+      "ander",
+      "anderes",
+      "anders",
+      "andersartig",
+      "beruflich"
+    ],
+    "samples": [
+      "abteilungsübergreifend",
+      "agrarisch",
+      "allgemeine",
+      "ander",
+      "anderes"
+    ]
+  },
+  "abstract_concepts_g1": {
+    "zh": "收录抽象概念与关系主类下与“因果条件与事态变迁”语义直接相关的表达（典型：ablauf、abstammung、anlass、anzeichen、auslöser）；排除同主类中属于结构属性与类别关系、心智价值与社会理念等分支的词；适用于抽象概念与关系语境中描述因果条件与事态变迁的场景。",
+    "en": "Covers expressions related to 因果条件与事态变迁 within Abstract Concepts and Relations (typical: ablauf、abstammung、anlass、anzeichen、auslöser); excludes sibling branches 结构属性与类别关系、心智价值与社会理念.",
+    "de": "Umfasst Ausdrücke zu 因果条件与事态变迁 im Bereich Abstrakte Begriffe und Beziehungen (typisch: ablauf、abstammung、anlass、anzeichen、auslöser); schließt Schwesterbereiche 结构属性与类别关系、心智价值与社会理念 aus.",
+    "core": "因果条件与事态变迁",
+    "main_id": "abstract_concepts",
+    "keywords": [
+      "ablauf",
+      "abstammung",
+      "anlass",
+      "anzeichen",
+      "auslöser",
+      "auswanderungsgrund",
+      "auswirkung",
+      "bedingung"
+    ],
+    "samples": [
+      "ablauf",
+      "abstammung",
+      "anlass",
+      "anzeichen",
+      "auslöser"
+    ]
+  },
+  "abstract_concepts_g2": {
+    "zh": "收录抽象概念与关系主类下与“结构属性与类别关系”语义直接相关的表达（典型：abhängigkeit、alternative、ansatz、art、aspekt）；排除同主类中属于因果条件与事态变迁、心智价值与社会理念等分支的词；适用于抽象概念与关系语境中描述结构属性与类别关系的场景。",
+    "en": "Covers expressions related to 结构属性与类别关系 within Abstract Concepts and Relations (typical: abhängigkeit、alternative、ansatz、art、aspekt); excludes sibling branches 因果条件与事态变迁、心智价值与社会理念.",
+    "de": "Umfasst Ausdrücke zu 结构属性与类别关系 im Bereich Abstrakte Begriffe und Beziehungen (typisch: abhängigkeit、alternative、ansatz、art、aspekt); schließt Schwesterbereiche 因果条件与事态变迁、心智价值与社会理念 aus.",
+    "core": "结构属性与类别关系",
+    "main_id": "abstract_concepts",
+    "keywords": [
+      "abhängigkeit",
+      "alternative",
+      "ansatz",
+      "art",
+      "aspekt",
+      "aufbau",
+      "ausgleich",
+      "ausnahme"
+    ],
+    "samples": [
+      "abhängigkeit",
+      "alternative",
+      "ansatz",
+      "art",
+      "aspekt"
+    ]
+  },
+  "abstract_concepts_g3": {
+    "zh": "收录抽象概念与关系主类下与“心智价值与社会理念”语义直接相关的表达（典型：absicht、abstrakt、anonymität、askese、atmosphäre）；排除同主类中属于因果条件与事态变迁、结构属性与类别关系等分支的词；适用于抽象概念与关系语境中描述心智价值与社会理念的场景。",
+    "en": "Covers expressions related to 心智价值与社会理念 within Abstract Concepts and Relations (typical: absicht、abstrakt、anonymität、askese、atmosphäre); excludes sibling branches 因果条件与事态变迁、结构属性与类别关系.",
+    "de": "Umfasst Ausdrücke zu 心智价值与社会理念 im Bereich Abstrakte Begriffe und Beziehungen (typisch: absicht、abstrakt、anonymität、askese、atmosphäre); schließt Schwesterbereiche 因果条件与事态变迁、结构属性与类别关系 aus.",
+    "core": "心智价值与社会理念",
+    "main_id": "abstract_concepts",
+    "keywords": [
+      "absicht",
+      "abstrakt",
+      "anonymität",
+      "askese",
+      "atmosphäre",
+      "aufgabe",
+      "aufklärung",
+      "bedarf"
+    ],
+    "samples": [
+      "absicht",
+      "abstrakt",
+      "anonymität",
+      "askese",
+      "atmosphäre"
+    ]
+  }
+}

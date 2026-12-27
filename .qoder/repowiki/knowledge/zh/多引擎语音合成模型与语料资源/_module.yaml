@@ -1,0 +1,8 @@
+schema_version: 1
+module_path: voice_data
+title: 多引擎语音合成模型与语料资源
+scope:
+    - voice_data/
+source_files: []
+depends_on: []
+related_to: []

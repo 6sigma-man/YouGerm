@@ -1,0 +1,398 @@
+[
+  {
+    "word": "Achterbahn",
+    "gender": "die",
+    "zh": "过山车",
+    "en": "roller coaster [ˈroʊlər ˈkoʊstər]"
+  },
+  {
+    "word": "Akademie",
+    "gender": "die",
+    "zh": "学院",
+    "en": "academy [əˈkædəmi]"
+  },
+  {
+    "word": "Arbeitspause",
+    "gender": "die",
+    "zh": "工作间歇",
+    "en": "work break [wɜːrk breɪk]"
+  },
+  {
+    "word": "Augenkontakt",
+    "gender": "der",
+    "zh": "眼神交流",
+    "en": "eye contact [aɪ ˈkɑːntækt]"
+  },
+  {
+    "word": "Auslandsbrief",
+    "gender": "der",
+    "zh": "国际信件",
+    "en": "international letter [ˌɪntərˈnæʃnəl ˈletər]"
+  },
+  {
+    "word": "Autostopp",
+    "gender": "der",
+    "zh": "搭便车",
+    "en": "hitchhiking [ˈhɪtʃhaɪkɪŋ]"
+  },
+  {
+    "word": "Beamter",
+    "gender": "der",
+    "zh": "公务员",
+    "en": "civil servant [ˈsɪvl ˈsɜːrvənt]"
+  },
+  {
+    "word": "Bedeutung",
+    "gender": "die",
+    "zh": "意义; 重要性",
+    "en": "meaning [ˈmiːnɪŋ]; importance [ɪmˈpɔːrtns]"
+  },
+  {
+    "word": "Besitzerin",
+    "gender": "die",
+    "zh": "女所有者",
+    "en": "female owner [ˈfiːmeɪl ˈoʊnər]"
+  },
+  {
+    "word": "Bestseller",
+    "gender": "der",
+    "zh": "畅销书",
+    "en": "bestseller [ˌbestˈselər]"
+  },
+  {
+    "word": "Brust",
+    "gender": "die",
+    "zh": "胸部; 乳房",
+    "en": "chest [tʃest]; breast [brest]"
+  },
+  {
+    "word": "Dauerfahren",
+    "gender": "das",
+    "zh": "持续驾驶",
+    "en": "continuous driving [kənˈtɪnjuəs ˈdraɪvɪŋ]"
+  },
+  {
+    "word": "Demonstration",
+    "gender": "die",
+    "zh": "示威; 演示",
+    "en": "demonstration [ˌdemənˈstreɪʃn]"
+  },
+  {
+    "word": "Dichter",
+    "gender": "der",
+    "zh": "诗人",
+    "en": "poet [ˈpəʊɪt]"
+  },
+  {
+    "word": "Fahrstuhl",
+    "gender": "der",
+    "zh": "电梯",
+    "en": "elevator [ˈelɪveɪtər]"
+  },
+  {
+    "word": "Fotograf",
+    "gender": "der",
+    "zh": "摄影师",
+    "en": "photographer [fəˈtɑːɡrəfər]"
+  },
+  {
+    "word": "Fußballfan",
+    "gender": "der",
+    "zh": "足球迷",
+    "en": "football fan [ˈfʊtbɔːl fæn]"
+  },
+  {
+    "word": "Fußballweltmeisterschaft",
+    "gender": "die",
+    "zh": "足球世界杯",
+    "en": "FIFA World Cup [ˈfiːfə wɜːrld kʌp]"
+  },
+  {
+    "word": "Grenzstreifen",
+    "gender": "der",
+    "zh": "边界地带",
+    "en": "border strip [ˈbɔːrdər strɪp]"
+  },
+  {
+    "word": "Gummistiefel",
+    "gender": "der",
+    "zh": "橡胶靴",
+    "en": "rubber boot [ˈrʌbər buːt]"
+  },
+  {
+    "word": "Hinterhersehen",
+    "gender": "das",
+    "zh": "目送",
+    "en": "watching someone leave [ˈwɑːtʃɪŋ ˈsʌmwʌn liːv]"
+  },
+  {
+    "word": "Hinweis",
+    "gender": "der",
+    "zh": "提示; 指示",
+    "en": "hint [hɪnt]; notice [ˈnoʊtɪs]"
+  },
+  {
+    "word": "Höhepunkt",
+    "gender": "der",
+    "zh": "高潮; 顶点",
+    "en": "highlight [ˈhaɪlaɪt]; climax [ˈklaɪmæks]"
+  },
+  {
+    "word": "Hörspiel",
+    "gender": "das",
+    "zh": "广播剧",
+    "en": "radio play [ˈreɪdioʊ pleɪ]"
+  },
+  {
+    "word": "Klassenfahrt",
+    "gender": "die",
+    "zh": "班级旅行",
+    "en": "class trip [klæs trɪp]"
+  },
+  {
+    "word": "Krieg",
+    "gender": "der",
+    "zh": "战争",
+    "en": "war [wɔːr]"
+  },
+  {
+    "word": "Künstler",
+    "gender": "der",
+    "zh": "艺术家",
+    "en": "artist [ˈɑːrtɪst]"
+  },
+  {
+    "word": "Lebenszeit",
+    "gender": "die",
+    "zh": "寿命; 一生",
+    "en": "lifetime [ˈlaɪftaɪm]"
+  },
+  {
+    "word": "Lernzeit",
+    "gender": "die",
+    "zh": "学习时间",
+    "en": "learning time [ˈlɜːrnɪŋ taɪm]"
+  },
+  {
+    "word": "Lieblingsort",
+    "gender": "der",
+    "zh": "最喜欢的地方",
+    "en": "favorite place [ˈfeɪvərɪt pleɪs]"
+  },
+  {
+    "word": "Luxushotel",
+    "gender": "das",
+    "zh": "豪华酒店",
+    "en": "luxury hotel [ˈlʌkʃəri hoʊˈtel]"
+  },
+  {
+    "word": "Machtübernahme",
+    "gender": "die",
+    "zh": "夺取政权",
+    "en": "seizure of power [ˈsiːʒər əv ˈpaʊər]"
+  },
+  {
+    "word": "Maler",
+    "gender": "der",
+    "zh": "画家;油漆工",
+    "en": "painter [ˈpeɪntə]; house painter [haʊs ˈpeɪntə]"
+  },
+  {
+    "word": "Mitternacht",
+    "gender": "die",
+    "zh": "午夜",
+    "en": "midnight [ˈmɪdnaɪt]"
+  },
+  {
+    "word": "Möglichkeit",
+    "gender": "die",
+    "zh": "可能性; 机会",
+    "en": "possibility [ˌpɑːsəˈbɪləti]; opportunity [ˌɑːpərˈtuːnəti]"
+  },
+  {
+    "word": "Napoleon",
+    "gender": "der",
+    "zh": "拿破仑",
+    "en": "Napoleon [nəˈpoʊliən]"
+  },
+  {
+    "word": "Neues",
+    "gender": "das",
+    "zh": "新鲜事; 新闻",
+    "en": "news [nuːz]; new things [nuː θɪŋz]"
+  },
+  {
+    "word": "Not",
+    "gender": "die",
+    "zh": "困境; 紧急情况",
+    "en": "need [niːd]; emergency [ɪˈmɜːrdʒənsi]"
+  },
+  {
+    "word": "Ohrenschmerzen",
+    "gender": "die",
+    "zh": "耳痛",
+    "en": "earache [ˈɪreɪk]"
+  },
+  {
+    "word": "Palais",
+    "gender": "das",
+    "zh": "宫殿",
+    "en": "palace [ˈpæləs]"
+  },
+  {
+    "word": "Preußen",
+    "gender": "das",
+    "zh": "普鲁士",
+    "en": "Prussia [ˈprʌʃə]"
+  },
+  {
+    "word": "Regierung",
+    "gender": "die",
+    "zh": "政府",
+    "en": "government [ˈɡʌvərnmənt]"
+  },
+  {
+    "word": "Rennen",
+    "gender": "das",
+    "zh": "比赛; 赛车",
+    "en": "race [reɪs]"
+  },
+  {
+    "word": "Rückseite",
+    "gender": "die",
+    "zh": "背面",
+    "en": "back side [bæk saɪd]"
+  },
+  {
+    "word": "Schlafanzug",
+    "gender": "der",
+    "zh": "睡衣",
+    "en": "pajamas [pəˈdʒɑːməz]"
+  },
+  {
+    "word": "Schnitt",
+    "gender": "der",
+    "zh": "切割; 切口; 平均分",
+    "en": "cut [kʌt]; average [ˈævərɪdʒ]"
+  },
+  {
+    "word": "Sekunde",
+    "gender": "die",
+    "zh": "秒",
+    "en": "second [ˈsekənd]"
+  },
+  {
+    "word": "Silvesterfeuerwerk",
+    "gender": "das",
+    "zh": "跨年夜烟花",
+    "en": "New Year Eve fireworks [nuː jɪr iːv ˈfaɪərwɜːrks]"
+  },
+  {
+    "word": "Technofan",
+    "gender": "der",
+    "zh": "电子音乐迷",
+    "en": "techno fan [ˈteknoʊ fæn]"
+  },
+  {
+    "word": "Uhrzeit",
+    "gender": "die",
+    "zh": "钟点; 时刻",
+    "en": "time of day [taɪm əv deɪ]"
+  },
+  {
+    "word": "Umweg",
+    "gender": "der",
+    "zh": "弯路; 绕道",
+    "en": "detour [ˈdiːtʊr]"
+  },
+  {
+    "word": "Wagen",
+    "gender": "der",
+    "zh": "车; 车厢",
+    "en": "car [kɑːr]; carriage [ˈkærɪdʒ]"
+  },
+  {
+    "word": "Wahl",
+    "gender": "die",
+    "zh": "选择; 选举",
+    "en": "choice [tʃɔɪs]; election [ɪˈlekʃn]"
+  },
+  {
+    "word": "Wahrzeichen",
+    "gender": "das",
+    "zh": "标志; 象征",
+    "en": "landmark [ˈlændmɑːrk]; symbol [ˈsɪmbl]"
+  },
+  {
+    "word": "Wartezeit",
+    "gender": "die",
+    "zh": "等待时间",
+    "en": "waiting time [ˈweɪtɪŋ taɪm]"
+  },
+  {
+    "word": "Weltkrieg",
+    "gender": "der",
+    "zh": "世界大战",
+    "en": "world war [wɜːrld wɔːr]"
+  },
+  {
+    "word": "Weltrekord",
+    "gender": "der",
+    "zh": "世界纪录",
+    "en": "world record [wɜːrld ˈrekərd]"
+  },
+  {
+    "word": "Wiederaufbau",
+    "gender": "der",
+    "zh": "重建",
+    "en": "reconstruction [ˌriːkənˈstrʌkʃn]"
+  },
+  {
+    "word": "Wissenschaftler",
+    "gender": "der",
+    "zh": "科学家",
+    "en": "scientist [ˈsaɪəntɪst]"
+  },
+  {
+    "word": "Zeit",
+    "gender": "die",
+    "zh": "时间",
+    "en": "time [taɪm]"
+  },
+  {
+    "word": "Zeitdruck",
+    "gender": "der",
+    "zh": "时间压力",
+    "en": "time pressure [taɪm ˈpreʃər]"
+  },
+  {
+    "word": "Zeitgefühl",
+    "gender": "das",
+    "zh": "时间感",
+    "en": "sense of time [sens əv taɪm]"
+  },
+  {
+    "word": "Zeitplan",
+    "gender": "der",
+    "zh": "时间表",
+    "en": "schedule [ˈskedʒuːl]"
+  },
+  {
+    "word": "Zeitpunkt",
+    "gender": "der",
+    "zh": "时间点",
+    "en": "point in time [pɔɪnt ɪn taɪm]"
+  },
+  {
+    "word": "Zettel",
+    "gender": "der",
+    "zh": "纸条",
+    "en": "note [noʊt]; slip of paper [slɪp əv ˈpeɪpər]"
+  },
+  {
+    "word": "Überfall",
+    "gender": "der",
+    "zh": "袭击; 抢劫",
+    "en": "attack [əˈtæk]; robbery [ˈrɑːbəri]"
+  }
+]

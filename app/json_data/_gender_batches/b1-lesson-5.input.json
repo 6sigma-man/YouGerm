@@ -1,0 +1,380 @@
+[
+  {
+    "word": "Abitur",
+    "gender": "das",
+    "zh": "高中毕业证书",
+    "en": "high school graduation certificate [haɪ skuːl ˌɡrædʒuˈeɪʃən sərˈtɪfɪkət]"
+  },
+  {
+    "word": "Alternative",
+    "gender": "die",
+    "zh": "选择;备选方案",
+    "en": "choice [tʃɔɪs]; option [ˈɑːpʃən]"
+  },
+  {
+    "word": "Arbeitsgemeinschaft",
+    "gender": "die",
+    "zh": "课外小组",
+    "en": "extracurricular group [ˌekstrəkəˈrɪkjələr ɡruːp]"
+  },
+  {
+    "word": "Ausbildungsmöglichkeit",
+    "gender": "die",
+    "zh": "培训机会",
+    "en": "training opportunity [ˈtreɪnɪŋ ˌɑːpərˈtuːnəti]"
+  },
+  {
+    "word": "Ausbildungsplatz",
+    "gender": "der",
+    "zh": "学徒岗位",
+    "en": "apprenticeship place [əˈprɛntɪsʃɪp pleɪs]"
+  },
+  {
+    "word": "Berufsschule",
+    "gender": "die",
+    "zh": "职业学校",
+    "en": "vocational school [voʊˈkeɪʃənəl skuːl]"
+  },
+  {
+    "word": "Boot",
+    "gender": "das",
+    "zh": "船",
+    "en": "boat [boʊt]"
+  },
+  {
+    "word": "Brennholz",
+    "gender": "das",
+    "zh": "木柴",
+    "en": "firewood [ˈfaɪərwʊd]"
+  },
+  {
+    "word": "Chemiebuch",
+    "gender": "das",
+    "zh": "化学书",
+    "en": "chemistry book [ˈkeməstri bʊk]"
+  },
+  {
+    "word": "Ethik",
+    "gender": "die",
+    "zh": "伦理学;道德",
+    "en": "ethics [ˈɛθɪks]; morality [məˈræləti]"
+  },
+  {
+    "word": "Fach",
+    "gender": "das",
+    "zh": "科目;专业",
+    "en": "subject [ˈsʌbdʒɪkt]; field [fiːld]"
+  },
+  {
+    "word": "Fachabitur",
+    "gender": "das",
+    "zh": "专业高中毕业证书",
+    "en": "specialized high school graduation certificate [ˈspeʃəlaɪzd haɪ skuːl ˌɡrædʒuˈeɪʃən sərˈtɪfɪkət]"
+  },
+  {
+    "word": "Fachoberschule",
+    "gender": "die",
+    "zh": "职业高中",
+    "en": "vocational high school [voʊˈkeɪʃənəl haɪ skuːl]"
+  },
+  {
+    "word": "Gesamtschule",
+    "gender": "die",
+    "zh": "综合中学",
+    "en": "comprehensive school [ˌkɑːmprɪˈhensɪv skuːl]"
+  },
+  {
+    "word": "Glühbirne",
+    "gender": "die",
+    "zh": "灯泡",
+    "en": "light bulb [laɪt bʌlb]"
+  },
+  {
+    "word": "Grundschule",
+    "gender": "die",
+    "zh": "小学",
+    "en": "primary school [ˈpraɪmeri skuːl]"
+  },
+  {
+    "word": "Grönland",
+    "gender": "das",
+    "zh": "格陵兰",
+    "en": "Greenland [ˈɡriːnlənd]"
+  },
+  {
+    "word": "Gymnasiast",
+    "gender": "der",
+    "zh": "文理中学学生",
+    "en": "grammar school student [ˈɡræmər skuːl ˈstuːdənt]"
+  },
+  {
+    "word": "Hauptschule",
+    "gender": "die",
+    "zh": "主体中学",
+    "en": "basic secondary school [ˈbeɪsɪk ˈsekənderi skuːl]"
+  },
+  {
+    "word": "Hauptschüler",
+    "gender": "der",
+    "zh": "主体中学学生",
+    "en": "basic secondary school student [ˈbeɪsɪk ˈsekənderi skuːl ˈstuːdənt]"
+  },
+  {
+    "word": "Hausmeister",
+    "gender": "der",
+    "zh": "房屋管理员",
+    "en": "caretaker [ˈkerteɪkər]"
+  },
+  {
+    "word": "Inuit",
+    "gender": "der",
+    "zh": "因纽特人",
+    "en": "Inuit [ˈɪnuɪt]"
+  },
+  {
+    "word": "Kajak",
+    "gender": "das",
+    "zh": "皮划艇",
+    "en": "kayak [ˈkaɪæk]"
+  },
+  {
+    "word": "Klassenarbeit",
+    "gender": "die",
+    "zh": "课堂测验;书面考试",
+    "en": "class test [klæs test]; written exam [ˈrɪtn̩ ɪɡˈzæm]"
+  },
+  {
+    "word": "Klassenraum",
+    "gender": "der",
+    "zh": "教室",
+    "en": "classroom [ˈklæsruːm]"
+  },
+  {
+    "word": "Konflikt",
+    "gender": "der",
+    "zh": "冲突",
+    "en": "conflict [ˈkɑːnflɪkt]"
+  },
+  {
+    "word": "Kopiergerät",
+    "gender": "das",
+    "zh": "复印机",
+    "en": "copier [ˈkɑːpiər]"
+  },
+  {
+    "word": "Königin",
+    "gender": "die",
+    "zh": "女王;王后",
+    "en": "queen regnant [kwiːn ˈreɡnənt]; queen consort [kwiːn ˈkɑːnsɔːrt]"
+  },
+  {
+    "word": "Lieblingslehrer",
+    "gender": "der",
+    "zh": "最喜爱的男老师",
+    "en": "favorite male teacher [ˈfeɪvərɪt ˈmeɪl ˈtiːtʃər]"
+  },
+  {
+    "word": "Lieblingslehrerin",
+    "gender": "die",
+    "zh": "最喜爱的女老师",
+    "en": "favorite female teacher [ˈfeɪvərɪt ˈfiːmeɪl ˈtiːtʃər]"
+  },
+  {
+    "word": "Mathematiklehrerin",
+    "gender": "die",
+    "zh": "女数学老师",
+    "en": "female math teacher [ˈfiːmeɪl mæθ ˈtiːtʃər]"
+  },
+  {
+    "word": "Musiklehrer",
+    "gender": "der",
+    "zh": "男音乐老师",
+    "en": "male music teacher [ˈmeɪl ˈmjuːzɪk ˈtiːtʃər]"
+  },
+  {
+    "word": "Musiklehrerin",
+    "gender": "die",
+    "zh": "女音乐老师",
+    "en": "female music teacher [ˈfiːmeɪl ˈmjuːzɪk ˈtiːtʃər]"
+  },
+  {
+    "word": "Note",
+    "gender": "die",
+    "zh": "分数;评语",
+    "en": "grade [ɡreɪd]; comment [ˈkɑːment]"
+  },
+  {
+    "word": "Ordnungsdienst",
+    "gender": "der",
+    "zh": "秩序值勤",
+    "en": "order service [ˈɔːrdər ˈsɜːrvɪs]"
+  },
+  {
+    "word": "Overheadprojektor",
+    "gender": "der",
+    "zh": "投影仪",
+    "en": "overhead projector [ˈoʊvərhed prəˈdʒektər]"
+  },
+  {
+    "word": "Pappe",
+    "gender": "die",
+    "zh": "硬纸板",
+    "en": "cardboard [ˈkɑːrdbɔːrd]"
+  },
+  {
+    "word": "Putzfrau",
+    "gender": "die",
+    "zh": "女清洁工",
+    "en": "cleaning woman [ˈkliːnɪŋ ˌwʊmən]"
+  },
+  {
+    "word": "Realschulabschluss",
+    "gender": "der",
+    "zh": "实科中学毕业证书",
+    "en": "intermediate school leaving certificate [ɪnˈtɜːrmidiət skuːl ˈliːvɪŋ sərˈtɪfɪkət]"
+  },
+  {
+    "word": "Realschule",
+    "gender": "die",
+    "zh": "实科中学",
+    "en": "intermediate secondary school [ɪnˈtɜːrmidiət ˈsekənderi skuːl]"
+  },
+  {
+    "word": "Realschüler",
+    "gender": "der",
+    "zh": "实科中学学生",
+    "en": "intermediate secondary school student [ɪnˈtɜːrmidiət ˈsekənderi skuːl ˈstuːdənt]"
+  },
+  {
+    "word": "Rechnen",
+    "gender": "das",
+    "zh": "计算",
+    "en": "arithmetic [əˈrɪθmətɪk]"
+  },
+  {
+    "word": "Religion",
+    "gender": "die",
+    "zh": "宗教",
+    "en": "religion [rɪˈlɪdʒən]"
+  },
+  {
+    "word": "Schlosser",
+    "gender": "der",
+    "zh": "锁匠",
+    "en": "locksmith [ˈlɑːksmɪθ]"
+  },
+  {
+    "word": "Schulabschluss",
+    "gender": "der",
+    "zh": "毕业证书",
+    "en": "school leaving certificate [skuːl ˈliːvɪŋ sərˈtɪfɪkət]"
+  },
+  {
+    "word": "Schuljahr",
+    "gender": "das",
+    "zh": "学年",
+    "en": "school year [skuːl jɪr]"
+  },
+  {
+    "word": "Schulsekretärin",
+    "gender": "die",
+    "zh": "学校女秘书",
+    "en": "female school secretary [ˈfiːmeɪl skuːl ˈsekrəteri]"
+  },
+  {
+    "word": "Schulsozialarbeiterin",
+    "gender": "die",
+    "zh": "学校女社会工作者",
+    "en": "female school social worker [ˈfiːmeɪl skuːl ˈsoʊʃəl ˈwɜːrkər]"
+  },
+  {
+    "word": "Schulsystem",
+    "gender": "das",
+    "zh": "学校制度",
+    "en": "school system [skuːl ˈsɪstəm]"
+  },
+  {
+    "word": "Schultag",
+    "gender": "der",
+    "zh": "上学日",
+    "en": "school day [skuːl deɪ]"
+  },
+  {
+    "word": "Schultüte",
+    "gender": "die",
+    "zh": "入学糖果袋",
+    "en": "school cone [skuːl koʊn]"
+  },
+  {
+    "word": "Schulzeit",
+    "gender": "die",
+    "zh": "学生时代",
+    "en": "school days [skuːl deɪz]"
+  },
+  {
+    "word": "Sozialarbeiterin",
+    "gender": "die",
+    "zh": "女社会工作者",
+    "en": "female social worker [ˈfiːmeɪl ˈsoʊʃəl ˈwɜːrkər]"
+  },
+  {
+    "word": "Sparschwein",
+    "gender": "das",
+    "zh": "储蓄罐",
+    "en": "piggy bank [ˈpɪɡi bæŋk]"
+  },
+  {
+    "word": "Stadtteilschule",
+    "gender": "die",
+    "zh": "城区中学",
+    "en": "district school [ˈdɪstrɪkt skuːl]"
+  },
+  {
+    "word": "Streitschlichter",
+    "gender": "der",
+    "zh": "调解员",
+    "en": "mediator [ˈmiːdieɪtər]"
+  },
+  {
+    "word": "Süßigkeit",
+    "gender": "die",
+    "zh": "糖果;甜食",
+    "en": "candy [ˈkændi]; sweet [swiːt]"
+  },
+  {
+    "word": "Vergangenheit",
+    "gender": "die",
+    "zh": "过去",
+    "en": "past [pæst]"
+  },
+  {
+    "word": "Wahlfach",
+    "gender": "das",
+    "zh": "选修课",
+    "en": "elective subject [ɪˈlɛktɪv ˈsʌbdʒɪkt]"
+  },
+  {
+    "word": "Wechsel",
+    "gender": "der",
+    "zh": "变化;更换",
+    "en": "change [tʃeɪndʒ]; switch [swɪtʃ]"
+  },
+  {
+    "word": "Werkunterricht",
+    "gender": "der",
+    "zh": "手工课",
+    "en": "craft class [kræft klæs]"
+  },
+  {
+    "word": "Wetterbericht",
+    "gender": "der",
+    "zh": "天气预报",
+    "en": "weather report [ˈweðər rɪˈpɔːrt]"
+  },
+  {
+    "word": "Zeugnis",
+    "gender": "das",
+    "zh": "成绩单;证书",
+    "en": "report card [rɪˈpɔːrt kɑːrd]; certificate [sərˈtɪfɪkət]"
+  }
+]
