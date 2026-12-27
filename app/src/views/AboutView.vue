@@ -130,6 +130,13 @@ const stats = [
 // 更新变动说明：新条目追加在最前（倒序），一次维护三语，无需改模板。
 const changelog: ChangeEntry[] = [
   {
+    date: "2026-12-27",
+    kind: "new",
+    zh: "发布 Windows 与 macOS 一键安装版：安装包内置最新合并词库 base.db 与 10046 个 16kHz 德语预渲染语音（安装后开箱即用），语音文件优先读取用户数据目录、并以前往随包只读资源作为兜底；Windows 版另内置离线语音合成运行库，macOS 版内置预渲染语音，新词可走系统语音。",
+    en: "Released one-click installers for Windows and macOS: both bundle the latest merged vocabulary base.db and 10,046 pre-rendered 16kHz German WAV voices (ready to use right after installation). Voice lookup prefers the writable user data directory with the bundled read-only resources as fallback; the Windows installer also includes the offline TTS runtime, while macOS relies on pre-rendered voices plus system speech for new words.",
+    de: "Ein-Klick-Installer für Windows und macOS veröffentlicht: Beide enthalten die aktuelle zusammengeführte Wortbasis base.db sowie 10.046 vorab gerenderte deutsche 16-kHz-WAV-Stimmen (direkt nach der Installation einsatzbereit). Stimmen werden bevorzugt aus dem beschreibbaren Benutzerdatenverzeichnis geladen, mit den mitgelieferten schreibgeschützten Ressourcen als Fallback; die Windows-Version enthält zusätzlich die Offline-TTS-Laufzeit, die macOS-Version nutzt vorab gerenderte Stimmen und für neue Wörter die Systemstimme.",
+  },
+  {
     date: "2026-12-25",
     kind: "fix",
     zh: "修复复数识别功能的取词与计数口径：该功能一律禁用跨表查询，避免形容词/特殊词及无复数名词进入复数题并被误用单数作答；场景卡片词数改为按有复数词形的名词（v_all_plural）统计，与底部本范围词数一致；复数词形解析改为只取分号/逗号前的首个并列词形（如 Strauß 的 die Strauße），同步校正本机并列写法并补回归测试。",

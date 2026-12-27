@@ -76,7 +76,7 @@ jobs:
         run: |
           tar -xzf app/src-tauri/${{ env.VOICE_ASSET }} -C app/src-tauri
           rm -f app/src-tauri/${{ env.VOICE_ASSET }}
-          rm -rf app/src-tauri/resources/voice_data/supertonic/bin
+          rm -f app/src-tauri/resources/voice_data/supertonic/bin/*.exe app/src-tauri/resources/voice_data/supertonic/bin/*.dll
           find app/src-tauri/resources/voice_data/voices/de/supertonic -type f | wc -l
       - name: Build DMG installer
         working-directory: app
