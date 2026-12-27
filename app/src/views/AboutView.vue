@@ -132,6 +132,13 @@ const changelog: ChangeEntry[] = [
   {
     date: "2026-12-27",
     kind: "new",
+    zh: "新增中英双语 README：按先英文后中文的顺序介绍全部功能、当前词库规模（9,565 条 / 9,507 个不同拼写，A1–B2 65 模块、40 主类 / 126 子场景）以及 Windows/macOS 一键安装包的下载与登录使用方式。",
+    en: "Added a bilingual README (English first, Chinese second) covering all features, the current vocabulary scope (9,565 entries / 9,507 distinct spellings, 65 A1–B2 modules, 40 main / 126 sub scenes), and how to download and start using the Windows/macOS one-click installers.",
+    de: "Zweisprachige README hinzugefügt (zuerst Englisch, dann Chinesisch): Übersicht über alle Funktionen, den aktuellen Wortschatzumfang (9.565 Einträge / 9.507 verschiedene Schreibweisen, 65 A1–B2-Module, 40 Haupt- / 126 Unter-Szenen) sowie Download und Einstieg für die Windows-/macOS-Ein-Klick-Installer.",
+  },
+  {
+    date: "2026-12-27",
+    kind: "new",
     zh: "发布 Windows 与 macOS 一键安装版：安装包内置最新合并词库 base.db 与 10046 个 16kHz 德语预渲染语音（安装后开箱即用），语音文件优先读取用户数据目录、并以前往随包只读资源作为兜底；Windows 版另内置离线语音合成运行库，macOS 版内置预渲染语音，新词可走系统语音。",
     en: "Released one-click installers for Windows and macOS: both bundle the latest merged vocabulary base.db and 10,046 pre-rendered 16kHz German WAV voices (ready to use right after installation). Voice lookup prefers the writable user data directory with the bundled read-only resources as fallback; the Windows installer also includes the offline TTS runtime, while macOS relies on pre-rendered voices plus system speech for new words.",
     de: "Ein-Klick-Installer für Windows und macOS veröffentlicht: Beide enthalten die aktuelle zusammengeführte Wortbasis base.db sowie 10.046 vorab gerenderte deutsche 16-kHz-WAV-Stimmen (direkt nach der Installation einsatzbereit). Stimmen werden bevorzugt aus dem beschreibbaren Benutzerdatenverzeichnis geladen, mit den mitgelieferten schreibgeschützten Ressourcen als Fallback; die Windows-Version enthält zusätzlich die Offline-TTS-Laufzeit, die macOS-Version nutzt vorab gerenderte Stimmen und für neue Wörter die Systemstimme.",
