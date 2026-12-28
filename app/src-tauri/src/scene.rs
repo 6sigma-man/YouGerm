@@ -21,7 +21,8 @@ const TAXONOMY_JSON: &str = include_str!("../../../scene_taxonomy.json");
 const CATEGORIES_JSON: &str = include_str!("../../../categories.json");
 /// 分类体系版本：更新场景定义后递增，启动时重算自动场景并清理旧兜底。
 /// v7→v8：补齐 57 个新词的精确归类，并启用 126 个子场景的低权重语义关键词层。
-const TAXONOMY_VERSION: i64 = 8;
+/// v8→v9：新增 8 个 C1 语义子场景，补齐 c1-word 16 组 2117 词的精确归类并强化关键词层。
+const TAXONOMY_VERSION: i64 = 9;
 
 #[derive(Debug, Deserialize)]
 struct Taxonomy {
@@ -739,7 +740,7 @@ pub fn migrate_taxonomy(conn: &Connection) -> Result<(), String> {
     conn.execute_batch("BEGIN").map_err(|e| format!("BEGIN_FAILED: {e}"))?;
     let out = (|| -> Result<(), String> {
         // v6→v7：旧数量场景手工归属先按词形迁到 3 个新子场景，避免后续清理误删。
-        // v7→v8：场景集合不变，新增精确词与关键词规则由 ensure_seed 写入；下方全量重算自动场景。
+        // v7→v8 / v8→v9：新增子场景、精确词与关键词规则由 ensure_seed 写入；下方全量重算自动场景。
         remap_legacy_quantity_sub(conn)?;
         // 清理已从 taxonomy 移除的场景（如细分后清空的父场景）在各类表中的残留。
         // 按当前 taxonomy 的有效 sub 集合做差集，保证不误伤手动场景与细分场景。
@@ -1448,5 +1449,33 @@ mod tests {
             scenes.iter().any(|s| s.sub_id == "actions_handling_g3"),
             "关键词层应把未收录的破坏/拆除类新词归入 actions_handling_g3，实际 {scenes:?}"
         );
+    }
+
+    #[test]
+    fn taxonomy_v9_covers_c1_modules_with_new_sub_scenes() {
+        let conn = test_conn();
+        let subs: i64 = conn.query_row("SELECT COUNT(*) FROM scene_sub", [], |r| r.get(0)).unwrap();
+        assert_eq!(subs, 134, "v9 应有 126 + 8 个 C1 子场景");
+        let exact: i64 = conn
+            .query_row("SELECT COUNT(*) FROM scene_rule WHERE score=100", [], |r| r.get(0))
+            .unwrap();
+        assert!(exact >= 12333, "v9 精确规则应覆盖 c1-word 16 组，实际 {exact}");
+        for (word, expected) in [
+            ("abbruch", "actions_handling_g3"),
+            ("artillerie", "law_politics_g6"),
+            ("kläger", "law_politics_g5"),
+            ("beerdigung", "social_community_g4"),
+            ("hepatitis", "body_health_life_g6"),
+            ("geometrie", "science_research_g2"),
+            ("auktion", "economy_finance_g6"),
+            ("jacht", "transport_travel_g4"),
+            ("granit", "nature_geography_g7"),
+        ] {
+            let scenes = classify_texts(&conn, &[word.into()]).unwrap();
+            assert!(
+                scenes.iter().any(|s| s.sub_id == expected),
+                "{word} 应归入 {expected}，实际 {scenes:?}"
+            );
+        }
     }
 }
