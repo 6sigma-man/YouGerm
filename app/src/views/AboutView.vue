@@ -130,6 +130,13 @@ const stats = [
 // 更新变动说明：新条目追加在最前（倒序），一次维护三语，无需改模板。
 const changelog: ChangeEntry[] = [
   {
+    date: "2026-12-28",
+    kind: "opt",
+    zh: "调整数据导入逻辑：JSON 批量导入单词时默认不再立即做语义场景匹配，只写入词表、不写场景关系，也不会因场景未命中而整批回滚；导入命令保留可选 autoMatch 参数（默认关），显式开启时仍按旧口径校验并一次性报告全部未匹配词。后续可在单词管理中手动指定场景或按需重新匹配。",
+    en: "Changed JSON import behavior: batch word imports no longer run semantic scene matching by default — words are written to the vocabulary tables without scene relations and are never rolled back for unmatched scenes. The import command keeps an optional autoMatch flag (off by default); when explicitly enabled, the previous all-or-nothing validation and full unmatched-word report still apply. Scenes can be assigned later in Word Management or matched on demand.",
+    de: "Importverhalten angepasst: Beim JSON-Stapelimport wird standardmäßig keine sofortige semantische Szenenzuordnung mehr ausgeführt — Wörter werden ohne Szenenbeziehungen in die Worttabellen geschrieben und nicht wegen fehlender Szenen zurückgerollt. Der Importbefehl behält den optionalen Parameter autoMatch (standardmäßig aus); bei expliziter Aktivierung gelten weiterhin die bisherige Alles-oder-Nichts-Prüfung und der vollständige Bericht nicht zugeordneter Wörter. Szenen lassen sich später in der Wortverwaltung manuell zuweisen oder bei Bedarf neu abgleichen.",
+  },
+  {
     date: "2026-12-27",
     kind: "opt",
     zh: "分类体系升级至 v8：为 57 个新增名词补齐精确场景规则（按语义归入现有 126 个子场景），并启用 126 个子场景的 921 条低权重语义关键词层（1 分，受 100 分精确词门控隔离，不影响既有词归类）；此后未收录新词可凭中英释义自动泛化匹配，不恢复「其他词」兜底。",

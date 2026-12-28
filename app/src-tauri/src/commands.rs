@@ -2924,6 +2924,7 @@ fn make_scene_issue(
 /// 管理员增量导入：按 feature 解析 → 跨库幂等校验 → 写 overlay 表；
 /// 无论成功/失败均写入一行 import_history（用户/时间/文件名/状态/三个计数）。
 /// `dedupe`：是否开启单词去重（默认开）；关闭时同拼写一律新增（overlay 已无唯一约束）。
+/// `auto_match`：导入后是否立即做语义场景匹配（默认关）；开启时仍沿用未匹配整批回滚口径。
 #[tauri::command]
 pub fn import_json(
     state: State<DbState>,
@@ -2932,9 +2933,11 @@ pub fn import_json(
     feature: Feature,
     file_name: String,
     dedupe: Option<bool>,
+    auto_match: Option<bool>,
     json: String,
 ) -> Result<ImportStats, String> {
     let dedupe = dedupe.unwrap_or(true);
+    let auto_match = auto_match.unwrap_or(false);
     let conn = state.conn.lock().map_err(|e| e.to_string())?;
     // 权限：仅管理员（非法调用不写历史）
     let is_admin: i64 = conn
@@ -2958,7 +2961,16 @@ pub fn import_json(
     let mut st = RunStats::default();
     // 阶段35 批次3：收集本次新导入词 (音频key, 德语词)，提交成功后交后台渲染队列
     let mut new_words: Vec<(String, String)> = Vec::new();
-    let outcome = run_import(&conn, &app, feature, &json, dedupe, &mut st, &mut new_words);
+    let outcome = run_import(
+        &conn,
+        &app,
+        feature,
+        &json,
+        dedupe,
+        auto_match,
+        &mut st,
+        &mut new_words,
+    );
     let (status, error_msg): (&str, Option<String>) = match &outcome {
         Ok(()) => ("success", None),
         Err(e) => ("failed", Some(e.clone())),
@@ -2998,10 +3010,11 @@ fn run_import(
     feature: Feature,
     json: &str,
     dedupe: bool,
+    auto_match: bool,
     st: &mut RunStats,
     new_words: &mut Vec<(String, String)>,
 ) -> Result<(), String> {
-    run_import_with(conn, feature, json, dedupe, st, new_words, |payload| {
+    run_import_with(conn, feature, json, dedupe, auto_match, st, new_words, |payload| {
         let _ = app.emit("import-progress", payload);
     })
 }
@@ -3012,6 +3025,7 @@ fn run_import_with<F>(
     feature: Feature,
     json: &str,
     dedupe: bool,
+    auto_match: bool,
     st: &mut RunStats,
     new_words: &mut Vec<(String, String)>,
     emit: F,
@@ -3089,20 +3103,25 @@ where
                     if dedupe {
                         seen.insert(gw.clone());
                     }
-                    match scene::auto_match(conn, "words", row_id) {
-                        Ok(()) => {
-                            new_words.push((format!("noun_{row_id}"), gw));
-                            st.inserted += 1;
+                    if auto_match {
+                        match scene::auto_match(conn, "words", row_id) {
+                            Ok(()) => {
+                                new_words.push((format!("noun_{row_id}"), gw));
+                                st.inserted += 1;
+                            }
+                            Err(e) if e.starts_with(NO_SCENE_MATCH_PREFIX) => {
+                                scene_issues.push(make_scene_issue(
+                                    i + 1, "words", &gw, &w.meaning_zh, &w.meaning_en, e,
+                                ));
+                            }
+                            Err(e) => {
+                                let _ = conn.execute_batch("ROLLBACK");
+                                return Err(format!("AUTO_SCENE_FAILED: {e}"));
+                            }
                         }
-                        Err(e) if e.starts_with(NO_SCENE_MATCH_PREFIX) => {
-                            scene_issues.push(make_scene_issue(
-                                i + 1, "words", &gw, &w.meaning_zh, &w.meaning_en, e,
-                            ));
-                        }
-                        Err(e) => {
-                            let _ = conn.execute_batch("ROLLBACK");
-                            return Err(format!("AUTO_SCENE_FAILED: {e}"));
-                        }
+                    } else {
+                        new_words.push((format!("noun_{row_id}"), gw));
+                        st.inserted += 1;
                     }
                 }
                 if i + 1 == st.total || (i + 1) % ((st.total / 20).max(1)) == 0 {
@@ -3134,20 +3153,25 @@ where
                 if dedupe {
                     seen.insert(gw.clone());
                 }
-                match scene::auto_match(conn, "verbs", row_id) {
-                    Ok(()) => {
-                        new_words.push((format!("verb_{row_id}"), gw));
-                        st.inserted += 1;
+                if auto_match {
+                    match scene::auto_match(conn, "verbs", row_id) {
+                        Ok(()) => {
+                            new_words.push((format!("verb_{row_id}"), gw));
+                            st.inserted += 1;
+                        }
+                        Err(e) if e.starts_with(NO_SCENE_MATCH_PREFIX) => {
+                            scene_issues.push(make_scene_issue(
+                                i + 1, "verbs", &gw, &w.meaning_zh, &w.meaning_en, e,
+                            ));
+                        }
+                        Err(e) => {
+                            let _ = conn.execute_batch("ROLLBACK");
+                            return Err(format!("AUTO_SCENE_FAILED: {e}"));
+                        }
                     }
-                    Err(e) if e.starts_with(NO_SCENE_MATCH_PREFIX) => {
-                        scene_issues.push(make_scene_issue(
-                            i + 1, "verbs", &gw, &w.meaning_zh, &w.meaning_en, e,
-                        ));
-                    }
-                    Err(e) => {
-                        let _ = conn.execute_batch("ROLLBACK");
-                        return Err(format!("AUTO_SCENE_FAILED: {e}"));
-                    }
+                } else {
+                    new_words.push((format!("verb_{row_id}"), gw));
+                    st.inserted += 1;
                 }
                 if i + 1 == st.total || (i + 1) % ((st.total / 20).max(1)) == 0 {
                     step_emit(i + 1, st.total);
@@ -3175,20 +3199,25 @@ where
                 if dedupe {
                     seen.insert(gw.clone());
                 }
-                match scene::auto_match(conn, "adjectives", row_id) {
-                    Ok(()) => {
-                        new_words.push((format!("adjective_{row_id}"), gw));
-                        st.inserted += 1;
+                if auto_match {
+                    match scene::auto_match(conn, "adjectives", row_id) {
+                        Ok(()) => {
+                            new_words.push((format!("adjective_{row_id}"), gw));
+                            st.inserted += 1;
+                        }
+                        Err(e) if e.starts_with(NO_SCENE_MATCH_PREFIX) => {
+                            scene_issues.push(make_scene_issue(
+                                i + 1, "adjectives", &gw, &w.meaning_zh, &w.meaning_en, e,
+                            ));
+                        }
+                        Err(e) => {
+                            let _ = conn.execute_batch("ROLLBACK");
+                            return Err(format!("AUTO_SCENE_FAILED: {e}"));
+                        }
                     }
-                    Err(e) if e.starts_with(NO_SCENE_MATCH_PREFIX) => {
-                        scene_issues.push(make_scene_issue(
-                            i + 1, "adjectives", &gw, &w.meaning_zh, &w.meaning_en, e,
-                        ));
-                    }
-                    Err(e) => {
-                        let _ = conn.execute_batch("ROLLBACK");
-                        return Err(format!("AUTO_SCENE_FAILED: {e}"));
-                    }
+                } else {
+                    new_words.push((format!("adjective_{row_id}"), gw));
+                    st.inserted += 1;
                 }
                 if i + 1 == st.total || (i + 1) % ((st.total / 20).max(1)) == 0 {
                     step_emit(i + 1, st.total);
@@ -3218,20 +3247,25 @@ where
                 if dedupe {
                     seen.insert(gw.clone());
                 }
-                match scene::auto_match(conn, "special_words", row_id) {
-                    Ok(()) => {
-                        new_words.push((format!("special_{row_id}"), gw));
-                        st.inserted += 1;
+                if auto_match {
+                    match scene::auto_match(conn, "special_words", row_id) {
+                        Ok(()) => {
+                            new_words.push((format!("special_{row_id}"), gw));
+                            st.inserted += 1;
+                        }
+                        Err(e) if e.starts_with(NO_SCENE_MATCH_PREFIX) => {
+                            scene_issues.push(make_scene_issue(
+                                i + 1, "special_words", &gw, &w.meaning_zh, &w.meaning_en, e,
+                            ));
+                        }
+                        Err(e) => {
+                            let _ = conn.execute_batch("ROLLBACK");
+                            return Err(format!("AUTO_SCENE_FAILED: {e}"));
+                        }
                     }
-                    Err(e) if e.starts_with(NO_SCENE_MATCH_PREFIX) => {
-                        scene_issues.push(make_scene_issue(
-                            i + 1, "special_words", &gw, &w.meaning_zh, &w.meaning_en, e,
-                        ));
-                    }
-                    Err(e) => {
-                        let _ = conn.execute_batch("ROLLBACK");
-                        return Err(format!("AUTO_SCENE_FAILED: {e}"));
-                    }
+                } else {
+                    new_words.push((format!("special_{row_id}"), gw));
+                    st.inserted += 1;
                 }
                 if i + 1 == st.total || (i + 1) % ((st.total / 20).max(1)) == 0 {
                     step_emit(i + 1, st.total);
@@ -3239,8 +3273,8 @@ where
             }
         }
     }
-    if !scene_issues.is_empty() {
-        // 全有或全无：所有未匹配词一次性报告，但本批写入一个都不保留。
+    if auto_match && !scene_issues.is_empty() {
+        // 仅在显式开启 auto_match 时执行：全有或全无，所有未匹配词一次性报告，本批一个都不保留。
         let _ = conn.execute_batch("ROLLBACK");
         st.skipped += scene_issues.len();
         st.inserted = 0;
@@ -5377,7 +5411,7 @@ mod tests {
         ]"#;
         let mut st = RunStats::default();
         let mut new_words = Vec::new();
-        let err = run_import_with(&conn, Feature::Noun, json, true, &mut st, &mut new_words, |_| {})
+        let err = run_import_with(&conn, Feature::Noun, json, true, true, &mut st, &mut new_words, |_| {})
             .unwrap_err();
         assert!(err.starts_with(NO_SCENE_MATCH_PREFIX), "错误应以固定错误码开头: {err}");
         let payload = err.strip_prefix(NO_SCENE_MATCH_PREFIX).unwrap();
@@ -5414,6 +5448,40 @@ mod tests {
             )
             .unwrap();
         assert_eq!(left, 0, "任一词未匹配时整批不得落库");
+    }
+
+    /// 默认导入不做语义场景匹配：无语义命中的词也能正常入库，且不写 word_scene / word_relation。
+    #[test]
+    fn import_default_skips_scene_matching() {
+        let conn = crate::db::tests::setup_layered_db();
+        let json = r#"[
+            {"german_word":"ZzqUnmatchedA","gender":"der","meaning_zh":"qzxvqzxv","meaning_en":"qzxvqzxv"},
+            {"german_word":"ZzqUnmatchedB","gender":"die","meaning_zh":"qzxvqzxy","meaning_en":"qzxvqzxy"}
+        ]"#;
+        let mut st = RunStats::default();
+        let mut new_words = Vec::new();
+        run_import_with(&conn, Feature::Noun, json, true, false, &mut st, &mut new_words, |_| {})
+            .unwrap();
+        assert_eq!(st.total, 2);
+        assert_eq!(st.inserted, 2, "默认不因场景未命中而回滚");
+        assert_eq!(st.skipped, 0);
+        let left: i64 = conn
+            .query_row(
+                "SELECT COUNT(*) FROM main.words WHERE german_word LIKE 'ZzqUnmatched%'",
+                [],
+                |r| r.get(0),
+            )
+            .unwrap();
+        assert_eq!(left, 2);
+        let scenes: i64 = conn
+            .query_row(
+                "SELECT COUNT(*) FROM main.word_scene ws JOIN main.words w ON w.id = ws.row_id \
+                 WHERE ws.table_name='words' AND w.german_word LIKE 'ZzqUnmatched%'",
+                [],
+                |r| r.get(0),
+            )
+            .unwrap();
+        assert_eq!(scenes, 0, "默认导入不得自动写入场景关系");
     }
 
     #[test]

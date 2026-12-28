@@ -166,6 +166,7 @@ async function onFile(ev: Event) {
       feature: target.value,
       fileName: file.name,
       dedupe: dedupe.value,
+      autoMatch: false,
       json: text,
     });
     showResult(stats.value);
