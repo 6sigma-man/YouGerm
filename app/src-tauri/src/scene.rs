@@ -20,7 +20,8 @@ use crate::models::{
 const TAXONOMY_JSON: &str = include_str!("../../../scene_taxonomy.json");
 const CATEGORIES_JSON: &str = include_str!("../../../categories.json");
 /// 分类体系版本：更新场景定义后递增，启动时重算自动场景并清理旧兜底。
-const TAXONOMY_VERSION: i64 = 7;
+/// v7→v8：补齐 57 个新词的精确归类，并启用 126 个子场景的低权重语义关键词层。
+const TAXONOMY_VERSION: i64 = 8;
 
 #[derive(Debug, Deserialize)]
 struct Taxonomy {
@@ -738,6 +739,7 @@ pub fn migrate_taxonomy(conn: &Connection) -> Result<(), String> {
     conn.execute_batch("BEGIN").map_err(|e| format!("BEGIN_FAILED: {e}"))?;
     let out = (|| -> Result<(), String> {
         // v6→v7：旧数量场景手工归属先按词形迁到 3 个新子场景，避免后续清理误删。
+        // v7→v8：场景集合不变，新增精确词与关键词规则由 ensure_seed 写入；下方全量重算自动场景。
         remap_legacy_quantity_sub(conn)?;
         // 清理已从 taxonomy 移除的场景（如细分后清空的父场景）在各类表中的残留。
         // 按当前 taxonomy 的有效 sub 集合做差集，保证不误伤手动场景与细分场景。
@@ -1391,5 +1393,60 @@ mod tests {
         let result = classify_texts(&conn, &["zzzzzzzzzz".into(), "yyyyyyyyyy".into()]);
         assert!(result.is_err(), "无语义命中的词必须报错，不允许创建兜底场景");
         assert!(result.unwrap_err().starts_with("NO_SCENE_MATCH"));
+    }
+
+    #[test]
+    fn taxonomy_v8_covers_new_batch_and_semantic_keyword_layer() {
+        let conn = test_conn();
+        let exact: i64 = conn
+            .query_row("SELECT COUNT(*) FROM scene_rule WHERE score=100", [], |r| r.get(0))
+            .unwrap();
+        assert!(exact >= 9668, "v8 精确场景规则应覆盖新增词，实际 {exact}");
+        let keywords: i64 = conn
+            .query_row(
+                "SELECT COUNT(*) FROM scene_rule WHERE kind='keyword' AND score=1",
+                [],
+                |r| r.get(0),
+            )
+            .unwrap();
+        assert!(keywords >= 900, "v8 应写入低权重语义关键词层，实际 {keywords}");
+
+        // 本批 57 个新词全部具备精确归类（按其德语原形归一化）
+        for word in [
+            "abbruch", "abdruck", "abendmahl", "abfindung", "abgang", "abhandlung",
+            "ablösung", "abneigung", "abrechnung", "abreibung", "abriegelung", "abruf",
+            "abschaum", "absprung", "absturz", "abtei", "abteil", "abtreibung",
+            "abzweigung", "adlige", "admiral", "adoption", "affengeräusch", "agenda",
+            "ahn", "alarmstufe", "algorithmus", "alleingang", "allerletzte",
+            "allgemeinheit", "allianz", "alptraum", "ambition", "analytiker", "anbau",
+            "anblick", "anflug", "angelegenheit", "angesicht", "anhieb", "animation",
+            "ankündigung", "anlauf", "anleihe", "anmerkung", "anomalie", "anordnung",
+            "ansammlung", "anschein", "anschlag", "anspannung", "anspielung", "anstalt",
+            "anstellung", "anstiftung", "anstoß", "anweisung",
+        ] {
+            let n: i64 = conn
+                .query_row(
+                    "SELECT COUNT(*) FROM scene_rule WHERE match_text=?1 AND score=100",
+                    params![word],
+                    |r| r.get(0),
+                )
+                .unwrap();
+            assert!(n > 0, "新词缺少精确场景规则: {word}");
+        }
+
+        // 未收录的新词由低权重关键词层泛化归类（不恢复「其他词」兜底）
+        let scenes = classify_texts(
+            &conn,
+            &[
+                "zerstörung".into(),
+                "破坏;损毁".into(),
+                "destruction; demolition".into(),
+            ],
+        )
+        .unwrap();
+        assert!(
+            scenes.iter().any(|s| s.sub_id == "actions_handling_g3"),
+            "关键词层应把未收录的破坏/拆除类新词归入 actions_handling_g3，实际 {scenes:?}"
+        );
     }
 }

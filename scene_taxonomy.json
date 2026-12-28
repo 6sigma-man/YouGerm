@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "description": "Semantic reclassification: 40 themes, sub-scenes grouped by word meaning.",
+  "version": 8,
+  "description": "Semantic reclassification v8: 40 themes, 126 sub-scenes, exact-word rules plus low-weight semantic keyword layer.",
   "mains": [
     {
       "id": "people_family",
@@ -13,8 +13,20 @@
           "zh": "亲属称谓与家庭婚姻关系",
           "en": "Kinship, Marriage and Family Relations",
           "de": "Verwandtschaft, Ehe und Familienbeziehungen",
-          "keywords": [],
+          "keywords": [
+            "ancestor",
+            "kinship",
+            "marriage",
+            "亲属称谓",
+            "先辈",
+            "家庭婚姻关系",
+            "收养",
+            "祖先",
+            "采纳"
+          ],
           "exact_words": [
+            "adoption",
+            "ahn",
             "alleinernährer",
             "alleinerziehende",
             "angehörige",
@@ -112,7 +124,13 @@
           "zh": "国籍地域与居民访客身份",
           "en": "Nationality, Region, Residents and Visitors",
           "de": "Nationalität, Region, Bewohner und Besucher",
-          "keywords": [],
+          "keywords": [
+            "nationality",
+            "residents",
+            "visitors",
+            "国籍地域",
+            "居民访客身份"
+          ],
           "exact_words": [
             "ausländer",
             "auswanderer",
@@ -170,9 +188,20 @@
           "zh": "年龄阶段与社会人物类型",
           "en": "Age Stages and Social Person Types",
           "de": "Lebensalter und soziale Persönlichkeitstypen",
-          "keywords": [],
+          "keywords": [
+            "noblewoman",
+            "stages",
+            "女贵族",
+            "年龄阶段",
+            "最后一人",
+            "最末者",
+            "社会人物类型",
+            "贵族"
+          ],
           "exact_words": [
+            "adlige",
             "aleksandra",
+            "allerletzte",
             "ausgezeichnete",
             "außenseiter",
             "baby",
@@ -281,8 +310,16 @@
           "zh": "职业概念与职场通用身份",
           "en": "Career Concepts and General Workplace Identities",
           "de": "Berufskonzepte und allgemeine Arbeitsplatzidentitäten",
-          "keywords": [],
+          "keywords": [
+            "career",
+            "identities",
+            "workplace",
+            "海军上将",
+            "职业概念",
+            "职场通用身份"
+          ],
           "exact_words": [
+            "admiral",
             "angestellte",
             "angestellter",
             "arbeitgeber",
@@ -370,7 +407,13 @@
           "zh": "医疗护理与教育咨询社工",
           "en": "Healthcare, Education and Social Counseling",
           "de": "Gesundheitswesen, Bildung und soziale Beratung",
-          "keywords": [],
+          "keywords": [
+            "counseling",
+            "education",
+            "healthcare",
+            "医疗护理",
+            "教育咨询社工"
+          ],
           "exact_words": [
             "akademiker",
             "altenpfleger",
@@ -420,7 +463,14 @@
           "zh": "工农技术手艺与交通运输",
           "en": "Agriculture, Technical Trades and Transportation",
           "de": "Landwirtschaft, technische Berufe und Verkehr",
-          "keywords": [],
+          "keywords": [
+            "agriculture",
+            "technical",
+            "trades",
+            "transportation",
+            "交通运输",
+            "工农技术手艺"
+          ],
           "exact_words": [
             "arbeiter",
             "architekt",
@@ -497,11 +547,20 @@
           "zh": "商业服务与文化传媒",
           "en": "Business Services, Culture and Media",
           "de": "Dienstleistungen, Kultur und Medien",
-          "keywords": [],
+          "keywords": [
+            "analyst",
+            "media",
+            "services",
+            "分析员",
+            "分析师",
+            "商业服务",
+            "文化传媒"
+          ],
           "exact_words": [
             "abwart",
             "abwartin",
             "agentin",
+            "analytiker",
             "animateure",
             "animateuren",
             "anwalt",
@@ -601,7 +660,13 @@
           "zh": "师生与教育工作者",
           "en": "Teachers, Students and Educators",
           "de": "Lehrkräfte, Studenten und Erzieher",
-          "keywords": [],
+          "keywords": [
+            "educators",
+            "students",
+            "teachers",
+            "师生",
+            "教育工作者"
+          ],
           "exact_words": [
             "asta",
             "ausgebildet",
@@ -659,7 +724,13 @@
           "zh": "学校机构与教学设施",
           "en": "Schools and Educational Facilities",
           "de": "Schulen und Bildungseinrichtungen",
-          "keywords": [],
+          "keywords": [
+            "educational",
+            "facilities",
+            "schools",
+            "学校机构",
+            "教学设施"
+          ],
           "exact_words": [
             "akademie",
             "allgemeinbildend",
@@ -734,7 +805,11 @@
           "zh": "课程与学习活动",
           "en": "Courses and Learning Activities",
           "de": "Kurse und Lernaktivitäten",
-          "keywords": [],
+          "keywords": [
+            "courses",
+            "learning",
+            "学习活动"
+          ],
           "exact_words": [
             "analphabetismus",
             "anglistik",
@@ -836,8 +911,18 @@
           "zh": "考试考核与学位证书",
           "en": "Exams, Degrees and Certificates",
           "de": "Prüfungen, Abschlüsse und Zeugnisse",
-          "keywords": [],
+          "keywords": [
+            "certificates",
+            "degrees",
+            "exams",
+            "treatise",
+            "专题论述",
+            "学位证书",
+            "考试考核",
+            "论文"
+          ],
           "exact_words": [
+            "abhandlung",
             "abitur",
             "abschluss",
             "abschlussprüfung",
@@ -917,10 +1002,30 @@
           "zh": "职场人事与组织运作",
           "en": "HR and Workplace Organization",
           "de": "Personalwesen und Arbeitsorganisation",
-          "keywords": [],
+          "keywords": [
+            "compartment",
+            "employment",
+            "order",
+            "organization",
+            "workplace",
+            "任职",
+            "包厢",
+            "命令",
+            "安排",
+            "组织运作",
+            "职位",
+            "职场人事",
+            "规定",
+            "部门",
+            "隔间",
+            "雇佣"
+          ],
           "exact_words": [
+            "abteil",
             "abteilung",
+            "anordnung",
             "anstellen",
+            "anstellung",
             "anwerben",
             "anwesenheitszeit",
             "arbeit",
@@ -994,16 +1099,40 @@
           "zh": "办公行政与文书会务",
           "en": "Office Administration, Documents and Meetings",
           "de": "Büroverwaltung, Dokumente und Besprechungen",
-          "keywords": [],
+          "keywords": [
+            "administration",
+            "affair",
+            "annotation",
+            "documents",
+            "instruction",
+            "meetings",
+            "事务",
+            "事情",
+            "关切",
+            "办公行政",
+            "备注",
+            "指令",
+            "指示",
+            "文书会务",
+            "日程表",
+            "注释",
+            "议程",
+            "评语",
+            "说明"
+          ],
           "exact_words": [
+            "agenda",
             "agentur",
             "akte",
             "amt",
             "amtlich",
             "anforderung",
+            "angelegenheit",
             "anhang",
             "anleitung",
+            "anmerkung",
             "antrag",
+            "anweisung",
             "arbeitsanweisung",
             "arbeitsunterlage",
             "ausarbeiten",
@@ -1080,10 +1209,29 @@
           "zh": "货币金融与银行支付",
           "en": "Currency, Banking and Payments",
           "de": "Währung, Bankwesen und Zahlungsverkehr",
-          "keywords": [],
+          "keywords": [
+            "banking",
+            "currency",
+            "payments",
+            "replacement",
+            "settlement",
+            "借款",
+            "债券",
+            "替换",
+            "清偿",
+            "清算",
+            "结算",
+            "解除",
+            "账单",
+            "货币金融",
+            "银行支付"
+          ],
           "exact_words": [
+            "ablösung",
+            "abrechnung",
             "abwerten",
             "angelegt",
+            "anleihe",
             "aufwerten",
             "ausgeben",
             "auszahlen",
@@ -1177,7 +1325,12 @@
           "zh": "企业经营与产业组织",
           "en": "Business Operations and Industry",
           "de": "Unternehmensführung und Industrie",
-          "keywords": [],
+          "keywords": [
+            "industry",
+            "operations",
+            "产业组织",
+            "企业经营"
+          ],
           "exact_words": [
             "aktiengesellschaft",
             "autobauer",
@@ -1270,7 +1423,13 @@
           "zh": "消费市场与零售营销",
           "en": "Consumer Market and Retail Marketing",
           "de": "Konsummarkt und Einzelhandelsmarketing",
-          "keywords": [],
+          "keywords": [
+            "consumer",
+            "market",
+            "retail",
+            "消费市场",
+            "零售营销"
+          ],
           "exact_words": [
             "abnehmer",
             "abonnement",
@@ -1374,7 +1533,13 @@
           "zh": "贸易流通与进出口",
           "en": "Trade, Distribution and Imports/Exports",
           "de": "Handel, Distribution und Import/Export",
-          "keywords": [],
+          "keywords": [
+            "distribution",
+            "exports",
+            "imports",
+            "贸易流通",
+            "进出口"
+          ],
           "exact_words": [
             "anbieter",
             "aussteller",
@@ -1428,9 +1593,23 @@
           "zh": "就业收入与财税社保",
           "en": "Employment, Income and Social Finance",
           "de": "Beschäftigung, Einkommen und Sozialfinanzen",
-          "keywords": [],
+          "keywords": [
+            "employment",
+            "finance",
+            "income",
+            "severance",
+            "任职",
+            "就业收入",
+            "职位",
+            "财税社保",
+            "赔偿金",
+            "遣散费",
+            "雇佣"
+          ],
           "exact_words": [
+            "abfindung",
             "abgabenfrei",
+            "anstellung",
             "arbeitskraft",
             "arbeitslohn",
             "arbeitslosigkeit",
@@ -1519,9 +1698,26 @@
           "zh": "国家政体与政府机构",
           "en": "State Systems and Government Institutions",
           "de": "Staatssysteme und Regierungsinstitutionen",
-          "keywords": [],
+          "keywords": [
+            "alliance",
+            "government",
+            "institutions",
+            "noblewoman",
+            "同盟",
+            "国家政体",
+            "女贵族",
+            "收容所",
+            "政府机构",
+            "机构",
+            "联盟",
+            "设施",
+            "贵族"
+          ],
           "exact_words": [
+            "adlige",
+            "allianz",
             "amtsinhaberin",
+            "anstalt",
             "aristokratie",
             "auslandsamt",
             "ausschuss",
@@ -1608,11 +1804,22 @@
           "zh": "民主选举与政治社会",
           "en": "Democracy, Elections and Political Society",
           "de": "Demokratie, Wahlen und politische Gesellschaft",
-          "keywords": [],
+          "keywords": [
+            "alliance",
+            "democracy",
+            "elections",
+            "political",
+            "society",
+            "同盟",
+            "政治社会",
+            "民主选举",
+            "联盟"
+          ],
           "exact_words": [
             "abgeordnete",
             "abstimmen",
             "abstimmung",
+            "allianz",
             "amtszeit",
             "asyl",
             "atomdebatte",
@@ -1685,8 +1892,22 @@
           "zh": "法律法规与司法程序",
           "en": "Laws, Regulations and Judicial Procedure",
           "de": "Gesetze, Vorschriften und Justizverfahren",
-          "keywords": [],
+          "keywords": [
+            "judicial",
+            "order",
+            "procedure",
+            "regulations",
+            "司法程序",
+            "命令",
+            "安排",
+            "收养",
+            "法律法规",
+            "规定",
+            "采纳"
+          ],
           "exact_words": [
+            "adoption",
+            "anordnung",
             "anspruch",
             "arbeitserlaubnis",
             "bann",
@@ -1757,16 +1978,45 @@
           "zh": "犯罪执法与军事冲突",
           "en": "Crime, Law Enforcement and Military Conflict",
           "de": "Verbrechen, Strafverfolgung und militärischer Konflikt",
-          "keywords": [],
+          "keywords": [
+            "alert",
+            "attack",
+            "blockade",
+            "conflict",
+            "crime",
+            "enforcement",
+            "instigation",
+            "level",
+            "military",
+            "估算",
+            "军事冲突",
+            "告示牌",
+            "唆使",
+            "封锁",
+            "封闭",
+            "撞击",
+            "教唆",
+            "海军上将",
+            "煽动",
+            "犯罪执法",
+            "袭击",
+            "警戒级别",
+            "警报等级"
+          ],
           "exact_words": [
+            "abriegelung",
             "abschieben",
             "abschotten",
             "absperren",
             "absperrung",
             "abzug",
+            "admiral",
             "alarm",
             "alarmieren",
+            "alarmstufe",
             "angriff",
+            "anschlag",
+            "anstiftung",
             "attackieren",
             "ausrauben",
             "balkankrieg",
@@ -1868,10 +2118,24 @@
           "zh": "节庆假日与习俗礼仪",
           "en": "Festivals, Holidays, Customs and Etiquette",
           "de": "Feste, Feiertage, Bräuche und Etikette",
-          "keywords": [],
+          "keywords": [
+            "abbey",
+            "communion",
+            "customs",
+            "etiquette",
+            "festivals",
+            "holidays",
+            "习俗礼仪",
+            "修道院",
+            "圣餐",
+            "晚餐",
+            "节庆假日"
+          ],
           "exact_words": [
+            "abendmahl",
             "abschied",
             "abschiedsszene",
+            "abtei",
             "advent",
             "adventskranz",
             "beerdigen",
@@ -1970,8 +2234,26 @@
           "zh": "社群组织与团体成员",
           "en": "Communities, Clubs, Associations and Members",
           "de": "Gemeinschaften, Vereine, Verbände und Mitglieder",
-          "keywords": [],
+          "keywords": [
+            "accumulation",
+            "associations",
+            "clubs",
+            "communities",
+            "general",
+            "members",
+            "public",
+            "一般性",
+            "人群",
+            "公众",
+            "团体成员",
+            "堆积",
+            "大众",
+            "社群组织",
+            "聚集"
+          ],
           "exact_words": [
+            "allgemeinheit",
+            "ansammlung",
             "apfelfans",
             "autofans",
             "club",
@@ -2023,7 +2305,12 @@
           "zh": "人口家庭与人际关系",
           "en": "Population, Family and Interpersonal Relations",
           "de": "Bevölkerung, Familie und zwischenmenschliche Beziehungen",
-          "keywords": [],
+          "keywords": [
+            "interpersonal",
+            "population",
+            "人口家庭",
+            "人际关系"
+          ],
           "exact_words": [
             "alltag",
             "alltagsszene",
@@ -2090,7 +2377,13 @@
           "zh": "果蔬食材与饮食营养",
           "en": "Fruits, Vegetables & Food Nutrition",
           "de": "Obst, Gemüse und Ernährung",
-          "keywords": [],
+          "keywords": [
+            "fruits",
+            "nutrition",
+            "vegetables",
+            "果蔬食材",
+            "饮食营养"
+          ],
           "exact_words": [
             "ananas",
             "apfel",
@@ -2189,7 +2482,12 @@
           "zh": "咖啡茶饮与酒水",
           "en": "Coffee, Tea & Drinks",
           "de": "Kaffee, Tee und Getränke",
-          "keywords": [],
+          "keywords": [
+            "coffee",
+            "drinks",
+            "咖啡茶饮",
+            "酒水"
+          ],
           "exact_words": [
             "alkohol",
             "alkoholfrei",
@@ -2252,7 +2550,14 @@
           "zh": "面包糕点甜食与乳品",
           "en": "Bread, Pastries, Sweets & Dairy",
           "de": "Brot, Gebäck, Süßes und Milchprodukte",
-          "keywords": [],
+          "keywords": [
+            "bread",
+            "dairy",
+            "pastries",
+            "sweets",
+            "乳品",
+            "面包糕点甜食"
+          ],
           "exact_words": [
             "apfelkuchen",
             "apfelstrudel",
@@ -2356,7 +2661,12 @@
           "zh": "肉鱼荤菜与酱汁",
           "en": "Meat, Fish & Savory Dishes",
           "de": "Fleisch, Fisch und herzhafte Gerichte",
-          "keywords": [],
+          "keywords": [
+            "dishes",
+            "savory",
+            "肉鱼荤菜",
+            "酱汁"
+          ],
           "exact_words": [
             "auflauf",
             "backen",
@@ -2455,9 +2765,20 @@
           "zh": "餐饮场所与烹饪饮食",
           "en": "Dining Venues, Meals & Cooking",
           "de": "Gaststätten, Mahlzeiten und Kochen",
-          "keywords": [],
+          "keywords": [
+            "communion",
+            "cooking",
+            "dining",
+            "meals",
+            "venues",
+            "圣餐",
+            "晚餐",
+            "烹饪饮食",
+            "餐饮场所"
+          ],
           "exact_words": [
             "abendessen",
+            "abendmahl",
             "anbraten",
             "arbeitessen",
             "aufessen",
@@ -2564,8 +2885,17 @@
           "zh": "身体结构与生理机能",
           "en": "Body Structure and Physiological Functions",
           "de": "Körperbau und Körperfunktionen",
-          "keywords": [],
+          "keywords": [
+            "functions",
+            "physiological",
+            "structure",
+            "生理机能",
+            "身体结构",
+            "面前",
+            "面容"
+          ],
           "exact_words": [
+            "angesicht",
             "armlänge",
             "atem",
             "atmen",
@@ -2666,10 +2996,19 @@
           "zh": "睡眠休息与日常起居",
           "en": "Sleep, Rest and Daily Routine",
           "de": "Schlaf, Ruhe und Tagesablauf",
-          "keywords": [],
+          "keywords": [
+            "daily",
+            "nightmare",
+            "routine",
+            "sleep",
+            "噩梦",
+            "日常起居",
+            "睡眠休息"
+          ],
           "exact_words": [
             "abtrocknen",
             "albtraum",
+            "alptraum",
             "aufwachen",
             "ausgeruht",
             "ausruhen",
@@ -2715,7 +3054,13 @@
           "zh": "疾病症状与身心损伤",
           "en": "Diseases, Symptoms and Mind-Body Impairments",
           "de": "Krankheiten, Symptome und Beeinträchtigungen",
-          "keywords": [],
+          "keywords": [
+            "diseases",
+            "impairments",
+            "symptoms",
+            "疾病症状",
+            "身心损伤"
+          ],
           "exact_words": [
             "akut",
             "allergie",
@@ -2817,8 +3162,18 @@
           "zh": "医疗诊治与护理服务",
           "en": "Medical Diagnosis, Treatment and Care",
           "de": "Medizinische Diagnostik, Behandlung und Pflege",
-          "keywords": [],
+          "keywords": [
+            "abortion",
+            "diagnosis",
+            "medical",
+            "treatment",
+            "人工流产",
+            "医疗诊治",
+            "堕胎",
+            "护理服务"
+          ],
           "exact_words": [
+            "abtreibung",
             "ambulant",
             "ambulante",
             "ambulanten",
@@ -2899,7 +3254,13 @@
           "zh": "生命历程与身心健康",
           "en": "Life Course and Physical-Mental Health",
           "de": "Lebensverlauf und körperlich-seelische Gesundheit",
-          "keywords": [],
+          "keywords": [
+            "health",
+            "mental",
+            "physical",
+            "生命历程",
+            "身心健康"
+          ],
           "exact_words": [
             "absterben",
             "alkoholismus",
@@ -3001,7 +3362,13 @@
           "zh": "服装鞋帽与穿戴",
           "en": "Clothing, Footwear and Wearing",
           "de": "Kleidung, Schuhe und Tragen",
-          "keywords": [],
+          "keywords": [
+            "clothing",
+            "footwear",
+            "wearing",
+            "服装鞋帽",
+            "穿戴"
+          ],
           "exact_words": [
             "anhaben",
             "anprobe",
@@ -3078,7 +3445,13 @@
           "zh": "个人护理与随身配件",
           "en": "Personal Care and Portable Accessories",
           "de": "Körperpflege und tragbare Accessoires",
-          "keywords": [],
+          "keywords": [
+            "accessories",
+            "personal",
+            "portable",
+            "个人护理",
+            "随身配件"
+          ],
           "exact_words": [
             "accessoire",
             "badeschaum",
@@ -3135,7 +3508,13 @@
           "zh": "住宅空间与居住起居",
           "en": "Housing Spaces and Living",
           "de": "Wohnraum und Wohnen",
-          "keywords": [],
+          "keywords": [
+            "housing",
+            "living",
+            "spaces",
+            "住宅空间",
+            "居住起居"
+          ],
           "exact_words": [
             "altbauwohnung",
             "apartment",
@@ -3219,7 +3598,13 @@
           "zh": "家具家电与家务清洁",
           "en": "Furniture, Appliances and Housework",
           "de": "Möbel, Haushaltsgeräte und Hausarbeit",
-          "keywords": [],
+          "keywords": [
+            "appliances",
+            "furniture",
+            "housework",
+            "家具家电",
+            "家务清洁"
+          ],
           "exact_words": [
             "abfalleimer",
             "abräumen",
@@ -3324,10 +3709,23 @@
           "zh": "建筑构件与营造修缮",
           "en": "Building Components and Construction",
           "de": "Bauteile und Bauwesen",
-          "keywords": [],
+          "keywords": [
+            "abbey",
+            "components",
+            "construction",
+            "extension",
+            "修道院",
+            "农作物",
+            "建筑构件",
+            "扩建",
+            "种植",
+            "营造修缮"
+          ],
           "exact_words": [
             "absturzbauwerk",
+            "abtei",
             "altbau",
+            "anbau",
             "aquädukt",
             "architektur",
             "aufzug",
@@ -3416,7 +3814,13 @@
           "zh": "城市街区与地标景观",
           "en": "Urban Districts and Landmarks",
           "de": "Stadtviertel und Wahrzeichen",
-          "keywords": [],
+          "keywords": [
+            "districts",
+            "landmarks",
+            "urban",
+            "地标景观",
+            "城市街区"
+          ],
           "exact_words": [
             "akropolis",
             "alexanderplatz",
@@ -3495,11 +3899,23 @@
           "zh": "生产商业与公共服务设施",
           "en": "Industry, Commerce and Public Services",
           "de": "Industrie, Handel und öffentliche Einrichtungen",
-          "keywords": [],
+          "keywords": [
+            "commerce",
+            "industry",
+            "institution",
+            "public",
+            "services",
+            "公共服务设施",
+            "收容所",
+            "机构",
+            "生产商业",
+            "设施"
+          ],
           "exact_words": [
             "altenheim",
             "altersheim",
             "anlage",
+            "anstalt",
             "architekturbüro",
             "arena",
             "atomkraftwerk",
@@ -3602,9 +4018,19 @@
           "zh": "道路驾驶与车辆",
           "en": "Road Driving and Vehicles",
           "de": "Straßenverkehr und Fahrzeuge",
-          "keywords": [],
+          "keywords": [
+            "driving",
+            "junction",
+            "vehicles",
+            "分叉",
+            "岔路",
+            "支路",
+            "车辆",
+            "道路驾驶"
+          ],
           "exact_words": [
             "abfahren",
+            "abzweigung",
             "ampel",
             "ampelprinzip",
             "arbeitsweg",
@@ -3704,11 +4130,26 @@
           "zh": "客运交通与票务",
           "en": "Passenger Transport and Ticketing",
           "de": "Personenverkehr und Tickets",
-          "keywords": [],
+          "keywords": [
+            "approach",
+            "compartment",
+            "passenger",
+            "ticketing",
+            "一丝",
+            "包厢",
+            "客运交通",
+            "票务",
+            "进近",
+            "部门",
+            "降落",
+            "隔间"
+          ],
           "exact_words": [
             "absteigen",
+            "abteil",
             "airbus",
             "airport",
+            "anflug",
             "anschluss",
             "anschlusszug",
             "bahn",
@@ -3798,10 +4239,20 @@
           "zh": "旅行观光与住宿",
           "en": "Travel, Sightseeing and Accommodation",
           "de": "Reisen, Sehenswürdigkeiten und Unterkunft",
-          "keywords": [],
+          "keywords": [
+            "accommodation",
+            "departure",
+            "sightseeing",
+            "下降",
+            "住宿",
+            "出发",
+            "旅行观光",
+            "离开"
+          ],
           "exact_words": [
             "abenteuerurlaub",
             "abfahrt",
+            "abgang",
             "abreise",
             "abreisen",
             "ankommen",
@@ -3905,7 +4356,11 @@
           "zh": "国家与大洲地名",
           "en": "Countries and Continents",
           "de": "Länder und Kontinente",
-          "keywords": [],
+          "keywords": [
+            "continents",
+            "countries",
+            "大洲地名"
+          ],
           "exact_words": [
             "afrika",
             "amerika",
@@ -4009,7 +4464,12 @@
           "zh": "城市与地方地名",
           "en": "Cities and Local Places",
           "de": "Städte und Orte",
-          "keywords": [],
+          "keywords": [
+            "cities",
+            "local",
+            "places",
+            "地方地名"
+          ],
           "exact_words": [
             "amsterdam",
             "ankara",
@@ -4113,7 +4573,12 @@
           "zh": "地形地貌与区域",
           "en": "Landforms and Regions",
           "de": "Gelände und Regionen",
-          "keywords": [],
+          "keywords": [
+            "landforms",
+            "regions",
+            "区域",
+            "地形地貌"
+          ],
           "exact_words": [
             "allgäu",
             "alpen",
@@ -4205,7 +4670,11 @@
           "zh": "天气气候与天象",
           "en": "Weather, Climate and Sky",
           "de": "Wetter, Klima und Himmel",
-          "keywords": [],
+          "keywords": [
+            "weather",
+            "天气气候",
+            "天象"
+          ],
           "exact_words": [
             "april",
             "august",
@@ -4302,7 +4771,13 @@
           "zh": "能源燃料与电力",
           "en": "Energy, Fuels and Power",
           "de": "Energie, Kraftstoffe und Strom",
-          "keywords": [],
+          "keywords": [
+            "energy",
+            "fuels",
+            "power",
+            "电力",
+            "能源燃料"
+          ],
           "exact_words": [
             "atomenergie",
             "atomkraft",
@@ -4351,12 +4826,22 @@
           "zh": "污染环境与灾害",
           "en": "Pollution, Environment and Disasters",
           "de": "Verschmutzung, Umwelt und Katastrophen",
-          "keywords": [],
+          "keywords": [
+            "disasters",
+            "environment",
+            "pollution",
+            "坠毁",
+            "坠落",
+            "暴跌",
+            "污染环境",
+            "灾害"
+          ],
           "exact_words": [
             "abfall",
             "abfallwirtschaft",
             "abgas",
             "abraumhalde",
+            "absturz",
             "biomüll",
             "bodenverseuchung",
             "brauchwasser",
@@ -4441,10 +4926,21 @@
           "zh": "动物生命与自然生态",
           "en": "Animal Life and Natural Ecology",
           "de": "Tierleben und natürliche Ökologie",
-          "keywords": [],
+          "keywords": [
+            "animal",
+            "ecology",
+            "monkey",
+            "natural",
+            "noise",
+            "动物生命",
+            "猴子叫声",
+            "猴群喧闹",
+            "自然生态"
+          ],
           "exact_words": [
             "adler",
             "affe",
+            "affengeräusch",
             "ameisen",
             "anophelesmücke",
             "aquarium",
@@ -4541,12 +5037,25 @@
           "zh": "农林牧渔与种植养殖",
           "en": "Agriculture, Forestry, Husbandry, Fishery and Cultivation",
           "de": "Land- und Forstwirtschaft, Tierhaltung, Fischerei und Pflanzenbau",
-          "keywords": [],
+          "keywords": [
+            "agriculture",
+            "cultivation",
+            "extension",
+            "fishery",
+            "forestry",
+            "husbandry",
+            "农作物",
+            "农林牧渔",
+            "扩建",
+            "种植",
+            "种植养殖"
+          ],
           "exact_words": [
             "acker",
             "agrarland",
             "agrarprodukt",
             "almabtrieb",
+            "anbau",
             "anbauen",
             "apfelbäumchen",
             "ausreifen",
@@ -4627,7 +5136,12 @@
           "zh": "原材料与物质",
           "en": "Raw Materials and Substances",
           "de": "Rohstoffe und Substanzen",
-          "keywords": [],
+          "keywords": [
+            "materials",
+            "substances",
+            "原材料",
+            "物质"
+          ],
           "exact_words": [
             "aluminium",
             "baustein",
@@ -4681,8 +5195,19 @@
           "zh": "器具与制成品",
           "en": "Utensils and Manufactured Goods",
           "de": "Werkzeuge und Fertigwaren",
-          "keywords": [],
+          "keywords": [
+            "goods",
+            "manufactured",
+            "replacement",
+            "utensils",
+            "制成品",
+            "器具",
+            "替换",
+            "清偿",
+            "解除"
+          ],
           "exact_words": [
+            "ablösung",
             "aufschrift",
             "ausstattung",
             "autoschlüssel",
@@ -4789,10 +5314,19 @@
           "zh": "时间单位与日历时令",
           "en": "Time Units, Calendar and Seasons",
           "de": "Zeiteinheiten, Kalender und Jahreszeiten",
-          "keywords": [],
+          "keywords": [
+            "calendar",
+            "seasons",
+            "units",
+            "日历时令",
+            "日程表",
+            "时间单位",
+            "议程"
+          ],
           "exact_words": [
             "abend",
             "abends",
+            "agenda",
             "ankunftsabend",
             "blütezeit",
             "datieren",
@@ -4880,10 +5414,20 @@
           "zh": "时序时点与频率",
           "en": "Time Sequence, Points and Frequency",
           "de": "Zeitfolge, Zeitpunkte und Häufigkeit",
-          "keywords": [],
+          "keywords": [
+            "frequency",
+            "person",
+            "points",
+            "sequence",
+            "时序时点",
+            "最后一人",
+            "最末者",
+            "频率"
+          ],
           "exact_words": [
             "abwechselnd",
             "aktuell",
+            "allerletzte",
             "alltäglich",
             "anfangs",
             "augenblick",
@@ -4962,7 +5506,11 @@
           "zh": "时间概念与时段状态",
           "en": "Time Concepts, Duration and States",
           "de": "Zeitbegriffe, Dauer und Zustände",
-          "keywords": [],
+          "keywords": [
+            "duration",
+            "时段状态",
+            "时间概念"
+          ],
           "exact_words": [
             "ablaufen",
             "alter",
@@ -5063,7 +5611,14 @@
           "zh": "空间处所与地理方位",
           "en": "Space, Places and Geographic Directions",
           "de": "Raum, Orte und geografische Richtungen",
-          "keywords": [],
+          "keywords": [
+            "directions",
+            "geographic",
+            "places",
+            "space",
+            "地理方位",
+            "空间处所"
+          ],
           "exact_words": [
             "abschnitt",
             "abstand",
@@ -5162,9 +5717,20 @@
           "zh": "相对方位与运动指向",
           "en": "Relative Directions and Movement",
           "de": "Relative Richtungen und Bewegung",
-          "keywords": [],
+          "keywords": [
+            "directions",
+            "junction",
+            "movement",
+            "relative",
+            "分叉",
+            "岔路",
+            "支路",
+            "相对方位",
+            "运动指向"
+          ],
           "exact_words": [
             "abwärts",
+            "abzweigung",
             "aufwärts",
             "außen",
             "außerhalb",
@@ -5262,7 +5828,11 @@
           "zh": "基数词",
           "en": "Cardinal Numbers",
           "de": "Grundzahlen",
-          "keywords": [],
+          "keywords": [
+            "cardinal",
+            "numbers",
+            "基数词"
+          ],
           "exact_words": [
             "acht",
             "achthundertachtundachtzig",
@@ -5396,7 +5966,11 @@
           "zh": "序数词",
           "en": "Ordinal Numbers",
           "de": "Ordnungszahlen",
-          "keywords": [],
+          "keywords": [
+            "numbers",
+            "ordinal",
+            "序数词"
+          ],
           "exact_words": [
             "achte",
             "achthundertachtundachtzigste",
@@ -5463,7 +6037,11 @@
           "zh": "倍数分数词",
           "en": "Multiples and Fractions",
           "de": "Vielfache und Brüche",
-          "keywords": [],
+          "keywords": [
+            "fractions",
+            "multiples",
+            "倍数分数词"
+          ],
           "exact_words": [
             "achtel",
             "achtmal",
@@ -5514,7 +6092,13 @@
           "zh": "计量单位与测量",
           "en": "Units of Measurement and Measuring",
           "de": "Maßeinheiten und Messung",
-          "keywords": [],
+          "keywords": [
+            "measurement",
+            "measuring",
+            "units",
+            "测量",
+            "计量单位"
+          ],
           "exact_words": [
             "berechnen",
             "breite",
@@ -5564,7 +6148,13 @@
           "zh": "程度强弱与极限",
           "en": "Degree, Intensity and Extremes",
           "de": "Grad, Intensität und Extreme",
-          "keywords": [],
+          "keywords": [
+            "degree",
+            "extremes",
+            "intensity",
+            "极限",
+            "程度强弱"
+          ],
           "exact_words": [
             "allzu",
             "ausreichen",
@@ -5639,8 +6229,18 @@
           "zh": "数量增减与统计",
           "en": "Quantity Change and Statistics",
           "de": "Mengenänderung und Statistik",
-          "keywords": [],
+          "keywords": [
+            "accumulation",
+            "quantity",
+            "statistics",
+            "人群",
+            "堆积",
+            "数量增减",
+            "统计",
+            "聚集"
+          ],
           "exact_words": [
+            "ansammlung",
             "anteil",
             "anzahl",
             "ausländerquote",
@@ -5740,7 +6340,12 @@
           "zh": "语言种类与变体",
           "en": "Languages and Language Varieties",
           "de": "Sprachen und Sprachvarianten",
-          "keywords": [],
+          "keywords": [
+            "languages",
+            "varieties",
+            "变体",
+            "语言种类"
+          ],
           "exact_words": [
             "allerweltsprache",
             "alltagssprache",
@@ -5823,7 +6428,12 @@
           "zh": "语法与句法结构",
           "en": "Grammar and Syntax",
           "de": "Grammatik und Syntax",
-          "keywords": [],
+          "keywords": [
+            "grammar",
+            "syntax",
+            "句法结构",
+            "语法"
+          ],
           "exact_words": [
             "adjektiv",
             "akkusativ",
@@ -5876,7 +6486,13 @@
           "zh": "词汇文字与语音",
           "en": "Vocabulary, Writing and Phonetics",
           "de": "Wortschatz, Schrift und Phonetik",
-          "keywords": [],
+          "keywords": [
+            "phonetics",
+            "vocabulary",
+            "writing",
+            "词汇文字",
+            "语音"
+          ],
           "exact_words": [
             "abkürzung",
             "alphabet",
@@ -5956,7 +6572,13 @@
           "zh": "冠词代词与限定词",
           "en": "Articles, Pronouns and Determiners",
           "de": "Artikel, Pronomen und Determinative",
-          "keywords": [],
+          "keywords": [
+            "articles",
+            "determiners",
+            "pronouns",
+            "冠词代词",
+            "限定词"
+          ],
           "exact_words": [
             "all",
             "alle",
@@ -6053,7 +6675,13 @@
           "zh": "介词与方位关系词",
           "en": "Prepositions and Relational Adverbs",
           "de": "Präpositionen und relationale Adverbien",
-          "keywords": [],
+          "keywords": [
+            "adverbs",
+            "prepositions",
+            "relational",
+            "介词",
+            "方位关系词"
+          ],
           "exact_words": [
             "ab",
             "abgesehen",
@@ -6132,7 +6760,14 @@
           "zh": "连词情态与交际用语",
           "en": "Conjunctions, Modals and Communicative Phrases",
           "de": "Konjunktionen, Modalwörter und Redewendungen",
-          "keywords": [],
+          "keywords": [
+            "communicative",
+            "conjunctions",
+            "modals",
+            "phrases",
+            "交际用语",
+            "连词情态"
+          ],
           "exact_words": [
             "aber",
             "achtung",
@@ -6224,7 +6859,13 @@
           "zh": "话语连接与逻辑关系",
           "en": "Discourse Connectives and Logical Relations",
           "de": "Diskurskonnektoren und logische Relationen",
-          "keywords": [],
+          "keywords": [
+            "connectives",
+            "discourse",
+            "logical",
+            "话语连接",
+            "逻辑关系"
+          ],
           "exact_words": [
             "abschließend",
             "allerdings",
@@ -6301,7 +6942,13 @@
           "zh": "语气情态与程度评价",
           "en": "Mood, Modality and Degree Evaluation",
           "de": "Modus, Modalität und Gradbewertung",
-          "keywords": [],
+          "keywords": [
+            "degree",
+            "evaluation",
+            "modality",
+            "程度评价",
+            "语气情态"
+          ],
           "exact_words": [
             "absolut",
             "ausgerechnet",
@@ -6385,14 +7032,30 @@
           "zh": "感知觉察与专注",
           "en": "Perception, Awareness & Attention",
           "de": "Wahrnehmung, Bewusstsein & Aufmerksamkeit",
-          "keywords": [],
+          "keywords": [
+            "attention",
+            "awareness",
+            "impression",
+            "perception",
+            "sight",
+            "一瞥",
+            "专注",
+            "印迹",
+            "压印",
+            "复制件",
+            "感知觉察",
+            "景象",
+            "目光"
+          ],
           "exact_words": [
+            "abdruck",
             "abgelenkt",
             "ablenken",
             "ablenkung",
             "ablesen",
             "acht",
             "achten",
+            "anblick",
             "angefühlt",
             "anhören",
             "anschauen",
@@ -6474,11 +7137,23 @@
           "zh": "思考理解与知识记忆",
           "en": "Thinking, Understanding & Knowledge",
           "de": "Denken, Verstehen & Wissen",
-          "keywords": [],
+          "keywords": [
+            "impulse",
+            "knowledge",
+            "thinking",
+            "understanding",
+            "冒犯",
+            "刺激",
+            "开球",
+            "思考理解",
+            "推动",
+            "知识记忆"
+          ],
           "exact_words": [
             "ableiten",
             "analysieren",
             "analytisch",
+            "anstoß",
             "auskennen",
             "auslandserfahrung",
             "auswendig",
@@ -6576,7 +7251,13 @@
           "zh": "判断决策与观点信念",
           "en": "Judgment, Decision & Belief",
           "de": "Urteil, Entscheidung & Überzeugung",
-          "keywords": [],
+          "keywords": [
+            "belief",
+            "decision",
+            "judgment",
+            "判断决策",
+            "观点信念"
+          ],
           "exact_words": [
             "abwägen",
             "ahnen",
@@ -6673,7 +7354,11 @@
           "zh": "喜悦幸福与热爱",
           "en": "Joy, Happiness & Love",
           "de": "Freude, Glück & Liebe",
-          "keywords": [],
+          "keywords": [
+            "happiness",
+            "喜悦幸福",
+            "热爱"
+          ],
           "exact_words": [
             "amourös",
             "angenehm",
@@ -6777,10 +7462,23 @@
           "zh": "恐惧焦虑与惊诧",
           "en": "Fear, Anxiety & Astonishment",
           "de": "Angst, Sorge & Erstaunen",
-          "keywords": [],
+          "keywords": [
+            "anxiety",
+            "astonishment",
+            "nightmare",
+            "tension",
+            "压力",
+            "噩梦",
+            "恐惧焦虑",
+            "惊诧",
+            "紧张",
+            "绷紧"
+          ],
           "exact_words": [
             "abschrecken",
+            "alptraum",
             "angst",
+            "anspannung",
             "aufgeregt",
             "aufregen",
             "aufregung",
@@ -6839,8 +7537,17 @@
           "zh": "愤怒厌烦与憎恶",
           "en": "Anger, Irritation & Aversion",
           "de": "Wut, Ärger & Abscheu",
-          "keywords": [],
+          "keywords": [
+            "anger",
+            "aversion",
+            "irritation",
+            "厌恶",
+            "反感",
+            "愤怒厌烦",
+            "憎恶"
+          ],
           "exact_words": [
+            "abneigung",
             "aggression",
             "antipathie",
             "böse",
@@ -6890,8 +7597,16 @@
           "zh": "情绪心绪与态度",
           "en": "Emotion, Mood & Attitude",
           "de": "Emotion, Gemütslage & Einstellung",
-          "keywords": [],
+          "keywords": [
+            "attitude",
+            "志向",
+            "态度",
+            "情绪心绪",
+            "抱负",
+            "野心"
+          ],
           "exact_words": [
+            "ambition",
             "aushalten",
             "beileid",
             "bereuen",
@@ -7000,7 +7715,12 @@
           "zh": "才智与专业能力",
           "en": "Intellect, Talent & Competence",
           "de": "Intelligenz, Talent & Kompetenz",
-          "keywords": [],
+          "keywords": [
+            "competence",
+            "intellect",
+            "专业能力",
+            "才智"
+          ],
           "exact_words": [
             "achtlos",
             "begabend",
@@ -7065,10 +7785,19 @@
           "zh": "意志力与行事风格",
           "en": "Willpower & Action Style",
           "de": "Willenskraft & Handlungsstil",
-          "keywords": [],
+          "keywords": [
+            "style",
+            "willpower",
+            "志向",
+            "意志力",
+            "抱负",
+            "行事风格",
+            "野心"
+          ],
           "exact_words": [
             "abenteuerlust",
             "aktiv",
+            "ambition",
             "anpassungsfähig",
             "ausdauernd",
             "autonom",
@@ -7160,7 +7889,12 @@
           "zh": "社交情感与心理状态",
           "en": "Social Emotions & Psychological States",
           "de": "Soziale Gefühle & psychische Zustände",
-          "keywords": [],
+          "keywords": [
+            "emotions",
+            "psychological",
+            "心理状态",
+            "社交情感"
+          ],
           "exact_words": [
             "aggressiv",
             "angespannt",
@@ -7271,14 +8005,34 @@
           "zh": "话语表达与陈述说明",
           "en": "Verbal Expression and Statement",
           "de": "Sprachlicher Ausdruck und Darstellung",
-          "keywords": [],
+          "keywords": [
+            "allusion",
+            "announcement",
+            "instruction",
+            "statement",
+            "verbal",
+            "公告",
+            "宣布",
+            "影射",
+            "指令",
+            "指示",
+            "暗指",
+            "暗示",
+            "话语表达",
+            "说明",
+            "陈述说明",
+            "预告"
+          ],
           "exact_words": [
             "abbilden",
             "angeben",
             "ankündigen",
+            "ankündigung",
             "anmerken",
             "ansage",
+            "anspielung",
             "ansprache",
+            "anweisung",
             "anzeigen",
             "aufweisen",
             "ausdruck",
@@ -7361,7 +8115,12 @@
           "zh": "社交互动与应答评价",
           "en": "Social Interaction and Response",
           "de": "Soziale Interaktion und Reaktion",
-          "keywords": [],
+          "keywords": [
+            "interaction",
+            "response",
+            "应答评价",
+            "社交互动"
+          ],
           "exact_words": [
             "anfauchen",
             "anpreisen",
@@ -7465,8 +8224,18 @@
           "zh": "非语言与媒介传递",
           "en": "Nonverbal and Mediated Communication",
           "de": "Nonverbale und mediale Kommunikation",
-          "keywords": [],
+          "keywords": [
+            "communication",
+            "mediated",
+            "retrieval",
+            "召回",
+            "呼叫",
+            "媒介传递",
+            "调取",
+            "非语言"
+          ],
           "exact_words": [
+            "abruf",
             "absender",
             "anruf",
             "anrufen",
@@ -7569,10 +8338,29 @@
           "zh": "印刷出版与广告宣传",
           "en": "Print Publishing and Advertising",
           "de": "Verlagswesen, Druck und Werbung",
-          "keywords": [],
+          "keywords": [
+            "advertising",
+            "annotation",
+            "impression",
+            "publishing",
+            "treatise",
+            "专题论述",
+            "印刷出版",
+            "印迹",
+            "压印",
+            "备注",
+            "复制件",
+            "广告宣传",
+            "注释",
+            "论文",
+            "评语"
+          ],
           "exact_words": [
+            "abdruck",
+            "abhandlung",
             "abo",
             "abonnieren",
+            "anmerkung",
             "annonce",
             "anzeige",
             "ausgabe",
@@ -7647,9 +8435,20 @@
           "zh": "新闻传播与视听新媒体",
           "en": "News Communication and Audiovisual Media",
           "de": "Nachrichten, Rundfunk und Neue Medien",
-          "keywords": [],
+          "keywords": [
+            "announcement",
+            "audiovisual",
+            "communication",
+            "media",
+            "公告",
+            "宣布",
+            "新闻传播",
+            "视听新媒体",
+            "预告"
+          ],
           "exact_words": [
             "abspielen",
+            "ankündigung",
             "archivfoto",
             "beitrag",
             "bericht",
@@ -7729,7 +8528,13 @@
           "zh": "文学叙事与作家",
           "en": "Literature, Narrative and Writers",
           "de": "Literatur, Erzählung und Autoren",
-          "keywords": [],
+          "keywords": [
+            "literature",
+            "narrative",
+            "writers",
+            "作家",
+            "文学叙事"
+          ],
           "exact_words": [
             "autorin",
             "biografie",
@@ -7778,7 +8583,12 @@
           "zh": "音乐演唱与乐团",
           "en": "Music, Singing and Ensembles",
           "de": "Musik, Gesang und Ensembles",
-          "keywords": [],
+          "keywords": [
+            "ensembles",
+            "singing",
+            "乐团",
+            "音乐演唱"
+          ],
           "exact_words": [
             "aufnahme",
             "aufnehmen",
@@ -7866,10 +8676,18 @@
           "zh": "影视戏剧与舞台",
           "en": "Film, Theater and Stage Arts",
           "de": "Film, Theater und Bühnenkunst",
-          "keywords": [],
+          "keywords": [
+            "stage",
+            "动画",
+            "影视戏剧",
+            "生气",
+            "舞台",
+            "鼓动"
+          ],
           "exact_words": [
             "abendkasse",
             "actionfilm",
+            "animation",
             "aufführen",
             "auftreten",
             "auftritt",
@@ -7967,7 +8785,12 @@
           "zh": "视觉艺术与展馆",
           "en": "Visual Arts and Museums",
           "de": "Bildende Kunst und Museen",
-          "keywords": [],
+          "keywords": [
+            "museums",
+            "visual",
+            "展馆",
+            "视觉艺术"
+          ],
           "exact_words": [
             "abbild",
             "abbildung",
@@ -8072,7 +8895,13 @@
           "zh": "竞技赛事与体育组织",
           "en": "Competitive Events and Sports Organizations",
           "de": "Wettbewerbe und Sportorganisationen",
-          "keywords": [],
+          "keywords": [
+            "competitive",
+            "events",
+            "organizations",
+            "体育组织",
+            "竞技赛事"
+          ],
           "exact_words": [
             "abseits",
             "abstieg",
@@ -8168,9 +8997,18 @@
           "zh": "运动项目与健身锻炼",
           "en": "Sports Disciplines and Fitness Training",
           "de": "Sportarten und Fitnesstraining",
-          "keywords": [],
+          "keywords": [
+            "attempt",
+            "disciplines",
+            "健身锻炼",
+            "助跑",
+            "尝试",
+            "起跑",
+            "运动项目"
+          ],
           "exact_words": [
             "aerobic",
+            "anlauf",
             "armtechnik",
             "ball",
             "ballsportarten",
@@ -8272,7 +9110,14 @@
           "zh": "休闲娱乐与户外游憩",
           "en": "Leisure Entertainment and Outdoor Recreation",
           "de": "Freizeitunterhaltung und aktive Erholung",
-          "keywords": [],
+          "keywords": [
+            "entertainment",
+            "leisure",
+            "outdoor",
+            "recreation",
+            "休闲娱乐",
+            "户外游憩"
+          ],
           "exact_words": [
             "abenteuer",
             "abenteuerlich",
@@ -8349,8 +9194,21 @@
           "zh": "科学研究与探索",
           "en": "Scientific Research and Exploration",
           "de": "Wissenschaftliche Forschung und Erkundung",
-          "keywords": [],
+          "keywords": [
+            "algorithm",
+            "analyst",
+            "exploration",
+            "research",
+            "scientific",
+            "分析员",
+            "分析师",
+            "探索",
+            "科学研究",
+            "算法"
+          ],
           "exact_words": [
+            "algorithmus",
+            "analytiker",
             "angewandt",
             "archäologie",
             "astronomein",
@@ -8462,12 +9320,24 @@
           "zh": "数字科技与网络空间",
           "en": "Digital Technology and Cyberspace",
           "de": "Digitale Technik und Cyberraum",
-          "keywords": [],
+          "keywords": [
+            "algorithm",
+            "cyberspace",
+            "technology",
+            "动画",
+            "数字科技",
+            "生气",
+            "算法",
+            "网络空间",
+            "鼓动"
+          ],
           "exact_words": [
             "abspeichern",
             "aktivierung",
             "aktualisieren",
+            "algorithmus",
             "analog",
+            "animation",
             "anklicken",
             "ausdrucken",
             "benutzerkonto",
@@ -8565,7 +9435,13 @@
           "zh": "工业制造与机械动力",
           "en": "Industrial Manufacturing and Machinery",
           "de": "Industrielle Fertigung und Maschinenbau",
-          "keywords": [],
+          "keywords": [
+            "industrial",
+            "machinery",
+            "manufacturing",
+            "工业制造",
+            "机械动力"
+          ],
           "exact_words": [
             "3d-drucker",
             "adaptation",
@@ -8645,7 +9521,13 @@
           "zh": "电子电气与能源通信",
           "en": "Electronics, Energy and Communications",
           "de": "Elektronik, Energie und Kommunikation",
-          "keywords": [],
+          "keywords": [
+            "communications",
+            "electronics",
+            "energy",
+            "电子电气",
+            "能源通信"
+          ],
           "exact_words": [
             "akku",
             "anrufbeantworter",
@@ -8719,9 +9601,27 @@
           "zh": "位移与行进移动",
           "en": "Displacement and Locomotion",
           "de": "Ortsveränderung und Fortbewegung",
-          "keywords": [],
+          "keywords": [
+            "departure",
+            "displacement",
+            "locomotion",
+            "下降",
+            "位移",
+            "出发",
+            "坠毁",
+            "坠落",
+            "暴跌",
+            "离开",
+            "脱身",
+            "行进移动",
+            "起跳",
+            "跳离"
+          ],
           "exact_words": [
             "abbiegen",
+            "abgang",
+            "absprung",
+            "absturz",
             "abstürzen",
             "antreten",
             "aufbruch",
@@ -8821,7 +9721,12 @@
           "zh": "肢体动作与姿态",
           "en": "Body Actions and Postures",
           "de": "Körperbewegungen und Haltungen",
-          "keywords": [],
+          "keywords": [
+            "actions",
+            "postures",
+            "姿态",
+            "肢体动作"
+          ],
           "exact_words": [
             "abholen",
             "anschließen",
@@ -8893,7 +9798,13 @@
           "zh": "建造制作与材料加工",
           "en": "Building, Making and Material Processing",
           "de": "Bauen, Herstellen und Materialverarbeitung",
-          "keywords": [],
+          "keywords": [
+            "making",
+            "material",
+            "processing",
+            "建造制作",
+            "材料加工"
+          ],
           "exact_words": [
             "abschneiden",
             "anfertigen",
@@ -8966,7 +9877,13 @@
           "zh": "取放移动与装配开合",
           "en": "Handling, Moving and Assembly",
           "de": "Handhabung, Bewegen und Montage",
-          "keywords": [],
+          "keywords": [
+            "assembly",
+            "handling",
+            "moving",
+            "取放移动",
+            "装配开合"
+          ],
           "exact_words": [
             "abgelegt",
             "abheben",
@@ -9054,12 +9971,38 @@
           "zh": "拆除破坏与清洁修整",
           "en": "Dismantling, Destruction and Cleaning",
           "de": "Abbau, Zerstörung und Reinigung",
-          "keywords": [],
+          "keywords": [
+            "attack",
+            "cleaning",
+            "demolition",
+            "destruction",
+            "dismantling",
+            "scrubbing",
+            "一击",
+            "中断",
+            "估算",
+            "告示牌",
+            "开端",
+            "拆除",
+            "拆除破坏",
+            "搓澡",
+            "撞击",
+            "擦洗",
+            "流产",
+            "清洁修整",
+            "痛打",
+            "袭击",
+            "首次尝试"
+          ],
           "exact_words": [
             "abbau",
             "abbauen",
+            "abbruch",
+            "abreibung",
             "abreißen",
             "abtrennen",
+            "anhieb",
+            "anschlag",
             "aufreißen",
             "aufsaugen",
             "auseinanderreißen",
@@ -9131,7 +10074,23 @@
           "zh": "行为的发起实施与完成",
           "en": "Initiation, Execution and Completion of Actions",
           "de": "Beginn, Durchführung und Abschluss von Handlungen",
-          "keywords": [],
+          "keywords": [
+            "actions",
+            "attempt",
+            "completion",
+            "effort",
+            "execution",
+            "initiation",
+            "一击",
+            "助跑",
+            "单干",
+            "单独行动",
+            "完成",
+            "尝试",
+            "开端",
+            "起跑",
+            "首次尝试"
+          ],
           "exact_words": [
             "abschließen",
             "abwarten",
@@ -9140,11 +10099,14 @@
             "aktion",
             "aktivieren",
             "aktivität",
+            "alleingang",
             "andauern",
             "anfang",
             "anfangen",
             "angehen",
+            "anhieb",
             "ankurbeln",
+            "anlauf",
             "anstrengen",
             "anstrengung",
             "arbeiten",
@@ -9235,7 +10197,12 @@
           "zh": "状态变化与增减调控",
           "en": "State Change, Magnitude and Regulation",
           "de": "Zustandsänderung, Mengenänderung und Steuerung",
-          "keywords": [],
+          "keywords": [
+            "magnitude",
+            "regulation",
+            "增减调控",
+            "状态变化"
+          ],
           "exact_words": [
             "ablösen",
             "abschwächen",
@@ -9338,8 +10305,18 @@
           "zh": "获取使用与分配处置",
           "en": "Acquisition, Use and Allocation",
           "de": "Erhalt, Verwendung und Zuteilung",
-          "keywords": [],
+          "keywords": [
+            "acquisition",
+            "allocation",
+            "retrieval",
+            "分配处置",
+            "召回",
+            "呼叫",
+            "获取使用",
+            "调取"
+          ],
           "exact_words": [
+            "abruf",
             "abziehen",
             "ansammeln",
             "anvisieren",
@@ -9423,10 +10400,19 @@
           "zh": "事件发生因果与阻碍损益",
           "en": "Occurrence, Causation, Obstruction and Loss",
           "de": "Geschehen, Verursachung, Behinderung und Verlust",
-          "keywords": [],
+          "keywords": [
+            "causation",
+            "obstruction",
+            "occurrence",
+            "事件发生因果",
+            "封锁",
+            "封闭",
+            "阻碍损益"
+          ],
           "exact_words": [
             "abgewöhnen",
             "abhängen",
+            "abriegelung",
             "absehen",
             "abstellen",
             "anfallen",
@@ -9528,7 +10514,13 @@
           "zh": "组织管理与团队协作",
           "en": "Organization Management and Teamwork",
           "de": "Organisationsmanagement und Teamarbeit",
-          "keywords": [],
+          "keywords": [
+            "management",
+            "organization",
+            "teamwork",
+            "团队协作",
+            "组织管理"
+          ],
           "exact_words": [
             "abgeben",
             "abwälzen",
@@ -9600,7 +10592,22 @@
           "zh": "协商约定与冲突对抗",
           "en": "Negotiation, Agreements and Conflict",
           "de": "Verhandlung, Abkommen und Konflikt",
-          "keywords": [],
+          "keywords": [
+            "agreements",
+            "conflict",
+            "impulse",
+            "instigation",
+            "negotiation",
+            "冒犯",
+            "冲突对抗",
+            "刺激",
+            "协商约定",
+            "唆使",
+            "开球",
+            "推动",
+            "教唆",
+            "煽动"
+          ],
           "exact_words": [
             "ablehnen",
             "ablehnung",
@@ -9612,6 +10619,8 @@
             "anfachen",
             "anlasten",
             "annehmen",
+            "anstiftung",
+            "anstoß",
             "auffordern",
             "ausgrenzung",
             "auslachen",
@@ -9687,7 +10696,13 @@
           "zh": "人际互助与情感交往",
           "en": "Interpersonal Support and Social Bonds",
           "de": "Zwischenmenschliche Hilfe und soziale Bindung",
-          "keywords": [],
+          "keywords": [
+            "bonds",
+            "interpersonal",
+            "support",
+            "人际互助",
+            "情感交往"
+          ],
           "exact_words": [
             "anbieten",
             "anknüpfen",
@@ -9779,8 +10794,22 @@
           "zh": "色彩光影与形体外观",
           "en": "Colors, Light and Visual Appearance",
           "de": "Farben, Licht und visuelles Aussehen",
-          "keywords": [],
+          "keywords": [
+            "appearance",
+            "colors",
+            "sight",
+            "visual",
+            "一瞥",
+            "形体外观",
+            "景象",
+            "目光",
+            "色彩光影",
+            "表面现象",
+            "迹象"
+          ],
           "exact_words": [
+            "anblick",
+            "anschein",
             "auffällig",
             "augenschein",
             "ausbuchtung",
@@ -9883,7 +10912,13 @@
           "zh": "质地触感与物理状态",
           "en": "Texture, Touch and Physical States",
           "de": "Textur, Haptik und physische Zustände",
-          "keywords": [],
+          "keywords": [
+            "physical",
+            "texture",
+            "touch",
+            "物理状态",
+            "质地触感"
+          ],
           "exact_words": [
             "abgekühlt",
             "abgerissen",
@@ -9972,8 +11007,19 @@
           "zh": "声音气味与新旧缓急",
           "en": "Sounds, Odors, Age and Tempo",
           "de": "Geräusche, Gerüche, Alter und Tempo",
-          "keywords": [],
+          "keywords": [
+            "monkey",
+            "noise",
+            "odors",
+            "sounds",
+            "tempo",
+            "声音气味",
+            "新旧缓急",
+            "猴子叫声",
+            "猴群喧闹"
+          ],
           "exact_words": [
+            "affengeräusch",
             "akustisch",
             "alt",
             "altmodisch",
@@ -10046,7 +11092,13 @@
           "zh": "美好品质与魅力",
           "en": "Positive Qualities and Appeal",
           "de": "Positive Eigenschaften und Anziehungskraft",
-          "keywords": [],
+          "keywords": [
+            "appeal",
+            "positive",
+            "qualities",
+            "美好品质",
+            "魅力"
+          ],
           "exact_words": [
             "abwechslungsreich",
             "allerbest",
@@ -10148,9 +11200,23 @@
           "zh": "缺陷风险与负面评价",
           "en": "Flaws, Risks and Negative Judgments",
           "de": "Mängel, Risiken und negative Bewertungen",
-          "keywords": [],
+          "keywords": [
+            "anomaly",
+            "flaws",
+            "judgments",
+            "negative",
+            "risks",
+            "反常",
+            "异常",
+            "渣滓",
+            "缺陷风险",
+            "负面评价",
+            "败类"
+          ],
           "exact_words": [
+            "abschaum",
             "abwegig",
+            "anomalie",
             "anstrengend",
             "arm",
             "bedroht",
@@ -10238,7 +11304,14 @@
           "zh": "规范判断与价值尺度",
           "en": "Normative Judgments and Value Criteria",
           "de": "Normative Urteile und Wertmaßstäbe",
-          "keywords": [],
+          "keywords": [
+            "criteria",
+            "judgments",
+            "normative",
+            "value",
+            "价值尺度",
+            "规范判断"
+          ],
           "exact_words": [
             "akzeptabel",
             "allgültig",
@@ -10350,7 +11423,13 @@
           "zh": "认知确定性与可能性",
           "en": "Cognition, Certainty and Possibility",
           "de": "Erkenntnis, Gewissheit und Möglichkeit",
-          "keywords": [],
+          "keywords": [
+            "certainty",
+            "cognition",
+            "possibility",
+            "可能性",
+            "认知确定性"
+          ],
           "exact_words": [
             "allgemein",
             "angeblich",
@@ -10429,7 +11508,13 @@
           "zh": "完备可用与物理状态",
           "en": "Completeness, Availability and Physical State",
           "de": "Vollständigkeit, Verfügbarkeit und physischer Zustand",
-          "keywords": [],
+          "keywords": [
+            "availability",
+            "completeness",
+            "physical",
+            "完备可用",
+            "物理状态"
+          ],
           "exact_words": [
             "abgeschlossen",
             "abgeschlossene",
@@ -10525,7 +11610,14 @@
           "zh": "人事身份与生活处境",
           "en": "Personal Identity, Social Status and Life Circumstances",
           "de": "Persönliche Identität, sozialer Status und Lebensumstände",
-          "keywords": [],
+          "keywords": [
+            "circumstances",
+            "identity",
+            "personal",
+            "status",
+            "人事身份",
+            "生活处境"
+          ],
           "exact_words": [
             "abhängig",
             "abwesend",
@@ -10594,7 +11686,14 @@
           "zh": "身份归属与文化地域",
           "en": "Identity, Affiliation and Cultural-Geographic Attributes",
           "de": "Identitäts-, Zugehörigkeits- und kulturgeografische Attribute",
-          "keywords": [],
+          "keywords": [
+            "affiliation",
+            "cultural",
+            "geographic",
+            "identity",
+            "文化地域",
+            "身份归属"
+          ],
           "exact_words": [
             "afghane",
             "afrikanisch",
@@ -10663,7 +11762,12 @@
           "zh": "关系范围与状态属性",
           "en": "Relational, Scope and State Attributes",
           "de": "Relationale, Reichweiten- und Zustandsattribute",
-          "keywords": [],
+          "keywords": [
+            "relational",
+            "scope",
+            "关系范围",
+            "状态属性"
+          ],
           "exact_words": [
             "abteilungsübergreifend",
             "agrarisch",
@@ -10745,7 +11849,12 @@
           "zh": "因果条件与事态变迁",
           "en": "Causality, Conditions and Change",
           "de": "Kausalität, Bedingungen und Wandel",
-          "keywords": [],
+          "keywords": [
+            "causality",
+            "conditions",
+            "事态变迁",
+            "因果条件"
+          ],
           "exact_words": [
             "ablauf",
             "abstammung",
@@ -10837,11 +11946,44 @@
           "zh": "结构属性与类别关系",
           "en": "Structure, Attributes and Relations",
           "de": "Struktur, Eigenschaften und Beziehungen",
-          "keywords": [],
+          "keywords": [
+            "affair",
+            "alert",
+            "anomaly",
+            "appearance",
+            "approach",
+            "general",
+            "level",
+            "public",
+            "structure",
+            "一丝",
+            "一般性",
+            "事务",
+            "事情",
+            "公众",
+            "关切",
+            "反常",
+            "大众",
+            "异常",
+            "类别关系",
+            "结构属性",
+            "表面现象",
+            "警戒级别",
+            "警报等级",
+            "进近",
+            "迹象",
+            "降落"
+          ],
           "exact_words": [
             "abhängigkeit",
+            "alarmstufe",
+            "allgemeinheit",
             "alternative",
+            "anflug",
+            "angelegenheit",
+            "anomalie",
             "ansatz",
+            "anschein",
             "art",
             "aspekt",
             "aufbau",
@@ -10928,7 +12070,12 @@
           "zh": "心智价值与社会理念",
           "en": "Mind, Values and Social Ideals",
           "de": "Geist, Werte und gesellschaftliche Ideale",
-          "keywords": [],
+          "keywords": [
+            "ideals",
+            "values",
+            "心智价值",
+            "社会理念"
+          ],
           "exact_words": [
             "absicht",
             "abstrakt",

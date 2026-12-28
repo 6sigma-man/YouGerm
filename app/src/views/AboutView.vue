@@ -131,6 +131,13 @@ const stats = [
 const changelog: ChangeEntry[] = [
   {
     date: "2026-12-27",
+    kind: "opt",
+    zh: "分类体系升级至 v8：为 57 个新增名词补齐精确场景规则（按语义归入现有 126 个子场景），并启用 126 个子场景的 921 条低权重语义关键词层（1 分，受 100 分精确词门控隔离，不影响既有词归类）；此后未收录新词可凭中英释义自动泛化匹配，不恢复「其他词」兜底。",
+    en: "Upgraded the scene taxonomy to v8: added exact scene rules for 57 new nouns across the existing 126 sub-scenes and enabled a 921-entry low-weight semantic keyword layer (1 point, gated by 100-point exact rules so existing words are unaffected). Newly imported words can now be classified from their Chinese/English meanings without reinstating a catch-all scene.",
+    de: "Szenen-Taxonomie auf v8 aktualisiert: Präzisionsregeln für 57 neue Substantive in den bestehenden 126 Teilszenen ergänzt und eine semantische Schlüsselwortschicht mit 921 Einträgen aktiviert (1 Punkt, von 100-Punkt-Exaktregeln abgeschirmt, sodass bestehende Wörter unverändert bleiben). Neue Wörter lassen sich nun anhand ihrer chinesischen/englischen Bedeutungen automatisch zuordnen, ohne eine Auffangszene wieder einzuführen.",
+  },
+  {
+    date: "2026-12-27",
     kind: "new",
     zh: "新增中英双语 README：按先英文后中文的顺序介绍全部功能、当前词库规模（9,565 条 / 9,507 个不同拼写，A1–B2 65 模块、40 主类 / 126 子场景）以及 Windows/macOS 一键安装包的下载与登录使用方式。",
     en: "Added a bilingual README (English first, Chinese second) covering all features, the current vocabulary scope (9,565 entries / 9,507 distinct spellings, 65 A1–B2 modules, 40 main / 126 sub scenes), and how to download and start using the Windows/macOS one-click installers.",
