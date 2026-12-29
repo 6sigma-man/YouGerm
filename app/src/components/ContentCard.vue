@@ -9,6 +9,7 @@ import WhaleSpeaker from "./WhaleSpeaker.vue";
 import { audioKeyOf } from "../utils/tts";
 import GenderGuideButton from "./GenderGuideButton.vue";
 import GenderRecogText from "./GenderRecogText.vue";
+import { wordLevel } from "../utils/moduleLabel";
 
 const props = withDefaults(
   defineProps<{
@@ -26,6 +27,16 @@ const props = withDefaults(
 );
 
 const { t } = useI18n();
+
+/** 单词级别：由 module 唯一派生（A1/A2/B1/B2/C1），五级配色与词库地图一致。 */
+const level = computed(() => wordLevel(props.item.module));
+const LEVEL_CLS: Record<string, string> = {
+  A1: "bg-emerald-600 text-white",
+  A2: "bg-sky-600 text-white",
+  B1: "bg-amber-500 text-white",
+  B2: "bg-violet-600 text-white",
+  C1: "bg-rose-600 text-white",
+};
 
 // 发音体系音频 key（阶段35）：gender 映射 words 表（noun）
 const audioKey = computed(() => audioKeyOf(props.item.feature, props.item.id));
@@ -136,6 +147,12 @@ const recogText = computed(
         <div class="yg-word-row flex flex-wrap items-center gap-x-4 gap-y-1.5 sm:gap-x-6" :class="twoCol ? '' : 'justify-center'">
           <div class="yg-word-group flex min-w-0 items-center gap-3">
             <span
+              v-if="level"
+              class="yg-level-pill shrink-0 px-2.5 py-1 rounded-full text-xs font-extrabold tracking-wide"
+              :class="LEVEL_CLS[level]"
+              :title="t('fields.level')"
+            >{{ level }}</span>
+            <span
               v-if="genderPill"
               class="yg-gender-pill shrink-0 text-white px-4 py-1 rounded-full text-lg sm:text-xl font-extrabold tracking-wide"
               :class="genderPill.solid"
@@ -226,6 +243,12 @@ const recogText = computed(
   align-items: center;
   line-height: 1.3;
   box-shadow: 0 3px 10px rgba(15, 23, 42, 0.18);
+}
+.yg-level-pill {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1.3;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.14);
 }
 /* 长德语词 / IPA / 释义在窄卡片内换行，避免相邻胶囊相互压叠 */
 .yg-word-text,

@@ -11,7 +11,7 @@ import AsyncState from "../components/AsyncState.vue";
 import { useUserStore } from "../stores/userStore";
 import { FEATURE_LIST } from "../stores/featureStore";
 import { errText } from "../utils/errors";
-import { moduleShort } from "../utils/moduleLabel";
+import { moduleShort, compareModules, wordLevel, CEFR_LEVELS, type WordLevel } from "../utils/moduleLabel";
 import type { WordMapItemDto, WordTableCountsDto, WordMapTableHitsDto } from "../types";
 
 const { t } = useI18n();
@@ -160,7 +160,7 @@ const counts = computed(() => {
 /** 搜索命中集:供命中数摘要与点阵点亮判定(命中=彩色,未命中=普通灰)。 */
 const activeHits = computed(() => new Set(hitTables.value[TABLE_OF[activeFeature.value]] ?? []));
 
-/** 按模块分组（module 空归"未分组",置于最后） */
+/** 按模块分组：A1→A2→B1→B2→C1，组内按模块数字序列递增（module 空置最后） */
 const groups = computed(() => {
   const map = new Map<string, WordMapItemDto[]>();
   for (const w of words.value) {
@@ -170,8 +170,38 @@ const groups = computed(() => {
   }
   return [...map.entries()]
     .filter(([m]) => m !== "")
-    .sort((a, b) => a[0].localeCompare(b[0], "de"))
+    .sort((a, b) => compareModules(a[0], b[0]))
     .concat([...map.entries()].filter(([m]) => m === ""));
+});
+
+/** 五级配色（与单词卡片级别胶囊一致） */
+const LEVEL_CLS: Record<string, string> = {
+  A1: "bg-emerald-600 text-white",
+  A2: "bg-sky-600 text-white",
+  B1: "bg-amber-500 text-white",
+  B2: "bg-violet-600 text-white",
+  C1: "bg-rose-600 text-white",
+};
+
+/** 按级别汇总模块，保持模块序列顺序 */
+const levelSections = computed(() => {
+  const byLevel = new Map<string, [string, WordMapItemDto[]][]>();
+  for (const entry of groups.value) {
+    const lv = wordLevel(entry[0]) || "";
+    if (!byLevel.has(lv)) byLevel.set(lv, []);
+    byLevel.get(lv)!.push(entry);
+  }
+  return [...byLevel.entries()]
+    .sort((a, b) => {
+      const ia = a[0] ? CEFR_LEVELS.indexOf(a[0] as WordLevel) : CEFR_LEVELS.length;
+      const ib = b[0] ? CEFR_LEVELS.indexOf(b[0] as WordLevel) : CEFR_LEVELS.length;
+      return ia - ib;
+    })
+    .map(([level, mods]) => ({
+      level,
+      count: mods.reduce((s, [, list]) => s + list.length, 0),
+      mods,
+    }));
 });
 
 /** 点阵配色:搜索态命中→功能主色点亮,未命中→普通灰;未搜索→四态(未学灰/已学主色/错题红/今日复习橙呼吸)。 */
@@ -309,23 +339,40 @@ function back() {
         :empty-text="t('map.empty')"
         @retry="load"
       >
-        <!-- 模块分区点阵 -->
-        <section v-for="[mod, list] in groups" :key="mod || '_none'" class="mb-5">
-          <h3 class="text-sm font-semibold text-slate-600 mb-2">
-            {{ mod ? moduleShort(mod) : t("map.noModule") }}
-            <span class="text-gray-400 font-normal">· {{ list.length }}</span>
-          </h3>
-          <div class="flex flex-wrap gap-1.5">
-            <button
-              v-for="w in list"
-              :key="w.item.id"
-              class="yg-dot rounded-full transition-all"
-              :class="dotClass(w)"
-              :title="hoverText(w)"
-              @click="selected = w"
-            ></button>
+        <!-- 五级分区 → 按序列递增的模块卡片点阵 -->
+        <div v-for="sec in levelSections" :key="sec.level || '_none'" class="mb-6">
+          <div class="flex items-center gap-2.5 mb-3 pb-2 border-b border-slate-200">
+            <span
+              class="px-2.5 py-0.5 rounded-full text-xs font-extrabold tracking-wide"
+              :class="LEVEL_CLS[sec.level] || 'bg-slate-600 text-white'"
+            >{{ sec.level || t("map.noModule") }}</span>
+            <span class="text-xs text-slate-400 tabular-nums">{{ t("map.total", { n: sec.count }) }}</span>
           </div>
-        </section>
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-3">
+            <section
+              v-for="[mod, list] in sec.mods"
+              :key="mod || '_none'"
+              class="rounded-xl border border-slate-200 bg-white/80 p-3"
+            >
+              <h3 class="text-sm font-semibold text-slate-700 mb-2 flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 text-xs font-bold tabular-nums">
+                  {{ mod ? moduleShort(mod) : t("map.noModule") }}
+                </span>
+                <span class="text-gray-400 font-normal text-xs tabular-nums">· {{ list.length }}</span>
+              </h3>
+              <div class="flex flex-wrap gap-1.5">
+                <button
+                  v-for="w in list"
+                  :key="w.item.id"
+                  class="yg-dot rounded-full transition-all"
+                  :class="dotClass(w)"
+                  :title="hoverText(w)"
+                  @click="selected = w"
+                ></button>
+              </div>
+            </section>
+          </div>
+        </div>
       </AsyncState>
     </main>
 

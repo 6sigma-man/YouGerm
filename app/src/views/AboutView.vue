@@ -132,6 +132,13 @@ const changelog: ChangeEntry[] = [
   {
     date: "2026-12-29",
     kind: "opt",
+    zh: "单词卡片新增唯一「级别」标签（A1/A2/B1/B2/C1），按模块字段自动派生并用五级专属配色显示；词库地图 UI 优化：按 A1→A2→B1→B2→C1 五级分区，每级内模块按序列数字递增有序排列，模块名统一为 A1-3 / B1-W1 / C1-9 风格，采用双栏模块卡片点阵展示。",
+    en: "Added a unique CEFR level badge (A1/A2/B1/B2/C1) to word cards, derived from the module field with a five-level color scheme. Redesigned the Word Map: grouped into A1→A2→B1→B2→C1 sections with modules ordered by ascending sequence number, unified module labels (e.g. A1-3 / B1-W1 / C1-9) and a two-column module card dot grid.",
+    de: "Wortkarten erhalten ein eindeutiges Niveau-Abzeichen (A1/A2/B1/B2/C1), automatisch aus dem Modulfeld abgeleitet und mit fünf eigenen Farben dargestellt. Die Wortkarte wurde neu gestaltet: gegliedert in A1→A2→B1→B2→C1-Bereiche, Module innerhalb jeder Stufe nach aufsteigender Nummer sortiert, einheitliche Modulnamen (A1-3 / B1-W1 / C1-9) und eine zweispaltige Modul-Punktrasteransicht.",
+  },
+  {
+    date: "2026-12-29",
+    kind: "opt",
     zh: "原 b12-wordsadded-1～9 模块按歌德官方 B1 词表（3,099 词）拆分为 B1 与 B2：规范化词形命中 B1 的归入 b1-wordsadded-1..N，其余归入 b2-wordsadded-1..M；四张词表共 1,760 条记录已同步更新 base.db 与 overlay.db，模块序号各自连续递增并均匀分组。前端模块标签同步适配，拆分后的追加词模块显示为 B1-W1 / B2-W1 等，并归入 B1 / B2 分组排在 lesson 序列之后。",
     en: "Split the former b12-wordsadded-1..9 modules into B1 and B2 using the official Goethe B1 word list (3,099 entries): normalized word forms matching B1 moved to b1-wordsadded-1..N, all others to b2-wordsadded-1..M. All 1,760 rows across the four tables were updated in both base.db and overlay.db with consecutive, balanced module numbering. Front-end module labels were adapted: added-word modules display as B1-W1 / B2-W1 etc., grouped under B1 / B2 after the lesson modules.",
     de: "Die früheren Module b12-wordsadded-1..9 wurden anhand der offiziellen Goethe-B1-Wortliste (3.099 Einträge) in B1 und B2 aufgeteilt: Normalisierte Wortformen mit B1-Treffer kamen nach b1-wordsadded-1..N, alle übrigen nach b2-wordsadded-1..M. Alle 1.760 Einträge in den vier Worttabellen wurden sowohl in base.db als auch in overlay.db aktualisiert, mit fortlaufender, gleichmäßiger Modulnummerierung. Die Frontend-Modulbeschriftung wurde angepasst: Zusatzwort-Module erscheinen als B1-W1 / B2-W1 usw. in den Gruppen B1 / B2 nach den Lektionsmodulen.",

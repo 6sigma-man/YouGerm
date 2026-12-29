@@ -517,6 +517,7 @@
     "past": "Past"
   },
   "fields": {
+    "level": "Level",
     "single_format": "Singular",
     "plural_format": "Plural",
     "verb_type": "Verb type",

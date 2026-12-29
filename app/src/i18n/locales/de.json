@@ -517,6 +517,7 @@
     "past": "Präteritum"
   },
   "fields": {
+    "level": "Niveau",
     "single_format": "Einzahl",
     "plural_format": "Mehrzahl",
     "verb_type": "Verbtyp",

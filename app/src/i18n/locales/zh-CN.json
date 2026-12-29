@@ -517,6 +517,7 @@
     "past": "过去时"
   },
   "fields": {
+    "level": "级别",
     "single_format": "单数",
     "plural_format": "复数",
     "verb_type": "动词类型",
