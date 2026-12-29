@@ -1,7 +1,8 @@
-"""Build the release voice pack (scheme B: 16 kHz mono 16-bit WAV, sid=5 -> sid=0).
+"""Build the release voice pack (scheme B: 16 kHz mono 16-bit WAV, keeps sid=5 = UI Voice 6).
 
 Source: <repo>/voice_data/voices/de/supertonic/*@5-*.wav plus <repo>/voice_data/supertonic/{data,bin}
 Output: <repo>/app/release/voice_pack_v1.2.3.tar.gz with paths rooted at app/src-tauri/resources/voice_data/...
+Note: Settings UI numbers voices from 1, so "Voice 6" is internal sid=5 (the default German voice).
 """
 from __future__ import annotations
 
@@ -20,7 +21,7 @@ SRC_DATA = ROOT / "voice_data" / "supertonic" / "data"
 SRC_BIN = ROOT / "voice_data" / "supertonic" / "bin"
 OUT = ROOT / "app" / "release" / "voice_pack_v1.2.3.tar.gz"
 SID_FROM = 5
-SID_TO = 0
+SID_TO = 5  # 与前端默认音色「音色 6」(内部 sid=5) 一致，不再重命名为 @0
 OUT_RATE = 16000
 SID_RE = re.compile(r"@(\d+)-s")
 
