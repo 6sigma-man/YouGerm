@@ -115,6 +115,13 @@ const changelog: ChangeEntry[] = [
   {
     date: "2026-12-29",
     kind: "opt",
+    zh: "统一德语 Supertonic 默认音色为音色 6（实测最标准）：前端 getSupertonicSid / 德语默认 sid 与后端渲染命令默认 sid 均由 0 改为 6。同步完成全库发音审计：合并词库 11,671 词全部有 sid=5 预渲染（12,161 个 key、12,167 个 44.1kHz WAV，约 1.50 GiB），而 sid=6 目前仅试听台 20 词（18 词在库）；sid=5 含 490 个孤儿 key 与 6 个同词多哈希冗余。发布语音包现仍为 sid=0（10,046 个 16kHz WAV），待 sid=6 全量重渲染后同步重打并清理旧缓存。",
+    en: "Unified the default German Supertonic voice to sid 6 (the most accurate in listening tests): front-end getSupertonicSid/German default sid and back-end render command defaults all changed from 0 to 6. Completed a full pronunciation audit: all 11,671 merged-vocabulary words have sid=5 pre-renders (12,161 keys, 12,167 44.1kHz WAVs, ~1.50 GiB), while sid=6 currently has only the 20-word audition set (18 in-library); sid=5 includes 490 orphan keys and 6 duplicate-hash files. The release voice pack is still sid=0 (10,046 16kHz WAVs) and will be rebuilt with a full sid=6 render before old caches are cleaned.",
+    de: "Standardstimme für deutsches Supertonic auf sid 6 vereinheitlicht (im Hörtest am genauesten): Frontend getSupertonicSid/Standard-sid und Backend-Renderstandard wurden von 0 auf 6 geändert. Zudem vollständige Audio-Prüfung: Alle 11.671 Wörter der zusammengeführten Wortbasis besitzen sid=5-Vorabrenders (12.161 Keys, 12.167 44,1-kHz-WAVs, ca. 1,50 GiB), sid=6 hat derzeit nur die 20 Hörproben (18 davon in der Wortbasis); bei sid=5 finden sich 490 verwaiste Keys und 6 doppelte Hash-Dateien. Das Release-Stimmenpaket ist noch sid=0 (10.046 16-kHz-WAVs) und wird nach dem vollständigen sid=6-Rendering neu erstellt, bevor alte Caches gelöscht werden.",
+  },
+  {
+    date: "2026-12-29",
+    kind: "opt",
     zh: "分级考试推荐完成时间由 30 分钟统一调整为 20 分钟：后端 get_placement_exam_config、前端倒计时与选级页/副标题/项目介绍三语文案同步更新，归零仍自动交卷评分。",
     en: "Shortened the Placement Exam recommended completion time from 30 to 20 minutes: backend get_placement_exam_config, the front-end countdown, and all level-page/subtitle/feature-catalog copy in three languages are aligned; timeout still auto-submits for scoring.",
     de: "Empfohlene Bearbeitungszeit des Einstufungstests von 30 auf 20 Minuten verkürzt: Backend get_placement_exam_config, Frontend-Countdown sowie Niveau-, Untertitel- und Funktionsbeschreibungen in drei Sprachen wurden angepasst; bei Ablauf wird weiterhin automatisch abgegeben und bewertet.",
