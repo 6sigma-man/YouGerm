@@ -340,7 +340,80 @@ pub fn cache_file_name(key: Option<&str>, text: &str, sid: i64, speed: f32) -> S
     format!("{base}{SID_SEP}{sid}-s{speed:.2}-h{h}.wav")
 }
 
-/// 依语言把原文净化为待合成片段列表（en 按分号拆义项、zh 去空白并规整标点、de 原样）。
+/// 德语发音校正映射（音色 6 = 内部 sid=5 基线；只改合成文本，不改词库词面）。
+/// 每条均经本地 Supertonic `--lang=de --sid=5` 重合成，并由 Kroko DE + Whisper(base, de)
+/// 两套独立离线 ASR 比对确认 CER 下降后收录；未收录的词不做改动。
+/// 文本变化会通过 synth_cache_name 自动使对应词的旧 @5 缓存失效，实现定向重渲染。
+pub const DE_PRONUNCIATION_MAP: &[(&str, &str)] = &[
+    ("Airbus", "Air-Bus"),
+    ("Bad", "Bahd"),
+    ("Bestseller", "Best-Seller"),
+    ("Bosheit", "Boßheit"),
+    ("Buggy", "Bagi"),
+    ("Café", "Cafe"),
+    ("Caféteria", "Cafeteria"),
+    ("Chipkarte", "Tschipkarte"),
+    ("Coiffeur", "Koffeur"),
+    ("Couch", "Kautsch"),
+    ("Couvert", "Kovert"),
+    ("Diskothek", "Dis-co-thek"),
+    ("E-Mail-Anhang", "Email-Anhang"),
+    ("Endorphin", "Endor-phin"),
+    ("Exil", "Exiil"),
+    ("Fan", "Faan"),
+    ("Flyer", "Fly-er"),
+    ("Hotelübernachtung", "Hotel-Übernachtung"),
+    ("Marketingabteilung", "Marketing Abteilung"),
+    ("Mountainbiking", "Mountain-Biking"),
+    ("Nordseeküste", "Nordsee-Küste"),
+    ("Oldtimer", "Olt-Taimer"),
+    ("Quelle", "Kwelle"),
+    ("Refrain", "Re-frain"),
+    ("Reisetrend", "Reise Trend"),
+    ("Schadstoffemission", "Schadstoff Emission"),
+    ("Schuh-Discounter", "Schuh-Discount-er"),
+    ("St. Petersburg", "Sankt Petersburg"),
+    ("Steak", "Stek"),
+    ("Steward", "Stew-ard"),
+    ("Tatzeit", "Tat Zeit"),
+    ("Teamregelung", "Team-Regelung"),
+    ("User", "Yuser"),
+    ("blendend", "blen-dend"),
+    ("ca.", "circa"),
+    ("ggf", "G G F"),
+    ("klauen", "klau-en"),
+    ("krächzen", "kräch-zen"),
+    ("naiv", "Na-iiv"),
+    ("powern", "Pauern"),
+    ("quellen", "kwellen"),
+    ("quer", "kwer"),
+    ("skypen", "Skaipen"),
+    ("surreal", "Sur-real"),
+];
+
+/// 德语文本前端：先查逐词发音校正表，再把 Supertonic unicode_indexer 不收录的
+/// 拉丁重音字符（如 Café 的 é 会被错映射为西里尔字符 Cafиж）折为对应 ASCII 字母。
+/// 德语自身变音符号 ä/ö/ü/ß 必须保留，不参与折叠。
+pub fn de_pronunciation_text(raw: &str) -> String {
+    let s = raw.trim();
+    if let Some((_, mapped)) = DE_PRONUNCIATION_MAP.iter().find(|(w, _)| *w == s) {
+        return (*mapped).to_string();
+    }
+    s.chars()
+        .map(|c| match c {
+            'é' | 'è' | 'ê' | 'ë' => 'e',
+            'á' | 'à' | 'â' => 'a',
+            'í' | 'ì' | 'î' | 'ï' => 'i',
+            'ó' | 'ò' | 'ô' | 'õ' => 'o',
+            'ú' | 'ù' | 'û' => 'u',
+            'ç' => 'c',
+            'ñ' => 'n',
+            _ => c,
+        })
+        .collect()
+}
+
+/// 依语言把原文净化为待合成片段列表（en 按分号拆义项、zh 去空白并规整标点、de 应用发音校正表）。
 /// 英文取 meaning_en,内含 IPA 音标(如 "fear [fɪə]",音标会被误读)与圆括号用法注释,先净化为纯词组;英文模型会截断多词输入,故按分号拆多段逐段合成。
 /// 中文取 meaning_zh,含全角括号夹注(实测会被连德语词一并朗读),净化剔除;多义项「；」中文引擎不截断,保留为单片段形成自然停顿。德语词面本身无需净化。
 /// 中文特殊处理：剔除括号夹注后若正文已无汉字(如「iPod（苹果音乐播放器）」只剩拉丁),回落到「保留括号内中文」的版本;
@@ -348,6 +421,7 @@ pub fn cache_file_name(key: Option<&str>, text: &str, sid: i64, speed: f32) -> S
 pub fn synth_segments(lang: &str, raw: &str) -> Vec<String> {
     let raw = raw.trim();
     match lang {
+        "de" => vec![de_pronunciation_text(raw)],
         "en" => {
             let segs = clean_en_segments(raw);
             if segs.is_empty() { vec![raw.to_string()] } else { segs }
@@ -1138,6 +1212,21 @@ mod tests {
         assert_eq!(short_hash("Guten Tag"), short_hash("Guten Tag"));
         assert_ne!(short_hash("Guten Tag"), short_hash("Guten Nacht"));
         assert_eq!(short_hash("Guten Tag").len(), 16);
+    }
+
+    #[test]
+    fn de_pronunciation_map_and_accent_folding() {
+        assert_eq!(synth_segments("de", "Café"), vec!["Cafe"]);
+        assert_eq!(synth_segments("de", "Café-Kette"), vec!["Cafe-Kette"]);
+        assert_eq!(synth_segments("de", "klauen"), vec!["klau-en"]);
+        assert_eq!(synth_segments("de", "Bad"), vec!["Bahd"]);
+        // 德语自身变音符号与 ß 必须保留
+        assert_eq!(de_pronunciation_text("Brücke Öl Äpfel Straße"), "Brücke Öl Äpfel Straße");
+        // 映射改变缓存文件名，便于定向重渲染且不污染全库
+        assert_ne!(
+            synth_cache_name(Some("noun_1"), "de", "klauen", 5, 1.0),
+            format!("noun_1@5-s1.00-h{}.wav", &short_hash("klauen")[..8])
+        );
     }
 
     #[test]

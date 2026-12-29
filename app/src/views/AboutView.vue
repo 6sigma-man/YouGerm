@@ -114,6 +114,13 @@ const stats = [
 const changelog: ChangeEntry[] = [
   {
     date: "2026-12-29",
+    kind: "fix",
+    zh: "德语发音自动质检与定向纠音：用 Kroko DE 与 Whisper(base, de) 两套离线 ASR 对全库 11,671 个 @5 音频做双盲回读比对，筛出英语/混合拼读及 é 等字符映射错乱；在德语合成文本前端加入 44 条经双 ASR 验证的逐词发音映射与拉丁重音字符折叠，仅定向重渲染 48 个受影响词，全库 11,671 音频仍 100% 一一对应。复检后双 ASR 一致错读由 54 降至 37（剩余均为德语短词同音/词尾清化歧义），通过数由 10,570 升至 10,599，音色 6（sid=5）与全库基线保持不变。",
+    en: "Automated German pronunciation audit and targeted fixes: dual offline ASR (Kroko DE + Whisper base de) read back all 11,671 @5 clips to isolate English/mixed readings and broken accented characters such as é. Added 44 ASR-verified per-word synthesis-text mappings plus Latin accent folding to the German text front-end, re-rendering only the 48 affected clips while keeping all 11,671 WAVs in exact 1:1 correspondence. Re-audit reduced confirmed dual-ASR mismatches from 54 to 37 (remaining ones are German short-word homophones/final devoicing) and raised passes from 10,570 to 10,599, with Voice 6 (sid=5) unchanged.",
+    de: "Automatische deutsche Ausspracheprüfung und gezielte Korrekturen: Zwei unabhängige Offline-ASR-Modelle (Kroko DE + Whisper base de) lesen alle 11.671 @5-Clips zurück, um englische/gemischte Aussprachen und fehlerhaft abgebildete Akzentzeichen wie é zu finden. Der deutschen Textvorstufe wurden 44 per Dual-ASR verifizierte Wort-zu-Aussprache-Zuordnungen sowie Latin-Akzentfaltung hinzugefügt; nur die 48 betroffenen Clips wurden neu gerendert, alle 11.671 WAVs bleiben exakt 1:1 zugeordnet. Die Nachprüfung senkte bestätigte Doppel-ASR-Abweichungen von 54 auf 37 (Rest sind deutsche Kurzwort-Homophone bzw. Auslautverhärtung) und erhöhte die Treffer von 10.570 auf 10.599, Stimme 6 (sid=5) unverändert.",
+  },
+  {
+    date: "2026-12-29",
     kind: "opt",
     zh: "按默认音色 6（内部 sid=5）完成德语音频缓存清理与打包参数校正：删除 490 个已不在词库的孤儿音频与 6 个同词多哈希旧文件（共 496 个、约 60.6 MiB），保留的 11,671 个 @5 WAV 与当前词面 FNV 哈希 100% 一致、零缺失；build_voice_pack.py 的 SID_TO 由 0 改为 5，后续发布包直接保留 @5 命名，无需重新合成语音。",
     en: "Cleaned German audio caches and corrected the voice-pack parameters for default Voice 6 (internal sid=5): removed 490 orphan WAVs no longer in the vocabulary plus 6 stale same-key hash variants (496 files, ~60.6 MiB). The remaining 11,671 @5 WAVs match the current word-text FNV hashes 100% with zero gaps; build_voice_pack.py now sets SID_TO=5 so future release packs keep @5 naming with no TTS re-rendering.",

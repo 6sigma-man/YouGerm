@@ -1,0 +1,111 @@
+﻿german_word,variant,old_kroko_cer,old_whisper_cer,old_mean,new_kroko,new_whisper,new_kroko_cer,new_whisper_cer,new_mean,improved
+Café,Cafe,0.667,0.667,0.667,Kafe,Café,0.5,0.0,0.25,True
+Café,Kafee,0.667,0.667,0.667,Kaffee,Coffee,0.667,0.667,0.667,False
+Café,Kaffee,0.667,0.667,0.667,Kaffee,Kaffee,0.667,0.667,0.667,False
+Café-Kette,Cafe-Kette,0.364,0.364,0.364,Kaffeekette,Kaffekette,0.364,0.3,0.332,False
+Café-Kette,Kaffee-Kette,0.364,0.364,0.364,Kaffeekette,Kaffeekette,0.364,0.364,0.364,False
+Caféteria,Cafeteria,0.364,0.571,0.467,Cafeteria,Kaffateria,0.111,0.3,0.206,True
+Caféteria,Kafeteria,0.364,0.571,0.467,Cafeteria,Kaffedria,0.111,0.444,0.278,True
+Theatercafé,Theater Cafe,0.25,0.273,0.262,Teter Kersche,Tieter Kaffe,0.692,0.5,0.596,False
+Theatercafé,Theater Kaffee,0.25,0.273,0.262,Theter Kaffe,Täter Kaffee,0.417,0.667,0.542,False
+Morchelcrèmesuppe,Morchelcremesuppe,0.471,0.176,0.324,Morschelcreme,Moinchen creme Zuppe,0.412,0.35,0.381,False
+Morchelcrèmesuppe,Morchel-Creme-Suppe,0.471,0.176,0.324,Martial Creames,Moisture Cream Zuber,0.647,0.65,0.649,False
+Lieblingscafé,Lieblings Cafe,0.077,0.0,0.038,Lieblingska,Lieblingskaffer,0.231,0.267,0.249,False
+Lieblingscafé,Lieblings Kaffee,0.077,0.0,0.038,Lieblingskaff,Lieblingscafé,0.154,0.0,0.077,False
+ca.,circa,1.0,1.0,1.0,Circa,Zier'ka,0.6,0.857,0.729,True
+ca.,Ca.,1.0,1.0,1.0,K,k,1.0,1.0,1.0,False
+St. Petersburg,Sankt Petersburg,0.308,0.308,0.308,Sankt Petersb,St. Petersburg,0.462,0.0,0.231,True
+ggf,gegebenenfalls,0.6,0.5,0.55,Gegebenenfall,gegebenenfalls,0.769,0.786,0.777,False
+ggf,G G F,0.6,0.5,0.55,GGF,Gigaf,0.0,0.4,0.2,True
+Bad,Baad,0.667,0.667,0.667,but,BAD,0.667,0.0,0.333,True
+Bad,Baaad,0.667,0.667,0.667,but,BAT,0.667,0.333,0.5,True
+klauen,klau-en,0.667,0.667,0.667,Klauen,Klauen,0.0,0.0,0.0,True
+klauen,Klaue n,0.667,0.667,0.667,Klaue,Klauer,0.167,0.167,0.167,True
+User,Yuser,0.5,0.5,0.5,User,User,0.0,0.0,0.0,True
+User,Juser,0.5,0.5,0.5,User,User,0.0,0.0,0.0,True
+User,Juuser,0.5,0.5,0.5,User,User,0.0,0.0,0.0,True
+Exil,Exiil,0.4,0.4,0.4,Exil,Exil,0.0,0.0,0.0,True
+Exil,Ex-Il,0.4,0.4,0.4,XL,x ill,0.5,0.6,0.55,False
+Fan,Fän,0.333,0.333,0.333,Fn,fn,0.333,0.333,0.333,False
+Fan,Faan,0.333,0.333,0.333,Fahren,Fan,0.5,0.0,0.25,True
+Oldtimer,Old-Taimer,0.5,0.5,0.5,Oldtimer,Ultamer,0.0,0.375,0.188,True
+Oldtimer,Olt-Taimer,0.5,0.5,0.5,Old Timer,Old timer,0.111,0.111,0.111,True
+Call,Kall,0.5,0.5,0.5,Karl,Karl,0.5,0.5,0.5,False
+Call,Kahl,0.5,0.5,0.5,Karl,Karl,0.5,0.5,0.5,False
+Camper,Kämper,0.5,0.5,0.5,Kampa,Kampa,0.5,0.5,0.5,False
+Camper,Kamper,0.5,0.5,0.5,Kampa,Kampa,0.5,0.5,0.5,False
+Chipkarte,Tschipkarte,0.333,0.333,0.333,Chipkarte,Chip Carter,0.0,0.273,0.136,True
+Quelle,Kwelle,0.333,0.333,0.333,Quelle,Quelle,0.0,0.0,0.0,True
+quellen,kwellen,0.286,0.286,0.286,Quellen,Quellen,0.0,0.0,0.0,True
+quer,kwer,1.0,0.75,0.875,Quer,Queer,0.0,0.2,0.1,True
+krächzen,kräch-zen,0.5,0.5,0.5,Krachzen,Kachzen,0.125,0.25,0.188,True
+krächzen,kräx-zen,0.5,0.5,0.5,Kerexzen,Karrex 10,0.5,0.778,0.639,False
+surreal,Sur-real,0.286,0.286,0.286,Surreal,So real,0.0,0.286,0.143,True
+surreal,Sürreal,0.286,0.286,0.286,Syreale,Surral,0.429,0.143,0.286,False
+Reisetrend,Reise-Trend,0.4,0.4,0.4,Reisetrend,Reise trennt.,0.0,0.25,0.125,True
+Reisetrend,Reise Trend,0.4,0.4,0.4,Reisetrend,Reisertrend,0.0,0.091,0.045,True
+blendend,blen-dend,0.375,0.375,0.375,Blendend,Blendend,0.0,0.0,0.0,True
+blendend,Blendend,0.375,0.375,0.375,Blendend,Blend,0.0,0.375,0.188,True
+naiv,Na-iiv,0.75,0.8,0.775,Naiv,Naiv,0.0,0.0,0.0,True
+naiv,Na-iw,0.75,0.8,0.775,Na you,"Na, you.",0.667,0.667,0.667,True
+naiv,Na-iif,0.75,0.8,0.775,Naiv,Na yes.,0.0,0.667,0.333,True
+Tatzeit,Tat-Zeit,0.889,0.375,0.632,Tatzeit,Touchite,0.0,0.625,0.312,True
+Tatzeit,Tat Zeit,0.889,0.375,0.632,Tatzeit,Tatsight,0.0,0.5,0.25,True
+powern,Pauern,0.833,0.5,0.666,Powern,Power,0.0,0.167,0.083,True
+powern,Pow-ern,0.833,0.5,0.666,Powan,power,0.333,0.167,0.25,True
+Schadstoffemission,Schadstoff-Emission,0.722,0.381,0.551,Schadstoffemis,Schatzstoff-Innession,0.222,0.333,0.278,True
+Schadstoffemission,Schadstoff Emission,0.722,0.381,0.551,Schadstoffem,Schadstoff Emission,0.333,0.053,0.193,True
+skypen,Skaipen,0.571,0.833,0.702,Skypen,Skipen,0.0,0.167,0.083,True
+skypen,Sky-pen,0.571,0.833,0.702,Skypen,Skipen,0.0,0.167,0.083,True
+igitt,I-gitt,0.6,0.75,0.675,I git,und,0.4,1.0,0.7,False
+igitt,Igitt!,0.6,0.75,0.675,I git,und geht,0.4,0.75,0.575,True
+Jazz,Dschass,0.5,0.6,0.55,Tschas,Tschüss,1.0,1.0,1.0,False
+Jazz,Dschäzz,0.5,0.6,0.55,Dishts,Dürs!,1.0,1.0,1.0,False
+Airbus,Ärbus,0.5,0.333,0.416,Abus,Abus,0.333,0.333,0.333,True
+Airbus,Air-Bus,0.5,0.333,0.416,Airbus,Abus,0.0,0.333,0.167,True
+Diskothek,Disko-Thek,0.444,0.5,0.472,Discotech,Disko Tech,0.444,0.4,0.422,False
+Diskothek,Diskothek.,0.444,0.5,0.472,Discotech,Diskrteck,0.444,0.333,0.389,True
+Bestseller,Best-Seller,0.4,0.6,0.5,Bestseller,bestseller,0.0,0.0,0.0,True
+Bestseller,Bestseller.,0.4,0.6,0.5,Bestseller,bestella,0.0,0.3,0.15,True
+Flyer,Flayer,0.4,0.429,0.414,Flayer,pf,0.167,1.0,0.583,False
+Flyer,Fly-er,0.4,0.429,0.414,Flyer,Flyer,0.0,0.0,0.0,True
+Buggy,Bugi,0.4,0.8,0.6,Bugi,boogie,0.4,0.667,0.533,True
+Buggy,Bug-gi,0.4,0.8,0.6,Buki,Pokki,0.6,1.0,0.8,False
+Buckinghamshire,Buckingham-shire,0.4,0.375,0.388,Booking Hamps,Bukinghamshire,0.533,0.067,0.3,True
+Buckinghamshire,Bucking-ham-shire,0.4,0.375,0.388,Booking Hams,Bukingham Shail,0.467,0.333,0.4,False
+Mountainbiking,Mountain-Biking,0.5,0.25,0.375,Mountain Bik,Mountain biking,0.286,0.067,0.176,True
+Mountainbiking,Maunten-Baiking,0.5,0.25,0.375,Mountain Bak,Mountainbaking,0.357,0.071,0.214,True
+Schuh-Discounter,Schuh-Discount-er,0.5,0.25,0.375,Shoe discounter,Schu-Diskante,0.188,0.312,0.25,True
+Schuh-Discounter,Schuh Diskounter,0.5,0.25,0.375,Schuhdiscoun,Schu des Gounter,0.25,0.25,0.25,True
+Onlinebanking,Online-Banking,0.308,0.133,0.221,Online-Bank,Online Banking,0.308,0.071,0.19,False
+Onlinebanking,Online Banking,0.308,0.133,0.221,Online-Bank,Online Banking,0.308,0.071,0.19,False
+Teamregelung,Team-Regelung,0.286,0.214,0.25,Teamregelung,Teamregelung,0.0,0.0,0.0,True
+Teamregelung,Tiim-Regelung,0.286,0.214,0.25,Teamregel,Team Regelung,0.25,0.077,0.163,True
+Marketingabteilung,Marketing-Abteilung,0.389,0.238,0.314,Marketingab,Marketingabteilung,0.389,0.0,0.194,True
+Marketingabteilung,Marketing Abteilung,0.389,0.238,0.314,Marketingabteil,Marketing Abteilung,0.167,0.053,0.11,True
+Nordseeküste,Nordsee-Küste,0.25,0.667,0.459,Nordseeküste,Nordsehküste,0.0,0.083,0.042,True
+Nordseeküste,Nordsee Küste,0.25,0.667,0.459,Nordseeküste,Nordse Kuster,0.0,0.231,0.115,True
+Hotelübernachtung,Hotel-Übernachtung,0.176,0.529,0.353,Hotelübernacht,Hote Übernachtung,0.176,0.059,0.118,True
+Hotelübernachtung,Hotel Übernachtung,0.176,0.529,0.353,Hotelübernacht,Hotelbenachtung,0.176,0.118,0.147,True
+E-Mail-Anhang,E-Mail Anhang,0.077,0.385,0.231,E-Mail-Anhan,emailanhang,0.077,0.154,0.115,True
+E-Mail-Anhang,Email-Anhang,0.077,0.385,0.231,E-Mail-Anhan,email-anhang,0.077,0.077,0.077,True
+Coiffeur,Koafför,0.625,0.667,0.646,Koaff,kwaaf,0.625,0.875,0.75,False
+Coiffeur,Koffeur,0.625,0.667,0.646,Koffer,Koffe,0.375,0.5,0.438,True
+Fauteuil,Fotöj,0.625,0.375,0.5,Fort,Foto,0.75,0.75,0.75,False
+Fauteuil,Fo-teuil,0.625,0.375,0.5,Vorteil,Fotoil,0.5,0.5,0.5,False
+Couvert,Kuwär,0.714,0.571,0.642,Q,Cool,1.0,0.714,0.857,False
+Couvert,Kovert,0.714,0.571,0.642,Kovert,Kaubert,0.286,0.429,0.357,True
+Bosheit,Boßheit,0.571,0.714,0.642,Boheit,Boahheit,0.143,0.25,0.196,True
+Bosheit,Boss-heit,0.571,0.714,0.642,Bossheit,Boseite,0.125,0.286,0.205,True
+Refrain,Re-frain,0.444,0.333,0.389,Refrain,Riefrein,0.0,0.25,0.125,True
+Refrain,Refrain.,0.444,0.333,0.389,Riff rein,Riff rein.,0.444,0.444,0.444,False
+Endorphin,Endorfin,0.444,0.667,0.555,Endorf hin,und auf hin.,0.2,0.545,0.373,True
+Endorphin,Endor-phin,0.444,0.667,0.555,Endorphin,Endrofin,0.0,0.333,0.167,True
+Couch,Kautsch,0.4,0.4,0.4,Couch,Coach,0.0,0.2,0.1,True
+Couch,Kouch,0.4,0.4,0.4,Kauchen,K,0.571,1.0,0.786,False
+Steward,Stjuard,0.429,0.545,0.487,Stuart,st,0.429,0.714,0.571,False
+Steward,Stew-ard,0.429,0.545,0.487,Stewart,Stuart,0.143,0.429,0.286,True
+Stewardess,Stjuardess,0.4,0.4,0.4,Stuartes,Stördes,0.4,0.4,0.4,False
+Stewardess,Stew-ardess,0.4,0.4,0.4,Stuvadis,Stuvares,0.5,0.4,0.45,False
+Steak,Steik,0.4,0.4,0.4,Steig,Steig,0.4,0.4,0.4,False
+Steak,Steek,0.4,0.4,0.4,Steg,Schnecke.,0.4,0.625,0.512,False

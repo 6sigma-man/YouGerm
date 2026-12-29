@@ -1,0 +1,25 @@
+{
+  "total_words": 11671,
+  "flagged_words": 4209,
+  "missing_wav": 0,
+  "tag_counts": {
+    "ch_digraph": 2693,
+    "short_umlaut_u": 670,
+    "english_digraph": 396,
+    "ig_ending": 377,
+    "long_word": 305,
+    "tion_sion": 142,
+    "english_loanword": 140,
+    "english_suffix": 60,
+    "hyphen": 37,
+    "non_german_char": 6,
+    "abbreviation": 2,
+    "symbol_or_digit": 1
+  },
+  "anomaly_counts": {
+    "audio_long": 4
+  },
+  "P1": 19,
+  "P2": 226,
+  "P3": 3964
+}

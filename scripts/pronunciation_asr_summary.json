@@ -1,0 +1,15 @@
+{
+  "total": 11671,
+  "verdicts": {
+    "CONFIRMED_MISMATCH": 37,
+    "SUSPECT": 262,
+    "ASR_DISAGREE": 773,
+    "PASS": 10599
+  },
+  "elapsed_seconds": 206.9,
+  "workers": 8,
+  "models": {
+    "primary": "Kroko DE zipformer",
+    "verifier": "Whisper base int8 (de)"
+  }
+}
