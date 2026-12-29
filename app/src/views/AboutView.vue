@@ -132,6 +132,13 @@ const changelog: ChangeEntry[] = [
   {
     date: "2026-12-29",
     kind: "opt",
+    zh: "管理员账户体系优化：废弃旧账号（german666、deutsch777），保留 delta666 并新增 4 个永久管理员；另新增 5 个临时管理员账号，具备项目全部功能，但独立受累计使用时长限制，到时后无法继续登录使用。使用时长提示同步适配临时管理员。",
+    en: "Updated the administrator account system: retired the old accounts (german666, deutsch777), kept delta666 and added 4 permanent administrators, plus 5 temporary administrator accounts with full project features and an individual usage-time cap. Usage countdown and time-limit handling now also apply to temporary administrators.",
+    de: "Administrator-Kontensystem aktualisiert: Alte Konten (german666, deutsch777) wurden entfernt, delta666 bleibt erhalten und 4 weitere dauerhafte Administratoren wurden hinzugefügt. Zusätzlich gibt es 5 temporäre Administratorkonten mit allen Funktionen, jedoch mit eigener Nutzungszeitbegrenzung. Countdown und Zeitlimit greifen nun auch für temporäre Administratoren.",
+  },
+  {
+    date: "2026-12-29",
+    kind: "opt",
     zh: "单词卡片新增唯一「级别」标签（A1/A2/B1/B2/C1），按模块字段自动派生并用五级专属配色显示；词库地图 UI 优化：按 A1→A2→B1→B2→C1 五级分区，每级内模块按序列数字递增有序排列，模块名统一为 A1-3 / B1-W1 / C1-9 风格，采用双栏模块卡片点阵展示。",
     en: "Added a unique CEFR level badge (A1/A2/B1/B2/C1) to word cards, derived from the module field with a five-level color scheme. Redesigned the Word Map: grouped into A1→A2→B1→B2→C1 sections with modules ordered by ascending sequence number, unified module labels (e.g. A1-3 / B1-W1 / C1-9) and a two-column module card dot grid.",
     de: "Wortkarten erhalten ein eindeutiges Niveau-Abzeichen (A1/A2/B1/B2/C1), automatisch aus dem Modulfeld abgeleitet und mit fünf eigenen Farben dargestellt. Die Wortkarte wurde neu gestaltet: gegliedert in A1→A2→B1→B2→C1-Bereiche, Module innerhalb jeder Stufe nach aufsteigender Nummer sortiert, einheitliche Modulnamen (A1-3 / B1-W1 / C1-9) und eine zweispaltige Modul-Punktrasteransicht.",

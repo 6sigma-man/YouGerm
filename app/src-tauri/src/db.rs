@@ -21,6 +21,7 @@ CREATE TABLE IF NOT EXISTS users (
     username TEXT NOT NULL UNIQUE,
     password_hash TEXT NOT NULL,
     is_admin INTEGER NOT NULL DEFAULT 0,
+    is_temp_admin INTEGER NOT NULL DEFAULT 0,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP
 );
 
@@ -278,7 +279,7 @@ CREATE TABLE IF NOT EXISTS import_history (
 
 -- 使用时长流水（阶段28）：每次登录建一行会话，心跳刷新 last_tick，退出时结算 duration。
 -- 未正常退出（关进程）的会话统计口径：last_tick - started（最多低估一个心跳周期）。
--- 管理员不限时；普通用户累计上限由后端 begin_usage 校验（30 分钟）。
+-- 永久管理员不限时；普通用户与临时管理员的累计上限由后端 begin_usage 校验（30 分钟）。
 CREATE TABLE IF NOT EXISTS usage_sessions (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     user_id INTEGER NOT NULL,
@@ -645,8 +646,9 @@ pub fn init_db(app: &tauri::App) -> Result<Connection, String> {
             .map_err(|e| format!("设置 user_version 失败: {e}"))?;
     }
 
-    // 6b. 迁移：老库 users 表补 is_admin 列（新库建表时已含，跳过）
+    // 6b. 迁移：老库 users 表补 is_admin / is_temp_admin 列（新库建表时已含，跳过）
     migrate_add_is_admin(&conn)?;
+    migrate_add_is_temp_admin(&conn)?;
     // 6b2. 迁移：老库 test_records 补 duration_ms（毫秒精度用时）并回填历史行
     migrate_add_duration_ms(&conn)?;
     // 6b2b. 迁移：老库 test_details 补 answer_ms（逐题作答耗时，阶段33；历史行保持 0 不回填）
@@ -663,10 +665,8 @@ pub fn init_db(app: &tauri::App) -> Result<Connection, String> {
     ensure_import_history_columns(&conn)?;
     // 6b7. 迁移：老库 test_scope_reset 补 cleared_record_id（同秒重置边界修正）
     ensure_test_scope_reset_columns(&conn)?;
-    // 6c. 种子管理员账号 delta666 / deutsch777（幂等，拥有 JSON 导入等管理员权限）
+    // 6c. 废弃旧账号 + 种子 5 个永久管理员与 5 个 30 分钟临时管理员（幂等）
     ensure_admin_user(&conn)?;
-    // 6d. 种子普通账号 german666（幂等，受 30 分钟使用时长限制）
-    ensure_regular_user(&conn, "german666", "666666")?;
     // 6e. 场景定义/语义规则种子；首次启动为存量四类词回填场景（仅写新表，不动原词表）
     scene::ensure_seed(&conn)?;
     scene::migrate_taxonomy(&conn)?;
@@ -811,6 +811,17 @@ fn migrate_add_is_admin(conn: &Connection) -> Result<(), String> {
             "ALTER TABLE main.users ADD COLUMN is_admin INTEGER NOT NULL DEFAULT 0;",
         )
         .map_err(|e| format!("迁移 is_admin 列失败: {e}"))?;
+    }
+    Ok(())
+}
+
+/// 老库迁移：users 表补 is_temp_admin 列（1=临时管理员：全功能但累计 30 分钟上限）。
+fn migrate_add_is_temp_admin(conn: &Connection) -> Result<(), String> {
+    if !column_exists(conn, "users", "is_temp_admin")? {
+        conn.execute_batch(
+            "ALTER TABLE main.users ADD COLUMN is_temp_admin INTEGER NOT NULL DEFAULT 0;",
+        )
+        .map_err(|e| format!("迁移 is_temp_admin 列失败: {e}"))?;
     }
     Ok(())
 }
@@ -981,8 +992,15 @@ fn ensure_import_history_columns(conn: &Connection) -> Result<(), String> {
     Ok(())
 }
 
-/// 种子单个管理员账号（bcrypt）。幂等——不存在则创建并置管理员，已存在则确保其 is_admin=1。
-fn ensure_admin_named(conn: &Connection, username: &str, password: &str) -> Result<(), String> {
+/// 种子单个管理员账号（bcrypt）。幂等——不存在则创建，已存在则校正角色标记、不覆盖已改密码。
+/// temp_admin=true 时拥有全部管理员功能，但受 30 分钟累计使用时长限制。
+fn ensure_admin_named(
+    conn: &Connection,
+    username: &str,
+    password: &str,
+    temp_admin: bool,
+) -> Result<(), String> {
+    let temp = i64::from(temp_admin);
     let exists: i64 = conn
         .query_row(
             "SELECT COUNT(*) FROM main.users WHERE username = ?1",
@@ -993,31 +1011,54 @@ fn ensure_admin_named(conn: &Connection, username: &str, password: &str) -> Resu
     if exists == 0 {
         let hash = bcrypt::hash(password, 10).map_err(|e| e.to_string())?;
         conn.execute(
-            "INSERT INTO main.users(username, password_hash, is_admin) VALUES(?1, ?2, 1)",
-            params![username, hash],
+            "INSERT INTO main.users(username, password_hash, is_admin, is_temp_admin) VALUES(?1, ?2, 1, ?3)",
+            params![username, hash, temp],
         )
         .map_err(|e| e.to_string())?;
     } else {
         conn.execute(
-            "UPDATE main.users SET is_admin = 1 WHERE username = ?1",
-            params![username],
+            "UPDATE main.users SET is_admin = 1, is_temp_admin = ?2 WHERE username = ?1",
+            params![username, temp],
         )
         .map_err(|e| e.to_string())?;
     }
     Ok(())
 }
 
-/// 种子管理员账号（均拥有 JSON 导入等管理员权限）：
-/// delta666 / 665216、deutsch777 / 777777（bcrypt，幂等）。
+/// 废弃旧账号（german666 / deutsch777），并种子 5 个永久管理员 + 5 个 30 分钟临时管理员。
+/// 均拥有 JSON 导入等全部管理员权限；临时管理员仅额外受累计时长限制（见 begin_usage_core）。
 pub fn ensure_admin_user(conn: &Connection) -> Result<(), String> {
-    ensure_admin_named(conn, "delta666", "665216")?;
-    ensure_admin_named(conn, "deutsch777", "777777")?;
+    conn.execute_batch(
+        "DELETE FROM main.users WHERE username IN ('german666', 'deutsch777');",
+    )
+    .map_err(|e| e.to_string())?;
+    for (u, p) in [
+        ("delta666", "665216"),
+        ("neun789", "a8a99c"),
+        ("lustig456", "b8a99b"),
+        ("name123", "c8t99d"),
+        ("gelb987", "d8w99b"),
+    ] {
+        ensure_admin_named(conn, u, p, false)?;
+    }
+    for (u, p) in [
+        ("1hunde", "22a22a"),
+        ("2katze", "bb3bb3"),
+        ("3tiger", "22c22c"),
+        ("4florist", "44a44a"),
+        ("5mond", "22d22d"),
+    ] {
+        ensure_admin_named(conn, u, p, true)?;
+    }
     Ok(())
 }
 
-/// 种子普通账号（阶段28）：german666 / 666666（bcrypt）。幂等——已存在则不重复插入、
-/// 不覆盖已改密码；受 30 分钟累计使用时长限制。注册功能已关闭，账号仅靠种子产生。
-fn ensure_regular_user(conn: &Connection, username: &str, password: &str) -> Result<(), String> {
+#[cfg(test)]
+pub(crate) fn ensure_regular_user_for_test(
+    conn: &Connection,
+    username: &str,
+    password: &str,
+) -> Result<(), String> {
     let exists: i64 = conn
         .query_row(
             "SELECT COUNT(*) FROM main.users WHERE username = ?1",
@@ -1028,7 +1069,7 @@ fn ensure_regular_user(conn: &Connection, username: &str, password: &str) -> Res
     if exists == 0 {
         let hash = bcrypt::hash(password, 10).map_err(|e| e.to_string())?;
         conn.execute(
-            "INSERT INTO main.users(username, password_hash, is_admin) VALUES(?1, ?2, 0)",
+            "INSERT INTO main.users(username, password_hash, is_admin, is_temp_admin) VALUES(?1, ?2, 0, 0)",
             params![username, hash],
         )
         .map_err(|e| e.to_string())?;
@@ -1822,18 +1863,31 @@ pub(crate) mod tests {
             .query_row("SELECT COUNT(*) FROM main.users WHERE username='delta666'", [], |r| r.get(0))
             .unwrap();
         assert_eq!(cnt, 1, "种子管理员应幂等（只 1 行）");
-        let admin2: i64 = conn
+        // 永久管理员 vs 临时管理员标记
+        let perm: (i64, i64) = conn
             .query_row(
-                "SELECT is_admin FROM main.users WHERE username='deutsch777'",
+                "SELECT is_admin, is_temp_admin FROM main.users WHERE username='neun789'",
                 [],
-                |r| r.get(0),
+                |r| Ok((r.get(0)?, r.get(1)?)),
             )
             .unwrap();
-        assert_eq!(admin2, 1, "deutsch777 应为管理员");
-        let cnt2: i64 = conn
-            .query_row("SELECT COUNT(*) FROM main.users WHERE username='deutsch777'", [], |r| r.get(0))
+        assert_eq!(perm, (1, 0), "neun789 应为永久管理员");
+        let temp: (i64, i64) = conn
+            .query_row(
+                "SELECT is_admin, is_temp_admin FROM main.users WHERE username='1hunde'",
+                [],
+                |r| Ok((r.get(0)?, r.get(1)?)),
+            )
             .unwrap();
-        assert_eq!(cnt2, 1, "deutsch777 种子应幂等（只 1 行）");
+        assert_eq!(temp, (1, 1), "1hunde 应为临时管理员（全功能+限时）");
+        let total_admins: i64 = conn.query_row("SELECT COUNT(*) FROM main.users WHERE is_admin=1", [], |r| r.get(0)).unwrap();
+        assert_eq!(total_admins, 10, "应有 5 个永久管理员 + 5 个临时管理员");
+        for old in ["german666", "deutsch777"] {
+            let c: i64 = conn
+                .query_row("SELECT COUNT(*) FROM main.users WHERE username=?1", [old], |r| r.get(0))
+                .unwrap();
+            assert_eq!(c, 0, "{old} 应已废弃");
+        }
         // 普通注册默认 is_admin=0
         conn.execute(
             "INSERT INTO main.users(username, password_hash) VALUES('norm','h')",
@@ -1849,9 +1903,9 @@ pub(crate) mod tests {
     #[test]
     fn regular_user_seed_idempotent_and_usage_sessions_roundtrip() {
         let conn = setup_layered_db();
-        // 种子 german666 幂等：两次初始化仍只 1 行，且非管理员
-        ensure_regular_user(&conn, "german666", "666666").unwrap();
-        ensure_regular_user(&conn, "german666", "666666").unwrap();
+        // 测试用普通账号幂等：两次初始化仍只 1 行，且非管理员
+        ensure_regular_user_for_test(&conn, "german666", "666666").unwrap();
+        ensure_regular_user_for_test(&conn, "german666", "666666").unwrap();
         let (cnt, admin): (i64, i64) = conn
             .query_row(
                 "SELECT COUNT(*), MAX(is_admin) FROM main.users WHERE username='german666'",

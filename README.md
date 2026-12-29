@@ -41,8 +41,7 @@ The latest release bundles the complete merged dictionary directly into the inst
 Or browse all releases: <https://github.com/6sigma-man/YouGerm/releases>
 
 1. Download the installer for your system and run it.
-2. Sign in with a built-in account:
-   - `german666` / `666666` — standard learner account
+2. Sign in with your built-in account (credentials are provided by the project maintainer; registration is disabled).
 3. Switch the interface language between 中文 / English / Deutsch in Settings at any time; pick one of 7 themes and start with Gender, Plural, or your favorite module.
 
 > **macOS tip:** The DMG is unsigned. If Gatekeeper blocks the first launch, right-click the app and choose **Open**, or run `xattr -cr /Applications/YouGerm.app`. The current DMG targets Apple Silicon Macs.
@@ -107,8 +106,7 @@ Apache License 2.0 — see [LICENSE](LICENSE).
 查看全部发布页：<https://github.com/6sigma-man/YouGerm/releases>
 
 1. 下载对应系统的安装包并直接安装。
-2. 使用内置账号登录：
-   - `german666` / `666666` — 普通学习账号
+2. 使用内置账号登录（账号由项目维护者提供，已关闭自助注册）。
 3. 在设置中随时切换 中 / 英 / 德 界面语言，挑选 7 套主题之一，从冠词识别、复数识别或任意模块开始学习。
 
 > **macOS 提示**：DMG 未做 Apple 签名，首次打开若被系统拦截，可右键点击应用选择「打开」，或执行 `xattr -cr /Applications/YouGerm.app`。当前 DMG 适用于 Apple Silicon 芯片的 Mac。

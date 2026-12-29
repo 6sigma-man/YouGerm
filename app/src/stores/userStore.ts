@@ -10,7 +10,7 @@ import { i18n } from "../i18n";
  * - 普通用户登录态不持久化：每次打开应用必须先登录（时间超限重开也被 begin_usage 拦截）。
  * - 管理员持久登录（阶段34，用户裁定）：仅管理员 id 写入 localStorage；关程序不退出登录则下次打开
  *   由路由守卫调 get_user 后台复核管理员身份后自动恢复会话（普通用户/篡改 id 均被后端拒绝）。
- * - 登录后 begin_usage 校验累计时长并开会话；普通用户倒计时到 0 自动结算并退出应用。
+ * - 登录后 begin_usage 校验累计时长并开会话；普通用户与临时管理员倒计时到 0 自动结算并退出应用。
  * - 心跳每 10s 刷新 last_tick：进程被强杀时长按心跳截止统计；正常关窗/退出由 Rust 端兜底结算全量时长。
  */
 export const useUserStore = defineStore("user", () => {
@@ -30,8 +30,10 @@ export const useUserStore = defineStore("user", () => {
   const userId = computed(() => user.value?.id ?? null);
   const username = computed(() => user.value?.username ?? "");
   const isAdmin = computed(() => user.value?.isAdmin ?? false);
-  /** 是否需要在头部展示倒计时（普通账号且已开会话） */
-  const showCountdown = computed(() => isLoggedIn.value && !isAdmin.value && sessionId.value > 0);
+  /** 是否需要在头部展示倒计时（限时账号且已开会话；临时管理员同样展示） */
+  const showCountdown = computed(
+    () => isLoggedIn.value && remaining.value >= 0 && sessionId.value > 0,
+  );
 
   function setUser(u: User) {
     user.value = u;
@@ -66,9 +68,10 @@ export const useUserStore = defineStore("user", () => {
   async function beginUsage(): Promise<UsageInfo> {
     const info = await invoke<UsageInfo>("begin_usage", { userId: user.value?.id ?? 0 });
     sessionId.value = info.sessionId;
-    // 管理员不限时(-1)但仍需起定时器:tick 对 remaining<0 直接返回,而 beatTimer 要继续每 10s 心跳,
-    // 否则管理员会话被强杀时 last_tick 永远停在开会话那一刻,使用时长统计严重偏小。
-    remaining.value = info.isAdmin ? -1 : info.remainingSeconds;
+    // 后端对永久管理员返回 -1（不限时），普通用户与临时管理员返回剩余秒数。
+    // 不限时仍需起定时器：tick 对 remaining<0 直接返回，beatTimer 继续每 10s 心跳，
+    // 否则会话被强杀时 last_tick 停在开会话那一刻，使用时长统计严重偏小。
+    remaining.value = info.remainingSeconds;
     startTimers();
     return info;
   }

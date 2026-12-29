@@ -96,7 +96,7 @@ export interface User {
   isAdmin?: boolean;
 }
 
-/** 使用时长信息（begin_usage / get_usage_info 返回）。管理员 remainingSeconds = -1 不限时。 */
+/** 使用时长信息（begin_usage / get_usage_info 返回）。永久管理员 remainingSeconds = -1 不限时；临时管理员与普通人返回剩余秒数。 */
 export interface UsageInfo {
   sessionId: number;
   isAdmin: boolean;

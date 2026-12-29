@@ -755,7 +755,7 @@ fn assemble(f: Feature, conn: &Connection, items: Vec<ContentItem>) -> Result<Ve
 // ============ 用户 / 健康 ============
 
 /// 登录：按用户名取 hash，bcrypt 校验。失败返回 LOGIN_FAILED。返回含 isAdmin 角色。
-/// 注：注册功能已关闭（阶段28），账号仅由种子产生（delta666、deutsch777 管理员 / german666 普通）。
+/// 注：注册功能已关闭，账号仅由种子产生（5 个永久管理员 + 5 个 30 分钟临时管理员）。
 #[tauri::command]
 pub fn login_user(
     state: State<DbState>,
@@ -840,7 +840,7 @@ pub fn get_random_word(state: State<DbState>) -> Result<RandomWord, String> {
 
 // ============ 使用时长（阶段28）============
 
-/// 普通账号累计使用上限（秒）；管理员不受限（但仍记录时长）。
+/// 普通账号与临时管理员累计使用上限（秒）；永久管理员不受限（但仍记录时长）。
 const USAGE_LIMIT_SECONDS: i64 = 30 * 60;
 
 fn now_ts() -> i64 {
@@ -890,23 +890,24 @@ pub fn settle_active_session(app: &tauri::AppHandle) {
     }
 }
 
-/// 开启一次使用会话（登录后调用）：管理员免检；普通用户达上限返 TIME_LIMIT_EXCEEDED（前端提示后退出）。
-/// 返回 (会话 id, 是否管理员, 开启前已用秒数)。
+/// 开启一次使用会话（登录后调用）：永久管理员免检；普通用户与临时管理员达上限返 TIME_LIMIT_EXCEEDED。
+/// 返回 (会话 id, 是否管理员, 是否受时长限制, 开启前已用秒数)。
 pub(crate) fn begin_usage_core(
     conn: &Connection,
     user_id: i64,
     now: i64,
-) -> Result<(i64, bool, i64), String> {
-    let is_admin: bool = conn
+) -> Result<(i64, bool, bool, i64), String> {
+    let (is_admin_i, is_temp_i): (i64, i64) = conn
         .query_row(
-            "SELECT is_admin FROM main.users WHERE id = ?1",
+            "SELECT is_admin, COALESCE(is_temp_admin, 0) FROM main.users WHERE id = ?1",
             params![user_id],
-            |r| r.get::<_, i64>(0),
+            |r| Ok((r.get(0)?, r.get(1)?)),
         )
-        .map(|v| v != 0)
         .map_err(|_| "USER_NOT_FOUND".to_string())?;
+    let is_admin = is_admin_i != 0;
+    let limited = !is_admin || is_temp_i != 0;
     let used = used_seconds(conn, user_id)?;
-    if !is_admin && used >= USAGE_LIMIT_SECONDS {
+    if limited && used >= USAGE_LIMIT_SECONDS {
         return Err("TIME_LIMIT_EXCEEDED".into());
     }
     conn.execute(
@@ -914,16 +915,16 @@ pub(crate) fn begin_usage_core(
         params![user_id, now],
     )
     .map_err(|e| e.to_string())?;
-    Ok((conn.last_insert_rowid(), is_admin, used))
+    Ok((conn.last_insert_rowid(), is_admin, limited, used))
 }
 
-fn usage_info(session_id: i64, is_admin: bool, used: i64) -> UsageInfo {
+fn usage_info(session_id: i64, is_admin: bool, limited: bool, used: i64) -> UsageInfo {
     UsageInfo {
         session_id,
         is_admin,
         limit_seconds: USAGE_LIMIT_SECONDS,
         used_seconds: used,
-        remaining_seconds: if is_admin { -1 } else { (USAGE_LIMIT_SECONDS - used).max(0) },
+        remaining_seconds: if limited { (USAGE_LIMIT_SECONDS - used).max(0) } else { -1 },
     }
 }
 
@@ -941,28 +942,29 @@ pub fn begin_usage(
         && let Some(prev) = g.take() {
             let _ = settle_core(&conn, prev, now);
         }
-    let (sid, is_admin, used) = begin_usage_core(&conn, user_id, now)?;
+    let (sid, is_admin, limited, used) = begin_usage_core(&conn, user_id, now)?;
     drop(conn);
     if let Ok(mut g) = active.0.lock() {
         *g = Some(sid);
     }
-    Ok(usage_info(sid, is_admin, used))
+    Ok(usage_info(sid, is_admin, limited, used))
 }
 
 /// 查累计使用情况（不开会话）：预留对账/前置校验。
 #[tauri::command]
 pub fn get_usage_info(state: State<DbState>, user_id: i64) -> Result<UsageInfo, String> {
     let conn = state.conn.lock().map_err(|e| e.to_string())?;
-    let is_admin: bool = conn
+    let (is_admin_i, is_temp_i): (i64, i64) = conn
         .query_row(
-            "SELECT is_admin FROM main.users WHERE id = ?1",
+            "SELECT is_admin, COALESCE(is_temp_admin, 0) FROM main.users WHERE id = ?1",
             params![user_id],
-            |r| r.get::<_, i64>(0),
+            |r| Ok((r.get(0)?, r.get(1)?)),
         )
-        .map(|v| v != 0)
         .map_err(|_| "USER_NOT_FOUND".to_string())?;
+    let is_admin = is_admin_i != 0;
+    let limited = !is_admin || is_temp_i != 0;
     let used = used_seconds(&conn, user_id)?;
-    Ok(usage_info(0, is_admin, used))
+    Ok(usage_info(0, is_admin, limited, used))
 }
 
 /// 心跳：前端每 10s 刷新 last_tick，进程被强杀时时长按此截止结算。
@@ -5273,8 +5275,9 @@ mod tests {
         assert_eq!(begin_usage_core(&conn, std_id, 5000).unwrap_err(), "TIME_LIMIT_EXCEEDED");
         // 差 1 秒未超限→允许开会话
         conn.execute("UPDATE main.usage_sessions SET duration_seconds = ?2 WHERE user_id = ?1", params![std_id, USAGE_LIMIT_SECONDS - 1]).unwrap();
-        let (sid, is_admin, used) = begin_usage_core(&conn, std_id, 5000).unwrap();
+        let (sid, is_admin, limited, used) = begin_usage_core(&conn, std_id, 5000).unwrap();
         assert!(!is_admin);
+        assert!(limited);
         assert_eq!(used, USAGE_LIMIT_SECONDS - 1);
         // 未结算新会话心跳口径：last_tick - started 计入累计
         conn.execute("UPDATE main.usage_sessions SET last_tick_at = 5120 WHERE id = ?1", params![sid]).unwrap();
@@ -5292,8 +5295,29 @@ mod tests {
             params![adm_id],
         )
         .unwrap();
-        let (_, is_admin, _) = begin_usage_core(&conn, adm_id, 7000).unwrap();
-        assert!(is_admin, "管理员不受时长限制");
+        let (_, is_admin, limited, _) = begin_usage_core(&conn, adm_id, 7000).unwrap();
+        assert!(is_admin, "永久管理员应全功能");
+        assert!(!limited, "永久管理员不受时长限制");
+
+        // 临时管理员：is_admin=1 且 is_temp_admin=1，全功能但同样受 30 分钟上限
+        conn.execute(
+            "INSERT INTO main.users(username, password_hash, is_admin, is_temp_admin) VALUES('u_temp','h',1,1)",
+            [],
+        )
+        .unwrap();
+        let temp_id: i64 = conn
+            .query_row("SELECT id FROM main.users WHERE username='u_temp'", [], |r| r.get(0))
+            .unwrap();
+        let (_, is_admin, limited, _) = begin_usage_core(&conn, temp_id, 7000).unwrap();
+        assert!(is_admin, "临时管理员应为管理员（全功能）");
+        assert!(limited, "临时管理员应受 30 分钟限制");
+        conn.execute(
+            "INSERT INTO main.usage_sessions(user_id, started_at, last_tick_at, ended_at, duration_seconds) VALUES(?1, 0, 0, 0, ?2)",
+            params![temp_id, USAGE_LIMIT_SECONDS],
+        )
+        .unwrap();
+        assert_eq!(begin_usage_core(&conn, temp_id, 8000).unwrap_err(), "TIME_LIMIT_EXCEEDED");
+        assert_eq!(usage_info(0, true, limited, USAGE_LIMIT_SECONDS).remaining_seconds, 0);
     }
 
     #[test]
@@ -5305,12 +5329,12 @@ mod tests {
             .query_row("SELECT id FROM main.users WHERE username='u_short'", [], |r| r.get::<_, i64>(0))
             .unwrap();
         for i in 0..3_i64 {
-            let (sid, _, _) = begin_usage_core(&conn, uid, 1000 + i * 20).unwrap();
+            let (sid, _, _, _) = begin_usage_core(&conn, uid, 1000 + i * 20).unwrap();
             settle_core(&conn, sid, 1000 + i * 20 + 15).unwrap();
         }
         assert_eq!(used_seconds(&conn, uid).unwrap(), 45, "3次×15秒短会话应全量计入");
         // 重复结算幂等：已结算行不变（前端 end_usage + Rust 兜底不会双计）
-        let (sid, _, _) = begin_usage_core(&conn, uid, 2000).unwrap();
+        let (sid, _, _, _) = begin_usage_core(&conn, uid, 2000).unwrap();
         settle_core(&conn, sid, 2010).unwrap();
         settle_core(&conn, sid, 2100).unwrap();
         assert_eq!(used_seconds(&conn, uid).unwrap(), 55);
