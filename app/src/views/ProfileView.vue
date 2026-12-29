@@ -7,7 +7,7 @@ import { message } from "../utils/notify";
 import { errText } from "../utils/errors";
 import { useUserStore } from "../stores/userStore";
 import { useFeatureStore } from "../stores/featureStore";
-import { formatDuration } from "../utils/time";
+import { formatDuration, formatDbTime } from "../utils/time";
 import { parseNounForm } from "../utils/nounPlural";
 import type { HistoryRecord, DetailItem, ContentItem } from "../types";
 
@@ -127,7 +127,7 @@ async function toggleDetail(id: number) {
             </span>
             <span class="text-gray-500">{{ t("test.duration") }}: {{ fmtDur(rec) }}</span>
           </div>
-          <span class="text-gray-400 text-xs">{{ rec.createdAt }}</span>
+          <span class="text-gray-400 text-xs">{{ formatDbTime(rec.createdAt) }}</span>
         </button>
 
         <div v-if="openRecord === rec.id" class="mt-3 border-t pt-3 flex flex-col gap-2 max-h-80 overflow-auto">

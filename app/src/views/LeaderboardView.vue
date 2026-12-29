@@ -7,7 +7,7 @@ import { message } from "../utils/notify";
 import { errText } from "../utils/errors";
 import { useFeatureStore } from "../stores/featureStore";
 import type { LeaderboardEntry, MemoryEntry } from "../types";
-import { formatDuration } from "../utils/time";
+import { formatDuration, formatDbDate } from "../utils/time";
 
 const { t } = useI18n();
 const router = useRouter();
@@ -122,7 +122,7 @@ function secText(s: number) {
         <span class="truncate">{{ r.username }}</span>
         <span class="text-right font-semibold text-blue-600">{{ Math.round(r.accuracy * 100) }}%</span>
         <span class="text-right text-gray-600 tabular-nums">{{ formatDuration(r.durationMs, true) }}</span>
-        <span class="text-right text-gray-400 text-xs">{{ r.createdAt.slice(0, 10) }}</span>
+        <span class="text-right text-gray-400 text-xs">{{ formatDbDate(r.createdAt) }}</span>
       </div>
     </div>
 
@@ -147,7 +147,7 @@ function secText(s: number) {
         <span class="font-semibold">{{ medal[r.rank] || r.rank }}</span>
         <span class="truncate">{{ r.username }}</span>
         <span class="text-right font-semibold text-pink-600 tabular-nums">{{ secText(r.elapsedSec) }}</span>
-        <span class="text-right text-gray-400 text-xs">{{ r.createdAt.slice(0, 10) }}</span>
+        <span class="text-right text-gray-400 text-xs">{{ formatDbDate(r.createdAt) }}</span>
       </div>
     </div>
   </div>

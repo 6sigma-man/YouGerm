@@ -8,6 +8,7 @@ import { invoke } from "@tauri-apps/api/core";
 import { dialog, message } from "../utils/notify";
 import { errText } from "../utils/errors";
 import { copyText } from "../utils/clipboard";
+import { formatDbTime } from "../utils/time";
 import { useUserStore } from "../stores/userStore";
 import { useFeatureStore } from "../stores/featureStore";
 import type { Gender } from "../stores/testStore";
@@ -483,7 +484,7 @@ function returnToHomeMenu() {
                 </div>
                 <div class="text-xs text-slate-500 mt-0.5 flex items-center justify-between gap-2">
                   <span>{{ t(gradeKey(rec.grade)) }}</span>
-                  <span>{{ rec.createdAt }}</span>
+                  <span>{{ formatDbTime(rec.createdAt) }}</span>
                 </div>
               </button>
             </li>

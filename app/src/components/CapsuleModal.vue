@@ -6,6 +6,7 @@ import { useI18n } from "vue-i18n";
 import { invoke } from "@tauri-apps/api/core";
 import type { CapsuleDto } from "../types";
 import { playCorrect } from "../utils/voiceSfx";
+import { formatDbDate } from "../utils/time";
 import ThemeCharacter from "./ThemeCharacter.vue";
 
 const props = defineProps<{ capsules: CapsuleDto[]; userId: number }>();
@@ -71,7 +72,7 @@ function next() {
       <!-- 已拆：展示那封给未来的信 -->
       <template v-else>
         <div class="text-5xl mb-2">💌</div>
-        <h3 class="text-lg font-bold text-slate-800">{{ t("capsule.from", { d: current.createdAt.slice(0, 10) }) }}</h3>
+        <h3 class="text-lg font-bold text-slate-800">{{ t("capsule.from", { d: formatDbDate(current.createdAt) }) }}</h3>
         <div class="yg-letter text-left text-sm text-slate-700 whitespace-pre-wrap mt-3 max-h-64 overflow-y-auto">
           {{ current.note }}
         </div>

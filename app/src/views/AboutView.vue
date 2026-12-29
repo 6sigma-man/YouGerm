@@ -114,6 +114,13 @@ const stats = [
 const changelog: ChangeEntry[] = [
   {
     date: "2026-12-29",
+    kind: "fix",
+    zh: "修复考试记录及全站时间显示偏差：SQLite CURRENT_TIMESTAMP / datetime('now') 存 UTC（北京时间比显示值快 8 小时），此前界面直接展示原始字符串导致分级考试记录等时间不准。新增本地时区格式化工具，统一转换分级考试记录、个人测试历史、导入历史、排行榜日期、时间胶囊与回收站删除时间；数据库 UTC 口径不变，旧记录自动按本地时间正确显示。",
+    en: "Fixed UTC time display across the app (including Placement Exam records): SQLite CURRENT_TIMESTAMP / datetime('now') stores UTC, so raw strings appeared 8 hours behind in UTC+8 regions. Added a local-timezone formatter applied to exam history, test history, import history, leaderboard dates, capsules and recycle-bin deletion times; the database keeps its UTC convention and existing records now display correctly.",
+    de: "Zeitanzeige in der gesamten App korrigiert (inkl. Einstufungstest-Verlauf): SQLite CURRENT_TIMESTAMP / datetime('now') speichert UTC, sodass rohe Zeitstrings in UTC+8 um 8 Stunden nach hinten verschoben wirkten. Ein Lokalzeit-Formatter wird nun für Prüfungsverlauf, Testverlauf, Importverlauf, Bestenlistendaten, Zeitkapseln und Papierkorb-Löschzeiten verwendet; die Datenbank bleibt bei UTC, bestehende Einträge werden korrekt angezeigt.",
+  },
+  {
+    date: "2026-12-29",
     kind: "new",
     zh: "首页菜单新增「分级考试」：可选 A1/A2/B1/B2/C1 五级，按模块字段识别等级并从对应词库随机组 5 大题共 75 题（阴阳识别 10×1、复数识别 5×1、词义测试 18×1、听力 17×1、听写 25×2），全卷 75 词互不重复、满分 100 分；30 分钟推荐倒计时，归零自动交卷；低于 80 不合格、80–94 通过、95–100 优秀；交卷后生成独立考试记录，原题全部题解与错题专项题解均可一键复制，错题按「功能+模式」写入对应错题本，不污染正式测试榜与已测试练习口径；选级、答题、结算界面均常驻「返回首页菜单」按钮（作答中返回需确认）。",
     en: "Added Placement Exam to the home menu: choose A1/A2/B1/B2/C1 and get a randomized 75-question, 100-point paper drawn from that CEFR level's modules (Gender 10×1, Plural 5×1, Vocabulary 18×1, Listening 17×1, Dictation 25×2) with no repeated words across all five sections. A 30-minute recommended countdown auto-submits at zero; scoring is Fail below 80, Pass 80–94, Excellent 95–100. Each attempt creates its own exam record with one-click copy for the full answer key and a wrong-answers-only key; mistakes go into the matching feature/mode mistake book without affecting the regular test leaderboard or tested scope. A \"Back to Home Menu\" button is always available on the level, exam and result screens (with confirmation while an exam is in progress).",

@@ -16,6 +16,7 @@ import GenderGuideButton from "../components/GenderGuideButton.vue";
 import GenderRecogText from "../components/GenderRecogText.vue";
 import SceneSelect from "../components/SceneSelect.vue";
 import { crossTable } from "../utils/crossTable";
+import { formatDbTime } from "../utils/time";
 import type {
   ContentItem,
   DeletedWordDto,
@@ -906,7 +907,7 @@ function restoreVoice(h: WordSearchHit) {
               <div class="font-semibold text-slate-700 break-all">{{ it.germanWord }}</div>
               <div class="text-xs text-gray-400 mt-0.5">
                 {{ t(TABLE_LABEL_KEYS[it.table] ?? "word.table") }}
-                · {{ t("trash.deletedAt", { at: it.deletedAt }) }}
+                · {{ t("trash.deletedAt", { at: formatDbTime(it.deletedAt) }) }}
               </div>
             </div>
             <div class="flex gap-2 shrink-0">

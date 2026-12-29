@@ -6,6 +6,7 @@ import { useI18n } from "vue-i18n";
 import { useRouter } from "vue-router";
 import { dialog, message } from "../utils/notify";
 import { errText, rawErrorText } from "../utils/errors";
+import { formatDbTime } from "../utils/time";
 import AsyncState from "../components/AsyncState.vue";
 import type {
   Feature,
@@ -366,7 +367,7 @@ function featureLabel(f: string): string {
           </thead>
           <tbody>
             <tr v-for="h in history" :key="h.id" class="border-b last:border-0">
-              <td class="py-2 px-2 whitespace-nowrap text-gray-600">{{ h.createdAt }}</td>
+              <td class="py-2 px-2 whitespace-nowrap text-gray-600">{{ formatDbTime(h.createdAt) }}</td>
               <td class="py-2 px-2">{{ h.username }}</td>
               <td class="py-2 px-2 whitespace-nowrap">{{ featureLabel(h.feature) }}</td>
               <td class="py-2 px-2 max-w-40 truncate" :title="h.fileName">{{ h.fileName }}</td>
