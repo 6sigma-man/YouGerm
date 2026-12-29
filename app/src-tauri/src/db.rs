@@ -233,6 +233,40 @@ CREATE TABLE IF NOT EXISTS mistake_book (
     FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );
 
+-- 分级考试（CEFR A1-C1）：独立记录表，不污染 test_records 排行榜与「已测试」练习口径。
+CREATE TABLE IF NOT EXISTS placement_exam_records (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    user_id INTEGER NOT NULL,
+    level TEXT NOT NULL,
+    score INTEGER NOT NULL,
+    max_score INTEGER NOT NULL DEFAULT 100,
+    question_count INTEGER NOT NULL,
+    correct_count INTEGER NOT NULL,
+    grade TEXT NOT NULL,
+    duration_seconds INTEGER NOT NULL DEFAULT 0,
+    timed_out INTEGER NOT NULL DEFAULT 0,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_placement_records_user ON placement_exam_records(user_id, created_at DESC);
+
+CREATE TABLE IF NOT EXISTS placement_exam_details (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    record_id INTEGER NOT NULL,
+    section_key TEXT NOT NULL,
+    feature TEXT NOT NULL,
+    table_name TEXT NOT NULL,
+    word_id INTEGER NOT NULL,
+    german_word TEXT NOT NULL,
+    meaning_zh TEXT,
+    correct_answer TEXT NOT NULL,
+    user_answer TEXT NOT NULL DEFAULT '',
+    points INTEGER NOT NULL,
+    earned INTEGER NOT NULL,
+    FOREIGN KEY (record_id) REFERENCES placement_exam_records(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_placement_details_record ON placement_exam_details(record_id);
+
 CREATE INDEX IF NOT EXISTS idx_records_rank
     ON test_records(user_id, feature, question_count, accuracy DESC, duration_seconds ASC);
 

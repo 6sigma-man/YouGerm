@@ -25,7 +25,7 @@ use crate::scene;
 
 // ============ feature → 表/视图 映射 ============
 
-fn cte(f: Feature) -> &'static str {
+pub(crate) fn cte(f: Feature) -> &'static str {
     match f {
         Feature::Gender | Feature::Noun => ALL_WORDS_CTE,
         Feature::Plural => ALL_PLURAL_CTE,
@@ -35,7 +35,7 @@ fn cte(f: Feature) -> &'static str {
     }
 }
 
-fn view(f: Feature) -> &'static str {
+pub(crate) fn view(f: Feature) -> &'static str {
     match f {
         Feature::Gender | Feature::Noun => "v_all_words",
         Feature::Plural => "v_all_plural",
@@ -137,7 +137,7 @@ fn mode_seen_sub(f: Feature, mode: &str, only_wrong: bool) -> String {
 }
 
 /// 听力/听写作答记账 SQL（命令与单测共用，防口径漂移）。
-fn mode_answer_sql() -> &'static str {
+pub(crate) fn mode_answer_sql() -> &'static str {
     "INSERT INTO main.listen_progress(user_id, word_id, feature, mode, last_wrong, updated_at) \
      VALUES(?1,?2,?3,?4,?5, CURRENT_TIMESTAMP) \
      ON CONFLICT(user_id, word_id, feature, mode) \
@@ -197,16 +197,16 @@ fn scene_filter(f: Feature, scenes: Option<&[String]>, cross_table: bool) -> Str
 
 // ============ 轻量洗牌（无 rand 依赖）============
 
-struct Xor(u64);
+pub(crate) struct Xor(u64);
 impl Xor {
-    fn new() -> Self {
+    pub(crate) fn new() -> Self {
         let s = SystemTime::now()
             .duration_since(UNIX_EPOCH)
             .map(|d| d.as_nanos() as u64)
             .unwrap_or(0x9E37_79B9_7F4A_7C15);
         Xor(if s == 0 { 1 } else { s })
     }
-    fn next(&mut self) -> u64 {
+    pub(crate) fn next(&mut self) -> u64 {
         let mut x = self.0;
         x ^= x << 13;
         x ^= x >> 7;
@@ -216,7 +216,7 @@ impl Xor {
     }
 }
 
-fn shuffle<T>(v: &mut [T], r: &mut Xor) {
+pub(crate) fn shuffle<T>(v: &mut [T], r: &mut Xor) {
     for i in (1..v.len()).rev() {
         let j = (r.next() % (i as u64 + 1)) as usize;
         v.swap(i, j);
@@ -257,7 +257,7 @@ fn build_example(row: &Row) -> rusqlite::Result<Option<Example>> {
     }
 }
 
-fn build_item(f: Feature, row: &Row) -> rusqlite::Result<ContentItem> {
+pub(crate) fn build_item(f: Feature, row: &Row) -> rusqlite::Result<ContentItem> {
     let (gender, sections): (Option<String>, Vec<Section>) = match f {
         Feature::Gender | Feature::Noun => {
             let g: String = row.get("gender")?;
@@ -379,7 +379,7 @@ fn build_item(f: Feature, row: &Row) -> rusqlite::Result<ContentItem> {
 }
 
 /// 在 feature 对应视图上跑一条 `SELECT w.* ...` 取回内容项。uid=Some 时 ?1=user_id。
-fn query_items(
+pub(crate) fn query_items(
     conn: &Connection,
     f: Feature,
     sql: &str,
@@ -514,7 +514,7 @@ fn parse_plural_word(raw: &str) -> Option<String> {
 }
 
 /// 取某题的复数词形（build_item 已把 plural_format 放进 number 组）。
-fn plural_word_of(item: &ContentItem) -> Option<String> {
+pub(crate) fn plural_word_of(item: &ContentItem) -> Option<String> {
     item.sections
         .iter()
         .find(|s| s.group == "number")?
@@ -712,7 +712,7 @@ fn assemble_plural(conn: &Connection, items: Vec<ContentItem>) -> Result<Vec<Que
 }
 
 /// 冠词题：options 空。复数题：正确复数词形 + 2 个同词干错误变形。含义题：每题独立随机抽 2 个干扰含义，共 3 张卡并打乱。
-fn assemble(f: Feature, conn: &Connection, items: Vec<ContentItem>) -> Result<Vec<Question>, String> {
+pub(crate) fn assemble(f: Feature, conn: &Connection, items: Vec<ContentItem>) -> Result<Vec<Question>, String> {
     if f.is_article_quiz() {
         return Ok(items
             .into_iter()

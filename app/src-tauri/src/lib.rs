@@ -1,6 +1,7 @@
 mod commands;
 mod db;
 mod models;
+mod placement;
 mod scene;
 mod sherpa_ffi;
 mod supertonic;
@@ -95,6 +96,12 @@ pub fn run() {
             commands::reset_srs_progress,
             commands::reset_mistake_book,
             commands::list_mistake_words,
+            // 分级考试（CEFR A1-C1）
+            placement::get_placement_exam_config,
+            placement::generate_placement_exam,
+            placement::submit_placement_exam,
+            placement::get_placement_exam_history,
+            placement::get_placement_exam_details,
             commands::get_history,
             commands::get_leaderboard,
             commands::import_json,

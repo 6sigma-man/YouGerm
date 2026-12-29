@@ -67,6 +67,8 @@ const routes: RouteRecordRaw[] = [
   { path: "/gender-guide", name: "gender-guide", component: () => import("../views/GenderGuideView.vue"), meta: { requiresAuth: true } },
   // 单词比对（阶段50）：全局页，上传 JSON 拼写列表与四类词库比对
   { path: "/compare", name: "compare", component: () => import("../views/CompareView.vue"), meta: { requiresAuth: true } },
+  // 分级考试（CEFR A1-C1）：全局页，独立组卷与评分记录
+  { path: "/placement-exam", name: "placement-exam", component: () => import("../views/PlacementExamView.vue"), meta: { requiresAuth: true } },
   // 项目介绍：全局只读页，分类展示全部功能与更新变动说明
   { path: "/about", name: "about", component: () => import("../views/AboutView.vue"), meta: { requiresAuth: true } },
   // 时间胶囊（阶段33 批次9）：全局页,登录用户可埋/可回看

@@ -37,6 +37,7 @@ const sections: FeatureSection[] = [
       { key: "special", icon: "✨" },
       { key: "learning", icon: "📖" },
       { key: "test", icon: "📝" },
+      { key: "placementExam", icon: "🎓" },
     ],
   },
   {
@@ -111,6 +112,13 @@ const stats = [
 
 // 更新变动说明：新条目追加在最前（倒序），一次维护三语，无需改模板。
 const changelog: ChangeEntry[] = [
+  {
+    date: "2026-12-29",
+    kind: "new",
+    zh: "首页菜单新增「分级考试」：可选 A1/A2/B1/B2/C1 五级，按模块字段识别等级并从对应词库随机组 5 大题共 75 题（阴阳识别 10×1、复数识别 5×1、词义测试 18×1、听力 17×1、听写 25×2），全卷 75 词互不重复、满分 100 分；30 分钟推荐倒计时，归零自动交卷；低于 80 不合格、80–94 通过、95–100 优秀；交卷后生成独立考试记录，原题全部题解与错题专项题解均可一键复制，错题按「功能+模式」写入对应错题本，不污染正式测试榜与已测试练习口径。",
+    en: "Added Placement Exam to the home menu: choose A1/A2/B1/B2/C1 and get a randomized 75-question, 100-point paper drawn from that CEFR level's modules (Gender 10×1, Plural 5×1, Vocabulary 18×1, Listening 17×1, Dictation 25×2) with no repeated words across all five sections. A 30-minute recommended countdown auto-submits at zero; scoring is Fail below 80, Pass 80–94, Excellent 95–100. Each attempt creates its own exam record with one-click copy for the full answer key and a wrong-answers-only key; mistakes go into the matching feature/mode mistake book without affecting the regular test leaderboard or tested scope.",
+    de: "„Einstufungstest“ im Startmenü hinzugefügt: Niveau A1/A2/B1/B2/C1 wählen, daraus wird eine zufällige Prüfung mit 5 Teilen und 75 verschiedenen Wörtern zusammengestellt (Genus 10×1, Plural 5×1, Wortschatz 18×1, Hörverstehen 17×1, Diktat 25×2, maximal 100 Punkte). Ein 30-Minuten-Countdown reicht bei Ablauf automatisch ab; unter 80 nicht bestanden, 80–94 bestanden, ab 95 sehr gut. Jede Prüfung erzeugt einen eigenen Eintrag mit Ein-Klick-Kopieren aller Lösungen sowie einer Fehlerliste; Fehler werden ins passende Fehlerheft (Funktion + Modus) übernommen, ohne Bestenliste oder „bereits getestet“ zu verändern.",
+  },
   {
     date: "2026-12-29",
     kind: "opt",

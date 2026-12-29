@@ -60,6 +60,8 @@ const allModules: ModuleItem[] = [
   { name: "batchDelete", titleKey: "batchDelete.title", routeName: "", tint: "var(--color-rose-600)", icon: "🗑️", adminOnly: true, excludeFeatures: ["gender", "plural"] },
   // 词库地图（阶段33 批次5）：全局页,跨功能查看学习进度
   { name: "map", titleKey: "nav.map", routeName: "word-map", tint: "var(--color-sky-600)", icon: "🗺️", global: true },
+  // 分级考试（CEFR A1-C1）：全局页，5 大题 75 题 100 分
+  { name: "placementExam", titleKey: "nav.placementExam", routeName: "placement-exam", tint: "var(--color-violet-600)", icon: "🎓", global: true },
   // 项目介绍（全局只读页）：分类展示全部功能与更新变动说明
   { name: "about", titleKey: "nav.about", routeName: "about", tint: "var(--color-indigo-500)", icon: "📘", global: true },
   // 时间胶囊（阶段33 批次9）：写给未来的自己

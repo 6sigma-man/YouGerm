@@ -50,6 +50,7 @@ function open(feature: string) {
 // 额外功能卡：单词管理（阶段31,仅管理员）+ 配置（阶段35,全员——发音体系是机器级偏好）
 // tint 取 --color-*，随主题重映射（阶段39 玻璃磁贴）
 const extraCards = computed(() => [
+  { key: "placementExam", nameKey: "nav.placementExam", descKey: "placementExam.cardDesc", icon: "🎓", tint: "var(--color-violet-600)", routeName: "placement-exam" },
   { key: "about", nameKey: "nav.about", descKey: "about.cardDesc", icon: "📘", tint: "var(--color-indigo-500)", routeName: "about" },
   { key: "genderGuide", nameKey: "genderGuide.title", descKey: "genderGuide.cardDesc", icon: "🧭", tint: "var(--color-emerald-600)", routeName: "gender-guide" },
   { key: "compare", nameKey: "nav.compare", descKey: "compare.cardDesc", icon: "🔍", tint: "var(--color-lime-600)", routeName: "compare" },
