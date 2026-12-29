@@ -1,12 +1,11 @@
 <script setup lang="ts">
 // 项目介绍（全局只读页）：分类分层展示全部功能，并集中维护“更新变动说明”。
 // 约定：每次功能新增/修改/优化后，在 changelog 顶部追加一条三语记录，保持中英德同步。
-import { computed } from "vue";
 import { useRouter } from "vue-router";
 import { useI18n } from "vue-i18n";
 
 const router = useRouter();
-const { t, locale } = useI18n();
+const { t } = useI18n();
 
 type ChangeKind = "new" | "opt" | "fix";
 interface ChangeEntry {
@@ -16,23 +15,6 @@ interface ChangeEntry {
   en: string;
   de: string;
 }
-
-// 当前界面语言映射到 changelog 字段名
-const lang = computed<"zh" | "en" | "de">(() => {
-  const v = String(locale.value);
-  return v.startsWith("zh") ? "zh" : v === "de" ? "de" : "en";
-});
-
-const kindClass: Record<ChangeKind, string> = {
-  new: "bg-emerald-100 text-emerald-700",
-  opt: "bg-blue-100 text-blue-700",
-  fix: "bg-amber-100 text-amber-700",
-};
-const kindKey: Record<ChangeKind, string> = {
-  new: "about.kindNew",
-  opt: "about.kindOpt",
-  fix: "about.kindFix",
-};
 
 interface FeatureSection {
   id: string;
@@ -361,6 +343,8 @@ const changelog: ChangeEntry[] = [
     de: "Nicht referenzierte leere Hauptszenen entfernt; manuell gepflegte Szenen werden nicht mehr automatisch überschrieben.",
   },
 ];
+// 「更新变动说明」按用户要求不在 UI 展示，但按约定每次功能变动仍在此维护三语记录
+void changelog;
 
 function jumpTo(id: string) {
   document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -414,9 +398,6 @@ function goBack() {
         >
           {{ s.icon }} {{ t(`about.sections.${s.id}.title`) }}
         </button>
-        <button class="yg-pill text-xs yg-press" @click="jumpTo('updates')">
-          🆕 {{ t("about.updatesTitle") }}
-        </button>
       </nav>
 
       <!-- 分类分层功能清单 -->
@@ -454,29 +435,6 @@ function goBack() {
         </section>
       </div>
 
-      <!-- 更新变动说明（每次功能变动同步追加） -->
-      <section
-        id="updates"
-        class="scroll-mt-24 yg-card p-5 sm:p-6 mt-9 border-indigo-100 bg-gradient-to-br from-indigo-50/70 via-white to-slate-50"
-      >
-        <div class="flex items-center gap-2.5 mb-1">
-          <span class="text-2xl">🆕</span>
-          <h2 class="text-lg font-bold text-slate-800">{{ t("about.updatesTitle") }}</h2>
-        </div>
-        <p class="text-xs text-slate-500 mb-5">{{ t("about.updatesHint") }}</p>
-        <ol class="relative border-l-2 border-indigo-200 ml-2 pl-5 space-y-4">
-          <li v-for="(c, i) in changelog" :key="`${c.date}-${i}`" class="relative">
-            <span class="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-indigo-400 ring-4 ring-white"></span>
-            <div class="flex flex-wrap items-center gap-2 mb-1">
-              <time class="text-xs font-mono font-semibold text-slate-500">{{ c.date }}</time>
-              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full" :class="kindClass[c.kind]">
-                {{ t(kindKey[c.kind]) }}
-              </span>
-            </div>
-            <p class="text-sm text-slate-700 leading-relaxed">{{ c[lang] }}</p>
-          </li>
-        </ol>
-      </section>
     </main>
   </div>
 </template>
