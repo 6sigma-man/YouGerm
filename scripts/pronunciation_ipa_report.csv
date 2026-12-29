@@ -1,0 +1,1187 @@
+﻿key,table,id,german_word,ipa_ref,ref_phonemes,hyp_phonemes,per,first_missing
+noun_1004386,words,1004386,Show,[ʃoː],ʃ oː,s o n G 5,2.5,1
+special_265,special_words,265,Grüezi,[ˈɡʁyːɛt͡si],G R yː ɛ ts i,G r uː j ə t z iː,1.167,0
+noun_1000008,words,1000008,Chor,[koːɐ̯],k oː ɐ,x w,1.0,1
+noun_1000372,words,1000372,Schuh,[ʃuː],ʃ uː,s u5,1.0,1
+noun_1001009,words,1001009,Chaussee,[ʃoˈseː],ʃ o s eː,tʃ aʊ l s i,1.0,1
+noun_1001125,words,1001125,Jazz,[dʒɛs],dʒ ɛ s,ja ts,1.0,1
+noun_1003696,words,1003696,Ohr,[oːɐ̯],oː ɐ,o,1.0,1
+noun_1004696,words,1004696,Saison,[sɛˈzɔ̃ː],s ɛ z ɔː,z aɪ z oː n,1.0,1
+noun_1005731,words,1005731,Bosheit,[ˈboːshaɪ̯t],b oː s h aɪ t,p o,1.0,1
+special_221,special_words,221,er,[eːɐ̯],eː ɐ,b ɛ,1.0,1
+special_225,special_words,225,ihr,[iːɐ̯],iː ɐ,ja,1.0,1
+special_1000346,special_words,1000346,eher,[ˈeːɐ],eː ɐ,a,1.0,1
+adjective_1000928,adjectives,1000928,inner,[ˈɪ.nɐ],ɪ n ɐ,b i n a,1.0,0
+special_24,special_words,24,um,[ʊm],ʊ m,p o m,1.0,0
+noun_1001122,words,1001122,Radrennen,[ˈʁaːtˌʁɛnən],R aː t R ɛ n ə n,r a d r ɪ n,0.875,1
+noun_245,words,245,Restaurant,[ʁɛstoˈʁɑ̃ː],R ɛ s t o R ɑː,r ɛ ʃ t ɔ r a n,0.857,1
+noun_1004285,words,1004285,Recherche,[ʁeˈʃɛʁ.ʃə],R e ʃ ɛ R ʃ ə,r ɪ ʃ j ɛ ç ɛ,0.857,1
+noun_1005760,words,1005760,Dossier,[dɔˈsi̯eː],d ɔ s ie ː,t o s i a,0.8,1
+noun_1004293,words,1004293,Segway,[ˈsɛɡ.weɪ̯],s ɛ G w eɪ,s ɪ k v aɪ,0.8,0
+noun_1001273,words,1001273,Restaurantmanager,[ʁɛstoˈʁɑ̃ːˌmɛnɪdʒɐ],R ɛ s t o R ɑː m ɛ n ɪ dʒ ɐ,r ɛ s t oː ʊ n t t m a n a G a,0.769,1
+noun_492,words,492,CD,[t͡seː ˈdeː],ts eː d eː,s eɪ d i,0.75,1
+noun_1001758,words,1001758,Regie,[ʁeˈʒiː],R e ʒ iː,r e G i,0.75,1
+noun_1004934,words,1004934,These,[ˈteːzə],t eː z ə,d iː z ɐ,0.75,1
+noun_703,words,703,WG,[veːˈɡeː],v eː G eː,v iː b ɨ,0.75,0
+noun_1000748,words,1000748,Haerdoepfel,[ˈhɛʁtˌʔœpfl̩],h ɛ R t ʔ œ pf l,h ɛ d ʊ pf ə n,0.75,0
+noun_1000753,words,1000753,Poulet,[puˈleː],p u l eː,p oː l ɪ t,0.75,0
+noun_1000951,words,1000951,Au-pair,[oˈpɛːɐ̯],o p ɛː ɐ,aʊ p ɛ,0.75,0
+noun_1004437,words,1004437,Annonce,[aˈnɔ̃ːs],a n ɔː s,a n ɔ n ts,0.75,0
+noun_1004458,words,1004458,Bart,[baːɐ̯t],b aː ɐ t,b a d,0.75,0
+noun_1000747,words,1000747,Erdapfel,[ˈeːɐ̯tˌʔapfl̩],eː ɐ t ʔ a pf l,ɛ R d a pf əl,0.714,1
+noun_1000805,words,1000805,Rahmsauce,[ˈʁaːmˌzoːsə],R aː m z oː s ə,r a m z aʊ t,0.714,1
+noun_1001711,words,1001711,Eierwerfen,[ˈaɪ̯ɐˌvɛʁfn̩],aɪ ɐ v ɛ R f n,a ɔ v ɛ,0.714,1
+noun_1003770,words,1003770,Charakter,[kaˈʁaktɐ],k a R a k t ɐ,tʃ aː k t a,0.714,1
+noun_1006297,words,1006297,Veteran,[veˈteːʁaːn],v e t eː R aː n,f eː t ə r a n,0.714,1
+verb_1000542,verbs,1000542,wegrutschen,[ˈvɛkˌʁʊtʃn̩],v ɛ k R ʊ tʃ n,v eː R G r ʊ tʃ ə n,0.714,0
+verb_1001468,verbs,1001468,kreieren,[kʁeˈiːʁən],k R e iː R ə n,k r aɪ ɔ n,0.714,0
+noun_64,words,64,Tschad,[t͡ʃat],tʃ a t,ʃ aː t,0.667,1
+noun_248,words,248,Oper,[ˈoːpɐ],oː p ɐ,o p a,0.667,1
+noun_254,words,254,Airport,[ˈɛːɐ̯pɔːɐ̯t],ɛː ɐ p ɔː ɐ t,a a p ɔ t,0.667,1
+noun_1000141,words,1000141,Aerobic,[ɛːˈʁoːbɪk],ɛː R oː b ɪ k,aɪ j R o b ɪ tʃ,0.667,1
+noun_1001257,words,1001257,Jazzfan,[ˈdʒɛsˌfɛn],dʒ ɛ s f ɛ n,ja ts f a n,0.667,1
+noun_1004480,words,1004480,Bub,[buːp],b uː p,p o p,0.667,1
+noun_1006256,words,1006256,Vakuum,[ˈvaːkuʊm],v aː k u ʊ m,f a k uː m,0.667,1
+noun_679,words,679,Bad,[baːt],b aː t,b a d,0.667,0
+noun_1000125,words,1000125,Garage,[ɡaˈʁaːʒə],G a R aː ʒ ə,G a r a G,0.667,0
+noun_1000219,words,1000219,Bär,[bɛːɐ̯],b ɛː ɐ,b ɛ,0.667,0
+noun_1000336,words,1000336,Meer,[meːɐ̯],m eː ɐ,m i,0.667,0
+noun_1001659,words,1001659,Dirndl,[ˈdɪʁndl̩],d ɪ R n d l,d iː ɔ n t ə,0.667,0
+noun_1003125,words,1003125,Code,[ˈkoːt],k oː t,k oː d ɚ,0.667,0
+noun_1004566,words,1004566,Haar,[haːɐ̯],h aː ɐ,h a,0.667,0
+adjective_1001804,adjectives,1001804,wirr,[vɪʁ],v ɪ R,v iː,0.667,0
+special_1000354,special_words,1000354,her,[heːɐ̯],h eː ɐ,h ɛ,0.667,0
+special_1000738,special_words,1000738,derart,[deːɐ̯ˈaːʁt],d eː ɐ aː R t,d ɛ R r a t,0.667,0
+special_1000788,special_words,1000788,seltsamerweise,[ˈzɛltsɐˌvaɪ̯zə],z ɛ l ts ɐ v aɪ z ə,z ɛ l t z ɑː m ɜ R v aɪ z ə,0.667,0
+verb_1000950,verbs,1000950,revolutionieren,[ʁɛvɔluˈtsiːʁən],R ɛ v ɔ l u ts iː R ə n,r e v o l uː ts j o n iː R ə n,0.636,1
+noun_1001274,words,1001274,Restaurantmanagerin,[ʁɛstoˈʁɑ̃ːˌmɛnɪdʒəʁɪn],R ɛ s t o R ɑː m ɛ n ɪ dʒ ə R ɪ n,r ɛ s t ɔ r a n t m a n a dʒ ə r ə n,0.625,1
+noun_1004732,words,1004732,Stewardess,[ˈstjuːɐ̯dɛs],s t ju ː ɐ d ɛ s,ʃ t uː v a d ɪ s,0.625,1
+noun_1003565,words,1003565,Pädagoge,[pɛdaˈɡoːɡə],p ɛ d a G oː G ə,p eː R a G uː,0.625,0
+noun_1001967,words,1001967,Restaurantfachfrau,[ʁɛstoˈʁɑ̃ːfaxfʁaʊ],R ɛ s t o R ɑː f a x f R aʊ,r ɛ s t ɔ h a n t f a f r aʊ,0.615,1
+noun_545,words,545,Basar,[baˈzaːɐ̯],b a z aː ɐ,p a z a,0.6,1
+noun_1001147,words,1001147,Radiohören,[ˈʁaːdi̯oˌhøːʁən],R aː d i o h øː R ə n,r aː d j oː h ø n,0.6,1
+verb_1001413,verbs,1001413,vervierfachen,[fɛɐ̯ˈfiːɐ̯ˌfaxn̩],f ɛ ɐ f iː ɐ f a x n,p r a v iː R f a x ə n,0.6,1
+adjective_1001335,adjectives,1001335,abergläubisch,[ˈaːbɐˌɡlɔʏ̯pɪç],aː b ɐ G l ɔ y p ɪ ç,a b ɜ G l oː b ɪ ʃ,0.6,1
+noun_1000316,words,1000316,Allgäu,[ˈalɡɔʏ̯],a l G ɔ y,a l G ʌ w ɔ,0.6,0
+noun_1000705,words,1000705,Burger,[ˈbœʁɡɐ],b œ R G ɐ,b oː G a,0.6,0
+noun_1002488,words,1002488,Karriereweg,[kaˈʁi̯eːʁəveːk],k a R ie ː R ə v eː k,k a j ɔ v ɛ k,0.6,0
+noun_1002941,words,1002941,Paella,[paˈeːlja],p a eː l ja,p aɪ l a,0.6,0
+noun_1004487,words,1004487,Couvert,[kuˈvɛːɐ̯],k u v ɛː ɐ,k oː v ɛ t,0.6,0
+noun_1004527,words,1004527,Fauteuil,[foˈtœj],f o t œ j,f aʊ t ɔ l,0.6,0
+verb_1001103,verbs,1001103,mahnen,[ˈmaːnən],m aː n ə n,m a n,0.6,0
+verb_1001838,verbs,1001838,fahnden,[ˈfaːndn̩],f aː n d n,f a n t ə n,0.6,0
+special_1000787,special_words,1000787,seither,[zaɪ̯tˈheːɐ̯],z aɪ th eː ɐ,z aɪ d ɑː,0.6,0
+special_1000792,special_words,1000792,umher,[ʊmˈheːɐ̯],ʊ m h eː ɐ,u m h ɛ,0.6,0
+noun_255,words,255,Rhein-Main-Airport,[ʁaɪ̯n maɪ̯n ˈɛːɐ̯pɔːɐ̯t],R aɪ n m aɪ n ɛː ɐ p ɔː ɐ t,r aɪ m eː n ɛ p ɔ t,0.583,1
+noun_1001269,words,1001269,Restaurantkritiker,[ʁɛstoˈʁɑ̃ːˌkʁiːtɪkɐ],R ɛ s t o R ɑː k R iː t ɪ k ɐ,r ɛ s t ɔ r a n t k R ɪ t ɪ k ɜ,0.571,1
+noun_1001703,words,1001703,Bumerang,[buːməˈʁaŋ],b uː m ə R a ŋ,p u m a r a ŋ,0.571,1
+noun_1003437,words,1003437,Ressource,[ʁɛˈsɔʁsə],R ɛ s ɔ R s ə,r ɨ s oː R s,0.571,1
+noun_1003562,words,1003562,Ökologe,[øːkoˈloːɡə],øː k o l oː G ə,y k uː l oː,0.571,1
+noun_1005056,words,1005056,Diglossie,[ʈɪɡlɔˈsiː],ʈ ɪ G l ɔ s iː,d i G l o s i,0.571,1
+adjective_1001334,adjectives,1001334,abartig,[ˈaːpˌaːʁtɪç],aː p aː R t ɪ ç,a b aː t ɪ ʃ,0.571,1
+noun_1000107,words,1000107,Teddybär,[ˈtɛdiˌbɛːɐ̯],t ɛ d i b ɛː ɐ,t e d ɨ b eː,0.571,0
+noun_1003378,words,1003378,Fairness,[ˈfɛːɐ̯snɛs],f ɛː ɐ s n ɛ s,f ɛ R n ɪ s,0.571,0
+noun_1003665,words,1003665,Irreales,[ˈɪʁeːˌaːləs],ɪ R eː aː l ə s,iː R R e a l ə s,0.571,0
+verb_1001944,verbs,1001944,krächzen,[ˈkʁɛçtsən],k R ɛ ç ts ə n,k a x ts ɪ n,0.571,0
+noun_1000870,words,1000870,Buckinghamshire,[ˈbʌkɪŋəmʃə],b ʌ k ɪ ŋ ə m ʃ ə,b ʊ k ɪ ŋ h a m ʃ iː R,0.556,0
+noun_1000935,words,1000935,Theatercafé,[teˈaːtɐkaˌfeː],t e aː t ɐ k a f eː,t eː t ɜ k ɑː f ə,0.556,0
+noun_1001476,words,1001476,Designerin,[dɪˈzaɪnɐʁɪn],d ɪ z aɪ n ɐ R ɪ n,d eː R z aɪ k n ə r ɪ n,0.556,0
+verb_1001659,verbs,1001659,beauftragen,[bəˈʔaʊ̯fʁaːɡn̩],b ə ʔ aʊ f R aː G n,b ə R aʊ f t R ɑː k ə n,0.556,0
+noun_1003294,words,1003294,Rohwarenlager,[ˈʁoːˌvaːʁənˌlaːɡɐ],R oː v aː R ə n l aː G ɐ,r o v a n l aː G a,0.545,1
+adjective_1001184,adjectives,1001184,interdependent,[ɪntɐdeˈpɛndənt],ɪ n t ɐ d e p ɛ n d ə n t,ɪ n t ɛ R d eː p ɪ n t,0.538,0
+noun_1005010,words,1005010,Rationalisierung,[ʁatsi̯onaˌliːzaˈtsi̯oːn],R a ts i o n a l iː z a ts i oː n,r a ts j o n a l i z iː r ʊ ŋ,0.533,1
+noun_1005041,words,1005041,Souveränitätsrecht,[sɔvɛʁɛniˈtɛːtsˌʁɛçt],s ɔ v ɛ R ɛ n i t ɛː ts R ɛ ç t,z uː v ɑː G a n iː t ɛ ts r ɛ ç t,0.533,1
+noun_560,words,560,Seoul,[seˈuːl],s e uː l,z uː l,0.5,1
+noun_1000838,words,1000838,Verb,[vɛʁp],v ɛ R p,f ɛ p,0.5,1
+noun_1002287,words,1002287,Renntier,[ˈʁɛnˌtiːɐ̯],R ɛ n t iː ɐ,r ɛ n th iː,0.5,1
+noun_1003000,words,1003000,Juryvorsitz,[ˈjyːʁiˌfoːɐ̯ˌzɪts],j yː R i f oː ɐ z ɪ ts,ju ː R iː f oː R z ɪ ts ts,0.5,1
+noun_1003453,words,1003453,Stresssituation,[ˈstʁɛsˌzitʃuˈeːtsi̯oːn],s t R ɛ s z i tʃ u eː ts i oː n,ʃ t R ɛ s ɪ t w a ts j oː n,0.5,1
+noun_1005361,words,1005361,Pfandgeber,[ˈpfantˌɡeːbɐ],pf a n t G eː b ɐ,t f a n t eː b a,0.5,1
+noun_1005611,words,1005611,Ahn,[ˈaːn],aː n,a n,0.5,1
+verb_1000513,verbs,1000513,checken,[ˈtʃɛkn̩],tʃ ɛ k n,t ɛ k ə n,0.5,1
+adjective_1000849,adjectives,1000849,vehement,[ve.heˈmɛnt],v e h e m ɛ n t,f ø m ɛ n t,0.5,1
+noun_195,words,195,Harbin,[haʁˈbiːn],h a R b iː n,h aː b ɪ n,0.5,0
+noun_296,words,296,Tee,[teː],t eː,t iː,0.5,0
+noun_363,words,363,Milchkaffee,[ˈmɪlçkafe],m ɪ l ç k a f e,m ɪ ç k a x ə n,0.5,0
+noun_406,words,406,Goethe,[ˈɡøːtə],G øː t ə,G w eɪ t ə,0.5,0
+noun_518,words,518,TV,[teːˈfaʊ̯],t eː f aʊ,t iː f ɑː,0.5,0
+noun_718,words,718,Bürostuhl,[ˈbyːʁoʃtuːl],b yː R o ʃ t uː l,b ə r ʊ s t uː l,0.5,0
+noun_1000287,words,1000287,Zoo,[t͡soː],ts oː,ts uː,0.5,0
+noun_1000396,words,1000396,Sponsor,[ˈʃpɔnsɐ],ʃ p ɔ n s ɐ,ʃ p ɔ n z oː R,0.5,0
+noun_1000576,words,1000576,T-Shirt,[ˈtiːʃœʁt],t iː ʃ œ R t,t iː ʃ ə d,0.5,0
+noun_1000577,words,1000577,Jeans,[dʒiːns],dʒ iː n s,dʒ iː a n ts,0.5,0
+noun_1000991,words,1000991,Onkel,[ˈɔŋkl̩],ɔ ŋ k l,ɔ n k ɚ,0.5,0
+noun_1001199,words,1001199,Computernutzer,[kɔmˈpjuːtɐˌnʊtsɐ],k ɔ m p ju ː t ɐ n ʊ ts ɐ,k o m p u t ɛ n u ts a,0.5,0
+noun_1001265,words,1001265,Toast,[tɔst],t ɔ s t,t oː ɛ s t,0.5,0
+noun_1001581,words,1001581,Keeper,[ˈkiːpɐ],k iː p ɐ,k eː p a,0.5,0
+noun_1001794,words,1001794,Theaterbühnen,[teˈaːtɐˌbyːnən],t e aː t ɐ b yː n ə n,t eː a t ɜ R b uː n ə n,0.5,0
+noun_1001949,words,1001949,Bratapfel,[ˈbʁaːtʔapfl̩],b R aː t ʔ a pf l,b a t a pf əl,0.5,0
+noun_1001977,words,1001977,Lieblingsrestaurant,[ˈliːplɪŋsʁɛstoˌʁɑ̃ː],l iː p l ɪ ŋ s R ɛ s t o R ɑː,l iː p l ɪ ŋ s r ɛ ʃ t oː R r a n t,0.5,0
+noun_1002264,words,1002264,Zollverein,[ˈtsɔlfɛɐ̯ˌaɪn],ts ɔ l f ɛ ɐ aɪ n,ts w əl f ɛ R r aɪ n,0.5,0
+noun_1002320,words,1002320,Inuit,[ˈɪnuɪt],ɪ n uɪ t,ɪ n ʊ ɪ t,0.5,0
+noun_1002786,words,1002786,Zahnarzttermin,[ˈtsaːnʔaːɐ̯tsttɛʁˌmiːn],ts aː n ʔ aː ɐ ts t t ɛ R m iː n,ts aɪ n a ts t ɛ m ɪ n,0.5,0
+noun_1003253,words,1003253,Garn,[ɡaʁn],G a R n,G aː n,0.5,0
+noun_1003331,words,1003331,Alleinernährer,[aˈlaɪ̯nɛɐ̯ˌnɛːʁɐ],a l aɪ n ɛ ɐ n ɛː R ɐ,a l aɪ n a n ɛ r a,0.5,0
+noun_1003509,words,1003509,Faulenzertum,[ˈfaʊ̯lɛntsɐˌtuːm],f aʊ l ɛ n ts ɐ t uː m,f aʊ l ə n s eː R t oː m,0.5,0
+noun_1004058,words,1004058,Teenager,[ˈtiː.nˌeɪ̯.dʒɐ],t iː n eɪ dʒ ɐ,t iː n aː G a,0.5,0
+noun_1004081,words,1004081,Abbau,[ˈapˌbaʊ̯],a p b aʊ,ɐ b aʊ,0.5,0
+noun_1004241,words,1004241,Hai,[haɪ],h aɪ,h aː,0.5,0
+noun_1004276,words,1004276,Oberarm,[ˈoːbɐˌaʁm],oː b ɐ a R m,oː b ə ð a m,0.5,0
+noun_1004374,words,1004374,DVD,[ˌdeːfaʊ̯ˈdeː],d eː f aʊ d eː,d iː f ɔ d ɨ,0.5,0
+noun_1004404,words,1004404,Mathe,[ˈmaːtə],m aː t ə,m a t,0.5,0
+noun_1004579,words,1004579,Kabel,[ˈkaːbl̩],k aː b l,k ɑː b ɚ,0.5,0
+noun_1004719,words,1004719,Sozialarbeiter,[zoˈtsi̯aːlˌaʁbaɪ̯tɐ],z o ts i aː l a R b aɪ t ɐ,z oː ts j ɑː l ə R v aɪ t ɜ,0.5,0
+noun_1004731,words,1004731,Steward,[ˈstjuːɐ̯t],s t ju ː ɐ t,s t uː w ɑː t,0.5,0
+noun_1004904,words,1004904,Neurologe,[nɔʁoˈloːɡə],n ɔ R o l oː G ə,n oɪ v o l oː,0.5,0
+noun_1005394,words,1005394,Libelle,[liˈbɛlə],l i b ɛ l ə,l iː b əl ə,0.5,0
+verb_1000445,verbs,1000445,formen,[ˈfɔʁmən],f ɔ R m ə n,f ɔ m,0.5,0
+verb_1000608,verbs,1000608,warnen,[ˈvaʁnən],v a R n ə n,v a n,0.5,0
+verb_1000817,verbs,1000817,zuordnen,[ˈtsuːˌɔʁdn̩],ts uː ɔ R d n,ts ɔ R t ə n,0.5,0
+verb_1001119,verbs,1001119,vereinen,[fɛɐ̯ˈʔaɪ̯nən],f ɛ ɐ ʔ aɪ n ə n,f ɛ R aɪ n,0.5,0
+verb_1001193,verbs,1001193,amüsieren,[aˈmyːziːʁən],a m yː z iː R ə n,a m y z i ɛ n,0.5,0
+verb_1001271,verbs,1001271,starten,[ˈʃtaʁtn̩],ʃ t a R t n,ʃ t ɑː t ə n,0.5,0
+verb_1001513,verbs,1001513,querschießen,[ˈkveːɐ̯ˌʃiːsn̩],k v eː ɐ ʃ iː s n,k ɛ R ʃ iː s ə n,0.5,0
+verb_1001958,verbs,1001958,missachten,[mɪsˈʔaxtn̩],m ɪ s ʔ a x t n,m eː R z a x t ə n,0.5,0
+verb_1001993,verbs,1001993,queren,[ˈkveːʁən],k v eː R ə n,k eː n,0.5,0
+verb_1002038,verbs,1002038,segnen,[ˈzɛɡn̩],z ɛ G n,z ɛ k ə n,0.5,0
+verb_1002189,verbs,1002189,verunglücken,[fɛɐ̯ˈʊŋɡlʏkn̩],f ɛ ɐ ʊ ŋ G l y k n,f ɔ R ʊ n t l y k ə n,0.5,0
+adjective_1000156,adjectives,1000156,geehrt,[ɡəˈʔeːɐ̯t],G ə ʔ eː ɐ t,G eː t,0.5,0
+adjective_1000468,adjectives,1000468,eventuell,[ɛvɛntuˈɛl],ɛ v ɛ n t u ɛ l,eː v ə n t w ɛ l v,0.5,0
+adjective_1000775,adjectives,1000775,nah,[naː],n aː,n a,0.5,0
+adjective_1000826,adjectives,1000826,langlebig,[ˈlaŋˌleːbɪç],l a ŋ l eː b ɪ ç,l a ŋ G l i p ɪ ʃ,0.5,0
+adjective_1000883,adjectives,1000883,kurlos,[ˈkuː.ɐ̯.loːs],k uː ɐ l oː s,k u l o s,0.5,0
+adjective_1001042,adjectives,1001042,fahrend,[ˈfaː.ʁənt],f aː R ə n t,f a n t,0.5,0
+adjective_1001139,adjectives,1001139,amourös,[amuˈʁøːs],a m u R øː s,a m uː r ə s,0.5,0
+adjective_1001508,adjectives,1001508,irres,[ˈɪʁəs],ɪ R ə s,b ɪ r ə s,0.5,0
+adjective_1001737,adjectives,1001737,untoter,[ˈʊnˌtoːtɐ],ʊ n t oː t ɐ,ə n ʊ n t oː t ɜ,0.5,0
+special_190,special_words,190,Um,[ʊm],ʊ m,o m,0.5,0
+special_1000059,special_words,1000059,Gruezi,[ˈɡʁyət͡si],G R y ə ts i,G oː e ts i,0.5,0
+special_1000139,special_words,1000139,igitt,[iˈɡɪt],i G ɪ t,ɪ G eː t,0.5,0
+special_1000240,special_words,1000240,eventuell,[ɛvɛntuˈɛl],ɛ v ɛ n t u ɛ l,eː v ə n t w ɛ l v,0.5,0
+noun_1005058,words,1005058,Eurobarometer-Studie,[ɔʏ̯ʁoˌbaʁoˈmeːtɐˌʃtuːdi̯ə],ɔ y R o b a R o m eː t ɐ ʃ t uː d iə,aɪ r oː b a R oː m e t a ʃ t uː d iː,0.471,0
+noun_1001311,words,1001311,Werbeagentur,[ˈvɛʁbəʔaɡɛnˌtuːɐ̯],v ɛ R b ə ʔ a G ɛ n t uː ɐ,v eː R b ɛ R G ə n t uː,0.462,0
+noun_1001608,words,1001608,Ergotherapeuten,[ɛʁɡotoʁaˈpɛtən],ɛ R G o t o R a p ɛ t ə n,ɛ R G oː th ɛ R r a ph ɔ t ə n,0.462,0
+noun_1002164,words,1002164,Luxusrestaurant,[ˈlʊksʊsʁɛstoʁɑ̃ː],l ʊ k s ʊ s R ɛ s t o R ɑː,l ʊ k s ʊ s r ɛ ʃ t ɔ R a n t,0.462,0
+noun_1006061,words,1006061,Operationssaal,[opaʁaˈtsi̯oːnsˌzaːl],o p a R a ts i oː n s z aː l,ɔ p ɛ R a ts j oː n ts a l,0.462,0
+noun_343,words,343,Deutschlehrerin,[ˈdɔʏ̯t͡ʃleːʁəʁɪn],d ɔ y tʃ l eː R ə R ɪ n,d oʊ tʃ l eː r ɪ n,0.455,0
+noun_1001525,words,1001525,Restaurantküche,[rɛstoˈʁɑ̃ːˌkʏçə],r ɛ s t o R ɑː k y ç ə,r ɛ s t ɔ r a n t k y ç ə,0.455,0
+noun_1001969,words,1001969,Hotelfachfrau,[hoˈtɛlfaxfʁaʊ],h o t ɛ l f a x f R aʊ,h ʊ t ə f a R f r aʊ,0.455,0
+noun_1004313,words,1004313,Wissensmanager,[ˈvɪs.n̩sˌmɛ.nɛ.dʒɐ],v ɪ s n s m ɛ n ɛ dʒ ɐ,v ɪ s ə n s m a n ɛ R G ɜ,0.455,0
+noun_1004793,words,1004793,Testosteron,[tɛstɔstɛˈʁoːn],t ɛ s t ɔ s t ɛ R oː n,t ɛ s t ʊ s d a r ʊ n,0.455,0
+noun_1004975,words,1004975,Massenphänomen,[ˈmasn̩fanoˈmeːn],m a s n f a n o m eː n,m a s ə n f ɛ R n oː m ə n,0.455,0
+noun_1005898,words,1005898,Handgranate,[ˈhantɡraˌnaːtə],h a n t G r a n aː t ə,h a n t G a n ɛ h a t,0.455,0
+adjective_1001234,adjectives,1001234,unterernährt,[ʊntɐʔɛʁˈnɛːɐ̯t],ʊ n t ɐ ʔ ɛ R n ɛː ɐ t,ʊ n t ə n ɛ R t,0.455,0
+special_1000279,special_words,1000279,nirgendwoher,[ˈnɪʁɡn̩tvoːheːɐ̯],n ɪ R G n t v oː h eː ɐ,n iː R G ə n t v oː,0.455,0
+verb_1001843,verbs,1001843,festbinden,[ˈfɛstˌbɪndn̩],f ɛ s t b ɪ n d n,h ɛ s b ɪ n,0.444,1
+noun_628,words,628,Bibliothek,[biblioˈteːk],b i b l i o t eː k,b iː b l iː ɔ t ɛ k,0.444,0
+noun_1000035,words,1000035,Cafeteria,[kafeteˈʁiːa],k a f e t e R iː a,k a f ø t ə r i a,0.444,0
+noun_1000798,words,1000798,Salatteller,[zaˈlaːtˌtɛlɐ],z a l aː t t ɛ l ɐ,z a l a t e l a,0.444,0
+noun_1000804,words,1000804,Schweinssteak,[ˈʃvaɪ̯nsˌsteːk],ʃ v aɪ n s s t eː k,ʃ v aɪ n ʃ t ɛ R k,0.444,0
+noun_1001310,words,1001310,Webdesigner,[ˈvɛbdiˌzaɪ̯nɐ],v ɛ b d i z aɪ n ɐ,v ɛ p t ə z aɪ n ɜ,0.444,0
+noun_1003188,words,1003188,Startchance,[ˈʃtaʁtˌʃaːn.sə],ʃ t a R tʃ aː n s ə,ʃ t a tʃ a n ts,0.444,0
+noun_1004601,words,1004601,Girokonto,[ˈɡiːʁoːˌkɔntoː],G iː R oː k ɔ n t oː,G iː r o k o n t o,0.444,0
+adjective_1000832,adjectives,1000832,qualifiziert,[ˌkvalɪˈt͡siːɐ̯t],k v a l ɪ ts iː ɐ t,k v a l i f i ts iː R t,0.444,0
+noun_1003693,words,1003693,Monoskibobfahrerin,[ˈmoːnoˌskiːˌbɔpˌfaːʁɐʁɪn],m oː n o s k iː b ɔ pf aː R ɐ R ɪ n,m o n o s k iː b o pf a r ə n,0.438,0
+noun_207,words,207,Alphabet,[alfaˈbeːt],a l f a b eː t,a l f h ɑː b ə t,0.429,0
+noun_244,words,244,Computer,[kɔmˈpuːtɐ],k ɔ m p uː t ɐ,k o m p ju ː t ɐ,0.429,0
+noun_280,words,280,Elektronikingenieurin,[elɛkˈtʁoːnɪkʔɪnʒeˌni̯øːʁɪn],e l ɛ k t R oː n ɪ k ʔ ɪ n ʒ e n i øː R ɪ n,ɛ l ɛ k t R oː n ɪ kh ɪ ŋ ə n j ɔ r ɪ n,0.429,0
+noun_1000021,words,1000021,Paradies,[paʁaˈdiːs],p a R a d iː s,p a d i s,0.429,0
+noun_1000812,words,1000812,Tröimli,[ˈtʁøɪ̯mli],t R ø ɪ m l i,t r ɔ m l i,0.429,0
+noun_1001914,words,1001914,Aspirin,[aspiˈʁiːn],a s p i R iː n,a s p iː r ə n,0.429,0
+noun_1002564,words,1002564,Container,[kɔnˈteːnɐ],k ɔ n t eː n ɐ,k o n t eɪ n ə,0.429,0
+noun_1004022,words,1004022,Nationalfeiertag,[natsi̯oˈnaːlˌfaɪ̯ɐˌtaːk],n a ts i o n aː l f aɪ ɐ t aː k,n a ts j oː n ɑː l f aɪ j ɜ t ɑː k,0.429,0
+noun_1004485,words,1004485,Coiffeuse,[ko̯aˈføːzə],k o a f øː z ə,k oː f ɔ z ə,0.429,0
+noun_1005925,words,1005925,Hypothek,[hypoˈteːk],h y p o t eː k,h y p ɔ t ɛ ŋ k,0.429,0
+verb_1000782,verbs,1000782,austeilen,[ˈaʊsˌtaɪ̯lən],aʊ s t aɪ l ə n,aʊ s t aɪ z,0.429,0
+verb_1001661,verbs,1001661,beehren,[bəˈʔeːʁən],b ə ʔ eː R ə n,b eː r ə n,0.429,0
+verb_1002212,verbs,1002212,vorsehen,[ˈfoːɐ̯ˌzeːən],f oː ɐ z eː ə n,f oː R z ɪ n,0.429,0
+adjective_1000290,adjectives,1000290,teamfähig,[ˈtiːmˌfɛːɪç],t iː m f ɛː ɪ ç,t iː a m f eː l ɪ ç,0.429,0
+adjective_1001457,adjectives,1001457,gestrig,[ˈɡeːstʁɪç],G eː s t R ɪ ç,G ɛ ʃ t r ɪ ç,0.429,0
+adjective_1001545,adjectives,1001545,makellos,[ˈmaːkəlˌloːs],m aː k əl l oː s,m a k e l o s,0.429,0
+noun_1002763,words,1002763,Vokabellernen,[voˈkaːbl̩ˌlɛʁnən],v o k aː b l l ɛ R n ə n,f o k a b e l a n ə n,0.417,1
+noun_1003293,words,1003293,Referenznummer,[ʁefeˈʁɛntsˌnʊmɐ],R e f e R ɛ n ts n ʊ m ɐ,r ɛ f ɛ r ɛ n ts n ʊ m ɜ,0.417,1
+noun_1000791,words,1000791,Schafkäsetascherl,[ˈʃaːfkɛːzəˌtaʃɐl],ʃ aː f k ɛː z ə t a ʃ ɐ l,ʃ a f k ə z ɪ t ɑː ʃ a l,0.417,0
+noun_1001198,words,1001198,Internetkäufer,[ˈɪntɐnɛtˌkɔʏfɐ],ɪ n t ɐ n ɛ t k ɔ y f ɐ,ɪ n t ɛ R n ɛ t k f ɜ,0.417,0
+noun_1001320,words,1001320,Internetsurfer,[ˈɪntɐnɛtˌzœʁfɐ],ɪ n t ɐ n ɛ t z œ R f ɐ,ɪ n t ɛ R n ɛ t ts uː R f ɑː,0.417,0
+noun_1003721,words,1003721,Snowboardfahren,[ˈsnoːˌbɔːɐ̯tˌfaːʁən],s n oː b ɔː ɐ t f aː R ə n,s n oː b ɔ R t f a n,0.417,0
+noun_1004986,words,1004986,Sirenengesang,[ziˈʁeːnənɡəˌzaŋ],z i R eː n ə n G ə z a ŋ,z iː r ə n d ɪ n G ə z a ŋ,0.417,0
+noun_1005082,words,1005082,Altenquotient,[ˈaltn̩ˌkvoːt͡si̯ɛnt],a l t n k v oː ts i ɛ n t,a l t ə n k oː t j ə n t,0.417,0
+noun_1005209,words,1005209,GPS-System,[ˌɡeːpeːˈɛsˌsʏsteːm],G eː p eː ɛ s s y s t eː m,G iː p j R s z ʊ s t eː m,0.417,0
+noun_1005976,words,1005976,Kooperation,[koʔɔpɛʁaˈtsi̯oːn],k o ʔ ɔ p ɛ R a ts i oː n,k o p ə R a ts j o n,0.417,0
+verb_1001479,verbs,1001479,substituieren,[zʊpstituˈiːʁən],z ʊ p s t i t ui ː R ə n,z ʊ b s t i t uː ja n,0.417,0
+verb_1001968,verbs,1001968,neutralisieren,[nɔʏ̯tʁaliˈziːʁn̩],n ɔ y t R a l i z iː R n,n oː t r a l iː z iː R ə n,0.417,0
+noun_1001184,words,1001184,Nationalsozialist,[natsi̯oˈnaːlzotsi̯aˈlɪst],n a ts i o n aː l z o ts i a l ɪ s t,n a ts j oː n ɑː l z oː ts ja l ɪ s,0.412,0
+noun_1003445,words,1003445,Sozialhilfeempfänger,[zoˈtsi̯aːlˌhɪlfəˌɛmpˌfɛŋɐ],z o ts i aː l h ɪ l f ə ɛ m pf ɛ ŋ ɐ,z oː ts iː a l h ɪ l f əɪ m f ɛ ŋ ɜ,0.412,0
+noun_1000156,words,1000156,Chefin,[ˈʃɛfɪn],ʃ ɛ f ɪ n,tʃ ɪ f ɪ n,0.4,1
+noun_1002853,words,1002853,Übersee,[ˈyːbɐˌzeː],yː b ɐ z eː,y b ɐ z e,0.4,1
+noun_1003874,words,1003874,Renaissancegemälde,[ʁe.naˈsansɡəˌmɛːl.də],R e n a s a n s G ə m ɛː l d ə,r ɪ n aɪ s a n ts ɪ G ə m ɛ l d ə,0.4,1
+noun_1004286,words,1004286,Recyclingprogramm,[ʁiˈsaɪ̯.klɪŋ.pʁoˌɡʁam],R i s aɪ k l ɪ ŋ p R o G R a m,r ɪ s s ɪ k l ɪ ŋ p R oː G r a m,0.4,1
+noun_1005186,words,1005186,3D-Drucker,[ˈdʁaɪ̯diːˌdʁʊkɐ],d R aɪ d iː d R ʊ k ɐ,t r aɪ d iː d R o k a,0.4,1
+verb_1000268,verbs,1000268,chatten,[ˈtʃɛtən],tʃ ɛ t ə n,ʃ a t ə n,0.4,1
+verb_1000368,verbs,1000368,stoppen,[ˈstɔpn̩],s t ɔ p n,ʃ t ɔ p ə n,0.4,1
+adjective_1000342,adjectives,1000342,eklig,[ˈeːklɪç],eː k l ɪ ç,ɛ k l ɪ ʃ,0.4,1
+noun_370,words,370,Spezi,[ˈʃpeːt͡si],ʃ p eː ts i,ʃ p ɪ ts iː,0.4,0
+noun_1000263,words,1000263,Querstraße,[ˈkveːɐ̯ˌʃtʁaːsə],k v eː ɐ ʃ t R aː s ə,k eː R ʃ t R ɑː s,0.4,0
+noun_1000452,words,1000452,Berufsbild,[bəˈʁuːfsˌbɪlt],b ə R uː f s b ɪ l t,b ə r uː f ʃ p ɪ l,0.4,0
+noun_1001201,words,1001201,Hotelübernachtung,[hoˈtɛlʔyːbɐnaxtʊŋ],h o t ɛ l ʔ yː b ɐ n a x t ʊ ŋ,h oː t əl y b ɜ n a x t ʊ ŋ,0.4,0
+noun_1001499,words,1001499,Teamfähigkeit,[ˈtiːmˌfeːɪçkaɪt],t iː m f eː ɪ ç k aɪ t,t eː R m f ɛɪ ç k aɪ t,0.4,0
+noun_1001601,words,1001601,Europameisterschaft,[ɔʏ̯ʁoˈpaːˌmaɪ̯stɐʃaft],ɔ y R o p aː m aɪ s t ɐ ʃ a f t,aɪ r oː p ɑː m aɪ s t ɜ ʃ a f t,0.4,0
+noun_1001930,words,1001930,Nomen,[ˈnoːmən],n oː m ə n,n oː m,0.4,0
+noun_1002662,words,1002662,Camper,[ˈkɛmpɐ],k ɛ m p ɐ,k a m p a,0.4,0
+noun_1002855,words,1002855,Farsi,[ˈfaʁsi],f a R s i,f a z i,0.4,0
+noun_1003512,words,1003512,Feuilletonist,[fœjətoːˈnɪst],f œ j ə t oː n ɪ s t,f ɔ eː l ɪ t oː n ɪ s t,0.4,0
+noun_1003703,words,1003703,Politikwissenschaft,[poliˈtiːkˌvɪsn̩ʃaft],p o l i t iː k v ɪ s n ʃ a f t,p ɔ l ɪ t ɪ k z ə n ʃ a f t,0.4,0
+noun_1003804,words,1003804,Glaseinsatz,[ˈɡlaːsˌʔaɪ̯nˌzats],G l aː s ʔ aɪ n z a ts,k G l a z aɪ n z a ts,0.4,0
+noun_1004612,words,1004612,Kuvert,[kuˈvɛɐ̯],k u v ɛ ɐ,k uː v ɛ t,0.4,0
+noun_1004911,words,1004911,Poster,[ˈpoːstɐ],p oː s t ɐ,p o s t a,0.4,0
+noun_1004940,words,1004940,Update,[ˈapdeːt],a p d eː t,o p d aː t,0.4,0
+noun_1005120,words,1005120,Leberzirrhose,[ˈleːbɐt͡siˌʁoːzə],l eː b ɐ ts i R oː z ə,l e b a ts iː R h oː z ə,0.4,0
+verb_1000809,verbs,1000809,touren,[ˈtuːɐ̯ən],t uː ɐ ə n,t uː n,0.4,0
+verb_1000859,verbs,1000859,ärgen,[ˈɛʁɡən],ɛ R G ə n,ɛ R G n ə,0.4,0
+verb_1001068,verbs,1001068,lohnen,[ˈloːnən],l oː n ə n,l oː n,0.4,0
+verb_1001230,verbs,1001230,fangen,[ˈfaŋən],f a ŋ ə n,f a ŋ,0.4,0
+verb_1002045,verbs,1002045,sinnen,[ˈzɪnən],z ɪ n ə n,z ɪ n,0.4,0
+verb_1002246,verbs,1002246,wiehern,[ˈviːʁɐn],v iː R ɐ n,v iː ɛ n,0.4,0
+verb_1002261,verbs,1002261,zollen,[ˈtsɔlən],ts ɔ l ə n,ts ɔ n,0.4,0
+adjective_102,adjectives,102,nächst-,[nɛːçst],n ɛː ç s t,n ɛ k s t,0.4,0
+adjective_1000111,adjectives,1000111,nächst,[nɛːçst],n ɛː ç s t,n ɛ k s t,0.4,0
+adjective_1000840,adjectives,1000840,solid,[zoˈliːt],z o l iː t,z oː l ɪ t,0.4,0
+adjective_1001203,adjectives,1001203,ideell,[ideˈɛl],i d e ɛ l,i d eː l,0.4,0
+adjective_1001230,adjectives,1001230,demografisch,[demoˈɡʁaːfɪʃ],d e m o G R aː f ɪ ʃ,d eː m ʊ G r ɑː f ɪ ʃ,0.4,0
+adjective_1001295,adjectives,1001295,Antibiotika-resistent,[ˌantibioˈtiːkaʁeˈzɪstɛnt],a n t i b i o t iː k a R e z ɪ s t ɛ n t,a n t iː b ju ː t ɪ k ɜ r ɛ z ɪ s t ə n t,0.4,0
+special_320,special_words,320,ca.,[ˈt͡sɪʁka],ts ɪ R k a,ts iː R k a p,0.4,0
+special_1000315,special_words,1000315,geradewegs,[ɡeˈʁaːdəˌveːks],G e R aː d ə v eː k s,G ə r ɑː d ə v ɛ k s,0.4,0
+noun_1001119,words,1001119,Kaninchenzüchterverein,[kaˈniːnçn̩tsʏçtɐfɛɐ̯ˌʔaɪ̯n],k a n iː n ç n ts y ç t ɐ f ɛ ɐ ʔ aɪ n,k a n ɪ n ʃ ə n ts y ç t ɛ R f ɛ r aɪ n,0.389,0
+noun_1003315,words,1003315,Veranstaltungsagentur,[fɛɐ̯ˈʃtaltʊŋsˌaɡɛntuːɐ̯],f ɛ ɐ ʃ t a l t ʊ ŋ s a G ɛ n t uː ɐ,f ɛ R a n ʃ t a l t ʊ ŋ z ɑː G ə n t uː R,0.389,0
+noun_1004953,words,1004953,Warenwirtschaftssystem,[ˈvaːrənˌvɪʁtʃaftsˌsysteːm],v aː r ə n v ɪ R tʃ a f ts s y s t eː m,v ɑː n v ɪ R ʃ a p t z y s t eː m,0.389,0
+noun_1004786,words,1004786,Raumorientierung,[ˈʁaʊmˌɔʁi̯ɛnˈtiːʁʊŋ],R aʊ m ɔ R i ɛ n t iː R ʊ ŋ,r aʊ m ɔ r iː ɛ n t iː r ʊ ŋ k,0.385,1
+noun_1000865,words,1000865,Präsidentenwahl,[pʁɛziˈdɛntn̩ˌvaːl],p R ɛ z i d ɛ n t n v aː l,p R ɛ z iː ɪ d ɛ n t ə n v ɑː a l,0.385,0
+noun_1001402,words,1001402,Nationaltheater,[natsi̯oˈnaːlteˌaːtɐ],n a ts i o n aː l t e aː t ɐ,n a ts j o n a l t iː t a,0.385,0
+noun_1001425,words,1001425,Universalgenie,[ʊnivɛɐ̯zaːlɡeˈniː],ʊ n i v ɛ ɐ z aː l G e n iː,uː n iː v ɛ R z a l G ə n iː,0.385,0
+noun_1001444,words,1001444,Kulturstadtjahr,[ˈkʊltuːɐ̯ʃtatˌjaːɐ̯],k ʊ l t uː ɐ ʃ t a t ja ː ɐ,k u l t uː R ʃ t a t j ɑː,0.385,0
+noun_1003243,words,1003243,Eventmarketing,[iˈvɛntˌmaʁkɛtɪŋ],i v ɛ n t m a R k ɛ t ɪ ŋ,ɪ v ə n t m ɑː k ɪ t ɪ ŋ,0.385,0
+noun_1003500,words,1003500,Durchschnittsdeutsche,[ˈdʊʁçʃnɪtsˌdɔʏ̯tʃə],d ʊ R ç ʃ n ɪ ts d ɔ y tʃ ə,d oː ç ʃ n ɪ ts s d aɪ tʃ ə,0.385,0
+verb_1001418,verbs,1001418,subventionieren,[zʊbɛntsi̯oˈniːʁən],z ʊ b ɛ n ts i o n iː R ə n,z uː p v ɛ n ts j oː n iː R ə n,0.385,0
+adjective_1001200,adjectives,1001200,konsumfixiert,[kɔnˈzuːmˌfɪksiːɐ̯t],k ɔ n z uː m f ɪ k s iː ɐ t,k ɔ n z ʊ m f iː ts iː R t,0.385,0
+noun_1001298,words,1001298,Geocaching,[ˈdʒiːoʊˌkæʃɪŋ],dʒ iː oʊ k æ ʃ ɪ ŋ,G iː k a ʃ ɪ ŋ,0.375,1
+noun_1001471,words,1001471,Rockmusik,[ˈʁɔkmuˌziːk],R ɔ k m u z iː k,h ɔ t m u z ɪ k,0.375,1
+noun_1003577,words,1003577,Relativitätstheorie,[ʁelatiˈviːtɛːtsˌteːoˌʁiː],R e l a t i v iː t ɛː ts t eː o R iː,r e l a t iː v i t ɛ ts t eː oː r iː,0.375,1
+adjective_1001692,adjectives,1001692,undercover,[ˈʌndɐˌkʌvɐ],ʌ n d ɐ k ʌ v ɐ,ʊ n d ɐ R k ɔ v ɐ,0.375,1
+noun_358,words,358,Café-Kette,[kaˈfeːˌkɛtə],k a f eː k ɛ t ə,k ɑː f ə R k ɛ t ə,0.375,0
+noun_388,words,388,Starbucks,[ˈʃtaːʁbaks],ʃ t aː R b a k s,ʃ t a b ʊ k s,0.375,0
+noun_1000594,words,1000594,Minimemo,[ˈmɪnimoˌmoː],m ɪ n i m o m oː,m i n i m ə m o,0.375,0
+noun_1000795,words,1000795,Vorspiisä,[ˈfoːɐ̯ˌʃpiːsɛ],f oː ɐ ʃ p iː s ɛ,f oː R ʃ p iː z ə,0.375,0
+noun_1000854,words,1000854,Sprachenexpertin,[ˈʃpʁaːxn̩ʔɛksˌpɛʁtɪn],ʃ p R aː x n ʔ ɛ k s p ɛ R t ɪ n,ʃ p R ɑː x ə n ɛ k s b ɛ R t,0.375,0
+noun_1001038,words,1001038,Smartphone,[ˈsmaːɐ̯tfoʊn],s m aː ɐ t f oʊ n,s m a R t f oː n,0.375,0
+noun_1001092,words,1001092,Simultanübersetzer,[zimʊlˈtaːnʔyːbɐˌzɛt͡sɐ],z i m ʊ l t aː n ʔ yː b ɐ z ɛ ts ɐ,z iː m ʊ l t ɑː n y b ɜ z ɛ ts ɜ,0.375,0
+noun_1001420,words,1001420,Startseite,[ˈʃtaʁtsaɪtə],ʃ t a R ts aɪ t ə,ʃ t ɑː t z aɪ t ə,0.375,0
+noun_1001509,words,1001509,Computerkenntnis,[kəmˈpjuːtɐˌkɛnɪtnɪs],k ə m p ju ː t ɐ k ɛ n ɪ t n ɪ s,k ɔ m p uː t ɜ R k ɛ n t n ɪ s,0.375,0
+noun_1002370,words,1002370,Mathematiklehrerin,[matemaˈtiːkˌleːʁɐʁɪn],m a t e m a t iː k l eː R ɐ R ɪ n,m a t ə m a t i k l eː r ə n,0.375,0
+noun_1002453,words,1002453,Hobbykicker,[ˈhɔbiˌkɪkɐ],h ɔ b i k ɪ k ɐ,h o b i k i k a,0.375,0
+noun_1002887,words,1002887,Sauerkirsche,[ˈzaʊ̯ɐˌkɪʁʃə],z aʊ ɐ k ɪ R ʃ ə,z ɑː kh ɪ R ʃ ə,0.375,0
+noun_1003031,words,1003031,Lernpate,[ˈlɛʁnˌpaːtə],l ɛ R n p aː t ə,l eː R a n p ɑː t ə,0.375,0
+noun_1003456,words,1003456,Taekwondo,[taɪ̯kˈvɔndoː],t aɪ k v ɔ n d oː,t aː k f o n d oː,0.375,0
+noun_1003533,words,1003533,Kakerlake,[kakaˈʁaːkə],k a k a R aː k ə,k a k ɑː l aː k,0.375,0
+noun_1004651,words,1004651,Paradeiser,[paʁaˈdaɪ̯sɐ],p a R a d aɪ s ɐ,p a r a d aɪ z a,0.375,0
+noun_1005095,words,1005095,Ausbuchtung,[ˈaʊsˌbʊçtʊŋ],aʊ s b ʊ ç t ʊ ŋ,aʊ s b ʊ x t,0.375,0
+noun_1005104,words,1005104,Frustesser,[ˈfʁʊstˌɛsɐ],f R ʊ s t ɛ s ɐ,f uː s t ɛ s ɜ,0.375,0
+noun_1006244,words,1006244,Unfallort,[ˈʊnˌfalˌɔʁt],ʊ n f a l ɔ R t,ʊ n f ɛ R l oː R t,0.375,0
+verb_1000872,verbs,1000872,beurteilen,[bɔʏ̯ˈtaɪ̯lən],b ɔ y t aɪ l ə n,b oː R t aɪ l n,0.375,0
+adjective_1000841,adjectives,1000841,theoretisch,[teoˈʁeːtɪʃ],t e o R eː t ɪ ʃ,t eː r eː t ɪ ʃ,0.375,0
+noun_573,words,573,Rätoromanisch,[ʁɛtoʁoˈmaːnɪʃ],R ɛ t o R o m aː n ɪ ʃ,r eː t r o m aː n ɪ ʃ,0.364,1
+noun_1003460,words,1003460,Trainingskampf,[ˈtʁeːnɪŋsˌkampf],t R eː n ɪ ŋ s k a m pf,d r aɪ n ɪ ŋ s k a m f,0.364,1
+noun_1003873,words,1003873,Regierungszeit,[ʁeˈɡiː.ɐ̯ʊŋsˌtsai̯t],R e G iː ɐ ʊ ŋ s ts ai t,r ɪ G iː r ʊ ŋ s ts aɪ t,0.364,1
+noun_1004240,words,1004240,Glasschleiferei,[ˈɡlaːsˌʃlaɪfəˈʁaɪ],G l aː s ʃ l aɪ f ə R aɪ,d l a ʃ l aɪ f ə x aɪ,0.364,1
+noun_1000969,words,1000969,Luisenstraße,[luˈiːzn̩ˌʃtʁaːsə],l ui ː z n ʃ t R aː s ə,l oː z ə n ʃ t R ɑː s ə,0.364,0
+noun_1001072,words,1001072,Kolonialzeit,[koloˈni̯aːlˌt͡saɪ̯t],k o l o n i aː l ts aɪ t,k ɔ l ʊ n iː a l ts aɪ t,0.364,0
+noun_1001083,words,1001083,Masterstudium,[ˈmaːstɐˌʃtuːdiʊm],m aː s t ɐ ʃ t uː d iʊ m,m a s t ɜ ʃ t uː d iː ʊ m,0.364,0
+noun_1004207,words,1004207,Ankunftsabend,[ˈanɡʊnftsˌaːbnt],a n G ʊ n f ts aː b n t,a n k ʊ n f t ts ɑː b ə n t,0.364,0
+noun_1005113,words,1005113,Zuckerkrankheit,[ˈtsʊkɐˌkʁaŋkhaɪ̯t],ts ʊ k ɐ k R a ŋ kh aɪ t,ts uː k ɛ R k r a ŋ kh aɪ t,0.364,0
+adjective_1000140,adjectives,1000140,orientalische,[oʁiɛnˈtaːlɪʃə],o R i ɛ n t aː l ɪ ʃ ə,oː r iː ɛ n t ɑː l ɪ ʃ ə,0.364,0
+noun_1001928,words,1001928,Erdbeermarmelade,[ˈeːɐ̯tbeːɐ̯maʁməˌlaːdə],eː ɐ t b eː ɐ m a R m əl aː d ə,ɛ R t b eː m a m əl d ə,0.357,1
+noun_577,words,577,Nationalsprache,[nat͡si̯oˈnaːlˌʃpʁaːxə],n a ts i o n aː l ʃ p R aː x ə,n a ts j ɔ n ɑː l ʃ p R a x,0.357,0
+noun_1000840,words,1000840,Possessivartikel,[pɔsɛˈsiːfʔaʁtiːkl̩],p ɔ s ɛ s iː f ʔ a R t iː k l,p ɔ z ɛ s iː v a R t i k əl,0.357,0
+noun_1001867,words,1001867,Vereinigte Staaten,[fɛɐ̯ˈaɪ̯nɪçtə ˈʃtaːtn̩],f ɛ ɐ aɪ n ɪ ç t ə ʃ t aː t n,f R aɪ l ɪ ç t ə ʃ t ɑː t ə n,0.357,0
+noun_1002996,words,1002996,Grundschullehrerin,[ˈɡʁʊntˌʃuːlˌleːʁəʁɪn],G R ʊ n tʃ uː l l eː R ə R ɪ n,G R ʊ n tʃ uː l ə r əɪ n,0.357,0
+noun_1003251,words,1003251,Führungsposition,[ˈfyːrʊŋspoˌziːtsi̯oːn],f yː r ʊ ŋ s p o z iː ts i oː n,f y R ʊ ŋ s p ɔ z ɪ ts j oː n,0.357,0
+noun_1003275,words,1003275,Konzertpianist,[kɔnˈtsɛʁtpiˌaːnɪst],k ɔ n ts ɛ R t p i aː n ɪ s t,k o n s e R t p i a n i s t,0.357,0
+noun_1003280,words,1003280,Markenunternehmen,[ˈmaʁkn̩ˌʊntɐneːmən],m a R k n ʊ n t ɐ n eː m ə n,m ɑː k ə n ʊ n t ɜ R n eː m ə n,0.357,0
+noun_1003550,words,1003550,Militarisierung,[militaʁiˈzaːtsi̯oːn],m i l i t a R i z aː ts i oː n,m i l i t a R i z iː r ʊ ŋ,0.357,0
+noun_1004369,words,1004369,Vertriebsmitarbeiter,[fɛɐ̯ˈtʁiːpsˌmɪtaɪ̯tɐ],f ɛ ɐ t R iː p s m ɪ t aɪ t ɐ,f ɛ R t R iː p s m ɪ t a R b aɪ t ɜ,0.357,0
+noun_1004897,words,1004897,Medienkompetenz,[ˈmeːdiənˌkɔmpɛtɛnts],m eː d iə n k ɔ m p ɛ t ɛ n ts,m iː d j ɪ ŋ k ɔ m p ə t ɛ n ts,0.357,0
+noun_1004915,words,1004915,Produktivitätsschub,[pʁoduktiˈvɛːtsʃuːp],p R o d u k t i v ɛː ts ʃ uː p,p R o d ʊ k t iː v iː t ɛ ts ʃ uː p,0.357,0
+noun_1005195,words,1005195,Elektrifizierung,[elɛktʁifitsi̯ˈʁuːŋ],e l ɛ k t R i f i ts i R uː ŋ,ɛ l ɛ k t R i f ts iː r ʊ ŋ,0.357,0
+noun_1005210,words,1005210,Fahrbahnmarkierung,[ˈfaːɐ̯baːnmaʁˌkiːʁʊŋ],f aː ɐ b aː n m a R k iː R ʊ ŋ,f a R b a n m R k iː r ʊ ŋ,0.357,0
+noun_1006197,words,1006197,Steuererklärung,[ˈʃtɔʏ̯ɐ̯ʔɛʁˌklɛʁʊŋ],ʃ t ɔ y ɐ ʔ ɛ R k l ɛ R ʊ ŋ,ʃ t ɔ j ɜ R ɛ k l ɛ r ʊ ŋ,0.357,0
+adjective_1000454,adjectives,1000454,ergotherapeutisch,[ɛʁɡoˌteʁaˈpɔʏtɪʃ],ɛ R G o t e R a p ɔ y t ɪ ʃ,ɛ R G oː t ɛ a ph ɔ t ɪ ʃ,0.357,0
+noun_1001149,words,1001149,Freizeitaktivitäten,[ˈfʁaɪ̯tsaɪ̯tʔaktiviˌtɛːtn̩],f R aɪ ts aɪ t ʔ a k t i v i t ɛː t n,f r aɪ ts aɪ t a k t iː v iː t eː t ə n,0.353,0
+noun_1003355,words,1003355,Bevölkerungswachstum,[bəˈfœlkəʁʊŋsˌvaxtsuːm],b ə f œ l k ə R ʊ ŋ s v a x ts uː m,b ə f ɔ l k ə r ʊ ŋ s v a k s t ʊ m,0.353,0
+noun_1005155,words,1005155,Infektionserreger,[ɪnfɛkˈtsi̯oːnsʔɛʁˌʁeːɡɐ],ɪ n f ɛ k ts i oː n s ʔ ɛ R R eː G ɐ,ɪ n f ɛ k ts j oː n z ɛ R ɪ G ɜ,0.353,0
+noun_11,words,11,Dominikanische Republik,[dominiˈkaːnɪʃə ʁepuˌbliːk],d o m i n i k aː n ɪ ʃ ə R e p u b l iː k,d ɔ m ɪ n iː k ɑː n ɪ ʃ ə r e p ʊ b l ɪ k,0.35,0
+noun_776,words,776,Rad,[ʁaːt],R aː t,r aː t,0.333,1
+noun_1000300,words,1000300,Rock,[ʁɔk],R ɔ k,r ɔ k,0.333,1
+noun_1000919,words,1000919,Rhabarbermarmelade,[ʁaˈbaʁbɐmaʁməˌlaːdə],R a b a R b ɐ m a R m əl aː d ə,r a b a b ɑː m a m əl a d ə,0.333,1
+noun_1001245,words,1001245,Singlebörse,[ˈsɪŋl̩ˌbœʁzə],s ɪ ŋ l b œ R z ə,z ɪ ŋ l ə b ø R z ə,0.333,1
+noun_1003179,words,1003179,Resümee,[ʁezyˈmeː],R e z y m eː,r e z y m e,0.333,1
+noun_1004788,words,1004788,Religionszugehörigkeit,[ʁeliˈɡi̯oːnstsuˌɡəˈhøːʁɪçkaɪ̯t],R e l i G i oː n s ts u G ə h øː R ɪ ç k aɪ t,r ɛ l iː G j oː n s ts uː G ə h ø r ɪ ç k aɪ t,0.333,1
+noun_1005124,words,1005124,Nährstoffzufuhr,[ˈnɛːɐ̯ʃtɔfˌtsuːfuːɐ̯],n ɛː ɐ ʃ t ɔ f ts uː f uː ɐ,m eː R ʃ t ɔ f ts uː f uː R,0.333,1
+adjective_1000390,adjectives,1000390,österreichisch,[ˈøːstəʁaɪ̯çɪʃ],øː s t ə R aɪ ç ɪ ʃ,ø s t ɜ r aɪ ç ɪ ʃ,0.333,1
+noun_271,words,271,Jahr,[jaːɐ̯],ja ː ɐ,ja ː,0.333,0
+noun_274,words,274,Job,[d͡ʒɔp],dʒ ɔ p,dʒ ɑ p,0.333,0
+noun_530,words,530,Italienisch,[itaˈli̯eːnɪʃ],i t a l ie ː n ɪ ʃ,ɪ t a l j eː n ɪ ʃ,0.333,0
+noun_1000154,words,1000154,Call,[kɔːl],k ɔː l,k a l,0.333,0
+noun_1000169,words,1000169,Handynummer,[ˈhɛndiˌnʊmɐ],h ɛ n d i n ʊ m ɐ,h a n d i n u m a,0.333,0
+noun_1000224,words,1000224,Bus,[bʊs],b ʊ s,b o s,0.333,0
+noun_1000450,words,1000450,Tour,[tuːɐ̯],t uː ɐ,t uː,0.333,0
+noun_1000478,words,1000478,Appetit,[apeˈtiːt],a p e t iː t,a p ə t iː R t,0.333,0
+noun_1000537,words,1000537,Haushaltstipp,[ˈhaʊ̯saltstɪp],h aʊ s a l ts t ɪ p,h aʊ s h a l tʃ t ɪ m p,0.333,0
+noun_1000559,words,1000559,Frühling,[ˈfʁyːlɪŋ],f R yː l ɪ ŋ,f r uː l ɪ ŋ,0.333,0
+noun_1000649,words,1000649,Training,[ˈtʁɛːnɪŋ],t R ɛː n ɪ ŋ,t r eɪ n ɪ ŋ,0.333,0
+noun_1000676,words,1000676,Arbeitessen,[ˈaʁbaɪ̯tˌʔɛsn̩],a R b aɪ t ʔ ɛ s n,a R b aɪ t ə s ə n,0.333,0
+noun_1000682,words,1000682,Arm,[aʁm],a R m,a m,0.333,0
+noun_1000847,words,1000847,Gepard,[ˈɡeːpaʁt],G eː p a R t,G ə p a t,0.333,0
+noun_1000922,words,1000922,Wirrwarr,[ˈvɪʁvaʁ],v ɪ R v a R,v ɨ R v a,0.333,0
+noun_1001164,words,1001164,Läuferinnen,[ˈlɔɪ̯fəʁɪnən],l ɔɪ f ə R ɪ n ə n,l aʊ f ə r ɛ n ə n,0.333,0
+noun_1001314,words,1001314,Internetbrowser,[ˈɪntɐnɛtˌbʁaʊ̯zɐ],ɪ n t ɐ n ɛ t b R aʊ z ɐ,ɪ n t ə n ɛ t b R ɑː s ə,0.333,0
+noun_1001708,words,1001708,Küsschen,[ˈkʏʃçən],k y ʃ ç ə n,k y s ə n,0.333,0
+noun_1001891,words,1001891,Mus,[muːs],m uː s,m u s,0.333,0
+noun_1001970,words,1001970,Hotelfachleute,[hoˈtɛlfaxlɔɪtə],h o t ɛ l f a x l ɔɪ t ə,h ʊ t əl f a x l oɪ t ə,0.333,0
+noun_1002054,words,1002054,Silvesterfeuerwerk,[zɪlˈvɛstɐˌfɔɪ̯ɐvɛʁk],z ɪ l v ɛ s t ɐ f ɔɪ ɐ v ɛ R k,z ɪ l v ɛ s t ɜ R f aʊ j ɜ v ɛ R k,0.333,0
+noun_1002112,words,1002112,Texterin,[ˈtɛkstəʁɪn],t ɛ k s t ə R ɪ n,t ɛ k s t ɛ l ə n,0.333,0
+noun_1002178,words,1002178,Fon,[fɔn],f ɔ n,f o n,0.333,0
+noun_1002322,words,1002322,Boot,[boːt],b oː t,b uː t,0.333,0
+noun_1003106,words,1003106,Handyvertrag,[ˈhɛndiˌfɛɐ̯ˌtʁaːk],h ɛ n d i f ɛ ɐ t R aː k,h a n d iː f ɛ R t R ɑː k,0.333,0
+noun_1003310,words,1003310,Textilunternehmerin,[tɛkˈstiːlˌʊntɐnɛmɐʁɪn],t ɛ k s t iː l ʊ n t ɐ n ɛ m ɐ R ɪ n,t ɛ k s t d iː l ʊ n t ɜ R n eː m ə r ɪ n,0.333,0
+noun_1003531,words,1003531,Intellektuelle,[ɪntɛlɛkˈtu̯elə],ɪ n t ɛ l ɛ k t u e l ə,ɪ n t əl ɛ k t uː ɛ l ə,0.333,0
+noun_1004082,words,1004082,Alltagssprache,[ˈalˌtaːksˌʃpraːxə],a l t aː k s ʃ p r aː x ə,a l t a k ʃ p R ɑː x ə,0.333,0
+noun_1004263,words,1004263,Meerestiefe,[ˈmeːʁəsˌtiːfə],m eː R ə s t iː f ə,m eː r ɪ s t iː f,0.333,0
+noun_1004375,words,1004375,EG,[ˌeːˈɡeː],eː G eː,eː G a,0.333,0
+noun_1004384,words,1004384,Fan,[fæn],f æ n,f a n,0.333,0
+noun_1004547,words,1004547,Führerausweis,[ˈfyːʁɐ̯ˌaʊ̯svaɪ̯s],f yː R ɐ aʊ s v aɪ s,f yː r ə r aʊ s v aɪ s,0.333,0
+noun_1004691,words,1004691,Rüebli,[ˈryːəbli],r yː ə b l i,r y b l i,0.333,0
+noun_1005007,words,1005007,Anwesenheitszeit,[ˈanˌveːzn̩haɪ̯tsˌtsaɪ̯t],a n v eː z n h aɪ ts ts aɪ t,a n v eː z ə n h aɪ t ts ɛ l t,0.333,0
+noun_1005064,words,1005064,Arm-Reich-Gefälle,[ˈaʁmˌʁaɪ̯çɡəˌfɛlə],a R m R aɪ ç G ə f ɛ l ə,a m b r aɪ tʃ G ə f ɛ l ə,0.333,0
+noun_1005149,words,1005149,Kot,[koːt],k oː t,k ɔ t,0.333,0
+noun_1005242,words,1005242,Klonen,[ˈkloːnən],k l oː n ə n,k l oː n,0.333,0
+noun_1005313,words,1005313,Lebenselixier,[ˈleːbn̩sˌelɪksˌiːɐ̯],l eː b n s e l ɪ k s iː ɐ,l eː b ə n s ɛ l ɪ k ts iː R,0.333,0
+noun_1005345,words,1005345,Thermodruckerpapier,[tɛʁmoˈdʁʊkɐpaˌpiːɐ̯],t ɛ R m o d R ʊ k ɐ p a p iː ɐ,t ɛ R m u t R u k a p a p iː,0.333,0
+noun_1005383,words,1005383,Inversionswetterlage,[ɪnvɛʁˈzi̯oːnsˌvɛtɐˌlaːɡə],ɪ n v ɛ R z i oː n s v ɛ t ɐ l aː G ə,ɪ n f ɛ R z j oː n s v ɛ R t ɜ R l ɑː G ə,0.333,0
+noun_1005389,words,1005389,Hausmülldeponie,[ˈhaʊsmʏlˌdepoˈniː],h aʊ s m y l d e p o n iː,h aʊ s m ø d ə p ʊ n iː,0.333,0
+noun_1005655,words,1005655,Atheist,[aˈteːɪst],a t eː ɪ s t,a t aɪ s t,0.333,0
+verb_36,verbs,36,lernen,[ˈlɛʁnən],l ɛ R n ə n,l ɛ R n,0.333,0
+verb_1000027,verbs,1000027,planen,[ˈplaːnən],p l aː n ə n,p l aː n,0.333,0
+verb_1000511,verbs,1000511,filmen,[ˈfɪlmən],f ɪ l m ə n,f ɪ l m,0.333,0
+verb_1001141,verbs,1001141,diagnostizieren,[dɪaɡnɔˈstiːʁən],d ɪ a G n ɔ s t iː R ə n,d iː a k n ɔ s t iː ts iː R ə n,0.333,0
+verb_1001529,verbs,1001529,abarbeiten,[ˈapaʁbaɪtən],a p a R b aɪ t ə n,a b ɑː b aɪ t ə n,0.333,0
+verb_1001732,verbs,1001732,desinfizieren,[desɪnfiˈtsiːʁən],d e s ɪ n f i ts iː R ə n,d eː R z ɪ n f iː ts iː R ə n,0.333,0
+verb_1001922,verbs,1001922,injizieren,[ɪnjɪˈtsiːʁən],ɪ n j ɪ ts iː R ə n,ɪ n iː ts iː ə n,0.333,0
+verb_1001936,verbs,1001936,klirren,[ˈklɪʁən],k l ɪ R ə n,k l eː r ə n,0.333,0
+adjective_91,adjectives,91,arm,[aʁm],a R m,a m,0.333,0
+adjective_1000877,adjectives,1000877,heutig,[ˈhɔʏ̯.tɪç],h ɔ y t ɪ ç,h aʊ t ɪ ç,0.333,0
+adjective_1000935,adjectives,1000935,philosophisch,[fɪ.loˈzoː.fɪʃ],f ɪ l o z oː f ɪ ʃ,f i l ɔ z ɔ f ɪ ʃ,0.333,0
+adjective_1001247,adjectives,1001247,psychosomatisch,[ˌpsyçozaˈmaːtɪʃ],p s y ç o z a m aː t ɪ ʃ,p z ɪ ç o z o m ɑː t ɪ ʃ,0.333,0
+adjective_1001338,adjectives,1001338,abstoßend,[ˈapˌʃtoːsənt],a p ʃ t oː s ə n t,a p ʃ t oː s,0.333,0
+adjective_1001555,adjectives,1001555,melodramatisch,[melodraˈmaːtɪʃ],m e l o d r a m aː t ɪ ʃ,m eː l oː d R a m a t ɪ ʃ,0.333,0
+special_10,special_words,10,für,[fyːɐ̯],f yː ɐ,f yː,0.333,0
+special_97,special_words,97,zur,[t͡suːɐ̯],ts uː ɐ,ts uː,0.333,0
+special_170,special_words,170,der,[deːɐ̯],d eː ɐ,d eː,0.333,0
+special_172,special_words,172,das,[das],d a s,d a s s,0.333,0
+special_210,special_words,210,den,[deːn],d eː n,d ø n,0.333,0
+special_1000052,special_words,1000052,ok,[oˈkeː],o k eː,o k ɛ,0.333,0
+special_1000286,special_words,1000286,dar,[daːɐ̯],d aː ɐ,d aː,0.333,0
+special_1000316,special_words,1000316,gleichermaßen,[ˈɡlaɪ̯çɐˌmaːsn̩],G l aɪ ç ɐ m aː s n,G l aɪ ç ɜ m ɑː s ə n,0.333,0
+special_1000336,special_words,1000336,aller,[ˈalɐ],a l ɐ,a l a,0.333,0
+special_1000339,special_words,1000339,beid,[baɪt],b aɪ t,b aɪ d,0.333,0
+noun_1000906,words,1000906,Kooperationspartner,[koʔopəʁaˈtsi̯oːnsˌpaʁtnɐ],k o ʔ o p ə R a ts i oː n s p a R t n ɐ,k oː R p ə R a ts j oː n ʃ p a R t n ɜ,0.316,0
+noun_1005153,words,1005153,Überlebenskünstler,[ʔyˈbeːləbn̩sˌkʏnstlɐ],ʔ y b eː l ə b n s k y n s t l ɐ,y b ɜ l eː b ə n s k y n s t l ɜ,0.312,1
+noun_749,words,749,Donnerstagnachmittag,[ˈdɔnɐstaːkˌnaːxmɪtaːk],d ɔ n ɐ s t aː k n aː x m ɪ t aː k,d ɔ n ɜ ʃ t a k n a x m ɪ t ɑː k,0.312,0
+noun_1000628,words,1000628,Krankenversicherung,[ˈkʁaŋkn̩fɛɐ̯ˌzɪçəʁʊŋ],k R a ŋ k n f ɛ ɐ z ɪ ç ə R ʊ ŋ,k R a ŋ k ə n f ɛ R z ɪ ç ə r ʊ ŋ ə n,0.312,0
+noun_1003514,words,1003514,Forschungseinrichtung,[ˈfɔʁʃʊŋsˌʔaɪ̯nʁɪçtʊŋ],f ɔ R ʃ ʊ ŋ s ʔ aɪ n R ɪ ç t ʊ ŋ,f ɔ R ʃ ʊ ŋ z aɪə n R r ɪ ç t ʊ ŋ k,0.312,0
+noun_1003681,words,1003681,Kreditkartenbetrug,[kʁeˈdɪtˌkaːtn̩bəˌtʁuːk],k R e d ɪ t k aː t n b ə t R uː k,k R eː d iː t k a R t ə n b ə t R uː k,0.312,0
+noun_1004118,words,1004118,Gesprächspartnerin,[ɡəˈʃpʁɛːçˌpaʁtnəʁɪn],G ə ʃ p R ɛː ç p a R t n ə R ɪ n,G ə ʃ p R ɛ k ʃ p ɑː R t n ə r ɪ n,0.312,0
+noun_1004862,words,1004862,Drogeriemarktkette,[dʁoɡeˈʁiːmaʁktˌkɛtə],d R o G e R iː m a R k t k ɛ t ə,d oː G ə r iː m a k t k ɛ t ə,0.312,0
+noun_1005011,words,1005011,Steuererleichterung,[ˈʃtɔʏ̯ɐʔɛɐ̯ˌlaɪ̯çtəʁʊŋ],ʃ t ɔ y ɐ ʔ ɛ ɐ l aɪ ç t ə R ʊ ŋ,ʃ t ɔ j ɜ R ɛ R l aɪ ç t ə r ʊ ŋ,0.312,0
+noun_1005838,words,1005838,Finanzministerium,[fiˈnantsˌminɪsˈteːʁiʊm],f i n a n ts m i n ɪ s t eː R iʊ m,f ɪ n a n ts m ɪ n ɪ s t eː r iː ʊ m,0.312,0
+noun_1003989,words,1003989,Grenzkontrolle,[ˈɡʁɛntskɔnˌtʁoːlə],G R ɛ n ts k ɔ n t R oː l ə,t R eː n s k ɔ n t R ɔ l ə,0.308,1
+verb_1002008,verbs,1002008,repräsentieren,[ˌʁepʁɛzɛnˈtiːʁən],R e p R ɛ z ɛ n t iː R ə n,r ɛ p R e z ɛ n t iː r ə n,0.308,1
+adjective_1001270,adjectives,1001270,übervorsichtig,[ʔyːbɐˌfoːɐ̯ˌzɪçtɪç],ʔ yː b ɐ f oː ɐ z ɪ ç t ɪ ç,uː b ɜ f oː R z ɪ ç t ɪ ç,0.308,1
+noun_353,words,353,Kaffeevariation,[ˈkafefaʁi̯aˌt͡si̯oːn],k a f e f a R i a ts i oː n,k a f iː v a r i a ts j oː n,0.308,0
+noun_1000796,words,1000796,Morchelcrèmesuppe,[ˈmɔʁçl̩kʁeːmˌzʊpə],m ɔ R ç l k R eː m z ʊ p ə,m ɔ R ʃ əl k R eː m ə z u p ə,0.308,0
+noun_1001107,words,1001107,Computerspiele,[kɔmˈpjuːtɐˌʃpiːlə],k ɔ m p ju ː t ɐ ʃ p iː l ə,k ɔ m p uː t ɜ R ʃ p iː l ə,0.308,0
+noun_1001504,words,1001504,Büromanagement,[ˈbyːʁoːˌmanɪdʒmənt],b yː R oː m a n ɪ dʒ m ə n t,b ɪ R ʊ m a n a dʒ m ɛ n t,0.308,0
+noun_1002620,words,1002620,Morteratschgletscher,[ˈmɔʁtəʁatʃˌɡlɛtʃɐ],m ɔ R t ə R a tʃ G l ɛ tʃ ɐ,m ɔ R t ə r a tʃ k l ɪ tʃ ɜ,0.308,0
+noun_1003682,words,1003682,Kritikfähigkeit,[kʁiˈtiːkˌfɛːɪçkaɪ̯t],k R i t iː k f ɛː ɪ ç k aɪ t,k R ɪ t ɪ k f ɛ l ɪ ç k aɪ t,0.308,0
+noun_1003715,words,1003715,Querschnittslähmung,[ˈkvɛɐ̯ˌʃnɪtˌlɛːmʊŋ],k v ɛ ɐ ʃ n ɪ t l ɛː m ʊ ŋ,k ɛ R ʃ n ɪ ts l ɛ m ʊ ŋ,0.308,0
+noun_1003813,words,1003813,Hofzeremoniell,[ˈhoːfˌtseʁəmoˌni̯ɛl],h oː f ts e R ə m o n i ɛ l,h ɔ f t ts ɛ R ə m ʊ n i ɛ l,0.308,0
+noun_1003976,words,1003976,Examenserfolg,[ɛɡˈzaːmənˌɛɐ̯fɔlk],ɛ G z aː m ə n ɛ ɐ f ɔ l k,ɛ k z ɑː m ə n ts ɛ R f ɔ l k,0.308,0
+noun_1005523,words,1005523,neunundvierzig,[nɔʏ̯nʊntˌˈfɪʁt͡sɪç],n ɔ y n ʊ n t f ɪ R ts ɪ ç,n aɪ n ʊ n t v iː R ts ɪ ç,0.308,0
+adjective_1000512,adjectives,1000512,karrierebewusst,[kaˈʁi̯eːrəbəˌvʊst],k a R ie ː r ə b ə v ʊ s t,k a j R ə b ə v ʊ s t,0.308,0
+adjective_1001296,adjectives,1001296,bioartifiziell,[bi̯oaʁtifiˈtsiɛl],b i o a R t i f i ts i ɛ l,b iː j oː a R t i f i ts j ɛ l,0.308,0
+noun_1005176,words,1005176,Überforderungstendenz,[ʔyˈbɛʁˌfɔʁdɐʊŋsˌtɛndɛnts],ʔ y b ɛ R f ɔ R d ɐ ʊ ŋ s t ɛ n d ɛ n ts,yː b ɜ f ɔ R d ə R ʊ ŋ s t ɛ n d ɛ n ts,0.3,1
+noun_1001836,words,1001836,Actionfilm,[aɡˈtsi̯oːnˌfɪlm],a G ts i oː n f ɪ l m,a k t j oː n f ɪ l m,0.3,0
+noun_1002342,words,1002342,Fachoberschule,[ˈfaxoːbɐˌʃuːlə],f a x oː b ɐ ʃ uː l ə,f a x uː b ɜ R ʃ uː l ə,0.3,0
+noun_1002859,words,1002859,Amerikanisch,[ameʁiˈkaːnɪʃ],a m e R i k aː n ɪ ʃ,a m eː r i k ɑː n ɪ ʃ,0.3,0
+noun_1003102,words,1003102,Migrationshintergrund,[miˈɡʁaːtsi̯oːnsˌhɪntɐˌɡʁʊnt],m i G R aː ts i oː n s h ɪ n t ɐ G R ʊ n t,m ɪ G R a ts j oː n z ɪ n t ɜ G R ʊ n t,0.3,0
+noun_1003458,words,1003458,Teamleiterin,[ˈtiːmˌlaɪ̯təʁɪn],t iː m l aɪ t ə R ɪ n,t eː R m l aɪ t ə r ɪ n,0.3,0
+noun_1003615,words,1003615,Vortragsreihe,[ˈfoːɐ̯ˌtʁaːksˌʁaɪ̯ə],f oː ɐ t R aː k s R aɪə,f oː R t R a k s r aɪə,0.3,0
+noun_1005348,words,1005348,Tapetenrest,[taˈpeːtn̩ˌʁɛst],t a p eː t n R ɛ s t,t a p t ə n r ɛ s t,0.3,0
+verb_1001110,verbs,1001110,schwarzärgern,[ˈʃvaʁt͡sˌɛːɐ̯ɡɐ̯n],ʃ v a R ts ɛː ɐ G ɐ n,ʃ v a R ts ɛ R G ɜ n,0.3,0
+verb_1001726,verbs,1001726,davonkommen,[dəˈfɔnˌkɔmən],d ə f ɔ n k ɔ m ə n,d ɑː f ɔ n k ɔ m,0.3,0
+verb_1001961,verbs,1001961,mobilisieren,[mobiˈliːziːʁn̩],m o b i l iː z iː R n,m o b i l i z iː r ə n,0.3,0
+adjective_1000397,adjectives,1000397,demokratisch,[demoˈkʁaːtɪʃ],d e m o k R aː t ɪ ʃ,d eː m ʊ k R ɑː t ɪ ʃ,0.3,0
+adjective_1001149,adjectives,1001149,physiologisch,[fizi̯oˈloːɡɪʃ],f i z i o l oː G ɪ ʃ,f iː z j oː l oː G ɪ ʃ,0.3,0
+adjective_1001641,adjectives,1001641,startbereit,[ˈʃtaʁtbəˌʁaɪ̯t],ʃ t a R t b ə R aɪ t,ʃ t ɑː t b ə r aɪ t,0.3,0
+special_1000277,special_words,1000277,irgendwoher,[ˈɪʁɡn̩tvoːheːɐ̯],ɪ R G n t v oː h eː ɐ,ɪ R G ə n t v oː h ɛ R,0.3,0
+special_1000709,special_words,1000709,Zehntausendstel,[t͡seːnˌtaʊ̯zn̩tstl̩],ts eː n t aʊ z n ts t l,ts eː n t aʊ z ə n tʃ t ɛ l,0.3,0
+noun_1002279,words,1002279,Bergarbeitersiedlung,[ˈbɛʁkʔaʁbaɪtɐˌziːdlʊŋ],b ɛ R k ʔ a R b aɪ t ɐ z iː d l ʊ ŋ,v ɛ R G ɑː R b aɪ t ɜ z iː d l ʊ ŋ,0.294,1
+noun_1001477,words,1001477,Mediendesignhochschule,[ˈmeːdiən dɪˈzaɪn hoːxˌʃuːlə],m eː d iə n d ɪ z aɪ n h oː x ʃ uː l ə,m ɪ d iː n d ə z aɪ k n oː x ʃ uː l ə,0.294,0
+noun_1002523,words,1002523,Kommunikationsregel,[kɔmuniˈkaːtsi̯oːnsˌʁeːɡl̩],k ɔ m u n i k aː ts i oː n s R eː G l,k ɔ m ʊ n i k a ts j oː n s r eː G əl,0.294,0
+noun_1002843,words,1002843,Industrialisierung,[ˌɪndʊstʁialiˈzaːtsi̯oːn],ɪ n d ʊ s t R i a l i z aː ts i oː n,ɪ n d ʊ s t R i a l i z iː R ʊ ŋ,0.294,0
+noun_1003231,words,1003231,Durchsetzungsvermögen,[ˈduːʁçzɛtsʊŋsfɛɐ̯ˌmøːɡn̩],d uː R ç z ɛ ts ʊ ŋ s f ɛ ɐ m øː G n,d uː R x z ɛ ts ʊ ŋ s f ɛ R m ø G ə ŋ,0.294,0
+noun_1004853,words,1004853,Aufmerksamkeitsstörung,[ˈaʊfmɛʁkzaɪ̯kçaɪ̯tʃtøːʁʊŋ],aʊ f m ɛ R k z aɪ k ç aɪ tʃ t øː R ʊ ŋ,aʊ f m ɛ R k z a m k aɪ tʃ t ø r ʊ ŋ,0.294,0
+noun_1005088,words,1005088,Umlagefinanzierung,[ˈʊmˌlaːɡəfɪnantsi̯eːʁʊŋ],ʊ m l aː G ə f ɪ n a n ts ie ː R ʊ ŋ,ʊ m l ɑː G ə f iː n a n ts iː r ʊ ŋ,0.294,0
+noun_1005216,words,1005216,Produktionsstraße,[pʁodukˈtsi̯oːnsˌʃtʁaːsə],p R o d u k ts i oː n s ʃ t R aː s ə,p R ɔ d ʊ k ts j oː n ʃ t R ɑː s ə,0.294,0
+noun_1005586,words,1005586,neunhundertneunundneunzig,[nɔʏ̯nhʊndɐtˈnɔʏ̯nʊntˌˈnɔʏ̯nt͡sɪç],n ɔ y n h ʊ n d ɐ t n ɔ y n ʊ n t n ɔ y n ts ɪ ç,n aʊ n h ʊ n d ɜ t n aɪ n ʊ n t n aɪ n ts ɪ ç,0.292,0
+noun_1002050,words,1002050,Regierung,[ʁeˈɡiːʁʊŋ],R e G iː R ʊ ŋ,r eː G iː R ʊ ŋ,0.286,1
+noun_1005006,words,1005006,Routinetätigkeit,[ʁuˈtiːnəˌtɛːtɪçkaɪ̯t],R u t iː n ə t ɛː t ɪ ç k aɪ t,r oː t ɪ n ə t eː t ɪ ç k aɪ t,0.286,1
+noun_38,words,38,Libanon,[ˈliːbanɔn],l iː b a n ɔ n,l i b a n u n,0.286,0
+noun_206,words,206,Phonetikvorkurs,[foˈneːtɪkˌfoːɐ̯kʊʁs],f o n eː t ɪ k f oː ɐ k ʊ R s,f oː l ɪ t ɪ k f oː R k ʊ R s,0.286,0
+noun_615,words,615,Internet,[ˈɪntɐnɛt],ɪ n t ɐ n ɛ t,ɪ n t ɛ R n ɛ t,0.286,0
+noun_1000488,words,1000488,Kantinenbesucher,[ˈkantinənbəˌzuːxɐ],k a n t i n ə n b ə z uː x ɐ,k a n t iː n ɪ m b ə z uː x ɜ,0.286,0
+noun_1000608,words,1000608,Ballsportarten,[ˈbalsʃpɔʁtˌʔaʁtn̩],b a l s ʃ p ɔ R t ʔ a R t n,b a l s p ɔ R t a t ə n,0.286,0
+noun_1000799,words,1000799,Pouletbruststreifen,[puˈleːbʁʊstˌʃtʁaɪ̯fn̩],p u l eː b R ʊ s tʃ t R aɪ f n,p oː l ə t b R ʊ s tʃ t R aɪ f ə n,0.286,0
+noun_1002470,words,1002470,Fanmeile,[ˈfɛnˌmaɪ̯lə],f ɛ n m aɪ l ə,f a m aɪ l ə,0.286,0
+noun_1002533,words,1002533,Smalltalk,[ˈsmɔːltɔːk],s m ɔː l t ɔː k,s m a l t a k,0.286,0
+noun_1002960,words,1002960,EU-Bürger,[ˈeːuːˌbʏʁɡɐ],eː uː b y R G ɐ,eː uː b ø R G a,0.286,0
+noun_1003242,words,1003242,Eventmanagerin,[iˈvɛntˌmanɪdʒɐʁɪn],i v ɛ n t m a n ɪ dʒ ɐ R ɪ n,eː v ɛ n t m a n a dʒ ə r ɪ n,0.286,0
+noun_1003266,words,1003266,Innenarchitektur,[ˈɪnənˌaʁçiˌtɛktuːɐ̯],ɪ n ə n a R ç i t ɛ k t uː ɐ,ɪ n d ɛ n a R ç iː t ɛ k t uː R,0.286,0
+noun_1003282,words,1003282,Maskenbildnerin,[ˈmaskn̩ˌbɪldnɐʁɪn],m a s k n b ɪ l d n ɐ R ɪ n,m a s k ə n b ɪ l t n ɔ r ɪ n,0.286,0
+noun_1004021,words,1004021,Nachrichtensprecher,[ˈnaːxˌʁɪç.tn̩ˌʃpʁɛ.çɐ],n aː x R ɪ ç t n ʃ p R ɛ ç ɐ,n ɑː x r ɪ ç t ə n ʃ p R ɛ ç ɜ,0.286,0
+noun_1005080,words,1005080,Geburtenhäufigkeit,[ɡəˈbuːʁtn̩ˌhɔʏçkaɪ̯t],G ə b uː R t n h ɔ y ç k aɪ t,G ə b oː R t ə n h ɔ f ɪ ç k aɪ t,0.286,0
+noun_1005194,words,1005194,Start-Stopp-System,[ˈʃtaʁtˌʃtɔpˌsʏsteːm],ʃ t a R tʃ t ɔ p s y s t eː m,ʃ t ɑː tʃ t ɔ p s z ɪ s t eː m,0.286,0
+noun_1005430,words,1005430,Internetanschluss,[ˈɪntɐnetˌʔanʃlʊs],ɪ n t ɐ n e t ʔ a n ʃ l ʊ s,ɪ n t ə R n ɛ t a n ʃ l ʊ s,0.286,0
+noun_1005569,words,1005569,neunundneunzig,[nɔʏ̯nʊntˌˈnɔʏ̯nt͡sɪç],n ɔ y n ʊ n t n ɔ y n ts ɪ ç,n aʊ n ʊ n t n aɪ n ts ɪ ç,0.286,0
+noun_1006079,words,1006079,Polizeipräsidium,[pɔliˈtsaɪ̯pʁɛˌziːdi̯ʊm],p ɔ l i ts aɪ p R ɛ z iː d iʊ m,p o l i ts aɪ p R e z iː d iː ʊ m,0.286,0
+noun_1006217,words,1006217,Testergebnis,[ˈtɛstɐʔɛʁˌɡɛbnɪs],t ɛ s t ɐ ʔ ɛ R G ɛ b n ɪ s,t ɛ s t ɐ G eː b n ɪ s,0.286,0
+verb_1000208,verbs,1000208,downloaden,[ˈdaʊ̯nloʊ̯dn̩],d aʊ n l oʊ d n,d aʊ n l oː d ə n,0.286,0
+verb_1000339,verbs,1000339,betonen,[bəˈtoːnən],b ə t oː n ə n,b ə t oː n,0.286,0
+verb_1001376,verbs,1001376,anhäufen,[ˈanˌhɔʏfn̩],a n h ɔ y f n,a n h ɔ s ə n,0.286,0
+verb_1001423,verbs,1001423,ausdehnen,[ˈaʊsˌdeːnən],aʊ s d eː n ə n,aʊ s d eː n,0.286,0
+verb_1001793,verbs,1001793,entreißen,[ɛntˈʁaɪ̯sn̩],ɛ n t R aɪ s n,ɛ n t r aɪ s,0.286,0
+verb_1001896,verbs,1001896,hellsehen,[ˈhɛlˌzeːən],h ɛ l z eː ə n,h ɛ l z ɪ n,0.286,0
+verb_1001909,verbs,1001909,hinreißen,[ˈhɪnˌʁaɪ̯sn̩],h ɪ n R aɪ s n,h ɪ n r aɪ s,0.286,0
+verb_1001959,verbs,1001959,mitreißen,[ˈmɪtˌʁaɪ̯sn̩],m ɪ t R aɪ s n,m ɪ t r aɪ s,0.286,0
+adjective_37,adjectives,37,populär,[popuˈlɛːɐ̯],p o p u l ɛː ɐ,p o p u l eː,0.286,0
+adjective_1000471,adjectives,1000471,ausreichend,[ˈaʊ̯sˌʁaɪ̯çn̩t],aʊ s R aɪ ç n t,aʊ s r aɪ ç ə n t,0.286,0
+adjective_1001293,adjectives,1001293,biochemisch-molekularbiologisch,[bi̯oˈçɛmɪʃˌmolekulaʁbi̯oˈloːɡɪʃ],b i o ç ɛ m ɪ ʃ m o l e k u l a R b i o l oː G ɪ ʃ,p iː o x eː m ɪ ʃ m o l e k u l a b j o l o G ɪ ʃ,0.28,1
+noun_1004777,words,1004777,Kommunikationsgerät,[kɔmuniˈkaːtsi̯oːnsɡəˌʁɛːt],k ɔ m u n i k aː ts i oː n s G ə R ɛː t,k ɔ m ʊ n i k a ts j oː n s G ə r aɪ t,0.278,0
+noun_1005141,words,1005141,Einsparungspotential,[ˈaɪ̯nˌʃpaːʁʊŋspoˌtɛn͡tsi̯al],aɪ n ʃ p aː R ʊ ŋ s p o t ɛ n ts i a l,aɪ n ʃ p a r ʊ ŋ s p oː t ɛ n ts j ɑː l,0.278,0
+noun_1005377,words,1005377,Kohlendioxidgehalt,[koːlənˌdiːɔksiːtˌɡəˌhalt],k oː l ə n d iː ɔ k s iː t G ə h a l t,k oː l ə n d j ɔ k s ɪ tʃ h a l t,0.278,0
+adjective_1000561,adjectives,1000561,sozialistisch,[ˌsoːtsi̯aˈlɪstɪʃ],s oː ts i a l ɪ s t ɪ ʃ,z oː ts ja l ɪ s t ɪ ʃ,0.273,1
+noun_1001076,words,1001076,Kursteilnehmer,[ˈkʊʁsˌtaɪ̯lˌneːmɐ],k ʊ R s t aɪ l n eː m ɐ,k uː R ʃ t aɪ l n eː m ɜ,0.273,0
+noun_1001964,words,1001964,Hotelkaufmann,[hoˈtɛlkaʊfman],h o t ɛ l k aʊ f m a n,h oː t ə k aʊ f m a n,0.273,0
+noun_1002364,words,1002364,Lieblingslehrer,[ˈliːplɪŋsˌleːʁɐ],l iː p l ɪ ŋ s l eː R ɐ,l iː b l ɪ ŋ s l eː v ɑː,0.273,0
+noun_1002513,words,1002513,Parfümflasche,[paʁˈfyːmˌflaʃə],p a R f yː m f l a ʃ ə,p ɑː f y m f l a ʃ ə,0.273,0
+noun_1003008,words,1003008,Wanderarbeiter,[ˈvandɐˌaʁbaɪ̯tɐ],v a n d ɐ a R b aɪ t ɐ,v a n d ə r a R b aɪ t ɜ,0.273,0
+noun_1003287,words,1003287,Postskriptum,[pɔstˈskrɪptʊm],p ɔ s ts k r ɪ p t ʊ m,p ɔ s t k R ɪ p t ʊ,0.273,0
+noun_1003402,words,1003402,Internetnutzer,[ˈɪntɐnɛtˌnʊtsɐ],ɪ n t ɐ n ɛ t n ʊ ts ɐ,ɪ n t ɛ R n ɛ t n ʊ ts ɑː,0.273,0
+noun_1003882,words,1003882,Schicksalschlag,[ˈʃɪk.zaːlsˌʃlaːk],ʃ ɪ k z aː l s ʃ l aː k,ʃ ɪ k z ɑː l ʃ l ɑː k,0.273,0
+noun_1005578,words,1005578,neunhundertneunundachtzig,[nɔʏ̯nhʊndɐtˈnɔʏ̯nʊntˌˈaxt͡sɪç],n ɔ y n h ʊ n d ɐ t n ɔ y n ʊ n t a x ts ɪ ç,n aʊ n h ʊ n d ɜ t n oɪ n ʊ n d a x ts ɪ ç,0.273,0
+noun_1000421,words,1000421,Körperpflegemarke,[ˈkœʣpɐpfleːɡəmaʁkə],k œ ʣ p ɐ pf l eː G ə m a R k ə,k œ R p ɑː f l eː G ə m ɑː R k ə,0.267,0
+noun_1001557,words,1001557,Außenhandelskaufmann,[ˈaʊsn̩ˌhandl̩sˌkaʊfman],aʊ s n h a n d l s k aʊ f m a n,aʊ s ə n h a n t ɛ s k aʊ f f m a n,0.267,0
+noun_1001558,words,1001558,Außenhandelskauffrau,[ˈaʊsn̩ˌhandl̩sˌkaʊfˌfʁaʊ],aʊ s n h a n d l s k aʊ f f R aʊ,aʊ s ə n h a n d əl s k aʊ f r aʊ,0.267,0
+noun_1003536,words,1003536,Kindergartenalter,[ˈkɪndɐɡaʁtn̩ˌʔaltɐ],k ɪ n d ɐ G a R t n ʔ a l t ɐ,k ɪ n d ɜ G a R t ə n a l t ɜ,0.267,0
+noun_1003648,words,1003648,Extremsportart,[ɛkˈstʁeːmˌʃpɔʁtˌaːɐ̯t],ɛ k s t R eː m ʃ p ɔ R t aː ɐ t,ɛ k s t R ɛ m s p ɔ R t a t,0.267,0
+noun_1003995,words,1003995,Hilfsorganisation,[ˈhɪlfsˌɔʁɡanɪˈtsi̯oːn],h ɪ l f s ɔ R G a n ɪ ts i oː n,h ɪ l f s ɔ R G a n i z a ts j oː n,0.267,0
+noun_1004077,words,1004077,Wirtschaftshistoriker,[ˈvɪʁtˌʃaftsˌhɪsˌtoː.ʁi.kɐ],v ɪ R tʃ a f tsh ɪ s t oː R i k ɐ,v ɪ R tʃ a f t tsh ɪ s t oː r ɪ k a,0.267,0
+noun_1004302,words,1004302,Überzeugungskraft,[yː.bɐˈtsɔʏ̯.ɡʊŋsˌkʁaft],yː b ɐ ts ɔ y G ʊ ŋ s k R a f t,yː b ɜ ts aɪ G ʊ ŋ s k R r a f t,0.267,0
+noun_1004790,words,1004790,Selbstdisziplin,[ˈzɛlpstˌdɪstsiˈpliːn],z ɛ l p s t d ɪ s ts i p l iː n,z ɛ l p s d ɪ ts ɪ p l ɪ n,0.267,0
+noun_1004973,words,1004973,Medikamentensucht,[medikaˈmɛntn̩ˌzʊxt],m e d i k a m ɛ n t n z ʊ x t,m eː d ɪ k a m ɛ n t ə n z uː x t,0.267,0
+adjective_1001760,adjectives,1001760,unzurechnungsfähig,[ʊnt͡suːˈʁɛçnʊŋsˌfeːɪç],ʊ n ts uː R ɛ ç n ʊ ŋ s f eː ɪ ç,ʊ n ts uː r ɛ ç n ʊ ŋ s f ɛ l ç ç,0.267,0
+special_1000222,special_words,1000222,interessanterweise,[ɪntəˈʁesantɐˌvaɪ̯zə],ɪ n t ə R e s a n t ɐ v aɪ z ə,ɪ n t R ɛ s a n t ɜ R v aɪ z ə,0.267,0
+noun_1003556,words,1003556,Nationalsozialismus,[natsi̯oˌnaːlzoːtsi̯aˈlɪsmʊs],n a ts i o n aː l z oː ts i a l ɪ s m ʊ s,n a ts j o n ɑː l z o ts ja l ɪ s m ʊ s,0.263,0
+noun_1004005,words,1004005,Kanzlerinkandidatin,[ˈkantslɐʁɪnˌkandiˈdaːtɪn],k a n ts l ɐ R ɪ n k a n d i d aː t ɪ n,k a n ts l ə r ɪ ŋ k a n d iː d ɑː t ɪ n,0.263,0
+noun_182,words,182,Oman,[ˈoːman],oː m a n,o m a n,0.25,1
+noun_1000315,words,1000315,Seenplatte,[ˈzeːnplatə],z eː n p l a t ə,v eː m p l a t ə,0.25,1
+noun_1001279,words,1001279,Rumpsteak,[ˈʁʊmpsteːk],R ʊ m p s t eː k,r ʊ m p ʃ t eː k,0.25,1
+noun_1004284,words,1004284,Reaktionszeit,[ʁe.akˈtsi̯oːnsˌtsaɪ̯t],R e a k ts i oː n s ts aɪ t,r eː a k ts j oː n s ts aɪ t,0.25,1
+noun_1004715,words,1004715,Serviceangestellte,[sɛʁˈviːsˌaŋɡəʃtɛltə],s ɛ R v iː s a ŋ G ə ʃ t ɛ l t ə,z ɛ R v ɪ s a n G ə ʃ t ɛ l t,0.25,1
+verb_1001106,verbs,1001106,reproduzieren,[ʁepʁoduˈt͡siːʁən],R e p R o d u ts iː R ə n,r eː p R o d ʊ ts iː R ə n,0.25,1
+verb_1001406,verbs,1001406,dramatisieren,[dramaˈtiːziːɐ̯ən],d r a m a t iː z iː ɐ ə n,G r a m a t i z iː R ə n,0.25,1
+adjective_1000721,adjectives,1000721,ökologisch,[ˌøːkoˈloːɡɪʃ],øː k o l oː G ɪ ʃ,y k oː l oː G ɪ ʃ,0.25,1
+adjective_1000786,adjectives,1000786,überschüssig,[ˈyː.bɐˌʃʏ.sɪç],yː b ɐ ʃ y s ɪ ç,y b ɜ ʃ y s ɪ ç,0.25,1
+noun_282,words,282,Medizintechnologie,[mediˈt͡siːntɛçnoloˌɡiː],m e d i ts iː n t ɛ ç n o l o G iː,m eː d iː ts ɪ n t ɛ ç n ʊ l o G iː,0.25,0
+noun_297,words,297,Café,[kaˈfeː],k a f eː,k a f ə,0.25,0
+noun_467,words,467,Kuli,[ˈkuːli],k uː l i,k u l i,0.25,0
+noun_559,words,559,DJ,[ˈdiːdʒɛɪ̯],d iː dʒ ɛɪ,d iː dʒ aɪ,0.25,0
+noun_629,words,629,E-Mail,[ˈiːmɛɪl],iː m ɛɪ l,iː m eː l,0.25,0
+noun_1000226,words,1000226,Club,[klʊp],k l ʊ p,k l u p,0.25,0
+noun_1000283,words,1000283,Touristenführer,[tuˈʁɪstənˌfyːʁɐ],t u R ɪ s t ə n f yː R ɐ,t uː R ɪ s t ə n f yː r ɜ,0.25,0
+noun_1000344,words,1000344,Touristenattraktion,[tuˈʁɪstn̩atʁakˈtsi̯oːn],t u R ɪ s t n a t R a k ts i oː n,t oː r ɪ s t ə n a t R a k ts j oː n,0.25,0
+noun_1000859,words,1000859,Englischlehrerin,[ˈɛŋlɪʃˌleːʁəʁɪn],ɛ ŋ l ɪ ʃ l eː R ə R ɪ n,ɛ ŋ l ɪ ʃ l eː r ə n,0.25,0
+noun_1000880,words,1000880,Umgangssprache,[ˈʊmɡaŋsˌʃpʁaːxə],ʊ m G a ŋ s ʃ p R aː x ə,ʊ m G a ŋ ʃ p r ɑː x ə,0.25,0
+noun_1000902,words,1000902,Marketing,[ˈmaʁkətɪŋ],m a R k ə t ɪ ŋ,m aː k ə t ɪ ŋ,0.25,0
+noun_1001316,words,1001316,Internetsprache,[ˈɪntɐnɛtˌʃpʁaːxə],ɪ n t ɐ n ɛ tʃ p R aː x ə,ɪ n t ɛ R n ɛ tʃ p R ɑː x ə,0.25,0
+noun_1001324,words,1001324,Navigationsgerät,[naviɡaˈtsi̯oːnsɡəˌʁɛːt],n a v i G a ts i oː n s G ə R ɛː t,n a v ɪ G a ts j oː n s G ə r ɛ t,0.25,0
+noun_1001470,words,1001470,Jahrmarkt,[ˈjaːɐ̯maʁkt],ja ː ɐ m a R k t,ja ː m a k t,0.25,0
+noun_1001809,words,1001809,Nagel,[ˈnaːɡl̩],n aː G l,n aː G ɚ,0.25,0
+noun_1001903,words,1001903,Produktionsstandort,[pʁodʊkˈt͡si̯oːnsˌʃtantʔɔʁt],p R o d ʊ k ts i oː n s ʃ t a n t ʔ ɔ R t,p R ɔ d ʊ k ts j oː n ʃ t a n d ɔ R t,0.25,0
+noun_1002097,words,1002097,Verbraucherzentrale,[fɛɐ̯ˈbʁaʊxɐtsɛnˌtʁaːlə],f ɛ ɐ b R aʊ x ɐ ts ɛ n t R aː l ə,f ɛ R b R aʊ x ɛ R ts ɛ n t R ɑː l ə,0.25,0
+noun_1002149,words,1002149,Zertifikatstraining,[tsɛʁtifiˈkaːtstʁɛːnɪŋ],ts ɛ R t i f i k aː ts t R ɛː n ɪ ŋ,ts ɛ R t iː f i k ɑː tʃ t R ɛ n ɪ ŋ,0.25,0
+noun_1002249,words,1002249,Berufstätige,[bəˈʁuːfsˌtɛːtɪɡə],b ə R uː f s t ɛː t ɪ G ə,b ə r uː f ʃ t ɛ t ɪ G ə,0.25,0
+noun_1002946,words,1002946,Generaldirektion,[ˌɡenəʁaldiʁɛkˈtsi̯oːn],G e n ə R a l d i R ɛ k ts i oː n,G ɛ n ɛ R a l d iː R ɛ k ts j oː n,0.25,0
+noun_1003024,words,1003024,Inder,[ˈɪndɐ],ɪ n d ɐ,ɪ n d a,0.25,0
+noun_1003296,words,1003296,Säge,[ˈzɛːɡə],z ɛː G ə,z eː G ə,0.25,0
+noun_1003306,words,1003306,Teamevent,[ˈtiːmɪˌvɛnt],t iː m ɪ v ɛ n t,t iː m ə v ɪ n t,0.25,0
+noun_1003376,words,1003376,Existenzsicherung,[ɛɡzɪˈstɛntsˌzɪçəʁʊŋ],ɛ G z ɪ s t ɛ n ts z ɪ ç ə R ʊ ŋ,ɛ k z ɪ s t ɛ n ts z ɪ ç r ʊ ŋ k,0.25,0
+noun_1003663,words,1003663,Hintergrundgeräusch,[ˈhɪntɐɡʁʊntɡəˌʁɔʏ̯ʃ],h ɪ n t ɐ G R ʊ n t G ə R ɔ y ʃ,h ɪ n t ɜ G R ʊ n t G ə r aʊ ʃ,0.25,0
+noun_1003677,words,1003677,Kommunikationsfähigkeit,[kɔmuniˈkaːtsi̯oːnsˌfɛːɪçkaɪ̯t],k ɔ m u n i k aː ts i oː n s f ɛː ɪ ç k aɪ t,k ɔ m ʊ n i k a ts j oː n s f ɛɪ ç k aɪ t,0.25,0
+noun_1003754,words,1003754,Aschersleben,[ˈaʃɐsˌleːbn̩],a ʃ ɐ s l eː b n,a ʃ a s l eː b ə n,0.25,0
+noun_1004013,words,1004013,Magd,[maːkt],m aː k t,m a k t,0.25,0
+noun_1004377,words,1004377,Blog,[blɔk],b l ɔ k,b l o k,0.25,0
+noun_1004378,words,1004378,Camp,[kɛmp],k ɛ m p,k a m p,0.25,0
+noun_1004395,words,1004395,User,[ˈjuːzɐ],ju ː z ɐ,ju ː z a,0.25,0
+noun_1004491,words,1004491,Diskothek,[ˌdɪskoˈteːk],d ɪ s k o t eː k,d ɪ s k oː t ɛ k,0.25,0
+noun_1004825,words,1004825,Wirt,[vɪʁt],v ɪ R t,v eː R t,0.25,0
+noun_1004888,words,1004888,Konsumverweigerung,[kɔnˈzuːmfɛɐ̯ˌvaɪɡərʊŋ],k ɔ n z uː m f ɛ ɐ v aɪ G ə r ʊ ŋ,k ɔ n ts ʊ m f ɛ R v aɪ G ə R ʊ ŋ,0.25,0
+noun_1005175,words,1005175,Versagensangst,[fɛʁˈzaːɡn̩sˌaŋst],f ɛ R z aː G n s a ŋ s t,f ɛ R z ɑː G ə n z a ŋ s t,0.25,0
+noun_1005236,words,1005236,Anophelesmücke,[anofeːleːsˈmʏkə],a n o f eː l eː s m y k ə,a n ɔ f l ɛ s m y k ə,0.25,0
+noun_1005289,words,1005289,Wachstumpotential,[ˈvakstuːmpoˌtɛntsi̯aːl],v a k s t uː m p o t ɛ n ts i aː l,v a k ʃ t ʊ m p o t ɛ n ts j ɑː l,0.25,0
+noun_1005337,words,1005337,Ungeziefer,[ʊnɡəˈtsiːfɐ],ʊ n G ə ts iː f ɐ,ʊ n G ə ts iː ʃ ɜ,0.25,0
+noun_1005400,words,1005400,Luchs,[lʊks],l ʊ k s,l u k s,0.25,0
+noun_1005518,words,1005518,vierundvierzig,[fiːɐ̯ʊntˌˈfɪʁt͡sɪç],f iː ɐ ʊ n t f ɪ R ts ɪ ç,f iː R ʊ n t v iː R ts ɪ ç,0.25,0
+noun_1005824,words,1005824,Fangfrage,[ˈfaŋˌfʁaːɡə],f a ŋ f R aː G ə,f a ŋ f r ɑː G ə,0.25,0
+noun_1005830,words,1005830,Feindseligkeit,[ˈfaɪ̯ntˌzɛlɪçkaɪ̯t],f aɪ n t z ɛ l ɪ ç k aɪ t,f aɪ n ts l ɪ ç k aɪ t,0.25,0
+noun_1005874,words,1005874,Gerichtsvollzieher,[ɡəˈʁɪçt͡sˌfɔlˌtsiːɐ̯],G ə R ɪ ç ts f ɔ l ts iː ɐ,G ə r ɪ ç t ts f ɔ l ts iː ɜ,0.25,0
+noun_1005966,words,1005966,Kochsalzlösung,[ˈkɔxˌzaltsˌløːzʊŋ],k ɔ x z a l ts l øː z ʊ ŋ,k ɔ x z aɪ l s l yː z ʊ ŋ,0.25,0
+noun_1005996,words,1005996,Lebensversicherung,[ˈleːbənsˌfɛʁzɪçəʁʊŋ],l eː b ə n s f ɛ R z ɪ ç ə R ʊ ŋ,l eː b ə n s f ɛ R z ɪ ç r oː n,0.25,0
+verb_1000040,verbs,1000040,fotografieren,[fotoɡʁaˈfiːʁən],f o t o G R a f iː R ə n,f oː t oː G R a f iː ə n,0.25,0
+verb_1000584,verbs,1000584,wehen,[ˈveːən],v eː ə n,v eː n,0.25,0
+verb_1000712,verbs,1000712,jobben,[ˈdʒɔbn̩],dʒ ɔ b n,dʒ ɔ b ə n,0.25,0
+verb_1000955,verbs,1000955,stabilisieren,[ʃtabiliˈtsiːʁən],ʃ t a b i l i ts iː R ə n,ʃ t a b iː l i z iː r ə n,0.25,0
+verb_1001112,verbs,1001112,shoppen,[ˈʃɔpn̩],ʃ ɔ p n,ʃ ɔ p ə n,0.25,0
+verb_1001427,verbs,1001427,entkeimen,[ɛntˈkaɪ̯mən],ɛ n t k aɪ m ə n,ɛ n t k aɪ m,0.25,0
+verb_1002073,verbs,1002073,traumatisieren,[tʁaʊmatiˈziːʁən],t R aʊ m a t i z iː R ə n,t r aʊ m a t iː z iː r ə n,0.25,0
+adjective_1000059,adjectives,1000059,mecklenburgisch,[ˈmeːklənbʊʁɡɪʃ],m eː k l ə n b ʊ R G ɪ ʃ,m ɛ k l ɪ n b oː R G ɪ ʃ,0.25,0
+adjective_1000360,adjectives,1000360,automatisch,[aʊ̯toˈmaːtɪʃ],aʊ t o m aː t ɪ ʃ,aʊ t ʊ m ɑː t ɪ ʃ,0.25,0
+adjective_1000739,adjectives,1000739,zielorientiert,[ˈtsiːlˌɔʁiɛnˈtiːɐ̯t],ts iː l ɔ R i ɛ n t iː ɐ t,ts iː l ɔ r iː ɛ n t iː R t,0.25,0
+adjective_1000869,adjectives,1000869,diszipliniert,[dɪs.t͡si.pliˈniː.ɐ̯t],d ɪ s ts i p l i n iː ɐ t,d ɪ s ts ɪ p l iː n iː R t,0.25,0
+adjective_1001072,adjectives,1001072,zukunftsweisend,[ˈtsuː.kʊnftsˌvaɪ̯.sn̩t],ts uː k ʊ n f ts v aɪ s n t,ts uː k ʊ n f t ts v aɪ z ə n t,0.25,0
+special_1000258,special_words,1000258,voraussichtlich,[foːˈʁaʊsziçtlɪç],f oː R aʊ s z i ç t l ɪ ç,f ɔ R aʊ s z ɪ t l ɪ ç,0.25,0
+special_1000772,special_words,1000772,jener,[ˈjeːnɐ],j eː n ɐ,j eː n a,0.25,0
+noun_1005581,words,1005581,vierhundertvierundvierzig,[fiːɐ̯hʊndɐtˈfiːɐ̯ʊntˌˈfɪʁt͡sɪç],f iː ɐ h ʊ n d ɐ t f iː ɐ ʊ n t f ɪ R ts ɪ ç,f iː R h ʊ n d ɜ t f iː R ʊ n t v iː R ts ɪ ç,0.238,0
+noun_1003529,words,1003529,Ingenieurwissenschaft,[ɪnʒeˈnjøːɐ̯ˌvɪsənʃaft],ɪ n ʒ e n j øː ɐ v ɪ s ə n ʃ a f t,ɪ n G ə n j oː R v ɪ s ə n ʃ a f t,0.235,0
+noun_1003975,words,1003975,Erdgeschosswohnung,[ˈeːɐ̯tɡəˌʃɔsˌvɔnʊŋ],eː ɐ t G ə ʃ ɔ s v ɔ n ʊ ŋ,ɛ R t G ə ʃ ɔ s v oː n ʊ ŋ,0.231,1
+noun_1000801,words,1000801,Bauernbratwurst,[ˈbaʊ̯ɐnˌbʁaːtvʊʁst],b aʊ ɐ n b R aː t v ʊ R s t,b aʊ ɜ n b r a t v ʊ R s t,0.231,0
+noun_1002177,words,1002177,Wochenendbeziehung,[ˈvɔxn̩ɛntbətsiːʊŋ],v ɔ x n ɛ n t b ə ts iː ʊ ŋ,v a s ə n ɛ n t b ə ts iː ʊ ŋ,0.231,0
+noun_1002473,words,1002473,Weltmeistertitel,[ˈvɛltmaɪ̯stɐˌtiːtl̩],v ɛ l t m aɪ s t ɐ t iː t l,v ɛ l t m aɪ s t ɜ R t iː t əl,0.231,0
+noun_1002759,words,1002759,Ferienangebot,[ˈfeːʁiənˌʔanɡəboːt],f eː R iə n ʔ a n G ə b oː t,f ɛ R iː n a n G ə b oː t,0.231,0
+noun_1003267,words,1003267,Internetportal,[ˈɪntɐnɛtˌpɔʁtaːl],ɪ n t ɐ n ɛ t p ɔ R t aː l,ɪ n t ə R n ɛ t p ɔ R t ɑː l,0.231,0
+noun_1003907,words,1003907,Terrakottafliese,[tɛʁaˈkɔtaˌfliːzə],t ɛ R a k ɔ t a f l iː z ə,t ɛ R v a k oː t ɑː f l iː z ə,0.231,0
+noun_1003958,words,1003958,Bundestagswahl,[ˈbʊndəsˌtaːksˌvaːl],b ʊ n d ə s t aː k s v aː l,b ʊ n d ə ʃ t a k s v ɑː l,0.231,0
+noun_1004188,words,1004188,Urteilsvermögen,[ˈʊʁ.taɪ̯lsˌfɛʁˌmoːɡ.n̩],ʊ R t aɪ l s f ɛ R m oː G n,uː R t aɪ l s f ɛ R m ø G ə n,0.231,0
+noun_1004765,words,1004765,Ehegatensplitting,[ˈeːəˌɡaːtn̩ˌsplɪtɪŋ],eː ə G aː t n s p l ɪ t ɪ ŋ,eː R G a t ə n s p l ɪ t ɪ ŋ,0.231,0
+noun_1004779,words,1004779,Lohnsteuerkarte,[ˈloːnˌʃtɔʏɐˌkaʁtə],l oː n ʃ t ɔ y ɐ k a R t ə,l oː n ʃ t ɔ j ɜ k ɑː R t ə,0.231,0
+noun_1004947,words,1004947,Vertriebskanal,[fɛɐ̯ˈtʁiːpskaˌnaːl],f ɛ ɐ t R iː p s k a n aː l,f ɛ t R iː b s k a n ɑː l,0.231,0
+noun_1005118,words,1005118,Venenentzündung,[ˈveːnənˌɛnt͡sʏndʊŋ],v eː n ə n ɛ n ts y n d ʊ ŋ,v eː n ɛ n t ts y n d ʊ ŋ,0.231,0
+noun_1005299,words,1005299,Schadstoffemission,[ˈʃatˌʃtɔfɛmɪˌsi̯oːn],ʃ a tʃ t ɔ f ɛ m ɪ s i oː n,ʃ a tʃ t ɔ f eː R m ɪ s j oː n,0.231,0
+noun_1005514,words,1005514,neununddreißig,[nɔʏ̯nʊntˌˈdʁaɪ̯sɪç],n ɔ y n ʊ n t d R aɪ s ɪ ç,n aʊ n ʊ n t R aɪ s ɪ ç,0.231,0
+noun_1005563,words,1005563,dreiundneunzig,[dʁaɪ̯ʊntˌˈnɔʏ̯nt͡sɪç],d R aɪ ʊ n t n ɔ y n ts ɪ ç,d r aɪ ʊ n t n n ts ɪ ç,0.231,0
+noun_1005564,words,1005564,vierundneunzig,[fiːɐ̯ʊntˌˈnɔʏ̯nt͡sɪç],f iː ɐ ʊ n t n ɔ y n ts ɪ ç,f iː R ʊ n t n aʊ n ts ɪ ç,0.231,0
+noun_1005739,words,1005739,Chefinspektor,[ˈʃɛfʔɪnˌspɛktoːɐ̯],ʃ ɛ f ʔ ɪ n s p ɛ k t oː ɐ,ʃ ɪ f ɪ n s p ɛ k t oː,0.231,0
+verb_1000279,verbs,1000279,spezialisieren,[ʃpet͡si̯aliˈziːʁən],ʃ p e ts i a l i z iː R ə n,ʃ p eː ts ja l i z iː R ə n,0.231,0
+verb_1001293,verbs,1001293,identifizieren,[idɛntifiˈtsiːʁən],i d ɛ n t i f i ts iː R ə n,iː d ɛ n t iː f iː ts iː R ə n,0.231,0
+adjective_1000362,adjectives,1000362,markenrechtlich,[ˈmaʁkənˌʁɛçtlɪç],m a R k ə n R ɛ ç t l ɪ ç,m a k ə n aɪ ç t l ɪ ç,0.231,0
+special_1000600,special_words,1000600,einhundertelfte,[ˌaɪ̯nhʊndɐtˈɛlftə],aɪ n h ʊ n d ɐ t ɛ l f t ə,aɪ n h ʊ n d ɑː R th ɛ l f t ə,0.231,0
+special_1000777,special_words,1000777,nichtsdestotrotz,[ˌnɪçtsdɛstoˈtʁɔts],n ɪ ç ts d ɛ s t o t R ɔ ts,n ɪ ç ts d ɪ s t d ʊ t R ɔ ts,0.231,0
+noun_348,words,348,Serviceteam,[ˈsœʁvɪstiːm],s œ R v ɪ s t iː m,z ɛ R v ɪ s t iː m,0.222,1
+noun_1004769,words,1004769,E-Mail-Anhang,[ˈiːmeːlˌanˌhaŋ],iː m eː l a n h a ŋ,ɪ m ɪ l a n h a ŋ,0.222,1
+noun_1000115,words,1000115,Hotelzimmer,[hoˈtɛlˌt͡sɪmɐ],h o t ɛ l ts ɪ m ɐ,h oː t ɛ l ts ɪ m ɜ,0.222,0
+noun_1000242,words,1000242,Humboldt-Universität,[ˈhʊmbɔlt ˌunivɛʁziˈtɛːt],h ʊ m b ɔ l t u n i v ɛ R z i t ɛː t,h ʊ m b ɔ l t ʊ n iː v ɛ R z iː t ɛ t,0.222,0
+noun_1001139,words,1001139,Naturschützer,[naˈtuːɐ̯ˌʃʏtsɐ],n a t uː ɐ ʃ y ts ɐ,n a t uː R ʃ y ts ɜ,0.222,0
+noun_1001148,words,1001148,Zeitunglesen,[ˈtsaɪ̯tʊŋˌleːzn̩],ts aɪ t ʊ ŋ l eː z n,ts aɪ t ʊ ŋ l ɪ z ə n,0.222,0
+noun_1002148,words,1002148,Korkenzieher,[ˈkɔʁkəntsiːɐ],k ɔ R k ə n ts iː ɐ,k ɔ k ə n ts iː,0.222,0
+noun_1002220,words,1002220,Apfelbäumchen,[ˈapfl̩ˌbɔɪmçən],a pf l b ɔɪ m ç ə n,a pf ɪ l b aʊ m ç ə n,0.222,0
+noun_1002368,words,1002368,Schulsozialarbeiterin,[ˈʃuːlzoˌt͡si̯aːlˌaʁbaɪ̯təʁɪn],ʃ uː l z o ts i aː l a R b aɪ t ə R ɪ n,ʃ uː l z oː ts j ɑː l a R b aɪ t ə r ɪ n,0.222,0
+noun_1003389,words,1003389,Fundgrube,[ˈfʊntˌɡʁuːbə],f ʊ n t G R uː b ə,f ʊ n t r uː b ə,0.222,0
+noun_1003986,words,1003986,Gemüsebeet,[ɡəˈmyːzəˌbeːt],G ə m yː z ə b eː t,G ə m y z ə b ɪ t,0.222,0
+noun_1005423,words,1005423,Caféteria,[kafeˈtiːri̯a],k a f e t iː r i a,k a f eː t eː r i a,0.222,0
+noun_1006243,words,1006243,Unfähigkeit,[ʊnˈfeːɪçkaɪ̯t],ʊ n f eː ɪ ç k aɪ t,ʊ n f ɛɪ ç k aɪ t,0.222,0
+adjective_1000127,adjectives,1000127,medizinisch,[mediˈt͡siːnɪʃ],m e d i ts iː n ɪ ʃ,m ɛ d iː ts iː n ɪ ʃ,0.222,0
+adjective_1000131,adjectives,1000131,telefonisch,[teləˈfoːnɪʃ],t e l ə f oː n ɪ ʃ,t l ɪ f oː n ɪ ʃ,0.222,0
+adjective_1000327,adjectives,1000327,mathematisch,[mateˈmaːtɪʃ],m a t e m aː t ɪ ʃ,m a t ɛ m ɑː t ɪ ʃ,0.222,0
+adjective_1000591,adjectives,1000591,afrikanisch,[afʁiˈkaːnɪʃ],a f R i k aː n ɪ ʃ,a f r i k ɑː n ɪ ʃ,0.222,0
+adjective_1000964,adjectives,1000964,eifersüchtig,[ˈaɪ̯.fɐ.zʏç.tɪç],aɪ f ɐ z y ç t ɪ ç,aɪ f ɜ R z y ç t ɪ ç,0.222,0
+adjective_1001173,adjectives,1001173,angelsächsisch,[ˈaŋl̩ˌzɛksɪʃ],a ŋ l z ɛ k s ɪ ʃ,a ŋ G əl z ɛ k s ɪ ʃ,0.222,0
+adjective_1001332,adjectives,1001332,autokratisch,[aʊtoˈkʁaːtɪʃ],aʊ t o k R aː t ɪ ʃ,aʊ t ɔ k R ɑː t ɪ ʃ,0.222,0
+special_1000108,special_words,1000108,telefonisch,[teleˈfoːnɪʃ],t e l e f oː n ɪ ʃ,t l ɪ f oː n ɪ ʃ,0.222,0
+adjective_1000843,adjectives,1000843,überlebenswichtig,[yː.bɐˈleː.bn̩sˌvɪç.tɪç],yː b ɐ l eː b n s v ɪ ç t ɪ ç,b ɜ l eː b ə n s v ɪ ç t ɪ ç,0.214,1
+noun_357,words,357,St. Petersburg,[zaŋkt ˈpeːtɐsbʊʁk],z a ŋ k t p eː t ɐ s b ʊ R k,z a ŋ t t p iː t ɜ s b ʊ R k,0.214,0
+noun_1000026,words,1000026,Gruppenarbeitsraum,[ˈɡʁʊpn̩ˌʔaʁbaɪ̯t͡sˌʁaʊ̯m],G R ʊ p n ʔ a R b aɪ ts R aʊ m,G R ʊ p ə n a R b aɪ ts r aʊ m,0.214,0
+noun_1001025,words,1001025,Museumskatalog,[muˈzeːʊmskataˌloːk],m u z eː ʊ m s k a t a l oː k,m u z ɔ m s k a t a l oː G,0.214,0
+noun_1001403,words,1001403,Architekturbüro,[aʁçɪˈtɛktuːɐ̯byˌʁoː],a R ç ɪ t ɛ k t uː ɐ b y R oː,a R ç iː t ɛ k t uː R b y r oː,0.214,0
+noun_1001887,words,1001887,Supermarktregal,[ˈzuːpɐmaʁktʁeˌɡaːl],z uː p ɐ m a R k t R e G aː l,z uː p ɜ m a k t R e G a l,0.214,0
+noun_1002582,words,1002582,Transportkosten,[tʁansˈpɔʁtkɔstn̩],t R a n s p ɔ R t k ɔ s t n,t R a n s p ɔ R t k o s,0.214,0
+noun_1003091,words,1003091,Dativergänzung,[ˈdaːtiːfʔɛɐ̯ˌɡɛntsʊŋ],d aː t iː f ʔ ɛ ɐ G ɛ n ts ʊ ŋ,d a t iː f ɛ R G ɛ n ts ʊ ŋ,0.214,0
+noun_1003201,words,1003201,Wahrnehmungsbereich,[ˈvaːɐ̯ˌneː.mʊŋsˌbə.ʁaɪç],v aː ɐ n eː m ʊ ŋ s b ə R aɪ ç,v ɑː R n eː m ʊ ŋ s b ə r aɪ ç,0.214,0
+noun_1003248,words,1003248,Fingerspitzengefühl,[ˈfɪŋɐˌʃpɪtsn̩ɡəˌfyːl],f ɪ ŋ ɐ ʃ p ɪ ts n G ə f yː l,f ɪ ŋ ɜ ʃ p ɪ ts ə n G ə f uː l,0.214,0
+noun_1003298,words,1003298,Stellenausschreibung,[ˈʃtɛlənˌaʊsˌʃʁaɪbʊŋ],ʃ t ɛ l ə n aʊ s ʃ R aɪ b ʊ ŋ,ʃ t ɛ l əɪ n aʊ ʃ r aɪ b ʊ ŋ,0.214,0
+noun_1004338,words,1004338,Gleichberechtigung,[ˈɡlaɪ̯çbəˌʁɛçtɪɡʊŋ],G l aɪ ç b ə R ɛ ç t ɪ G ʊ ŋ,G l aɪ ç b ə r ɛ ç t ɪ G ʊ ŋ ə n,0.214,0
+noun_1004951,words,1004951,Wachstumseinbruch,[ˈvakstʊmsˌaɪ̯nbʁʊx],v a k s t ʊ m s aɪ n b R ʊ x,v a x ʃ t ʊ m z aɪ n b R ʊ x,0.214,0
+noun_1005203,words,1005203,Ausgangsposition,[ˈaʊ̯sɡaŋsˌpoziˈtsi̯oːn],aʊ s G a ŋ s p o z i ts i oː n,aʊ s G a ŋ s p oː z iː ts j oː n,0.214,0
+noun_1005571,words,1005571,zweihundertzwölf,[t͡svaɪ̯hʊndɐtˈt͡svœlf],ts v aɪ h ʊ n d ɐ t ts v œ l f,ts v aɪ h ʊ n d ɜ ts v ɛ l f,0.214,0
+noun_1005978,words,1005978,Kriegserklärung,[ˈkʁiːksʔɛʁˌklɛːʁʊŋ],k R iː k s ʔ ɛ R k l ɛː R ʊ ŋ,k R iː k s ɛ R k l eː r ʊ ŋ,0.214,0
+verb_1001154,verbs,1001154,sensibilisieren,[zɛnzibiliˈziːʁən],z ɛ n z i b i l i z iː R ə n,z ɛ n z iː b iː l iː z iː R ə n,0.214,0
+verb_1001158,verbs,1001158,umstrukturieren,[ʊmʃtʁuktuˈʁiːʁən],ʊ m ʃ t R u k t u R iː R ə n,ʊ m ʃ t R ʊ k t uː r iː R ə n,0.214,0
+special_1000610,special_words,1000610,eine Million erste,[ˌaɪ̯nə mɪˈli̯oːn ˈeːɐ̯stə],aɪ n ə m ɪ l i oː n eː ɐ s t ə,aɪ n ə m ɪ l j oː n ɛ R s t ə,0.214,0
+special_1000752,special_words,1000752,freundlicherweise,[ˈfʁɔʏ̯ntlɪçɐˌvaɪ̯zə],f R ɔ y n t l ɪ ç ɐ v aɪ z ə,f R n t l ɪ ç ɜ v aɪ z ə,0.214,0
+noun_1004931,words,1004931,Steuerungsinstrument,[ˈʃtɔʏ̯ərʊŋsˌɪnstʁumɛnt],ʃ t ɔ y ə r ʊ ŋ s ɪ n s t R u m ɛ n t,ʃ t aʊ r ʊ ŋ s ɪ n s t R ʊ m ɛ n t,0.211,0
+noun_1004042,words,1004042,Rundfunkanstalt,[ˈʁʊntˌfʊŋkˌanˌʃtalt],R ʊ n t f ʊ ŋ k a n ʃ t a l t,r ʊ n t f ɔ n k a n ʃ t a l t,0.2,1
+noun_214,words,214,Start,[ʃtaʁt],ʃ t a R t,ʃ t a t,0.2,0
+noun_366,words,366,Sprite,[ʃpʁaɪ̯t],ʃ p R aɪ t,ʃ p aɪ t,0.2,0
+noun_449,words,449,Nationalmannschaft,[nat͡si̯oˈnaːlmanʃaft],n a ts i o n aː l m a n ʃ a f t,n a ts j oː n ɑː l m a n ʃ a f t,0.2,0
+noun_466,words,466,Handy,[ˈhɛndi],h ɛ n d i,h a n d i,0.2,0
+noun_541,words,541,Sofia,[ˈzoːfi̯a],z oː f i a,z o f i a,0.2,0
+noun_1000029,words,1000029,Südvorstadt,[ˈzyːtˌfoːɐ̯ʃtat],z yː t f oː ɐ ʃ t a t,z y t f oː R ʃ t a t,0.2,0
+noun_1000241,words,1000241,Hotel,[hoˈtɛl],h o t ɛ l,h u t ɛ l,0.2,0
+noun_1000282,words,1000282,Ticket,[ˈtɪkɛt],t ɪ k ɛ t,t ɪ k ə t,0.2,0
+noun_1000330,words,1000330,Stadturlauber,[ˈʃtatʊʁlaʊ̯bɐ],ʃ t a t ʊ R l aʊ b ɐ,ʃ t a t uː R l aʊ b ɜ,0.2,0
+noun_1000356,words,1000356,Computerprogramm,[kɔmˈpjuːtɐpʁoɡʁam],k ɔ m p ju ː t ɐ p R o G R a m,k ɔ m p ju ː t ɜ p R oː G r a m,0.2,0
+noun_1000619,words,1000619,Stress,[ʃtʁɛs],ʃ t R ɛ s,ʃ t r ɛ s,0.2,0
+noun_1000752,words,1000752,Hendl,[ˈhɛndl̩],h ɛ n d l,h ɛ n d əl,0.2,0
+noun_1000807,words,1000807,Kalbspätzli,[ˈkalpsˌpɛt͡sli],k a l p s p ɛ ts l i,k aɪ l p ʃ p ɛ ts l i,0.2,0
+noun_1000813,words,1000813,Glace,[ˈɡlasə],G l a s ə,G l a s,0.2,0
+noun_1001060,words,1001060,Design,[diˈzaɪ̯n],d i z aɪ n,d eː z aɪ n,0.2,0
+noun_1001202,words,1001202,Kreditkartennummer,[kʁeˈdiːtkaʁtn̩ˌnʊmɐ],k R e d iː t k a R t n n ʊ m ɐ,k R eː d iː t k a R t n ʊ m ɜ,0.2,0
+noun_1001591,words,1001591,Schönheitswettbewerb,[ˈʃøːnhaɪ̯tsˌvɛtˌbəvɛʁp],ʃ øː n h aɪ ts v ɛ t b ə v ɛ R p,ʃ ø n h aɪ ts v ɪ R t b ə v ɛ R p,0.2,0
+noun_1001906,words,1001906,Serienproduktion,[ˈzeːʁi̯ənpʁodʊkˌt͡si̯oːn],z eː R iə n p R o d ʊ k ts i oː n,z ɛ R iː n p R o d ʊ k ts j oː n,0.2,0
+noun_1001976,words,1001976,Geburtstagsliedes,[ɡəˈbuːɐ̯tstaːksˌliːdəs],G ə b uː ɐ ts t aː k s l iː d ə s,G ə b ʊ R ts t a k s l iː d ə s,0.2,0
+noun_1002081,words,1002081,Teilnehmerzahl,[ˈtaɪlneːmɐtsaːl],t aɪ l n eː m ɐ ts aː l,t aɪ l n eː m ə ts ɑː l,0.2,0
+noun_1002518,words,1002518,Müllcontainer,[ˈmʏlkɔnˌteːnɐ],m y l k ɔ n t eː n ɐ,m y l k ɔ n t aɪ n ɜ,0.2,0
+noun_1002691,words,1002691,Klimakatastrophe,[ˈkliːmaˌkataˈstʁoːfə],k l iː m a k a t a s t R oː f ə,k l iː m ɑː k a t a ʃ t R oː f,0.2,0
+noun_1003002,words,1003002,Migrationsdrama,[miˈɡʁaːtsi̯oːnsˌdʁaːma],m i G R aː ts i oː n s d R aː m a,m i G R a ts j oː n s d R a m a,0.2,0
+noun_1003249,words,1003249,Frauenquote,[ˈfʁaʊ̯ənˌkvoːtə],f R aʊ ə n k v oː t ə,f R aʊ ə n k oː t,0.2,0
+noun_1003262,words,1003262,Grundvoraussetzung,[ˈɡrʊntfoːɐ̯ˌaʊ̯szɛtsʊŋ],G r ʊ n t f oː ɐ aʊ s z ɛ ts ʊ ŋ,G R ʊ n t f ɔ R aʊ s z ɛ ts ʊ ŋ,0.2,0
+noun_1003291,words,1003291,Projektteam,[pʁoˈjɛktˌtiːm],p R o j ɛ k t t iː m,p R oː j ɛ k t iː m,0.2,0
+noun_1003427,words,1003427,Mobilfunkanbieter,[ˈmoːbiːlˌfʊŋkˌanˌbiːtɐ],m oː b iː l f ʊ ŋ k a n b iː t ɐ,m oː b iː l f ɔ n k a n b iː t a,0.2,0
+noun_1003433,words,1003433,Ortsverband,[ˈɔʁtsˌfɛɐ̯ˌband],ɔ R ts f ɛ ɐ b a n d,ɔ R ts f ɛ R b a n t,0.2,0
+noun_1003664,words,1003664,Internetkauf,[ˈɪntɐnɛtˌkaʊ̯f],ɪ n t ɐ n ɛ t k aʊ f,ɪ n t ə R n ɛ t k aʊ f,0.2,0
+noun_1003793,words,1003793,Freizeitmöglichkeit,[ˈfʁaɪ̯tsaɪ̯tˌmœɡlɪçkaɪ̯t],f R aɪ ts aɪ t m œ G l ɪ ç k aɪ t,f r aɪ ts aɪ t m ø k l ɪ ç k aɪ t,0.2,0
+noun_1004256,words,1004256,Krankenakte,[ˈkʁaŋkn̩ˌaktə],k R a ŋ k n a k t ə,k r a ŋ k ə n a k t ə,0.2,0
+noun_1004301,words,1004301,Tränenflüssigkeit,[ˈtʁɛː.nənˌflʏ.sɪç.kaɪ̯t],t R ɛː n ə n f l y s ɪ ç k aɪ t,t R ɛ n f l y s ɪ ç k aɪ t,0.2,0
+noun_1004465,words,1004465,Billett,[bɪˈlɛt],b ɪ l ɛ t,b ɪ l ɛ n t,0.2,0
+noun_1004766,words,1004766,Einfühlungsvermögen,[ˈaɪ̯nˌfyːlʊŋsˌfɛʁˌmøːɡn̩],aɪ n f yː l ʊ ŋ s f ɛ R m øː G n,aɪ n f ɪ l ʊ ŋ s f ɛ R m G ə n,0.2,0
+noun_1004789,words,1004789,Scanner,[ˈskɛnɐ],s k ɛ n ɐ,s k ɛ n a,0.2,0
+noun_1004791,words,1004791,Selbstinszenierung,[ˈzɛlpstˌɪnˌsɛniːˈʁʊŋ],z ɛ l p s t ɪ n s ɛ n iː R ʊ ŋ,z ɛ l p s t ɪ n ts ɪ n iː r ʊ ŋ,0.2,0
+noun_1004850,words,1004850,Zvieri,[ˈtsfiːri],ts f iː r i,ts v iː r i,0.2,0
+noun_1004926,words,1004926,Schuh-Discounter,[ˈʃuːˌdɪskaʊntɐ],ʃ uː d ɪ s k aʊ n t ɐ,ʃ uː d ɪ s k ɑː n t ə,0.2,0
+noun_1005014,words,1005014,Massenarbeitslosigkeit,[ˈmasn̩ˌʁaɪ̯tsloːzɪçkaɪ̯t],m a s n R aɪ ts l oː z ɪ ç k aɪ t,m a s ə n a R b aɪ ts l oː z ɪ ç k aɪ t,0.2,0
+noun_1005202,words,1005202,Winkel,[ˈvɪŋkl̩],v ɪ ŋ k l,v ɪ ŋ k ɚ,0.2,0
+noun_1005942,words,1005942,Intensivstation,[ɪntɛnˈziːfˌʃtaːtsi̯oːn],ɪ n t ɛ n z iː f ʃ t aː ts i oː n,ɪ n t ɛ n z iː v ʃ t a ts j oː n,0.2,0
+noun_1006238,words,1006238,Überwachungskamera,[yːbɐˈvaxʊŋsˌkaːməʁa],yː b ɐ v a x ʊ ŋ s k aː m ə R a,yː b ɜ v a x ʊ ŋ s k a m ə r a,0.2,0
+verb_1000018,verbs,1000018,testen,[ˈtɛstn̩],t ɛ s t n,t ɛ s t ə n,0.2,0
+verb_1000568,verbs,1000568,schämen,[ˈʃɛːmən],ʃ ɛː m ə n,ʃ eː m ə n,0.2,0
+verb_1001775,verbs,1001775,einweihen,[ˈaɪ̯nˌvaɪ̯ən],aɪ n v aɪə n,aɪ n v aɪ n,0.2,0
+adjective_1000004,adjectives,1000004,online,[ˈɔnlaɪ̯n],ɔ n l aɪ n,o n l aɪ n,0.2,0
+adjective_1000231,adjectives,1000231,unterschiedlich,[ˈʊntɐʃiːtlɪç],ʊ n t ɐ ʃ iː t l ɪ ç,ʊ n t ɜ ʃ iː d l ɪ ç,0.2,0
+adjective_1000528,adjectives,1000528,systematisch,[zʏsteˈmaːtɪʃ],z y s t e m aː t ɪ ʃ,z y s t eː m ɑː t ɪ ʃ,0.2,0
+adjective_1000734,adjectives,1000734,verhandlungssicher,[fɛɐ̯ˈhandlʊŋsˌzɪçɐ̯],f ɛ ɐ h a n d l ʊ ŋ s z ɪ ç ɐ,f ɛ R h a n d l ʊ ŋ z ɪ ç ɜ,0.2,0
+adjective_1000792,adjectives,1000792,unpiggerecht,[ˈʊnˌpɪ.ɡəˌʁɛçt],ʊ n p ɪ G ə R ɛ ç t,ʊ n p ɪ ç G ə r ɛ ç t,0.2,0
+adjective_1001120,adjectives,1001120,optimistisch,[ˌɔptimiˈstɪʃ],ɔ p t i m i s t ɪ ʃ,ɔ p t i m ɪ s t ɪ ʃ ʃ,0.2,0
+adjective_1001308,adjectives,1001308,unerschöpflich,[ʊnɛʁˈʃœpfliç],ʊ n ɛ R ʃ œ pf l i ç,ʊ n ɛ R ʃ ɛ pf l ɪ ç,0.2,0
+adjective_1001567,adjectives,1001567,neurologisch,[nɔʏ̯ʁoˈloːɡɪʃ],n ɔ y R o l oː G ɪ ʃ,n ɔ R oː l oː G ɪ ʃ,0.2,0
+adjective_1001575,adjectives,1001575,orientalisch,[ɔʁi̯ɛnˈtaːlɪʃ],ɔ R i ɛ n t aː l ɪ ʃ,ɔ r i ɛ n t ɑː l ɪ ʃ,0.2,0
+adjective_1001681,adjectives,1001681,unaufhörlich,[ʊnˈaʊ̯fˌhøːɐ̯lɪç],ʊ n aʊ f h øː ɐ l ɪ ç,ʊ n aʊ f h œ R l ɪ ç,0.2,0
+special_1000278,special_words,1000278,irgendwohin,[ˈɪʁɡn̩tvoːhɪn],ɪ R G n t v oː h ɪ n,ɪ R G ə n t v oː ɪ n,0.2,0
+special_1000341,special_words,1000341,bevor,[bəˈfoːɐ],b ə f oː ɐ,b ə f oː R,0.2,0
+special_1000609,special_words,1000609,eintausendeinhundertelfte,[ˌaɪ̯ntaʊ̯zn̩tˌaɪ̯nhʊndɐtˈɛlftə],aɪ n t aʊ z n t aɪ n h ʊ n d ɐ t ɛ l f t ə,aɪ n t aʊ z ə n t aɪ n h ʊ n d ɜ R th ɛ l f t ə,0.2,0
+special_1000805,special_words,1000805,zirka,[ˈtsɪʁka],ts ɪ R k a,ts ɪ R k ɑː,0.2,0
+noun_1005072,words,1005072,Bevölkerungsexplosion,[bəˈvœlkəʁʊŋsɛksploˈzi̯oːn],b ə v œ l k ə R ʊ ŋ s ɛ k s p l o z i oː n,b ə f ɔ l k ə R ʊ ŋ s ɛ k s p l oː z j oː n,0.19,0
+noun_1005477,words,1005477,Dreihundertdreiunddreißig,[ˌdʁaɪ̯hʊndɐtˈdʁaɪ̯ʊntˌdʁaɪ̯sɪç],d R aɪ h ʊ n d ɐ t d R aɪ ʊ n t d R aɪ s ɪ ç,d R aɪ h ʊ n d ɜ d r aɪ ʊ n d R aɪ s ɪ ç,0.19,0
+noun_1000441,words,1000441,Reiseverkehrskauffrau,[ˈʁaɪ̯zəˌfɛɐ̯kɛʁsˌkaʊ̯fʁaʊ̯],R aɪ z ə f ɛ ɐ k ɛ R s k aʊ f R aʊ,r aɪ z ə f ɛ R k eː R s k aʊ f R aʊ,0.188,1
+noun_352,words,352,Kaffeehaus-tradition,[ˈkafehaʊ̯stʁadiˌt͡si̯oːn],k a f e h aʊ s t R a d i ts i oː n,k a f iː h aʊ s t R a d iː ts j oː n,0.188,0
+noun_1001348,words,1001348,Einkaufsmöglichkeiten,[ˈaɪ̯nkaʊ̯fsˌmøːɡlɪçkaɪ̯tn̩],aɪ n k aʊ f s m øː G l ɪ ç k aɪ t n,aɪ n k aʊ f s m ø k l ɪ ç k aɪ t ə n,0.188,0
+noun_1001437,words,1001437,Lieblingskomponist,[ˈliːplɪŋskɔmpoˌniːst],l iː p l ɪ ŋ s k ɔ m p o n iː s t,l iː b l ɪ ŋ s k ɔ m p oː n ɪ s t,0.188,0
+noun_1002124,words,1002124,Telefongesellschaft,[teleˈfoːnɡəˌzɛlʃaft],t e l e f oː n G ə z ɛ l ʃ a f t,t eː l ə f ɔ n G ə z ɛ l ʃ a f t,0.188,0
+noun_1002256,words,1002256,Berufsgenossenschaft,[bəˈʁuːfsɡəˌnɔsn̩ʃaft],b ə R uː f s G ə n ɔ s n ʃ a f t,b ə r ʊ f s G ə n ɔ s ə n ʃ a f t,0.188,0
+noun_1002283,words,1002283,Sozialgesetzgebung,[zoˈtsi̯aːlɡəˌzɛtsɡeːbʊŋ],z o ts i aː l G ə z ɛ ts G eː b ʊ ŋ,z oː ts j ɑː l G ə z ɛ ts G eː b ʊ ŋ,0.188,0
+noun_1002642,words,1002642,Wintersporttourist,[ˈvɪntɐˌʃpɔʁttuˈʁɪst],v ɪ n t ɐ ʃ p ɔ R t t u R ɪ s t,v ɪ n t ɜ ʃ p ɔ R t R ɪ s t,0.188,0
+noun_1003026,words,1003026,Integrationsbüro,[ɪntɛɡʁaˈtsi̯oːnsbyːˌʁoː],ɪ n t ɛ G R a ts i oː n s b yː R oː,ɪ n t ɛ G R a ts j oː n s b y r oː,0.188,0
+noun_1003053,words,1003053,Verwaltungssprache,[fɛɐ̯ˈvaltʊŋsˌʃpʁaːxə],f ɛ ɐ v a l t ʊ ŋ s ʃ p R aː x ə,f ɛ R v a l t ʊ ŋ s p R ɑː x ə,0.188,0
+noun_1005181,words,1005181,Minimalanforderung,[ˈmɪnɪmalˌanfɔʁdɐʊŋ],m ɪ n ɪ m a l a n f ɔ R d ɐ ʊ ŋ,m ɪ n ɪ m a l a n t f ɔ R d ə R ʊ ŋ,0.188,0
+adjective_1000600,adjectives,1000600,französischsprachig,[fʁanˈtsøːzɪʃˌʃpʁaːxɪç],f R a n ts øː z ɪ ʃ ʃ p R aː x ɪ ç,f R a n ts ø z ɪ ʃ p R ɑː x ɪ ç,0.188,0
+adjective_1000704,adjectives,1000704,familienfreundlich,[faˈmiːli̯ənˌfʁɔʏ̯ntlɪç],f a m iː l iə n f R ɔ y n t l ɪ ç,f a m iː l j ə n f R ɔ n t l ɪ ç,0.188,0
+adjective_1001063,adjectives,1001063,umweltverträglich,[ˈʊm.vɛlt.fɛɐ̯ˌtʁɛːɡ.lɪç],ʊ m v ɛ l t f ɛ ɐ t R ɛː G l ɪ ç,ʊ m v ɛ l t f ɛ R t R ɛ k l ɪ ç,0.188,0
+special_117,special_words,117,vierundzwanzigste,[ˈfiːɐ̯ʊntˌt͡svant͡sɪçstə],f iː ɐ ʊ n t ts v a n ts ɪ ç s t ə,f iː R ʊ n ts v a n ts ɪ k s t ə,0.188,0
+noun_1000022,words,1000022,Internetseite,[ˈɪntɐnɛtˌzaɪ̯tə],ɪ n t ɐ n ɛ t z aɪ t ə,ɪ n t ə R n ɛ t z aɪ t ə,0.182,0
+noun_1001230,words,1001230,Lieblingscafé,[ˈliːplɪŋskaˌfeː],l iː p l ɪ ŋ s k a f eː,l iː p l ɪ ŋ s k ɑː f ə,0.182,0
+noun_1001266,words,1001266,Gemüseauflauf,[ɡəˈmyːzəˌaʊflaʊf],G ə m yː z ə aʊ f l aʊ f,G ə m uː z ə aʊ f l aʊ s,0.182,0
+noun_1003454,words,1003454,Suchtkrankheit,[ˈzʊxtˌkʁaŋkhaɪ̯t],z ʊ x t k R a ŋ kh aɪ t,z uː x t k r a ŋ kh aɪ t,0.182,0
+noun_1003697,words,1003697,Onlinebanking,[ˌɔnˈlaɪ̯nˌbaŋkɪŋ],ɔ n l aɪ n b a ŋ k ɪ ŋ,o n l aɪ n ə b a ŋ k ɪ ŋ,0.182,0
+noun_1005111,words,1005111,Idealgewicht,[iˈdeːalˌɡevɪçt],i d eː a l G e v ɪ ç t,iː d eː a l G ə v ɪ ç t,0.182,0
+noun_1005553,words,1005553,zweiundachtzig,[t͡svaɪ̯ʊntˌˈaxt͡sɪç],ts v aɪ ʊ n t a x ts ɪ ç,ts v aɪ ʊ n d a x t ts ɪ ç,0.182,0
+noun_1005555,words,1005555,vierundachtzig,[fiːɐ̯ʊntˌˈaxt͡sɪç],f iː ɐ ʊ n t a x ts ɪ ç,f iː R ʊ n d a x ts ɪ ç,0.182,0
+noun_1005559,words,1005559,achtundachtzig,[axtʊntˌˈaxt͡sɪç],a x t ʊ n t a x ts ɪ ç,a x t uː n d a x ts ɪ ç,0.182,0
+noun_1005660,words,1005660,Aufenthaltsort,[ˈaʊ̯fənhaltˌɔʁt],aʊ f ə n h a l t ɔ R t,aʊ f ə n th a l t z ɔ R t,0.182,0
+verb_1000889,verbs,1000889,pauschalisieren,[ˌpaʊ̯ʃaliˈziːɐ̯ən],p aʊ ʃ a l i z iː ɐ ə n,p aʊ ʃ a l iː z iː r ə n,0.182,0
+adjective_1000184,adjectives,1000184,skandinavisch,[skandiˈnaːvɪʃ],s k a n d i n aː v ɪ ʃ,s k ɛ n d iː n aː v ɪ ʃ,0.182,0
+adjective_1001080,adjectives,1001080,unrealistisch,[ˌʊnʁeaˈlɪstɪʃ],ʊ n R e a l ɪ s t ɪ ʃ,ʊ n r a l ɪ s t ɪ ʃ,0.182,0
+adjective_1001243,adjectives,1001243,leistungsfähig,[ˈlaɪ̯stʊŋsˌfɛːɪç],l aɪ s t ʊ ŋ s f ɛː ɪ ç,l aɪ s t ʊ ŋ s f ɛɪ ç,0.182,0
+adjective_1001275,adjectives,1001275,dazugehörig,[ˈdaːtsuːɡəˌhøːʁɪç],d aː ts uː G ə h øː R ɪ ç,d ɑː ts uː G ə h ø R ɪ ç,0.182,0
+adjective_1001554,adjectives,1001554,melancholische,[melanˈçoːlɪʃə],m e l a n ç oː l ɪ ʃ ə,m ɛ l a n k oː l ɪ ʃ ə,0.182,0
+adjective_1001612,adjectives,1001612,schlussendlich,[ˈʃlʊsˌʔɛndlɪç],ʃ l ʊ s ʔ ɛ n d l ɪ ç,ʃ l ʊ s ɛ n t l ɪ ç,0.182,0
+adjective_1001725,adjectives,1001725,unregelmäßig,[ʊnˈʁeːɡəlˌmɛːsɪç],ʊ n R eː G əl m ɛː s ɪ ç,ʊ n r eː G əl m ɛ s ɪ ç,0.182,0
+adjective_1001745,adjectives,1001745,unvermeidlich,[ʊnfɛɐ̯ˈmaɪ̯tlɪç],ʊ n f ɛ ɐ m aɪ t l ɪ ç,ʊ n f ɛ R m aɪ d l ɪ ç,0.182,0
+special_1000720,special_words,1000720,zehntausendmal,[ˈt͡seːnˌtaʊ̯zn̩tmaːl],ts eː n t aʊ z n t m aː l,ts eː n t aʊ z ə n t m ɑː l,0.182,0
+noun_1000442,words,1000442,Reiseverkehrskaufmann,[ˈʁaɪ̯zəˌfɛɐ̯kɛʁsˌkaʊ̯fman],R aɪ z ə f ɛ ɐ k ɛ R s k aʊ f m a n,r aɪ z ə f ɛ R k eː R s k aʊ f m a n,0.176,1
+noun_1004038,words,1004038,Regierungssprecherin,[ʁəˈɡiː.ʁʊŋsˌʃpʁɛ.çə.ʁɪn],R ə G iː R ʊ ŋ s ʃ p R ɛ ç ə R ɪ n,r eː G iː R ʊ ŋ s ʃ p R ɛ ç ə r ɪ n,0.176,1
+noun_1001181,words,1001181,Navigationssystem,[naviɡaˈtsi̯oːnszʏsteːm],n a v i G a ts i oː n s z y s t eː m,n a v ɪ G a ts j oː n s z ɪ s t eː m,0.176,0
+noun_1001901,words,1001901,Produktionsmethode,[pʁodʊkˈt͡si̯oːnsmeˌtoːdə],p R o d ʊ k ts i oː n s m e t oː d ə,p R ɔ d ʊ k ts j oː n s m e t oː d,0.176,0
+noun_1003244,words,1003244,Familienverhältnis,[faˈmiːliənˌfɛɐ̯hɛltnɪs],f a m iː l iə n f ɛ ɐ h ɛ l t n ɪ s,f a m iː l j ə n f ɛ R h ɛ l t n ɪ s,0.176,0
+noun_1003507,words,1003507,Experimentallabor,[ɛkspɛʁiˈmɛntaːlaˌboːɐ̯],ɛ k s p ɛ R i m ɛ n t aː l a b oː ɐ,ɛ k s p ɛ R i m ɛ n t a l a R b oː,0.176,0
+noun_1004257,words,1004257,Krankenhausaufenthalt,[ˈkʁaŋkn̩haʊsˌaʊfɛnthalt],k R a ŋ k n h aʊ s aʊ f ɛ n th a l t,k r a ŋ k ə n h aʊ s aʊ f ə n th a l t,0.176,0
+adjective_1001215,adjectives,1001215,abteilungsübergreifend,[ˈapˌtaɪ̯lʊŋsˌyːbɐˌɡʁaɪfn̩t],a p t aɪ l ʊ ŋ s yː b ɐ G R aɪ f n t,a p t aɪ l ʊ ŋ s y b ɜ G R aɪ f ə n t,0.176,0
+special_145,special_words,145,neunundzwanzigste,[ˈnɔʏ̯nʊntˌt͡svant͡sɪçstə],n ɔ y n ʊ n t ts v a n ts ɪ ç s t ə,n aʊ n ʊ n t ts v a n ts ɪ k s t ə,0.176,0
+noun_1003092,words,1003092,Akkusativergänzung,[ʔakuzaˈtiːfʔɛɐ̯ˌɡɛntsʊŋ],ʔ a k u z a t iː f ʔ ɛ ɐ G ɛ n ts ʊ ŋ,a k u z a t iː f ɛ R G ɛ n ts ʊ ŋ,0.167,1
+noun_1003864,words,1003864,Pflanzensammlung,[ˈpflan.tsn̩ˌza.mlʊŋ],pf l a n ts n z a m l ʊ ŋ,ʃ l a n ts ə n z a m l ʊ ŋ,0.167,1
+noun_1004157,words,1004157,Rechtswissenschaft,[ˈʁɛçtsˌvɪs.n̩ˌʃaft],R ɛ ç ts v ɪ s n ʃ a f t,r ɛ ç ts v ɪ s ə n ʃ a f t,0.167,1
+noun_231,words,231,Zeitungscollage,[ˈt͡saɪ̯tʊŋsˌkɔlaːʒə],ts aɪ t ʊ ŋ s k ɔ l aː ʒ ə,ts aɪ t ʊ ŋ s k ɔ l ɑː G ə,0.167,0
+noun_384,words,384,Apparat,[apaˈʁaːt],a p a R aː t,a p a q aː t,0.167,0
+noun_533,words,533,Yoruba,[ˈjɔːʁuba],j ɔː R u b a,j o R u b a,0.167,0
+noun_1000058,words,1000058,Oktober,[ɔkˈtoːbɐ],ɔ k t oː b ɐ,ɔ k t oː b ɜ,0.167,0
+noun_1000167,words,1000167,Fußballtraining,[ˈfuːsbalˌtʁɛːnɪŋ],f uː s b a l t R ɛː n ɪ ŋ,f uː s b a l t r ɛ n ɪ ŋ,0.167,0
+noun_1000491,words,1000491,Kantinenessen,[ˈkantinənɛsən],k a n t i n ə n ɛ s ə n,k a n t iː n ə m ɛ s ə n,0.167,0
+noun_1001379,words,1001379,Wohnort,[ˈvoːnˌɔʁt],v oː n ɔ R t,v oː n ɔ t,0.167,0
+noun_1001655,words,1001655,Valentinstagskarte,[valɛnˈtiːnsˌtaːksˌkaʁtə],v a l ɛ n t iː n s t aː k s k a R t ə,v a l ɛ n th ɪ n s t ɑː k s k a R t ə,0.167,0
+noun_1001748,words,1001748,Wintersemester,[ˈvɪntɐzəˌmɛstɐ],v ɪ n t ɐ z ə m ɛ s t ɐ,v ɪ n t a z ə m ɛ s t ɜ,0.167,0
+noun_1001760,words,1001760,Kinderkrankheit,[ˈkɪndɐˌkʁaŋkhaɪt],k ɪ n d ɐ k R a ŋ kh aɪ t,k ɪ n d ɜ k r a ŋ kh aɪ t,0.167,0
+noun_1001955,words,1001955,Vorweihnachtszeit,[ˈfoːɐ̯vaɪnaxtsˌtsaɪt],f oː ɐ v aɪ n a x ts ts aɪ t,f oː R v aɪ n a x t ts aɪ t,0.167,0
+noun_1002484,words,1002484,Diplomkaufmann,[diˈploːmˌkaʊ̯fman],d i p l oː m k aʊ f m a n,d ɪ p l ɔ m k aʊ f m a n,0.167,0
+noun_1002757,words,1002757,Tagesbetreuung,[ˈtaːɡəsbəˌtʁɔɪ̯ʊŋ],t aː G ə s b ə t R ɔɪ ʊ ŋ,t ɑː G ə s b ə t R aɪ ʊ ŋ,0.167,0
+noun_1002860,words,1002860,Zukunftsperspektive,[ˈtsuːkʊnftspɛʁspɛkˌtiːvə],ts uː k ʊ n f ts p ɛ R s p ɛ k t iː v ə,ts uː k ʊ m s p ɛ R s p ɛ k t iː v ə,0.167,0
+noun_1002922,words,1002922,Landwirtschaftsminister,[ˈlandvɪʁtʃaftsˌmɪnɪstɐ],l a n d v ɪ R tʃ a f ts m ɪ n ɪ s t ɐ,l a n t v ɪ R tʃ a f t ts m ɪ n ɪ s t ɜ,0.167,0
+noun_1002963,words,1002963,Lebensmittelunternehmen,[ˈleːbn̩smɪtl̩ˌʊntɐˌneːmən],l eː b n s m ɪ t l ʊ n t ɐ n eː m ə n,l eː b ə n s m ɪ t əl ʊ n t ɜ n eː m ə n,0.167,0
+noun_1003729,words,1003729,Versandkosten,[fɛɐ̯ˈzantˌkɔstn̩],f ɛ ɐ z a n t k ɔ s t n,f ɛ R z a n t k ɔ s t ə n,0.167,0
+noun_1003735,words,1003735,Visabestimmung,[ˈviːzaˌbəʃtɪmʊŋ],v iː z a b ə ʃ t ɪ m ʊ ŋ,v iː z ɜ b ə ʃ t ɪ m ʊ ŋ k,0.167,0
+noun_1004061,words,1004061,Tränenpalast,[ˈtʁɛː.nənˌpaˌlast],t R ɛː n ə n p a l a s t,t r ɛ n ə n p a l a s t,0.167,0
+noun_1004105,words,1004105,Essayist,[ɛsaɪ̯ˈɪst],ɛ s aɪ ɪ s t,ɛ s aɪ s t,0.167,0
+noun_1004280,words,1004280,Privathaushalt,[priˈvaːtˌhaʊshalt],p r i v aː th aʊ s h a l t,p r iː v a th aʊ s h a l t,0.167,0
+noun_1004954,words,1004954,Webcam,[ˈvɛpˌkɛm],v ɛ p k ɛ m,v ɛ p k a m,0.167,0
+noun_1004962,words,1004962,Askese,[asˈkaːzə],a s k aː z ə,a s k i z ə,0.167,0
+noun_1004988,words,1004988,Werbekampagne,[vɛʁbəkampaˈɲeː],v ɛ R b ə k a m p a ɲ eː,v ɛ R b ə k a m p a k ɲ ə,0.167,0
+noun_1005061,words,1005061,EU-Mitgliedschaft,[ˌeːˌuːˈmiːtɡliːtʃaft],eː uː m iː t G l iː tʃ a f t,eː uː m ɪ t l iː tʃ a f t,0.167,0
+noun_1005513,words,1005513,achtunddreißig,[axtʊntˌˈdʁaɪ̯sɪç],a x t ʊ n t d R aɪ s ɪ ç,a x t ʊ n d r aɪ s ɪ ç,0.167,0
+noun_1005517,words,1005517,dreiundvierzig,[dʁaɪ̯ʊntˌˈfɪʁt͡sɪç],d R aɪ ʊ n t f ɪ R ts ɪ ç,d R aɪ ʊ n t v iː R ts ɪ ç,0.167,0
+noun_1005522,words,1005522,achtundvierzig,[axtʊntˌˈfɪʁt͡sɪç],a x t ʊ n t f ɪ R ts ɪ ç,a x t ʊ n t v iː R ts ɪ ç,0.167,0
+noun_1005558,words,1005558,siebenundachtzig,[ziːbn̩ʊntˌˈaxt͡sɪç],z iː b n ʊ n t a x ts ɪ ç,z iː b ə n ʊ n d a x ts ɪ ç,0.167,0
+noun_1005561,words,1005561,einundneunzig,[aɪ̯nʊntˌˈnɔʏ̯nt͡sɪç],aɪ n ʊ n t n ɔ y n ts ɪ ç,aɪ n ʊ n t n aʊ n ts ɪ ç,0.167,0
+noun_1005575,words,1005575,sechshundertsechsundfünfzig,[zɛkshʊndɐtˈzɛksʊntˌˈfʏnf͡tsɪç],z ɛ k s h ʊ n d ɐ t z ɛ k s ʊ n t f y n f ts ɪ ç,z ɛ ç s h ʊ n d ɑː t z ɛ k s ʊ ʊ n t f y n ts ɪ ç,0.167,0
+noun_1005665,words,1005665,Aufnahmeprüfung,[ˈaʊ̯fˌnaːməˌpʁyːfʊŋ],aʊ f n aː m ə p R yː f ʊ ŋ,aʊ f n ɑː m ə p R uː f ʊ ŋ,0.167,0
+noun_1005860,words,1005860,Gehaltserhöhung,[ɡəˈhalt͡sˌɛʁˌhøːʊŋ],G ə h a l ts ɛ R h øː ʊ ŋ,G ə h a l t ts ɛ R h ø ʊ ŋ,0.167,0
+noun_1006053,words,1006053,Nervensystem,[ˈnɛʁvənzʏsˌteːm],n ɛ R v ə n z y s t eː m,n ɛ R f ə n z ɪ s t eː m,0.167,0
+verb_1000265,verbs,1000265,bloggen,[ˈblɔɡən],b l ɔ G ə n,b l ɔ k ə n,0.167,0
+verb_1000301,verbs,1000301,aktualisieren,[ˌaktualiˈziːʁən],a k t u a l i z iː R ə n,a k t uː a l i z iː r ə n,0.167,0
+verb_1000436,verbs,1000436,stammen,[ˈʃtamən],ʃ t a m ə n,ʃ t a m ə,0.167,0
+verb_1001328,verbs,1001328,zustandekommen,[tsuˈʃtandəˌkɔmn̩],ts u ʃ t a n d ə k ɔ m n,ts uː ʃ t a n d ə k ɔ m ə n,0.167,0
+verb_1001430,verbs,1001430,pasteurisieren,[pasteʁiˈziːʁən],p a s t e R i z iː R ə n,p a s t ø r i z iː R ə n,0.167,0
+verb_1001889,verbs,1001889,gutheißen,[ˈɡuːtˌhaɪ̯sn̩],G uː th aɪ s n,G uː th aɪ s,0.167,0
+verb_1002065,verbs,1002065,symbolisieren,[zɪmboliˈziːʁən],z ɪ m b o l i z iː R ə n,z ɪ m b oː l iː z iː R ə n,0.167,0
+adjective_1000104,adjectives,1000104,neblig,[ˈneːblɪç],n eː b l ɪ ç,n ɪ b l ɪ ç,0.167,0
+adjective_1000909,adjectives,1000909,beseelt,[bəˈzeːlt],b ə z eː l t,b ə z ɛ l t,0.167,0
+adjective_1001417,adjectives,1001417,entzwei,[ɛntˈtsvaɪ̯],ɛ n t ts v aɪ,ɛ n ts v aɪ,0.167,0
+adjective_1001623,adjectives,1001623,selbstsüchtig,[ˈzɛlpstˌzʏçtɪç],z ɛ l p s t z y ç t ɪ ç,z ɛ l p ʃ s t ts y ç t ɪ ç,0.167,0
+adjective_1001645,adjectives,1001645,strafrechtlich,[ˈʃtʁaːfˌʁɛçtlɪç],ʃ t R aː f R ɛ ç t l ɪ ç,ʃ t R ɑː f R r ɛ ç t l ɪ ç,0.167,0
+adjective_1001743,adjectives,1001743,unverbesserlich,[ʊnfɛɐ̯ˈbɛsɐlɪç],ʊ n f ɛ ɐ b ɛ s ɐ l ɪ ç,ʊ n f ɛ R b ɛ s ɜ l ɪ ç,0.167,0
+special_1000197,special_words,1000197,nachdem,[ˈnaːxˌdeːm],n aː x d eː m,n a x d eː m,0.167,0
+special_1000418,special_words,1000418,kontinuierlich,[kɔntinuˈiːʁlɪç],k ɔ n t i n ui ː R l ɪ ç,k ɔ n t i n uː iː R l ɪ ç,0.167,0
+noun_1001068,words,1001068,Informationsbroschüre,[ɪnfɔʁmaˈt͡si̯oːnsˌbʁoʃyːʁə],ɪ n f ɔ R m a ts i oː n s b R o ʃ yː R ə,ɪ n f ɔ R m a ts j oː n s b R ʊ ʃ yː r ə,0.158,0
+noun_1002992,words,1002992,Kleinkriminellenstudie,[ˈklaɪ̯nˌkʁimiˈnɛlənˌʃtuːdi̯ə],k l aɪ n k R i m i n ɛ l ə n ʃ t uː d iə,k l aɪ n k R ɪ m ɪ n ɛ l ə n ʃ t uː d iː,0.158,0
+noun_1003273,words,1003273,Kommunikationsstärke,[kɔmuniˈkaːtsi̯oːnsˌʃtɛʁkə],k ɔ m u n i k aː ts i oː n s ʃ t ɛ R k ə,k ɔ m ʊ n i k a ts j oː n s ʃ t ɛ R k ə,0.158,0
+noun_1003305,words,1003305,Teambildungsaktivität,[ˈtiːmˌbɪldʊŋsˌaktiviˈtɛːt],t iː m b ɪ l d ʊ ŋ s a k t i v i t ɛː t,t iː m b ɪ l d ʊ ŋ s a k t iː v iː t ɛ t,0.158,0
+noun_1004044,words,1004044,Säuglingssterblichkeit,[ˈzɔʏ̯ç.lɪŋsˌʃtɛʁp.lɪçˌkaɪ̯t],z ɔ y ç l ɪ ŋ s ʃ t ɛ R p l ɪ ç k aɪ t,z ɔ k l ɪ ŋ ʃ t ɛ R p l ɪ ç k aɪ t,0.158,0
+noun_1000213,words,1000213,Alexanderplatz,[aleˈksandɐplats],a l e k s a n d ɐ p l a ts,a l ɛ k s a n d ɜ p l a ts,0.154,0
+noun_1001163,words,1001163,Streckenrekord,[ˈʃtʁɛkənʁeˌkɔʁt],ʃ t R ɛ k ə n R e k ɔ R t,ʃ t R ɛ k ə n r ɛ k ɔ R t,0.154,0
+noun_1001188,words,1001188,Fernsehprogramm,[ˈfɛʁnzeːpʁoɡʁam],f ɛ R n z eː p R o G R a m,f ɛ R n z iː p R oː G R a m,0.154,0
+noun_1001190,words,1001190,Schallplattenspieler,[ˈʃalplatn̩ʃpiːlɐ],ʃ a l p l a t n ʃ p iː l ɐ,ʃ a l p l a t ə n ʃ p iː l ɜ,0.154,0
+noun_1001456,words,1001456,Kleinstadtidyll,[ˈklaɪnʃtatʔɪˌdyl],k l aɪ n ʃ t a t ʔ ɪ d y l,k l aɪ n ʃ t a th ɪ d y l,0.154,0
+noun_1002130,words,1002130,Supermarktkasse,[ˈzuːpɐmaʁktˌkasə],z uː p ɐ m a R k t k a s ə,z uː p ɜ m a k t k a s ə,0.154,0
+noun_1002173,words,1002173,Sportfanatiker,[ˈʃpɔʁtfanaːtɪkɐ],ʃ p ɔ R t f a n aː t ɪ k ɐ,ʃ p ɔ R t f a n ɑː t ɪ k ɑː,0.154,0
+noun_1002479,words,1002479,Naturwissenschaft,[naˈtuːɐ̯vɪsn̩ʃaft],n a t uː ɐ v ɪ s n ʃ a f t,n a t uː R v ɪ s ə n ʃ a f t,0.154,0
+noun_1002585,words,1002585,Energieverbrauch,[enɛʁˈɡiːfɛɐ̯ˌbʁaʊx],e n ɛ R G iː f ɛ ɐ b R aʊ x,ɛ n ɛ R G iː f ɛ R b R aʊ x,0.154,0
+noun_1003154,words,1003154,Konfliktlösung,[ˈkɔnfliktˌløːzʊŋ],k ɔ n f l i k t l øː z ʊ ŋ,k ɔ n f l ɪ k t l yː z ʊ ŋ,0.154,0
+noun_1003722,words,1003722,Stadtbibliothek,[ˈʃtatˌbibliˌoːteːk],ʃ t a t b i b l i oː t eː k,ʃ t a t b ɪ b l iː oː t eː k,0.154,0
+noun_1003971,words,1003971,Eisenbahngeschichte,[ˈaɪ̯zn̩ˌbaːnɡəˌʃɪçtə],aɪ z n b aː n G ə ʃ ɪ ç t ə,aɪ z ə n b ɑː n G ə ʃ ɪ ç t ə,0.154,0
+noun_1004227,words,1004227,Digitalisierung,[dɪɡɪtaliˈziːrʊŋ],d ɪ G ɪ t a l i z iː r ʊ ŋ,d iː G iː t a l i z iː r ʊ ŋ,0.154,0
+noun_1005148,words,1005148,Masttierhaltung,[ˈmastˌtiːɐ̯ˌhaltʊŋ],m a s t t iː ɐ h a l t ʊ ŋ,m a s t iː R h a l t ʊ ŋ,0.154,0
+noun_1005342,words,1005342,Hauswirtschaftsraum,[ˈhaʊsvɪʁtʃaftsˌʁaʊ̯m],h aʊ s v ɪ R tʃ a f ts R aʊ m,h aʊ s v ɪ R tʃ a f t ts r aʊ m,0.154,0
+noun_1005476,words,1005476,Neunundzwanzig,[ˈnɔɪ̯nʊntˌt͡svant͡sɪç],n ɔɪ n ʊ n t ts v a n ts ɪ ç,n aʊ n ʊ n ts v a n ts ɪ ç,0.154,0
+noun_1005542,words,1005542,neunundsechzig,[nɔʏ̯nʊntˌˈzɛçt͡sɪç],n ɔ y n ʊ n t z ɛ ç ts ɪ ç,n aɪ n ʊ n t z ɛ ç ts ɪ ç,0.154,0
+noun_1005551,words,1005551,neunundsiebzig,[nɔʏ̯nʊntˌˈziːpt͡sɪç],n ɔ y n ʊ n t z iː p ts ɪ ç,n aɪ n ʊ n t z iː p ts ɪ ç,0.154,0
+noun_1005562,words,1005562,zweiundneunzig,[t͡svaɪ̯ʊntˌˈnɔʏ̯nt͡sɪç],ts v aɪ ʊ n t n ɔ y n ts ɪ ç,ts v aɪ ʊ n t n aʊ n ts ɪ ç,0.154,0
+noun_1005568,words,1005568,achtundneunzig,[axtʊntˌˈnɔʏ̯nt͡sɪç],a x t ʊ n t n ɔ y n ts ɪ ç,a x t ʊ n t n oɪ n ts ɪ ç,0.154,0
+noun_1005769,words,1005769,Eigentumswohnung,[ˈaɪ̯ɡəntuːmsˌvɔːnʊŋ],aɪ G ə n t uː m s v ɔː n ʊ ŋ,aɪ G ə n t ʊ m s v oː n ʊ ŋ,0.154,0
+verb_1000454,verbs,1000454,transportieren,[tʁanspɔʁˈtiːʁən],t R a n s p ɔ R t iː R ə n,t R a n s p R t iː r ə n,0.154,0
+verb_1001371,verbs,1001371,vernachlässigen,[fɛɐ̯ˈnaːxlɛsɪɡən],f ɛ ɐ n aː x l ɛ s ɪ G ə n,f ɛ R n ɑː x l ɛ s ɪ G ə n,0.154,0
+verb_1001460,verbs,1001460,popularisieren,[populaʁiˈziːʁən],p o p u l a R i z iː R ə n,p ɔ p u l a R i z iː r ə n,0.154,0
+verb_1001662,verbs,1001662,beeinträchtigen,[bəˈʔaɪ̯ntʁɛçtɪɡn̩],b ə ʔ aɪ n t R ɛ ç t ɪ G n,b ə aɪ n t R ɛ ç t ɪ G ə n,0.154,0
+verb_1002276,verbs,1002276,zusammenbrechen,[tsuˈzamənˌbʁɛçən],ts u z a m ə n b R ɛ ç ə n,ts uː z a m ə n b r ɛ ç ə n,0.154,0
+adjective_1000175,adjectives,1000175,abwechslungsreich,[ˈapvɛkslʊŋsˌʁaɪ̯ç],a p v ɛ k s l ʊ ŋ s R aɪ ç,a p v ɛ k s əl ʊ ŋ s r aɪ ç,0.154,0
+special_1000734,special_words,1000734,bedauerlicherweise,[bəˈdaʊ̯ɐlɪçɐˌvaɪ̯zə],b ə d aʊ ɐ l ɪ ç ɐ v aɪ z ə,b ə d aʊ ɜ l ɪ ç ɜ v aɪ z ə,0.154,0
+noun_1003150,words,1003150,Infinitivkonstruktion,[ɪnfinˈtiːfˌkɔnstʁʊkˌtsi̯oːn],ɪ n f i n t iː f k ɔ n s t R ʊ k ts i oː n,ɪ n f ɪ n ɪ t iː f k ɔ n s t R ʊ k ts j oː n,0.15,0
+noun_1005068,words,1005068,Bevölkerungsentwicklung,[bəˈvœlkəʁʊŋsˌɛntˌvɪklʊŋ],b ə v œ l k ə R ʊ ŋ s ɛ n t v ɪ k l ʊ ŋ,b ə f ɔ l k ə R ʊ ŋ z ɛ n t v ɪ k l ʊ ŋ,0.15,0
+noun_1005000,words,1005000,Übersetzungsdienst,[yːbɐˈzɛtsʊŋsˌdiːnst],yː b ɐ z ɛ ts ʊ ŋ s d iː n s t,y b ɜ z ɛ ts ʊ ŋ s d iː n s t,0.143,1
+noun_147,words,147,Thüringen,[ˈtyːʁɪŋən],t yː R ɪ ŋ ə n,t yː r ɪ ŋ ə n,0.143,0
+noun_1000357,words,1000357,Software,[ˈsɔftwɛɐ̯],s ɔ f t w ɛ ɐ,s ɔ f t w ɛ,0.143,0
+noun_1000687,words,1000687,Halsentzündung,[ˈhalsʔɛntˌtsʏndʊŋ],h a l s ʔ ɛ n t ts y n d ʊ ŋ,h a l s ɛ n ts y n d ʊ ŋ,0.143,0
+noun_1001114,words,1001114,Tischtennisverein,[ˈtɪʃtɛnɪsfɛɐ̯ˌʔaɪ̯n],t ɪ ʃ t ɛ n ɪ s f ɛ ɐ ʔ aɪ n,t ɪ ʃ t ɛ n ɪ s f ɛ r aɪ n,0.143,0
+noun_1001512,words,1001512,Auslandstätigkeit,[ˈaʊslantˌtɛːtɪçkaɪt],aʊ s l a n t t ɛː t ɪ ç k aɪ t,aʊ s l a n tʃ t eː t ɪ ç k aɪ t,0.143,0
+noun_1002616,words,1002616,Fleischproduktion,[ˈflaɪ̯ʃpʁodʊkˌtsi̯oːn],f l aɪ ʃ p R o d ʊ k ts i oː n,f l aɪ ʃ p R ɔ d ʊ k ts j oː n,0.143,0
+noun_1003216,words,1003216,Auslandsaufenthalt,[ˈaʊ̯slantsˌaʊ̯fɛntalt],aʊ s l a n ts aʊ f ɛ n t a l t,aʊ s l a n ts aʊ f ə n th a l t,0.143,0
+noun_1003374,words,1003374,Erstrebenswerte,[ɛɐ̯ˈʃtʁeːbn̩svɛʁtə],ɛ ɐ ʃ t R eː b n s v ɛ R t ə,ɛ R ʃ t R eː b ə n s v ɛ R t ə,0.143,0
+noun_1003489,words,1003489,Berufsentscheidung,[bəˈʁuːfsʔɛntˌʃaɪ̯dʊŋ],b ə R uː f s ʔ ɛ n tʃ aɪ d ʊ ŋ,b ə R uː f f s ɛ n tʃ aɪ d ʊ ŋ,0.143,0
+noun_1003545,words,1003545,Leistungsfähigkeit,[ˈlaɪ̯stʊŋsˌfɛːɪçkaɪ̯t],l aɪ s t ʊ ŋ s f ɛː ɪ ç k aɪ t,l aɪ s t ʊ ŋ s f ɛɪ ç k aɪ t,0.143,0
+noun_1004248,words,1004248,Informationsmanagement,[ɪnfɔʁmaˈtsiːoːnsˌmɛnɪdʒmənt],ɪ n f ɔ R m a ts iː oː n s m ɛ n ɪ dʒ m ə n t,ɪ n f ɔ R m a ts j oː n s m a n a dʒ m ə n t,0.143,0
+noun_1004334,words,1004334,Forschungsinstitut,[ˈfɔʁʃʊŋˌɪnstituːt],f ɔ R ʃ ʊ ŋ ɪ n s t i t uː t,f ɔ R ʃ ʊ ŋ s ɪ n s t ɪ t uː t,0.143,0
+noun_1004662,words,1004662,Phantasie,[fantaˈziː],f a n t a z iː,f a n t a z i,0.143,0
+noun_1004762,words,1004762,CD-ROM-Laufwerk,[ˌtsiːdiːˈʁɔmˌlaʊfˌvɛʁk],ts iː d iː R ɔ m l aʊ f v ɛ R k,ts eː d iː R ʊ m l aʊ f v ɛ R k,0.143,0
+noun_1004768,words,1004768,Einwohnermeldeamt,[ˈaɪ̯nˌvoːnɐˌmɛldəˌamt],aɪ n v oː n ɐ m ɛ l d ə a m t,aɪ n v oː n ɜ m ɛ l d a m t,0.143,0
+noun_1004932,words,1004932,Sympathieäußerung,[zʏmpaˈtiːˌɔʏ̯sərʊŋ],z y m p a t iː ɔ y s ə r ʊ ŋ,z y m p a t iː aʊ s ə r ʊ ŋ,0.143,0
+noun_1004955,words,1004955,Webfilter,[ˈvɛpˌfɪltɐ],v ɛ pf ɪ l t ɐ,v ɛ pf ɪ l t ɜ,0.143,0
+noun_1005054,words,1005054,Folklore,[fɔlkˈloːɐ̯],f ɔ l k l oː ɐ,f ɔ l k l oː ə,0.143,0
+noun_1005533,words,1005533,neunundfünfzig,[nɔʏ̯nʊntˌˈfʏnf͡tsɪç],n ɔ y n ʊ n t f y n f ts ɪ ç,n aʊ n ʊ n t f y n f ts ɪ ç,0.143,0
+noun_1005565,words,1005565,fünfundneunzig,[fʏnfʊntˌˈnɔʏ̯nt͡sɪç],f y n f ʊ n t n ɔ y n ts ɪ ç,f y n f ʊ n t n aɪ n ts ɪ ç,0.143,0
+noun_1005750,words,1005750,Detektei,[ˌdetɛkˈtaɪ̯],d e t ɛ k t aɪ,d ɪ t ɛ k t aɪ,0.143,0
+noun_1006274,words,1006274,Vermisstenanzeige,[fɛʁˈmɪstn̩ˌantsaɪ̯ɡə],f ɛ R m ɪ s t n a n ts aɪ G ə,f ɛ R m ɪ ʃ t ə n a n ts aɪ G ə,0.143,0
+verb_1000278,verbs,1000278,mitorganisieren,[ˈmɪtɔʁɡaniˌziːʁən],m ɪ t ɔ R G a n i z iː R ə n,m ɪ t ɔ R G a n iː z iː R ə ə n,0.143,0
+verb_1000440,verbs,1000440,perfektionieren,[pɛʁfɛkt͡si̯oˈniːʁən],p ɛ R f ɛ k ts i o n iː R ə n,p ɛ R f ɛ k ts j oː n iː R ə n,0.143,0
+verb_1001787,verbs,1001787,enthüllen,[ɛntˈhʏlən],ɛ n th y l ə n,ɛ n th ø l ə n,0.143,0
+adjective_1001185,adjectives,1001185,intraindustriell,[ˈɪntʁaɪndʊsˌtriɛl],ɪ n t R aɪ n d ʊ s t r i ɛ l,ɪ n t R aɪ ɪ n d ʊ s t r iː ɛ l,0.143,0
+adjective_1001396,adjectives,1001396,disqualifiziert,[dɪsˌkvalɪfiˈtsiːɐ̯t],d ɪ s k v a l ɪ f i ts iː ɐ t,d iː s k v a l ɪ f i ts iː R t,0.143,0
+adjective_1001763,adjectives,1001763,urkomisch,[ˈuːɐ̯ˌkoːmɪʃ],uː ɐ k oː m ɪ ʃ,uː k oː m ɪ ʃ,0.143,0
+noun_1001193,words,1001193,Unterhaltungselektronik,[ʊntɐˈhaltʊŋsʔelɛktʁoːnɪk],ʊ n t ɐ h a l t ʊ ŋ s ʔ e l ɛ k t R oː n ɪ k,ʊ n t ɜ h a l t ʊ ŋ s ɛ l ɛ k t R oː n ɪ k,0.136,0
+special_1000607,special_words,1000607,achthundertachtundachtzigste,[ˌaxthʊndɐtˈaxtʊntˌaxt͡sɪçstə],a x th ʊ n d ɐ t a x t ʊ n t a x ts ɪ ç s t ə,a x th ʊ n d ɜ t a x t ʊ n t a x t ts ɪ k s t ə,0.136,0
+noun_1000954,words,1000954,Unfallversicherung,[ˈʊnfalˌfɛɐ̯zɪçəʁʊŋ],ʊ n f a l f ɛ ɐ z ɪ ç ə R ʊ ŋ,ʊ n f a l f ɛ R z ɪ ç R ʊ ŋ,0.133,0
+noun_1001130,words,1001130,Volkstanzfreunde,[ˈfɔlksˌtant͡sfʁɔɪ̯ndə],f ɔ l k s t a n ts f R ɔɪ n d ə,f ɔ l k ʃ t a n ts f R ɔ n d ə,0.133,0
+noun_1001463,words,1001463,Gemäldeausstellung,[ɡəˈmɛːldəˌaʊsʃtɛlʊŋ],G ə m ɛː l d ə aʊ s ʃ t ɛ l ʊ ŋ,G ə m ɛ l d ə aʊ f ʃ t ɛ l ʊ ŋ,0.133,0
+noun_1001929,words,1001929,Marillenmarmelade,[maˈʁɪlənmaʁməˌlaːdə],m a R ɪ l ə n m a R m əl aː d ə,m a q ɪ l n m a R m əl aː d ə,0.133,0
+noun_1002821,words,1002821,Migrantenschicksal,[miˈɡʁantənˌʃɪkzaːl],m i G R a n t ə n ʃ ɪ k z aː l,m ɪ G R a n t ə n ʃ ɪ k z ɑː l,0.133,0
+noun_1003113,words,1003113,Aufgabenverteilung,[ˈaʊ̯fɡaːbənˌfɛɐ̯ˌtaɪ̯lʊŋ],aʊ f G aː b ə n f ɛ ɐ t aɪ l ʊ ŋ,aʊ f G ɑː b ə n f ɛ R t aɪ l ʊ ŋ,0.133,0
+noun_1003923,words,1003923,Verkaufsausstellung,[fɛɐ̯ˈkaʊ̯fsˌaʊ̯sˌʃtɛlʊŋ],f ɛ ɐ k aʊ f s aʊ s ʃ t ɛ l ʊ ŋ,f ɛ R k aʊ f s aʊ ʃ t ɛ l ʊ ŋ,0.133,0
+noun_1004028,words,1004028,Parteivorsitzender,[paʁˈtaɪ̯ˌfoːɐ̯ˌzɪ.tsən.dɐ],p a R t aɪ f oː ɐ z ɪ ts ə n d ɐ,p a R t aɪ f oː R z ɪ ts ə n d ɜ,0.133,0
+noun_1004881,words,1004881,Internetplattform,[ˈɪntɐnɛtˌplatfɔʁm],ɪ n t ɐ n ɛ t p l a t f ɔ R m,ɪ n t ə R n ɛ t p l a t f ɔ R m,0.133,0
+noun_1004887,words,1004887,Konsumverweigerer,[kɔnˈzuːmfɛɐ̯ˌvaɪɡərɐ],k ɔ n z uː m f ɛ ɐ v aɪ G ə r ɐ,k ɔ n z uː m f ɛ R v aɪ G ə r ə,0.133,0
+verb_1000771,verbs,1000771,disqualifizieren,[dɪskvalifiˈtsiːʁən],d ɪ s k v a l i f i ts iː R ə n,d iː s k v a l ɪ f i ts iː R ə n,0.133,0
+noun_1005576,words,1005576,siebenhundertsiebenundsechzig,[ziːbn̩hʊndɐtˈziːbn̩ʊntˌˈzɛçt͡sɪç],z iː b n h ʊ n d ɐ t z iː b n ʊ n t z ɛ ç ts ɪ ç,z iː b ə n h ʊ n d ɜ t z iː b ə n ʊ n t z ɛ ç ts ɪ ç,0.13,0
+adjective_1001592,adjectives,1001592,rassistisch,[ʁaˈsɪstɪʃ],R a s ɪ s t ɪ ʃ,r a s ɪ s t ɪ ʃ,0.125,1
+noun_345,words,345,Marketingabteilung,[ˈmaʁkətɪŋʔapˌtaɪ̯lʊŋ],m a R k ə t ɪ ŋ ʔ a p t aɪ l ʊ ŋ,m ɑː R k ə t ɪ ŋ a p t aɪ l ʊ ŋ,0.125,0
+noun_633,words,633,Begrüßung,[bəˈɡʁyːsʊŋ],b ə G R yː s ʊ ŋ,b ə G R y s ʊ ŋ,0.125,0
+noun_1000445,words,1000445,Qualitätskontrolle,[kvaliˈtɛːtskɔntʁɔlə],k v a l i t ɛː ts k ɔ n t R ɔ l ə,k v a l i t eː s k ɔ n t R ɔ l ə,0.125,0
+noun_1001430,words,1001430,Erlkönig,[ˈɛʁlkøːnɪç],ɛ R l k øː n ɪ ç,ɛ R l k ø n ɪ ç,0.125,0
+noun_1002210,words,1002210,Parklücke,[ˈpaʁklʏkə],p a R k l y k ə,p a k l y k ə,0.125,0
+noun_1002530,words,1002530,Geschäftsverhandlung,[ɡəˈʃɛftsˌfɛɐ̯handlʊŋ],G ə ʃ ɛ f ts f ɛ ɐ h a n d l ʊ ŋ,G ə ʃ ɛ f t ts f ɛ R h a n d l ʊ ŋ,0.125,0
+noun_1002611,words,1002611,Energieproduktion,[enɛʁˈɡiːpʁodʊkˌtsi̯oːn],e n ɛ R G iː p R o d ʊ k ts i oː n,ɛ n ɛ R G iː p R o d ʊ k ts j oː n,0.125,0
+noun_1002657,words,1002657,Transportcontainer,[tʁansˈpɔʁtˌkɔnˌteɪ̯nɐ],t R a n s p ɔ R t k ɔ n t eɪ n ɐ,t R a n s p ɔ R t k ɔ n t eː n ɜ,0.125,0
+noun_1003343,words,1003343,Automobilhersteller,[aʊ̯tomoˈbiːlˌhɛʁʃtɛlɐ],aʊ t o m o b iː l h ɛ R ʃ t ɛ l ɐ,aʊ t ɔ m o b iː l h ɛ R ʃ t ɛ l ɜ,0.125,0
+noun_1004126,words,1004126,Jobwechsel,[ˈdʒɔpˌvɛksl̩],dʒ ɔ p v ɛ k s l,dʒ ɔ p v ɛ k s ə,0.125,0
+noun_1004170,words,1004170,Schmetterling,[ˈʃmɛ.tɐ.lɪŋ],ʃ m ɛ t ɐ l ɪ ŋ,ʃ m ɛ t ɜ l ɪ ŋ,0.125,0
+noun_1004767,words,1004767,Einverdienerhaushalt,[ˈaɪ̯nfɛʁˌdiːnɐˌhaʊsˌhalt],aɪ n f ɛ R d iː n ɐ h aʊ s h a l t,aɪ n f ɛ R d iː n ɜ h aʊ s s h a l t,0.125,0
+noun_1004893,words,1004893,Marketingexperte,[ˈmaʁkɛtɪŋɛksˌpɛʁtə],m a R k ɛ t ɪ ŋ ɛ k s p ɛ R t ə,m ɑː R k ə t ɪ ŋ ɛ k s p ɛ R t ə,0.125,0
+noun_1004957,words,1004957,Wirtschaftsunternehmen,[ˈvɪʁtʃaftsˌʊntɐˌneːmən],v ɪ R tʃ a f ts ʊ n t ɐ n eː m ə n,v ɪ R tʃ ʃ a f ts ʊ n t ɜ n eː m ə n,0.125,0
+noun_1004958,words,1004958,Wortschöpfung,[ˈvɔʁtˌʃœpfʊŋ],v ɔ R tʃ œ pf ʊ ŋ,v ɔ R tʃ ə pf ʊ ŋ,0.125,0
+noun_1005420,words,1005420,Heulsuse,[ˈhɔʏlˌzuːzə],h ɔ y l z uː z ə,h ɔ l z uː z ə,0.125,0
+noun_1005582,words,1005582,fünfhundertfünfundfünfzig,[fʏnfhʊndɐtˈfʏnfʊntˌˈfʏnf͡tsɪç],f y n f h ʊ n d ɐ t f y n f ʊ n t f y n f ts ɪ ç,f y n f h ʊ n d ɜ t f y n f ʊ n f y n ts ɪ ç,0.125,0
+noun_1005823,words,1005823,Familientradition,[faˈmiːli̯ənˌtʁadɪˈt͡si̯oːn],f a m iː l iə n t R a d ɪ ts i oː n,f a m iː l iə n t R a d iː ts j oː n,0.125,0
+noun_1005866,words,1005866,Geldgeber,[ˈɡɛltˌɡeːbɐ],G ɛ l t G eː b ɐ,G ɛ l t G eː b a,0.125,0
+noun_1006165,words,1006165,Selbstverteidigung,[ˈzɛlpstfɛɐ̯ˌtaɪ̯dɪɡʊŋ],z ɛ l p s t f ɛ ɐ t aɪ d ɪ G ʊ ŋ,z ɛ l b s t f ɛ R t aɪ d ɪ G ʊ ŋ,0.125,0
+noun_1006305,words,1006305,Vorkehrung,[ˈfoːɐ̯ˌkeːʁʊŋ],f oː ɐ k eː R ʊ ŋ,f oː R k eː R ʊ ŋ,0.125,0
+verb_1001594,verbs,1001594,appellieren,[apɛˈliːʁən],a p ɛ l iː R ə n,a p ɪ l iː R ə n,0.125,0
+adjective_1000309,adjectives,1000309,ausländisch,[ˈaʊ̯sˌlɛntɪʃ],aʊ s l ɛ n t ɪ ʃ,aʊ s l ɛ n d ɪ ʃ,0.125,0
+adjective_1000831,adjectives,1000831,naturwissenschaftlich,[naˈtuːɐ̯ˌvɪsn̩ʃaftlɪç],n a t uː ɐ v ɪ s n ʃ a f t l ɪ ç,n a t uː R v ɪ s ə n ʃ a f t l ɪ ç,0.125,0
+special_138,special_words,138,achtundzwanzigste,[ˈaxtʊntˌt͡svant͡sɪçstə],a x t ʊ n t ts v a n ts ɪ ç s t ə,a x t ʊ n ts v a n ts ɪ k s t ə,0.125,0
+special_157,special_words,157,zweiundzwanzigste,[ˈt͡svaɪ̯ʊntˌt͡svant͡sɪçstə],ts v aɪ ʊ n t ts v a n ts ɪ ç s t ə,ts v aɪ ʊ n ts v a n ts ɪ k s t ə,0.125,0
+special_1000060,special_words,1000060,mitenand,[ˈmɪtəˌnant],m ɪ t ə n a n t,m ɪ t n a n t,0.125,0
+noun_1001067,words,1001067,Informatikstudent,[ɪnfɔʁˈmaːtɪkʃtuˌdɛnt],ɪ n f ɔ R m aː t ɪ k ʃ t u d ɛ n t,ɪ n f ɔ R m a t ɪ k ʃ t ʊ d ɛ n t,0.118,0
+noun_1002267,words,1002267,Dienstleistungsbereich,[ˈdiːnstlaɪstʊŋsbəˌʁaɪç],d iː n s t l aɪ s t ʊ ŋ s b ə R aɪ ç,d iː n s t l aɪ s t ʊ ŋ s b ə r aɪ ç ç,0.118,0
+noun_1002355,words,1002355,Ausbildungsmöglichkeit,[ˈaʊ̯sbɪldʊŋsˌmøːlɪçkaɪ̯t],aʊ s b ɪ l d ʊ ŋ s m øː l ɪ ç k aɪ t,aʊ s b ɪ l d ʊ ŋ s m œ k l ɪ ç k aɪ t,0.118,0
+noun_1002591,words,1002591,Spitzengeschwindigkeit,[ˈʃpɪtsn̩ɡəˌʃvɪndɪçkaɪt],ʃ p ɪ ts n G ə ʃ v ɪ n d ɪ ç k aɪ t,ʃ p ɪ ts ʊ ŋ G ə ʃ v ɪ n d ɪ ç k aɪ t,0.118,0
+noun_1003319,words,1003319,Vorstellungsgespräch,[ˈfoːɐ̯ˌʃtɛlʊŋsɡəˌʃpʁɛːç],f oː ɐ ʃ t ɛ l ʊ ŋ s G ə ʃ p R ɛː ç,f oː R ʃ t ɛ l ʊ ŋ s G ə ʃ p R ɛ ç,0.118,0
+noun_1003351,words,1003351,Beratungsgesellschaft,[bəˈʁaːtʊŋsɡəˌzɛlʃaft],b ə R aː t ʊ ŋ s G ə z ɛ l ʃ a f t,b ə r ɑː t ʊ ŋ s G ə z ɛ l ʃ a f t,0.118,0
+noun_1003854,words,1003854,Musikveranstaltung,[muˈziːkˌfɛʁ.an.ʃtal.tʊŋ],m u z iː k f ɛ R a n ʃ t a l t ʊ ŋ,m uː z ɪ k f ɛ R a n ʃ t a l t ʊ ŋ,0.118,0
+noun_1004909,words,1004909,Personengesellschaft,[pɛɐ̯ˈzoːnənɡəˌzɛlʃaft],p ɛ ɐ z oː n ə n G ə z ɛ l ʃ a f t,p ɛ R z oː n ɪ n G ə z ɛ l ʃ a f t,0.118,0
+noun_1006214,words,1006214,Telefonaufzeichnungen,[ˌteləˈfoːnˌaʊ̯fˌtsaɪ̯çnʊŋən],t e l ə f oː n aʊ f ts aɪ ç n ʊ ŋ ə n,t eː l ɪ f oː n aʊ f ts aɪ ç n ʊ ŋ ə n,0.118,0
+adjective_1001141,adjectives,1001141,arbeitserlaubnisfrei,[ˈaʁbaɪ̯tsʔɛʁˌlaʊpn̩ɪsˌfʁaɪ̯],a R b aɪ ts ʔ ɛ R l aʊ p n ɪ s f R aɪ,a R b aɪ ts ɛ l aʊ p n ɪ s f R aɪ,0.118,0
+special_110,special_words,110,fünfundzwanzigste,[ˈfʏnfʊntˌt͡svant͡sɪçstə],f y n f ʊ n t ts v a n ts ɪ ç s t ə,f y n f ʊ n ts v a n ts ɪ k s t ə,0.118,0
+special_124,special_words,124,sechsundzwanzigste,[ˈzɛksʊntˌt͡svant͡sɪçstə],z ɛ k s ʊ n t ts v a n ts ɪ ç s t ə,z ɛ k s ʊ n ts v a n ts ɪ k s t ə,0.118,0
+special_131,special_words,131,siebenundzwanzigste,[ˈziːbn̩ʊntˌt͡svant͡sɪçstə],z iː b n ʊ n t ts v a n ts ɪ ç s t ə,z iː b ə n ʊ n t ts v a n ts ɪ k s t ə,0.118,0
+special_1000605,special_words,1000605,sechshundertsechsundsechzigste,[ˌzɛkshʊndɐtˈzɛksʊntˌzɛçt͡sɪçstə],z ɛ k s h ʊ n d ɐ t z ɛ k s ʊ n t z ɛ ç ts ɪ ç s t ə,z ɛ ç k s h ʊ n d ɜ t z ɛ k s ʊ n t z ɛ ç ts ɪ k s t ə,0.115,0
+adjective_1000698,adjectives,1000698,budgetverantwortlich,[bʊˈdʒɛtˌfɛʁˌantvɔʁtlɪç],b ʊ dʒ ɛ t f ɛ R a n t v ɔ R t l ɪ ç,p ʊ dʒ ə t f ɛ R a n t v ɔ R t l ɪ ç,0.111,1
+noun_572,words,572,Französisch,[fʁanˈt͡syːzɪʃ],f R a n ts yː z ɪ ʃ,f R a n ts ø z ɪ ʃ,0.111,0
+noun_1001352,words,1001352,Verkehrsknotenpunkt,[fɛʁˈkeːɐ̯sˌknoːtənpʊŋkt],f ɛ R k eː ɐ s k n oː t ə n p ʊ ŋ k t,f ɛ R k eː R s k n oː t ə n p ʊ ŋ t,0.111,0
+noun_1001738,words,1001738,Exporthit,[ɛkˈspɔʁtˌhɪt],ɛ k s p ɔ R th ɪ t,ɛ k s p ɔ R t ɪ t,0.111,0
+noun_1001960,words,1001960,Weihnachtsvorbereitungen,[ˈvaɪnaxtsfoːɐ̯bəˌʁaɪtʊŋən],v aɪ n a x ts f oː ɐ b ə R aɪ t ʊ ŋ ə n,v aɪ n a x t ts f oː R b ə R aɪ t ʊ ŋ ə n,0.111,0
+noun_1002587,words,1002587,Lebensmitteltransport,[ˈleːbn̩smɪtl̩tʁansˌpɔʁt],l eː b n s m ɪ t l t R a n s p ɔ R t,l eː b ə n s m ɪ t əl t R a n s p ɔ R t,0.111,0
+noun_1002631,words,1002631,Weltklimakonferenz,[ˈvɛltˌkliːmaˌkɔnfəʁɛnts],v ɛ l t k l iː m a k ɔ n f ə R ɛ n ts,v ɛ l t k l iː m ɜ k ɔ n f ə r ɛ n ts,0.111,0
+noun_1002830,words,1002830,Lebensweg,[ˈleːbənsˌveːk],l eː b ə n s v eː k,l eː b ə n s v ɛ k,0.111,0
+noun_1002851,words,1002851,Verfolgung,[fɛɐ̯ˈfɔlɡʊŋ],f ɛ ɐ f ɔ l G ʊ ŋ,f ɛ R f ɔ l G ʊ ŋ,0.111,0
+noun_1002956,words,1002956,Jugendaustauschprogramm,[ˈjuːɡəntˌaʊ̯ʃtaʊ̯ʃpʁoɡram],ju ː G ə n t aʊ ʃ t aʊ ʃ p R o G r a m,ju ː G ə n t aʊ s t aʊ ʃ p R oː G r a m,0.111,0
+noun_1004568,words,1004568,Hausaufgabe,[ˈhaʊ̯sˌaʊ̯fɡaːbə],h aʊ s aʊ f G aː b ə,h aʊ s aʊ f G ɑː b ə,0.111,0
+noun_1004857,words,1004857,Cyber-Mobbing,[ˈsaɪbɐˌmɔbɪŋ],s aɪ b ɐ m ɔ b ɪ ŋ,s aɪ b ɜ m ɔ b ɪ ŋ,0.111,0
+noun_1004946,words,1004946,Vertrauenswürdigkeit,[fɛɐ̯ˈtʁaʊ̯ənsˌvʏʁdɪçkaɪ̯t],f ɛ ɐ t R aʊ ə n s v y R d ɪ ç k aɪ t,f ɛ R t R aʊ ə n s v ø R d ɪ ç k aɪ t,0.111,0
+noun_1005066,words,1005066,Demographie,[demoɡʁaˈfiː],d e m o G R a f iː,d e m o G R a f i,0.111,0
+noun_1005114,words,1005114,Herz-Kreislaufkrankheit,[ˈhɛʁt͡sˌkʁaɪ̯slaʊfˌkʁaŋkhaɪ̯t],h ɛ R ts k R aɪ s l aʊ f k R a ŋ kh aɪ t,h ɛ R ts k r aɪ s l aʊ f k r a ŋ kh aɪ t,0.111,0
+noun_1005170,words,1005170,Bewältigungsstrategie,[bəˈvɛltɪɡʊŋsˌtʁateˈɡiː],b ə v ɛ l t ɪ G ʊ ŋ s t R a t e G iː,b ə v ɛ l t ɪ G ʊ ŋ ʃ t R a t ə G iː,0.111,0
+noun_1005228,words,1005228,Leichtbau-Konstruktion,[ˈlaɪ̯çtbaʊkɔnstʁukˈtsi̯oːn],l aɪ ç t b aʊ k ɔ n s t R u k ts i oː n,l aɪ ç t b aʊ k ɔ n s t R ʊ k ts j oː n,0.111,0
+adjective_1001083,adjectives,1001083,pädagogisch,[pɛdaˈɡoːɡɪʃ],p ɛ d a G oː G ɪ ʃ,p eɪ d a G oː G ɪ ʃ,0.111,0
+adjective_1001699,adjectives,1001699,unentwegt,[ʊnˈɛntˌveːkt],ʊ n ɛ n t v eː k t,ʊ n ɛ n t v ɛ k t,0.111,0
+special_74,special_words,74,millionste,[mɪˈli̯oːnstə],m ɪ l i oː n s t ə,m ɪ l j oː n s t ə,0.111,0
+special_1000604,special_words,1000604,fünfhundertfünfundfünfzigste,[ˌfʏnfhʊndɐtˈfʏnfʊntˌfʏnf͡tsɪçstə],f y n f h ʊ n d ɐ t f y n f ʊ n t f y n f ts ɪ ç s t ə,f y n f h ʊ n d ɜ R t f y n f ʊ n t f y n f ts ɪ k s t ə,0.111,0
+noun_1000284,words,1000284,Touristeninformation,[tuˈʁɪstənɪnfɔʁmaˈtsi̯oːn],t u R ɪ s t ə n ɪ n f ɔ R m a ts i oː n,t uː R ɪ s t ə n ɪ n f ɔ R m a ts j oː n,0.105,0
+noun_1005585,words,1005585,achthundertachtundachtzig,[axthʊndɐtˈaxtʊntˌˈaxt͡sɪç],a x th ʊ n d ɐ t a x t ʊ n t a x ts ɪ ç,a x th ʊ n d ɜ t a x t ʊ n d a x ts ɪ ç,0.105,0
+noun_1003436,words,1003436,Relativsatz,[ʁelaˈtiːfˌzats],R e l a t iː f z a ts,r e l a t iː f z a ts,0.1,1
+noun_1004076,words,1004076,Westkleidung,[ˈvɛstˌklaɪ̯.dʊŋ],v ɛ s t k l aɪ d ʊ ŋ,b ɛ s t k l aɪ d ʊ ŋ,0.1,1
+noun_438,words,438,Mountainbiking,[ˈmaʊ̯ntn̩baɪ̯kɪŋ],m aʊ n t n b aɪ k ɪ ŋ,m aʊ n t iː n b aɪ k ɪ ŋ,0.1,0
+noun_578,words,578,Niederländisch,[ˈniːdɐlɛndɪʃ],n iː d ɐ l ɛ n d ɪ ʃ,n iː d ɜ l ɛ n d ɪ ʃ,0.1,0
+noun_632,words,632,Madagassisch,[madagasˈzɪʃ],m a d a G a s z ɪ ʃ,m a d a G a s ɪ ʃ,0.1,0
+noun_773,words,773,Oktoberfest,[ɔkˈtoːbɐˌfɛst],ɔ k t oː b ɐ f ɛ s t,ɔ k t oː b ɜ f ɛ s t,0.1,0
+noun_1000658,words,1000658,Volkssport,[ˈfɔlksʃpɔʁt],f ɔ l k s ʃ p ɔ R t,f ɔ l k s p ɔ R t,0.1,0
+noun_1003156,words,1003156,Konzentrationsleistung,[ˌkɔntsɛnˈtʁaːtsi̯oːnsˌlaɪ̯stʊŋ],k ɔ n ts ɛ n t R aː ts i oː n s l aɪ s t ʊ ŋ,k ɔ n ts ɛ n t R a ts j oː n s l aɪ s t ʊ ŋ,0.1,0
+noun_1004298,words,1004298,Teammitglied,[ˈtiːmˌmɪt.ɡliːt],t iː m m ɪ t G l iː t,t iː m ɪ t G l iː t,0.1,0
+noun_1005418,words,1005418,Light-Version,[ˈlaɪ̯tˌvɛʁzi̯oːn],l aɪ t v ɛ R z i oː n,l aɪ t v ɛ R z j oː n,0.1,0
+noun_1005577,words,1005577,achthundertachtundsiebzig,[axthʊndɐtˈaxtʊntˌˈziːpt͡sɪç],a x th ʊ n d ɐ t a x t ʊ n t z iː p ts ɪ ç,a x th ʊ n d ɜ t a x t ʊ n z iː p ts ɪ ç,0.1,0
+verb_1000847,verbs,1000847,umgestalten,[ˈʊmɡəˌʃtaltn̩],ʊ m G ə ʃ t a l t n,ʊ m G ə ʃ t a l t,0.1,0
+adjective_1000435,adjectives,1000435,unromantisch,[ˈʊnʁoˌmantɪʃ],ʊ n R o m a n t ɪ ʃ,ʊ n r o m a n t ɪ ʃ,0.1,0
+adjective_1000975,adjectives,1000975,offensichtlich,[ˌɔf.n̩ˈzɪç.tlɪç],ɔ f n z ɪ ç t l ɪ ç,ɔ f ə n z ɪ ç t l ɪ ç,0.1,0
+noun_588,words,588,Bauhaus-Museum,[ˈbaʊ̯haʊ̯smuzeːʊm],b aʊ h aʊ s m u z eː ʊ m,b aʊ h aʊ s m ʊ z eː ʊ m,0.091,0
+noun_1002000,words,1002000,Hotelbetrieb,[hoˈtɛlbəˌtʁiːp],h o t ɛ l b ə t R iː p,h oː t ɛ l b ə t R iː p,0.091,0
+noun_1002675,words,1002675,Nordseeküste,[ˈnɔʁtˌzeːˌkʏstə],n ɔ R t z eː k y s t ə,n ɔ R t z iː k y s t ə,0.091,0
+noun_1003705,words,1003705,Preisvergleich,[ˈpʁaɪ̯sˌfɛɐ̯ɡlaɪ̯ç],p R aɪ s f ɛ ɐ G l aɪ ç,p R aɪ s f ɛ R G l aɪ ç,0.091,0
+noun_1004237,words,1004237,Geschäftsmodell,[ɡəˈʃɛftsˌmoːdɛl],G ə ʃ ɛ f ts m oː d ɛ l,G ə ʃ ɛ f ts m ʊ d ɛ l,0.091,0
+noun_1004282,words,1004282,Putzgewohnheit,[ˈpʊtsɡəˌvɔnhaɪt],p ʊ ts G ə v ɔ n h aɪ t,p ʊ ts G ə v oː n h aɪ t,0.091,0
+noun_1005515,words,1005515,einundvierzig,[aɪ̯nʊntˌˈfɪʁt͡sɪç],aɪ n ʊ n t f ɪ R ts ɪ ç,aɪ n ʊ n t f iː R ts ɪ ç,0.091,0
+noun_1005570,words,1005570,einhunderteins,[aɪ̯nhʊndɐtˈaɪ̯ns],aɪ n h ʊ n d ɐ t aɪ n s,aɪ n h ʊ n d ɜ t aɪ n s,0.091,0
+noun_1006085,words,1006085,Preisverleihung,[ˈpʁaɪ̯sfɛɐ̯ˌlaɪ̯ʊŋ],p R aɪ s f ɛ ɐ l aɪ ʊ ŋ,p R aɪ s f ɛ R l aɪ ʊ ŋ,0.091,0
+noun_1006163,words,1006163,Selbstachtung,[ˈzɛlpstˌaxtʊŋ],z ɛ l p s t a x t ʊ ŋ,z ɛ l p ʃ t a x t ʊ ŋ,0.091,0
+noun_1006268,words,1006268,Vergrößerung,[fɛʁˈɡʁøːsəʁʊŋ],f ɛ R G R øː s ə R ʊ ŋ,f ɛ R G R ø s ə R ʊ ŋ,0.091,0
+verb_1001057,verbs,1001057,distanzieren,[dɪstanˈtsiːrən],d ɪ s t a n ts iː r ə n,d ɪ s t a n ts iː R ə n,0.091,0
+adjective_1000973,adjectives,1000973,mittelalterlich,[ˈmɪ.təl.ˌal.tɐ.lɪç],m ɪ t əl a l t ɐ l ɪ ç,m ɪ t əl a l t ɜ l ɪ ç,0.091,0
+adjective_1001688,adjectives,1001688,unbeschreiblich,[ʊnbəˈʃʁaɪ̯blɪç],ʊ n b ə ʃ R aɪ b l ɪ ç,ʊ n b ə ʃ R aɪ p l ɪ ç,0.091,0
+adjective_1001808,adjectives,1001808,wortwörtlich,[ˈvɔʁtˌvœʁtlɪç],v ɔ R t v œ R t l ɪ ç,v ɔ R t v ø R t l ɪ ç,0.091,0
+noun_1005574,words,1005574,fünfhundertfünfundvierzig,[fʏnfhʊndɐtˈfʏnfʊntˌˈfɪʁt͡sɪç],f y n f h ʊ n d ɐ t f y n f ʊ n t f ɪ R ts ɪ ç,f y n f h ʊ n d ɜ t f y n f ʊ n t v ɪ R ts ɪ ç,0.087,0
+noun_1001799,words,1001799,Szenemagazin,[ˌszeːnəmaɡaˈtsiːn],s z eː n ə m a G a ts iː n,z eː n ə m a G a ts iː n,0.083,1
+noun_672,words,672,Einfamilienhaus,[ˈaɪ̯nfamiːli̯ənhaʊ̯s],aɪ n f a m iː l iə n h aʊ s,aɪ n f a m iː l ə n h aʊ s,0.083,0
+noun_1001570,words,1001570,Polizeisprecher,[poliˈt͡saɪ̯ˌʃpʁɛçɐ],p o l i ts aɪ ʃ p R ɛ ç ɐ,p o l i ts aɪ ʃ p R ɛ ç ɜ,0.083,0
+noun_1002508,words,1002508,Aufmerksamkeit,[ˈaʊfˌmɛʁkzaːmkaɪt],aʊ f m ɛ R k z aː m k aɪ t,aʊ f m ɛ R k z a m k aɪ t,0.083,0
+noun_1003050,words,1003050,Eidgenossenschaft,[ˈaɪ̯tɡəˌnɔsn̩ʃaft],aɪ t G ə n ɔ s n ʃ a f t,aɪ t G ə n ɔ s ə n ʃ a f t,0.083,0
+noun_1003439,words,1003439,Sachbeschädigung,[ˈzaxbəˌʃɛːdɪɡʊŋ],z a x b ə ʃ ɛː d ɪ G ʊ ŋ,z a x b ə ʃ ɛ d ɪ G ʊ ŋ,0.083,0
+noun_1003892,words,1003892,Spazierengehen,[ʃpaˈtsiː.ʁənˌɡeː.ən],ʃ p a ts iː R ə n G eː ə n,ʃ p a ts iː r ə n G eː ə n,0.083,0
+noun_1004172,words,1004172,Silvesternacht,[zɪlˈvɛs.tɐˌnaxt],z ɪ l v ɛ s t ɐ n a x t,z ɪ l v ɛ s t ɜ n a x t,0.083,0
+noun_1004261,words,1004261,Lungenkrankheit,[ˈlʊŋənˌkʁaŋkhaɪt],l ʊ ŋ ə n k R a ŋ kh aɪ t,l ʊ ŋ ə n k r a ŋ kh aɪ t,0.083,0
+noun_1004995,words,1004995,Forstwirtschaft,[ˈfɔʁstˌvɪʁtʃaft],f ɔ R s t v ɪ R tʃ a f t,f ɔ R s t v ø R tʃ a f t,0.083,0
+noun_1005298,words,1005298,Atomüllbildung,[aˈtoːmˌʏlˌbɪldʊŋ],a t oː m y l b ɪ l d ʊ ŋ,a t oː m y l b ɪ l d ʊ ŋ n,0.083,0
+noun_1005507,words,1005507,zweiunddreißig,[t͡svaɪ̯ʊntˌˈdʁaɪ̯sɪç],ts v aɪ ʊ n t d R aɪ s ɪ ç,ts v aɪ ʊ n d R aɪ s ɪ ç,0.083,0
+noun_1005516,words,1005516,zweiundvierzig,[t͡svaɪ̯ʊntˌˈfɪʁt͡sɪç],ts v aɪ ʊ n t f ɪ R ts ɪ ç,ts v aɪ ʊ n t v ɪ R ts ɪ ç,0.083,0
+noun_1005537,words,1005537,vierundsechzig,[fiːɐ̯ʊntˌˈzɛçt͡sɪç],f iː ɐ ʊ n t z ɛ ç ts ɪ ç,f iː R ʊ n t z ɛ ç ts ɪ ç,0.083,0
+noun_1005541,words,1005541,achtundsechzig,[axtʊntˌˈzɛçt͡sɪç],a x t ʊ n t z ɛ ç ts ɪ ç,a x t ʊ n z ɛ ç ts ɪ ç,0.083,0
+noun_1005546,words,1005546,vierundsiebzig,[fiːɐ̯ʊntˌˈziːpt͡sɪç],f iː ɐ ʊ n t z iː p ts ɪ ç,f iː R ʊ n t z iː p ts ɪ ç,0.083,0
+noun_1005550,words,1005550,achtundsiebzig,[axtʊntˌˈziːpt͡sɪç],a x t ʊ n t z iː p ts ɪ ç,a x t ʊ n z iː p ts ɪ ç,0.083,0
+noun_1005556,words,1005556,fünfundachtzig,[fʏnfʊntˌˈaxt͡sɪç],f y n f ʊ n t a x ts ɪ ç,f y n f ʊ n d a x ts ɪ ç,0.083,0
+noun_1005557,words,1005557,sechsundachtzig,[zɛksʊntˌˈaxt͡sɪç],z ɛ k s ʊ n t a x ts ɪ ç,z ɛ k s ʊ n d a x ts ɪ ç,0.083,0
+noun_1006336,words,1006336,Zeitungsartikel,[ˈtsaɪ̯tʊŋsˌaʁtɪkl̩],ts aɪ t ʊ ŋ s a R t ɪ k l,ts aɪ t ʊ ŋ s a R t ɪ k əl,0.083,0
+verb_1000463,verbs,1000463,zusammenkommen,[tsuˈzamənˌkɔmən],ts u z a m ə n k ɔ m ə n,ts ʊ z a m ə n k ɔ m ə n,0.083,0
+verb_1001434,verbs,1001434,manifestieren,[maˈnɪfɛstiːʁən],m a n ɪ f ɛ s t iː R ə n,m a n i f ɛ s t iː R ə n,0.083,0
+verb_1002245,verbs,1002245,wiedergutmachen,[ˈviːdɐˌɡuːtˌmaxən],v iː d ɐ G uː t m a x ə n,v iː d ɜ G uː t m a x ə n,0.083,0
+adjective_1000797,adjectives,1000797,zuversichtlich,[ˈtsuː.fɛɐ̯ˌzɪçt.lɪç],ts uː f ɛ ɐ z ɪ ç t l ɪ ç,ts uː f ɛ R z ɪ ç t l ɪ ç,0.083,0
+adjective_1000896,adjectives,1000896,unverbindlich,[ʊn.fɛɐ̯ˈbɪnt.lɪç],ʊ n f ɛ ɐ b ɪ n t l ɪ ç,ʊ n f ɛ R b ɪ n t l ɪ ç,0.083,0
+adjective_1000921,adjectives,1000921,gegenständlich,[ˈɡeː.ɡn̩ˌʃtɛnt.lɪç],G eː G n ʃ t ɛ n t l ɪ ç,G eː G ə n ʃ t ɛ n t l ɪ ç,0.083,0
+adjective_1000931,adjectives,1000931,kunsthistorisch,[ˈkʊnst.hɪˌstoː.ʁɪʃ],k ʊ n s th ɪ s t oː R ɪ ʃ,k ʊ n s th ɪ s t oː r ɪ ʃ,0.083,0
+adjective_1001741,adjectives,1001741,ununterbrochen,[ʊnˈʊntɐˌbʁɔxən],ʊ n ʊ n t ɐ b R ɔ x ə n,ʊ n ʊ n t ɜ b R ɔ x ə n,0.083,0
+noun_1000009,words,1000009,Industriestadt,[ɪndʊsˈtʁiːəˌʃtat],ɪ n d ʊ s t R iː ə ʃ t a t,ɪ n d ʊ s t R iː ʃ t a t,0.077,0
+noun_1002487,words,1002487,Marketingbereich,[ˈmaʁkətɪŋbəˌʁaɪ̯ç],m a R k ə t ɪ ŋ b ə R aɪ ç,m a R k ə t ɪ ŋ b ə r aɪ ç,0.077,0
+noun_1002584,words,1002584,Schadstoffbelastung,[ˈʃaːtʃtɔfbəˌlastʊŋ],ʃ aː tʃ t ɔ f b əl a s t ʊ ŋ,ʃ a tʃ t ɔ f b əl a s t ʊ ŋ,0.077,0
+noun_1003662,words,1003662,Hilfsbereitschaft,[ˈhɪlfsbəˌʁaɪ̯tʃaft],h ɪ l f s b ə R aɪ tʃ a f t,h ɪ l f s b ə r aɪ tʃ a f t,0.077,0
+noun_1005396,words,1005396,Absturzbauwerk,[ˈapʃtʊʁtsˌbaʊ̯vɛʁk],a p ʃ t ʊ R ts b aʊ v ɛ R k,a p ʃ t ʊ ts b aʊ v ɛ R k,0.077,0
+noun_1005510,words,1005510,fünfunddreißig,[fʏnfʊntˌˈdʁaɪ̯sɪç],f y n f ʊ n t d R aɪ s ɪ ç,f y n f ʊ n d R aɪ s ɪ ç,0.077,0
+noun_1005511,words,1005511,sechsunddreißig,[zɛksʊntˌˈdʁaɪ̯sɪç],z ɛ k s ʊ n t d R aɪ s ɪ ç,z ɛ k s ʊ n d R aɪ s ɪ ç,0.077,0
+noun_1005512,words,1005512,siebenunddreißig,[ziːbn̩ʊntˌˈdʁaɪ̯sɪç],z iː b n ʊ n t d R aɪ s ɪ ç,z iː b ə n ʊ n t d R aɪ s ɪ ç,0.077,0
+noun_1005519,words,1005519,fünfundvierzig,[fʏnfʊntˌˈfɪʁt͡sɪç],f y n f ʊ n t f ɪ R ts ɪ ç,f y n f ʊ n t v ɪ R ts ɪ ç,0.077,0
+noun_1005528,words,1005528,vierundfünfzig,[fiːɐ̯ʊntˌˈfʏnf͡tsɪç],f iː ɐ ʊ n t f y n f ts ɪ ç,f iː R ʊ n t f y n f ts ɪ ç,0.077,0
+noun_1005547,words,1005547,fünfundsiebzig,[fʏnfʊntˌˈziːpt͡sɪç],f y n f ʊ n t z iː p ts ɪ ç,f y n f ʊ n z iː p ts ɪ ç,0.077,0
+noun_1006186,words,1006186,Staatsanwaltschaft,[ˈʃtaːtsˌanvaltʃaft],ʃ t aː ts a n v a l tʃ a f t,ʃ t ɑː ts a n v a l tʃ a f t,0.077,0
+verb_1000784,verbs,1000784,berücksichtigen,[bəˈʁʏkzɪçtɪɡən],b ə R y k z ɪ ç t ɪ G ə n,b ə r y k z ɪ ç t ɪ G ə n,0.077,0
+verb_1001714,verbs,1001714,bewerkstelligen,[bəˈvɛʁkˌʃtɛlɪɡn̩],b ə v ɛ R k ʃ t ɛ l ɪ G n,b ə v ɛ R k ʃ t ɛ l ɪ G ə n,0.077,0
+verb_1001902,verbs,1001902,hereinspazieren,[hɛˈʁaɪ̯nˌʃpaˈtsiːʁən],h ɛ R aɪ n ʃ p a ts iː R ə n,h ɛ R aɪ n ʃ p a ts iː R n,0.077,0
+verb_1002282,verbs,1002282,zusammentreffen,[tsuˈzamənˌtʁɛfən],ts u z a m ə n t R ɛ f ə n,ts uː z a m ə n t R ɛ f ə n,0.077,0
+adjective_1000610,adjectives,1000610,unverständlich,[ʊnfɛɐ̯ˈʃtɛntlɪç],ʊ n f ɛ ɐ ʃ t ɛ n t l ɪ ç,ʊ n f ɛ ʃ t ɛ n t l ɪ ç,0.077,0
+noun_1000363,words,1000363,Aktiengesellschaft,[ˈakti̯ənɡəzɛlʃaft],a k t iə n G ə z ɛ l ʃ a f t,a k t ɪ n G ə z ɛ l ʃ a f t,0.071,0
+noun_1000997,words,1000997,Familiengeschichte,[faˈmiːliənɡəˌʃɪçtə],f a m iː l iə n G ə ʃ ɪ ç t ə,f a m iː l ə n G ə ʃ ɪ ç t ə,0.071,0
+noun_1002331,words,1002331,Arbeitsgemeinschaft,[ˈaʁbaɪ̯tsɡəˌmaɪ̯nʃaft],a R b aɪ ts G ə m aɪ n ʃ a f t,a R b aɪ t ts G ə m aɪ n ʃ a f t,0.071,0
+noun_1002481,words,1002481,Berufsausbildung,[bəˈʁuːfsˌaʊ̯sˌbɪldʊŋ],b ə R uː f s aʊ s b ɪ l d ʊ ŋ,b ə r uː f s aʊ s b ɪ l d ʊ ŋ,0.071,0
+noun_1004163,words,1004163,Sauerstoffverbrauch,[ˈzaʊ̯.ɐ.ʃtɔfˌfɛʁ.bʁaʊ̯x],z aʊ ɐ ʃ t ɔ f f ɛ R b R aʊ x,z aʊ ɜ ʃ t ɔ f f ɛ R b R aʊ x,0.071,0
+noun_1005144,words,1005144,Aufklärungsarbeit,[ˈaʊfˌklɛːʁʊŋsˌaʁbaɪ̯t],aʊ f k l ɛː R ʊ ŋ s a R b aɪ t,aʊ f k l eː R ʊ ŋ s a R b aɪ t,0.071,0
+noun_1005529,words,1005529,fünfundfünfzig,[fʏnfʊntˌˈfʏnf͡tsɪç],f y n f ʊ n t f y n f ts ɪ ç,f y n f ʊ n t f ɪ n f ts ɪ ç,0.071,0
+verb_1001477,verbs,1001477,personalisieren,[pɛʁzonaliˈziːʁən],p ɛ R z o n a l i z iː R ə n,p ɛ R z oː n a l i z iː R ə n,0.071,0
+adjective_1000412,adjectives,1000412,verständnisvoll,[fɛɐ̯ˈʃtɛntnɪsfɔl],f ɛ ɐ ʃ t ɛ n t n ɪ s f ɔ l,f ɛ R ʃ t ɛ n t n ɪ s f ɔ l,0.071,0
+special_1000794,special_words,1000794,unglücklicherweise,[ˈʊnˌɡlʏklɪçɐˌvaɪ̯zə],ʊ n G l y k l ɪ ç ɐ v aɪ z ə,ʊ n G l y k l ɪ ç ɜ v aɪ z ə,0.071,0
+noun_1001542,words,1001542,Wirtschaftswissenschaft,[ˈvɪʁtʃaftsˌvɪsn̩ʃaft],v ɪ R tʃ a f ts v ɪ s n ʃ a f t,v ɪ R tʃ a f ts v ɪ s ə n ʃ a f t,0.067,0
+noun_1003016,words,1003016,Selbstbewusstsein,[ˈzɛlpstbəˌvuːstzaɪ̯n],z ɛ l p s t b ə v uː s t z aɪ n,z ɛ l p s t b ə v ʊ s t z aɪ n,0.067,0
+noun_1003397,words,1003397,Haushaltstätigkeit,[ˈhaʊ̯shalt͡sˌtɛːtɪçkaɪ̯t],h aʊ s h a l ts t ɛː t ɪ ç k aɪ t,h aʊ s h a l ts t eː t ɪ ç k aɪ t,0.067,0
+noun_1003423,words,1003423,Leistungsbereitschaft,[ˈlaɪ̯stʊŋsbəˌʁaɪ̯tʃaft],l aɪ s t ʊ ŋ s b ə R aɪ tʃ a f t,l aɪ s t ʊ ŋ s b ə r aɪ tʃ a f t,0.067,0
+noun_1003447,words,1003447,Spendenbereitschaft,[ˈʃpɛndənbəˌʁaɪ̯tʃaft],ʃ p ɛ n d ə n b ə R aɪ tʃ a f t,ʃ p ɛ n d ə n b ə r aɪ tʃ a f t,0.067,0
+noun_1005145,words,1005145,Pestizidbelastung,[pɛstɪˈtsiːtbəˌlastʊŋ],p ɛ s t ɪ ts iː t b əl a s t ʊ ŋ,p ɛ s t iː ts iː t b əl a s t ʊ ŋ,0.067,0
+adjective_1000022,adjectives,1000022,einundzwanzigste,[ˈaɪ̯nʊntˌt͡svant͡sɪçstə],aɪ n ʊ n t ts v a n ts ɪ ç s t ə,aɪ n ʊ n t ts v a n ts ɪ k s t ə,0.067,0
+adjective_1000999,adjectives,1000999,gesundheitsfördernd,[ɡə.ˈzʊnt.haɪ̯ts.ˌfœʁ.dɐnt],G ə z ʊ n th aɪ ts f œ R d ɐ n t,G ə z ʊ n th aɪ ts f œ R d ɑː n t,0.067,0
+special_156,special_words,156,einundzwanzigste,[ˈaɪ̯nʊntˌt͡svant͡sɪçstə],aɪ n ʊ n t ts v a n ts ɪ ç s t ə,aɪ n ʊ n t ts v a n ts ɪ k s t ə,0.067,0
+noun_1001217,words,1001217,Landeskundekasten,[ˈlandəskʊndəˌkastn̩],l a n d ə s k ʊ n d ə k a s t n,l a n d ə s k ʊ n d ə k a s t ə n,0.062,0
+noun_1001251,words,1001251,Systemgastronomie,[zʏsˈteːmɡastʁonoˌmiː],z y s t eː m G a s t R o n o m iː,z y s t ɛ m G a s t R o n o m iː,0.062,0
+noun_1002655,words,1002655,Windgeschwindigkeit,[ˈvɪntɡəˌʃvɪndɪçkaɪt],v ɪ n t G ə ʃ v ɪ n d ɪ ç k aɪ t,v ɪ n G ə ʃ v ɪ n d ɪ ç k aɪ t,0.062,0
+noun_1004873,words,1004873,Finanzierungshilfe,[finanˈtsiːʁʊŋsˌhɪlfə],f i n a n ts iː R ʊ ŋ s h ɪ l f ə,f ɪ n a n ts iː R ʊ ŋ s h ɪ l f ə,0.062,0
+noun_1004966,words,1004966,Wegwerfgesellschaft,[ˈvɛkˌvɛʁfɡəˌzɛlʃaft],v ɛ k v ɛ R f G ə z ɛ l ʃ a f t,v ɛ k v ɛ R p G ə z ɛ l ʃ a f t,0.062,0
+noun_1006033,words,1006033,Ministerpräsident,[mɪˈnɪstɐ̯pʁɛziˌdɛnt],m ɪ n ɪ s t ɐ p R ɛ z i d ɛ n t,m ɪ n ɪ s t ɜ p R ɛ z i d ɛ n t,0.062,0
+special_106,special_words,106,dreiundzwanzigste,[ˈdʁaɪ̯ʊntˌt͡svant͡sɪçstə],d R aɪ ʊ n t ts v a n ts ɪ ç s t ə,d R aɪ ʊ n t ts v a n ts ɪ k s t ə,0.062,0
+noun_1003894,words,1003894,Sportveranstaltung,[ˈʃpɔrtfɛʁˌan.ʃtal.tʊŋ],ʃ p ɔ r t f ɛ R a n ʃ t a l t ʊ ŋ,ʃ p ɔ R t f ɛ R a n ʃ t a l t ʊ ŋ,0.059,0
+noun_1004868,words,1004868,Exportorientierung,[ɛksˈpɔʁtɔʁiɛnˈtiːʁʊŋ],ɛ k s p ɔ R t ɔ R i ɛ n t iː R ʊ ŋ,ɛ k s p ɔ R t ɔ R j ɛ n t iː R ʊ ŋ,0.059,0
+noun_1005070,words,1005070,Informationsquelle,[ɪnfɔʁmaˈtsi̯oːnsˌkvɛlə],ɪ n f ɔ R m a ts i oː n s k v ɛ l ə,ɪ n f ɔ R m a ts j oː n s k v ɛ l ə,0.059,0
+noun_1005139,words,1005139,Wohlstandsgesellschaft,[ˈvɔːlʃtantsɡəˌzɛlʃaft],v ɔː l ʃ t a n ts G ə z ɛ l ʃ a f t,v oː l ʃ t a n ts G ə z ɛ l ʃ a f t,0.059,0
+special_1000111,special_words,1000111,selbstverständlich,[ˈzɛlpstfɛɐ̯ˌʃtɛntlɪç],z ɛ l p s t f ɛ ɐ ʃ t ɛ n t l ɪ ç,z ɛ l p s t f ɛ R ʃ t ɛ n t l ɪ ç,0.059,0
+noun_1001366,words,1001366,Volksmusiksendungen,[ˈfɔlksmuziːkˌzɛndʊŋən],f ɔ l k s m u z iː k z ɛ n d ʊ ŋ ə n,f ɔ l k s m ʊ z iː k z ɛ n d ʊ ŋ ə n,0.056,0
+noun_1004956,words,1004956,Weltuntergangsstimmung,[ˈvɛltˌʊntɐɡaŋsˌʃtɪmʊŋ],v ɛ l t ʊ n t ɐ G a ŋ s ʃ t ɪ m ʊ ŋ,v ɛ l t ʊ n t ɜ G a ŋ s ʃ t ɪ m ʊ ŋ,0.056,0
+noun_1005008,words,1005008,Beschäftigungsprogramm,[bəˈʃɛftɪɡʊŋsˌpʁoɡʁam],b ə ʃ ɛ f t ɪ G ʊ ŋ s p R o G R a m,b ə ʃ ɛ f t ɪ G ʊ ŋ s p R oː G R a m,0.056,0
+noun_1002051,words,1002051,Fußballweltmeisterschaft,[ˈfuːsbalˌvɛltˌmaɪstɐʃaft],f uː s b a l v ɛ l t m aɪ s t ɐ ʃ a f t,f uː s b a l v ɛ l t m aɪ s t ɜ ʃ a f t,0.053,0
+noun_1001909,words,1001909,Flüssigkristallbildschirm,[ˈflʏsɪçkʁɪsˌtalˌbɪltʃɪʁm],f l y s ɪ ç k R ɪ s t a l b ɪ l tʃ ɪ R m,f l y s ɪ ç k R ɪ s t a l b ɪ l tʃ ɪ R m ə,0.05,0
+noun_1003097,words,1003097,Selbstverständlichkeit,[ˈzɛlpstfɛɐ̯ˌʃtɛntlɪçkaɪ̯t],z ɛ l p s t f ɛ ɐ ʃ t ɛ n t l ɪ ç k aɪ t,z ɛ l p s t f ɛ R ʃ t ɛ n t l ɪ ç k aɪ t,0.05,0
+noun_1003239,words,1003239,Entwicklungsperspektive,[ɛntˈvɪklʊŋspɛʁspɛkˌtiːvə],ɛ n t v ɪ k l ʊ ŋ s p ɛ R s p ɛ k t iː v ə,ɛ n t v ɪ k l ʊ ŋ s p ɛ R s ɛ k t iː v ə,0.048,0
+noun_1005204,words,1005204,Energieversorgungssystem,[ɛnɛʁˈɡiːfɛʁˌzɔʁɡʊŋsˌsʏsteːm],ɛ n ɛ R G iː f ɛ R z ɔ R G ʊ ŋ s s y s t eː m,ɛ n ɛ R G iː f ɛ R z ɔ R G ʊ ŋ s z y s t eː m,0.045,0
+noun_1005583,words,1005583,sechshundertsechsundsechzig,[zɛkshʊndɐtˈzɛksʊntˌˈzɛçt͡sɪç],z ɛ k s h ʊ n d ɐ t z ɛ k s ʊ n t z ɛ ç ts ɪ ç,z ɛ k s h ʊ n d ɜ t z ɛ k s ʊ n t z ɛ ç ts ɪ ç,0.043,0
+noun_209,words,209,Diphthong,[dɪfˈtɔŋ],d ɪ f t ɔ ŋ,d ɪ f t ɔ ŋ,0.0,0
+noun_267,words,267,Hobby,[ˈhɔbi],h ɔ b i,h ɔ b i,0.0,0
+noun_365,words,365,Fanta,[ˈfanta],f a n t a,f a n t a,0.0,0
+noun_390,words,390,Coffee Bean,[ˈkɔfi biːn],k ɔ f i b iː n,k ɔ f i b iː n,0.0,0
+noun_452,words,452,Flüchtling,[ˈflʏçtlɪŋ],f l y ç t l ɪ ŋ,f l y ç t l ɪ ŋ,0.0,0
+noun_535,words,535,Venedig,[ˈveːnədɪç],v eː n ə d ɪ ç,v eː n ə d ɪ ç,0.0,0
+noun_576,words,576,Luxemburgisch,[ˈlʊksəmbʊʁɡɪʃ],l ʊ k s ə m b ʊ R G ɪ ʃ,l ʊ k s ə m b ʊ R G ɪ ʃ,0.0,0
+noun_713,words,713,Stehlampe,[ˈʃteːlampə],ʃ t eː l a m p ə,ʃ t eː l a m p ə,0.0,0
+noun_1000020,words,1000020,Shopping,[ˈʃɔpɪŋ],ʃ ɔ p ɪ ŋ,ʃ ɔ p ɪ ŋ,0.0,0
+noun_1000103,words,1000103,Service,[ˈzɛʁvɪs],z ɛ R v ɪ s,z ɛ R v ɪ s,0.0,0
+noun_1000139,words,1000139,Fliege,[ˈfliːɡə],f l iː G ə,f l iː G ə,0.0,0
+noun_1000199,words,1000199,Team,[tiːm],t iː m,t iː m,0.0,0
+noun_1000536,words,1000536,Ei,[aɪ̯],aɪ,aɪ,0.0,0
+noun_1000579,words,1000579,Schal,[ʃaːl],ʃ aː l,ʃ aː l,0.0,0
+noun_1000790,words,1000790,Püree,[pyˈʁeː],p y R eː,p y R eː,0.0,0
+noun_1000874,words,1000874,Kuh,[kuː],k uː,k uː,0.0,0
+noun_1001042,words,1001042,Stopp,[ʃtɔp],ʃ t ɔ p,ʃ t ɔ p,0.0,0
+noun_1001238,words,1001238,Speed,[spiːt],s p iː t,s p iː t,0.0,0
+noun_1001321,words,1001321,Web,[vɛp],v ɛ p,v ɛ p,0.0,0
+noun_1001331,words,1001331,Luftverschmutzung,[ˈlʊftfɛʁˌʃmʊtsʊŋ],l ʊ f t f ɛ R ʃ m ʊ ts ʊ ŋ,l ʊ f t f ɛ R ʃ m ʊ ts ʊ ŋ,0.0,0
+noun_1001484,words,1001484,Ausbildungszeit,[ˈaʊsbɪldʊŋsˌtsaɪt],aʊ s b ɪ l d ʊ ŋ s ts aɪ t,aʊ s b ɪ l d ʊ ŋ s ts aɪ t,0.0,0
+noun_1001978,words,1001978,Streichholzkästchen,[ˈʃtʁaɪçhɔltsˌkɛstçən],ʃ t R aɪ ç h ɔ l ts k ɛ s t ç ə n,ʃ t R aɪ ç h ɔ l ts k ɛ s t ç ə n,0.0,0
+noun_1001987,words,1001987,Küchenteam,[ˈkʏçənˌtiːm],k y ç ə n t iː m,k y ç ə n t iː m,0.0,0
+noun_1002060,words,1002060,Auslandsbrief,[ˈaʊ̯slantsˌbʁiːf],aʊ s l a n ts b R iː f,aʊ s l a n ts b R iː f,0.0,0
+noun_1002191,words,1002191,Held,[hɛlt],h ɛ l t,h ɛ l t,0.0,0
+noun_1002273,words,1002273,Popkonzert,[ˈpɔpkɔnˌtsɛʁt],p ɔ p k ɔ n ts ɛ R t,p ɔ p k ɔ n ts ɛ R t,0.0,0
+noun_1002329,words,1002329,Ordnungsdienst,[ˈɔʁdnʊŋsˌdiːnst],ɔ R d n ʊ ŋ s d iː n s t,ɔ R d n ʊ ŋ s d iː n s t,0.0,0
+noun_1002454,words,1002454,Betriebsmannschaft,[bəˈtʁiːpsmanʃaft],b ə t R iː p s m a n ʃ a f t,b ə t R iː p s m a n ʃ a f t,0.0,0
+noun_1002604,words,1002604,Ostseeküste,[ˈɔstzeːˌkʏstə],ɔ s t z eː k y s t ə,ɔ s t z eː k y s t ə,0.0,0
+noun_1002627,words,1002627,Landwirtschaft,[ˈlantvɪʁtʃaft],l a n t v ɪ R tʃ a f t,l a n t v ɪ R tʃ a f t,0.0,0
+noun_1002643,words,1002643,Skigebiet,[ˈskiːɡəˌbiːt],s k iː G ə b iː t,s k iː G ə b iː t,0.0,0
+noun_1003013,words,1003013,Betriebswirtschaft,[bəˈtʁiːpsˌvɪʁtʃaft],b ə t R iː p s v ɪ R tʃ a f t,b ə t R iː p s v ɪ R tʃ a f t,0.0,0
+noun_1003144,words,1003144,Gestaltung,[ɡəˈʃtaltʊŋ],G ə ʃ t a l t ʊ ŋ,G ə ʃ t a l t ʊ ŋ,0.0,0
+noun_1003220,words,1003220,Baumwolltasche,[ˈbaʊ̯mvɔlˌtaʃə],b aʊ m v ɔ l t a ʃ ə,b aʊ m v ɔ l t a ʃ ə,0.0,0
+noun_1003238,words,1003238,Entscheidungshilfe,[ɛntˈʃaɪ̯dʊŋsˌhɪlfə],ɛ n tʃ aɪ d ʊ ŋ s h ɪ l f ə,ɛ n tʃ aɪ d ʊ ŋ s h ɪ l f ə,0.0,0
+noun_1003245,words,1003245,Fantasie,[fantaˈziː],f a n t a z iː,f a n t a z iː,0.0,0
+noun_1003277,words,1003277,Langzeitarbeitslose,[ˈlaŋtsaɪ̯tˌaʁbaɪ̯tsˌloːzə],l a ŋ ts aɪ t a R b aɪ ts l oː z ə,l a ŋ ts aɪ t a R b aɪ ts l oː z ə,0.0,0
+noun_1003304,words,1003304,Teambildung,[ˈtiːmˌbɪldʊŋ],t iː m b ɪ l d ʊ ŋ,t iː m b ɪ l d ʊ ŋ,0.0,0
+noun_1003307,words,1003307,Teamgeist,[ˈtiːmˌɡaɪst],t iː m G aɪ s t,t iː m G aɪ s t,0.0,0
+noun_1003340,words,1003340,Ausgrenzung,[ˈaʊ̯sˌɡʁɛntsʊŋ],aʊ s G R ɛ n ts ʊ ŋ,aʊ s G R ɛ n ts ʊ ŋ,0.0,0
+noun_1003342,words,1003342,Auswirkung,[ˈaʊ̯sˌvɪʁkʊŋ],aʊ s v ɪ R k ʊ ŋ,aʊ s v ɪ R k ʊ ŋ,0.0,0
+noun_1003459,words,1003459,Teamregelung,[ˈtiːmˌʁeːɡəlʊŋ],t iː m R eː G əl ʊ ŋ,t iː m R eː G əl ʊ ŋ,0.0,0
+noun_1003508,words,1003508,Experimentieren,[ɛkspɛʁiˈmɛntiːʁən],ɛ k s p ɛ R i m ɛ n t iː R ə n,ɛ k s p ɛ R i m ɛ n t iː R ə n,0.0,0
+noun_1003657,words,1003657,Gebirgslandschaft,[ɡəˈbɪʁksˌlantʃaft],G ə b ɪ R k s l a n tʃ a f t,G ə b ɪ R k s l a n tʃ a f t,0.0,0
+noun_1003740,words,1003740,Webseite,[ˈvɛpˌzaɪ̯tə],v ɛ p z aɪ t ə,v ɛ p z aɪ t ə,0.0,0
+noun_1003785,words,1003785,Erpressungsversuch,[ɛʁˈpʁɛsʊŋsˌfɛʁˌzuːx],ɛ R p R ɛ s ʊ ŋ s f ɛ R z uː x,ɛ R p R ɛ s ʊ ŋ s f ɛ R z uː x,0.0,0
+noun_1003789,words,1003789,Fantasiewelt,[fantaˈziːˌvɛlt],f a n t a z iː v ɛ l t,f a n t a z iː v ɛ l t,0.0,0
+noun_1003943,words,1003943,Ausgezeichnete,[ˈaʊ̯sɡəˌtsaɪ̯çnətə],aʊ s G ə ts aɪ ç n ə t ə,aʊ s G ə ts aɪ ç n ə t ə,0.0,0
+noun_1004068,words,1004068,Verabschiedungshalle,[fɛʁˈapˌʃiː.dʊŋsˌha.lə],f ɛ R a p ʃ iː d ʊ ŋ s h a l ə,f ɛ R a p ʃ iː d ʊ ŋ s h a l ə,0.0,0
+noun_1004165,words,1004165,Schale,[ˈʃaː.lə],ʃ aː l ə,ʃ aː l ə,0.0,0
+noun_1004191,words,1004191,Verzweiflung,[fɛʁˈtsvaɪ̯f.lʊŋ],f ɛ R ts v aɪ f l ʊ ŋ,f ɛ R ts v aɪ f l ʊ ŋ,0.0,0
+noun_1004211,words,1004211,Astronomein,[astʁonoˈmaɪn],a s t R o n o m aɪ n,a s t R o n o m aɪ n,0.0,0
+noun_1004213,words,1004213,Ausbildungsangebot,[ˈaʊsbɪldʊŋsˌanɡəboːt],aʊ s b ɪ l d ʊ ŋ s a n G ə b oː t,aʊ s b ɪ l d ʊ ŋ s a n G ə b oː t,0.0,0
+noun_1004365,words,1004365,Umweltbelastung,[ˈʊmˌvɛltbəˌlastʊŋ],ʊ m v ɛ l t b əl a s t ʊ ŋ,ʊ m v ɛ l t b əl a s t ʊ ŋ,0.0,0
+noun_1004525,words,1004525,Fasching,[ˈfaʃɪŋ],f a ʃ ɪ ŋ,f a ʃ ɪ ŋ,0.0,0
+noun_1004752,words,1004752,Test,[tɛst],t ɛ s t,t ɛ s t,0.0,0
+noun_1004800,words,1004800,Umweltverschmutzung,[ˈʊmvɛltˌfɛʁˌʃmʊtsʊŋ],ʊ m v ɛ l t f ɛ R ʃ m ʊ ts ʊ ŋ,ʊ m v ɛ l t f ɛ R ʃ m ʊ ts ʊ ŋ,0.0,0
+noun_1004876,words,1004876,Geiz,[ɡaɪ̯ts],G aɪ ts,G aɪ ts,0.0,0
+noun_1005005,words,1005005,Zeitabstand,[ˈtsaɪ̯tˌapʃtant],ts aɪ t a p ʃ t a n t,ts aɪ t a p ʃ t a n t,0.0,0
+noun_1005122,words,1005122,Body-Maß-Index,[ˈbɔdiˌmaːsˌɪndɛks],b ɔ d i m aː s ɪ n d ɛ k s,b ɔ d i m aː s ɪ n d ɛ k s,0.0,0
+noun_1005190,words,1005190,Schnickschnack,[ˈʃnɪkʃn̩ak],ʃ n ɪ k ʃ n a k,ʃ n ɪ k ʃ n a k,0.0,0
+noun_1005310,words,1005310,Einspeisegesetz,[ˈaɪ̯nˌʃpaɪ̯zəɡəˌzɛts],aɪ n ʃ p aɪ z ə G ə z ɛ ts,aɪ n ʃ p aɪ z ə G ə z ɛ ts,0.0,0
+noun_1005330,words,1005330,Abfallwirtschaft,[ˈapfalˌvɪʁtʃaft],a pf a l v ɪ R tʃ a f t,a pf a l v ɪ R tʃ a f t,0.0,0
+noun_1005508,words,1005508,dreiunddreißig,[dʁaɪ̯ʊntˌˈdʁaɪ̯sɪç],d R aɪ ʊ n t d R aɪ s ɪ ç,d R aɪ ʊ n t d R aɪ s ɪ ç,0.0,0
+noun_1005526,words,1005526,zweiundfünfzig,[t͡svaɪ̯ʊntˌˈfʏnf͡tsɪç],ts v aɪ ʊ n t f y n f ts ɪ ç,ts v aɪ ʊ n t f y n f ts ɪ ç,0.0,0
+noun_1005527,words,1005527,dreiundfünfzig,[dʁaɪ̯ʊntˌˈfʏnf͡tsɪç],d R aɪ ʊ n t f y n f ts ɪ ç,d R aɪ ʊ n t f y n f ts ɪ ç,0.0,0
+noun_1005530,words,1005530,sechsundfünfzig,[zɛksʊntˌˈfʏnf͡tsɪç],z ɛ k s ʊ n t f y n f ts ɪ ç,z ɛ k s ʊ n t f y n f ts ɪ ç,0.0,0
+noun_1005532,words,1005532,achtundfünfzig,[axtʊntˌˈfʏnf͡tsɪç],a x t ʊ n t f y n f ts ɪ ç,a x t ʊ n t f y n f ts ɪ ç,0.0,0
+noun_1005535,words,1005535,zweiundsechzig,[t͡svaɪ̯ʊntˌˈzɛçt͡sɪç],ts v aɪ ʊ n t z ɛ ç ts ɪ ç,ts v aɪ ʊ n t z ɛ ç ts ɪ ç,0.0,0
+noun_1005536,words,1005536,dreiundsechzig,[dʁaɪ̯ʊntˌˈzɛçt͡sɪç],d R aɪ ʊ n t z ɛ ç ts ɪ ç,d R aɪ ʊ n t z ɛ ç ts ɪ ç,0.0,0
+noun_1005538,words,1005538,fünfundsechzig,[fʏnfʊntˌˈzɛçt͡sɪç],f y n f ʊ n t z ɛ ç ts ɪ ç,f y n f ʊ n t z ɛ ç ts ɪ ç,0.0,0
+noun_1005544,words,1005544,zweiundsiebzig,[t͡svaɪ̯ʊntˌˈziːpt͡sɪç],ts v aɪ ʊ n t z iː p ts ɪ ç,ts v aɪ ʊ n t z iː p ts ɪ ç,0.0,0
+noun_1005545,words,1005545,dreiundsiebzig,[dʁaɪ̯ʊntˌˈziːpt͡sɪç],d R aɪ ʊ n t z iː p ts ɪ ç,d R aɪ ʊ n t z iː p ts ɪ ç,0.0,0
+noun_1005628,words,1005628,Ankündigung,[ˈankʏndɪɡʊŋ],a n k y n d ɪ G ʊ ŋ,a n k y n d ɪ G ʊ ŋ,0.0,0
+noun_1005635,words,1005635,Anschein,[ˈanʃaɪ̯n],a n ʃ aɪ n,a n ʃ aɪ n,0.0,0
+noun_1005663,words,1005663,Aufgebot,[ˈaʊ̯fɡəˌboːt],aʊ f G ə b oː t,aʊ f G ə b oː t,0.0,0
+noun_1005863,words,1005863,Gehirnerschütterung,[ɡəˈhɪʁnˌɛʁˌʃʏtəʁʊŋ],G ə h ɪ R n ɛ R ʃ y t ə R ʊ ŋ,G ə h ɪ R n ɛ R ʃ y t ə R ʊ ŋ,0.0,0
+noun_1006203,words,1006203,Stromversorgung,[ˈʃtʁoːmˌfɛʁˌzɔʁɡʊŋ],ʃ t R oː m f ɛ R z ɔ R G ʊ ŋ,ʃ t R oː m f ɛ R z ɔ R G ʊ ŋ,0.0,0
+noun_1006254,words,1006254,Unverschämtheit,[ʊnfɛʁˈʃɛmthaɪ̯t],ʊ n f ɛ R ʃ ɛ m th aɪ t,ʊ n f ɛ R ʃ ɛ m th aɪ t,0.0,0
+verb_38,verbs,38,leihen,[ˈlaɪ̯ən],l aɪə n,l aɪə n,0.0,0
+verb_1000591,verbs,1000591,konzentrieren,[ˌkɔntsɛnˈtʁiːʁən],k ɔ n ts ɛ n t R iː R ə n,k ɔ n ts ɛ n t R iː R ə n,0.0,0
+verb_1000703,verbs,1000703,harmonisieren,[haʁmoːniˈziːʁən],h a R m oː n i z iː R ə n,h a R m oː n i z iː R ə n,0.0,0
+verb_1001113,verbs,1001113,signalisieren,[zɪɡnaliˈziːʁən],z ɪ G n a l i z iː R ə n,z ɪ G n a l i z iː R ə n,0.0,0
+verb_1001379,verbs,1001379,zulangen,[ˈtsuːˌlaŋən],ts uː l a ŋ ə n,ts uː l a ŋ ə n,0.0,0
+verb_1001462,verbs,1001462,quicken,[ˈkvɪkən],k v ɪ k ə n,k v ɪ k ə n,0.0,0
+verb_1001595,verbs,1001595,applaudieren,[aplaʊ̯ˈdiːʁən],a p l aʊ d iː R ə n,a p l aʊ d iː R ə n,0.0,0
+adjective_31,adjectives,31,fantastisch,[fanˈtastɪʃ],f a n t a s t ɪ ʃ,f a n t a s t ɪ ʃ,0.0,0
+adjective_66,adjectives,66,nordwestlich,[nɔʁtˈvɛstlɪç],n ɔ R t v ɛ s t l ɪ ç,n ɔ R t v ɛ s t l ɪ ç,0.0,0
+adjective_93,adjectives,93,cool,[kuːl],k uː l,k uː l,0.0,0
+adjective_1000042,adjectives,1000042,links,[lɪŋks],l ɪ ŋ k s,l ɪ ŋ k s,0.0,0
+adjective_1000117,adjectives,1000117,link,[lɪŋk],l ɪ ŋ k,l ɪ ŋ k,0.0,0
+adjective_1000122,adjectives,1000122,weh,[veː],v eː,v eː,0.0,0
+adjective_1000190,adjectives,1000190,stressig,[ˈʃtʁɛsɪç],ʃ t R ɛ s ɪ ç,ʃ t R ɛ s ɪ ç,0.0,0
+adjective_1000257,adjectives,1000257,tot,[toːt],t oː t,t oː t,0.0,0
+adjective_1000271,adjectives,1000271,kaufmännische,[ˈkaʊfˌmɛnɪʃə],k aʊ f m ɛ n ɪ ʃ ə,k aʊ f m ɛ n ɪ ʃ ə,0.0,0
+adjective_1000380,adjectives,1000380,hold,[hɔlt],h ɔ l t,h ɔ l t,0.0,0
+adjective_1000388,adjectives,1000388,chronologisch,[kʁonoˈloːɡɪʃ],k R o n o l oː G ɪ ʃ,k R o n o l oː G ɪ ʃ,0.0,0
+adjective_1000458,adjectives,1000458,wirtschaftlich,[ˈvɪʁtʃaftlɪç],v ɪ R tʃ a f t l ɪ ç,v ɪ R tʃ a f t l ɪ ç,0.0,0
+adjective_1000480,adjectives,1000480,umweltbewusst,[ˈʊmvɛltbəˌvʊst],ʊ m v ɛ l t b ə v ʊ s t,ʊ m v ɛ l t b ə v ʊ s t,0.0,0
+adjective_1000519,adjectives,1000519,gesundheitlich,[ɡəˈzʊntˌhaɪ̯tlɪç],G ə z ʊ n th aɪ t l ɪ ç,G ə z ʊ n th aɪ t l ɪ ç,0.0,0
+adjective_1000568,adjectives,1000568,lebendig,[ˈleːbəndɪç],l eː b ə n d ɪ ç,l eː b ə n d ɪ ç,0.0,0
+adjective_1000665,adjectives,1000665,lexikalisch,[lɛksiˈkaːlɪʃ],l ɛ k s i k aː l ɪ ʃ,l ɛ k s i k aː l ɪ ʃ,0.0,0
+adjective_1000675,adjectives,1000675,smart,[smaːt],s m aː t,s m aː t,0.0,0
+adjective_1000692,adjectives,1000692,ausgesprochen,[ˈaʊ̯sɡəˌʃpʁɔxən],aʊ s G ə ʃ p R ɔ x ə n,aʊ s G ə ʃ p R ɔ x ə n,0.0,0
+adjective_1000725,adjectives,1000725,selbstbewusst,[ˈzɛlpstbəˌvʊst],z ɛ l p s t b ə v ʊ s t,z ɛ l p s t b ə v ʊ s t,0.0,0
+adjective_1001007,adjectives,1001007,pessimistisch,[pɛ.sɪ.ˈmɪs.tɪʃ],p ɛ s ɪ m ɪ s t ɪ ʃ,p ɛ s ɪ m ɪ s t ɪ ʃ,0.0,0
+adjective_1001353,adjectives,1001353,aufständisch,[ˈaʊ̯f.ʃtɛn.dɪʃ],aʊ f ʃ t ɛ n d ɪ ʃ,aʊ f ʃ t ɛ n d ɪ ʃ,0.0,0
+adjective_1001431,adjectives,1001431,fortschrittlich,[ˈfɔʁtˌʃʁɪtlɪç],f ɔ R tʃ R ɪ t l ɪ ç,f ɔ R tʃ R ɪ t l ɪ ç,0.0,0
+adjective_1001465,adjectives,1001465,gleichgültig,[ˈɡlaɪ̯çˌɡʏltɪç],G l aɪ ç G y l t ɪ ç,G l aɪ ç G y l t ɪ ç,0.0,0
+adjective_1001544,adjectives,1001544,magnetische,[maɡˈneːtɪʃə],m a G n eː t ɪ ʃ ə,m a G n eː t ɪ ʃ ə,0.0,0
+adjective_1001621,adjectives,1001621,selbstgefällig,[ˈzɛlpstɡəˌfɛlɪç],z ɛ l p s t G ə f ɛ l ɪ ç,z ɛ l p s t G ə f ɛ l ɪ ç,0.0,0
+adjective_1001632,adjectives,1001632,spannungsvolle,[ˈʃpanʊŋsˌfɔlə],ʃ p a n ʊ ŋ s f ɔ l ə,ʃ p a n ʊ ŋ s f ɔ l ə,0.0,0
+adjective_1001684,adjectives,1001684,unbegreiflich,[ʊnbəˈɡʁaɪ̯flɪç],ʊ n b ə G R aɪ f l ɪ ç,ʊ n b ə G R aɪ f l ɪ ç,0.0,0
+special_1,special_words,1,an,[an],a n,a n,0.0,0
+special_2,special_words,2,auf,[aʊ̯f],aʊ f,aʊ f,0.0,0
+special_6,special_words,6,dass,[das],d a s,d a s,0.0,0
+special_7,special_words,7,des,[dɛs],d ɛ s,d ɛ s,0.0,0
+special_14,special_words,14,in,[ɪn],ɪ n,ɪ n,0.0,0
+special_21,special_words,21,sich,[zɪç],z ɪ ç,z ɪ ç,0.0,0
+special_26,special_words,26,von,[fɔn],f ɔ n,f ɔ n,0.0,0
+special_158,special_words,158,und,[ʊnt],ʊ n t,ʊ n t,0.0,0
+special_171,special_words,171,die,[diː],d iː,d iː,0.0,0
+special_180,special_words,180,ein,[aɪ̯n],aɪ n,aɪ n,0.0,0
+special_195,special_words,195,auch,[aʊ̯x],aʊ x,aʊ x,0.0,0
+special_223,special_words,223,es,[ɛs],ɛ s,ɛ s,0.0,0
+special_316,special_words,316,links,[lɪŋks],l ɪ ŋ k s,l ɪ ŋ k s,0.0,0
+special_1000000,special_words,1000000,ab,[ap],a p,a p,0.0,0
+special_1000235,special_words,1000235,allzu,[ˈalˌtsuː],a l ts uː,a l ts uː,0.0,0
+special_1000244,special_words,1000244,Stopp,[ʃtɔp],ʃ t ɔ p,ʃ t ɔ p,0.0,0
+special_1000247,special_words,1000247,ausschließlich,[ˈaʊsʃliːslɪç],aʊ s ʃ l iː s l ɪ ç,aʊ s ʃ l iː s l ɪ ç,0.0,0
+special_1000266,special_words,1000266,grundsätzlich,[ˈɡʁʊntzɛtslɪç],G R ʊ n t z ɛ ts l ɪ ç,G R ʊ n t z ɛ ts l ɪ ç,0.0,0
+special_1000335,special_words,1000335,all,[al],a l,a l,0.0,0
+special_1000360,special_words,1000360,je,[jeː],j eː,j eː,0.0,0

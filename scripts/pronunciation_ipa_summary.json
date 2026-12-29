@@ -1,0 +1,12 @@
+{
+  "total": 1186,
+  "elapsed_seconds": 233.5,
+  "per_mean": 0.261,
+  "per_p50": 0.231,
+  "per_p90": 0.5,
+  "per_p99": 1.0,
+  "per_ge_050": 159,
+  "per_ge_075": 29,
+  "first_missing": 123,
+  "target_words": {}
+}
