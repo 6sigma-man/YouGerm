@@ -312,6 +312,8 @@
     "mistakeDictate": "Diktat-Fehler",
     "mistakeFlash": "Karteikarten-Fehler",
     "startWithModules": "Start",
+    "roundSize": "Wörter pro Runde",
+    "roundWords": "Wörter dieser Runde ({n})",
     "rangeSummary": "Bereich: {total} Wörter insgesamt, davon {n} {block}",
     "change": "Bereich wechseln",
     "reset": "Alles zurücksetzen",

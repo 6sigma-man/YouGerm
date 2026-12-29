@@ -131,6 +131,13 @@ const stats = [
 const changelog: ChangeEntry[] = [
   {
     date: "2026-12-29",
+    kind: "new",
+    zh: "听力、听写、闪卡三模式同步新增「每组词数」选项：可在选范围界面选择 10 / 20 / 30 个词一组（默认 30，自动记忆上次选择）；每完成一组后，结算页自动生成该组全部德语单词的 1. 2. 3. 编号清单，并支持一键粘贴复制。",
+    en: "Added a \"Words per round\" selector (10 / 20 / 30, default 30, remembered across sessions) to the scope picker shared by Listening, Dictation and Flashcards. After completing a round, the summary now shows all German words from that round numbered 1. 2. 3. ... with one-click copy.",
+    de: "Für Hören, Diktat und Karteikarten gemeinsam ist nun im Bereichsauswahl-Dialog „Wörter pro Runde“ wählbar (10 / 20 / 30, Standard 30, letzte Auswahl wird gespeichert). Nach jeder abgeschlossenen Runde zeigt die Zusammenfassung alle deutschen Wörter dieser Runde durchnummeriert (1. 2. 3. …) mit Ein-Klick-Kopieren.",
+  },
+  {
+    date: "2026-12-29",
     kind: "fix",
     zh: "修复「选择场景后底部本范围共 0 词」的底层错误：后端 get_word_count 在 source=db 且带场景过滤时漏写视图别名 w，导致 SQL 报 no such column: w.id；选范围组件静默吞掉异常并停留在 0/0，与上方场景卡片（如基数词 131 词）矛盾。现已补齐别名并同步修复听写/听力/闪卡、学习、测试与导出四处选范围界面：未勾选模块/场景时改为明确提示先选择，计数失败显示错误并清零旧值，重置进度按当前范围刷新总数；另补场景卡片数与底部总数一致性的回归测试。",
     en: "Fixed the root cause of \"0 words in scope\" after selecting a scene: backend get_word_count omitted the view alias w when source=db had a scene filter, causing SQL error no such column: w.id; the scope picker silently swallowed the error and stayed at 0/0, contradicting scene cards (e.g. Cardinal Numbers 131). The alias is now added, and all four scope pickers (dictation/listening/flashcards, learning, test setup, export) were aligned: unselected scopes show an explicit selection prompt, failed count queries surface an error and clear stale values, and progress resets refresh the active scope total. Added a regression test asserting scene card counts match the scope total.",

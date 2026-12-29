@@ -10,6 +10,7 @@ import { message } from "../utils/notify";
 import VoiceQuestion from "../components/VoiceQuestion.vue";
 import MeaningOptions from "../components/MeaningOptions.vue";
 import ListenScopePicker from "../components/ListenScopePicker.vue";
+import RoundWordList from "../components/RoundWordList.vue";
 import type { Question, QuizOption } from "../types";
 import { useUserStore } from "../stores/userStore";
 import { soundOn, toggleSound } from "../utils/soundPref";
@@ -43,6 +44,8 @@ const question = computed(() => questions.value[idx.value]);
 const item = computed(() => question.value!.item);
 const revealed = computed(() => results.value[idx.value] !== undefined);
 const correctCount = computed(() => results.value.filter((x) => x === true).length);
+const roundCount = ref<number>(30);
+const roundWords = computed(() => questions.value.map((q) => q.item.germanWord));
 
 // 进题 0.8s 自动朗读(只读词不给含义提示);受全局声音开关控制
 let speakTimer = 0;
@@ -70,12 +73,12 @@ async function load() {
   results.value = [];
   picked.value = [];
   try {
-    // 按所选范围组卷:随机 30 题含义三选一（默认每轮 30 词）
+    // 按所选范围组卷:随机抽 roundCount 题含义三选一（10/20/30，默认 30）
     questions.value = await invoke<Question[]>("fetch_test_words", {
       feature: feature.value,
       userId: userStore.userId ?? 0,
       source: scope.value.source,
-      count: 30,
+      count: roundCount.value,
       modules: scope.value.modules,
       scenes: scope.value.scenes,
       crossTable: crossTable.value,
@@ -95,8 +98,9 @@ async function load() {
   }
 }
 
-function onStart(source: string, modules: string[] | null, scenes: string[] | null) {
+function onStart(source: string, modules: string[] | null, scenes: string[] | null, count: number) {
   scope.value = { source, modules, scenes };
+  roundCount.value = count;
   load();
 }
 onUnmounted(() => {
@@ -202,6 +206,7 @@ useHotkeys((): HotkeyMap => {
       <p class="text-lg text-gray-600 mb-6">
         {{ t("review.doneSummary", { correct: correctCount, total: questions.length }) }}
       </p>
+      <RoundWordList :words="roundWords" />
       <div class="flex gap-3">
         <button class="px-6 py-3 rounded-xl border bg-white font-semibold yg-press" @click="changeScope">
           🔧 {{ t("scope.change") }}

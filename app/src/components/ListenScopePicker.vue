@@ -20,7 +20,7 @@ const props = defineProps<{
   /** 错题本按钮文案（听力错题本/听写错题本/闪卡错题本） */
   mistakeLabel: string;
 }>();
-const emit = defineEmits<{ start: [source: string, modules: string[] | null, scenes: string[] | null] }>();
+const emit = defineEmits<{ start: [source: string, modules: string[] | null, scenes: string[] | null, count: number] }>();
 
 const { t } = useI18n();
 const userStore = useUserStore();
@@ -33,6 +33,18 @@ const titleText = computed(() =>
 const listenedLabel = computed(() => (isFlash.value ? t("scope.flashed") : t("scope.listened")));
 const unlistenedLabel = computed(() => (isFlash.value ? t("scope.unflashed") : t("scope.unlistened")));
 const startColor = computed(() => (props.mode === "dictate" ? "bg-orange-500" : "bg-teal-600"));
+
+// —— 每组词数（10/20/30，默认 30，跨模式持久化） ——
+const ROUND_SIZES = [10, 20, 30] as const;
+const ROUND_SIZE_KEY = "yg_round_size";
+const roundSize = ref<number>((() => {
+  const v = Number.parseInt(localStorage.getItem(ROUND_SIZE_KEY) ?? "30", 10);
+  return (ROUND_SIZES as readonly number[]).includes(v) ? v : 30;
+})());
+function setRoundSize(n: number) {
+  roundSize.value = n;
+  localStorage.setItem(ROUND_SIZE_KEY, String(n));
+}
 
 type Block = "listened" | "unlistened";
 type Scope = "all" | "modules" | "scenes";
@@ -300,7 +312,7 @@ function askResetMistake() {
 // 错题本块：第一屏直接开玩该模式错题本（source=${mode}_mistake），始终可点。
 // 若本模式暂无错题，父级取词为空后退回选块页并提示。
 function startMistake() {
-  emit("start", `${props.mode}_mistake`, null, null);
+  emit("start", `${props.mode}_mistake`, null, null, roundSize.value);
 }
 
 function start() {
@@ -309,15 +321,15 @@ function start() {
       error.value = t("test.needModule");
       return;
     }
-    emit("start", `${props.mode}_${block.value}`, picked.value, null);
+    emit("start", `${props.mode}_${block.value}`, picked.value, null, roundSize.value);
   } else if (scope.value === "scenes") {
     if (!pickedScenes.value.length) {
       error.value = t("scene.needScene");
       return;
     }
-    emit("start", `${props.mode}_${block.value}`, null, pickedScenes.value);
+    emit("start", `${props.mode}_${block.value}`, null, pickedScenes.value, roundSize.value);
   } else {
-    emit("start", `${props.mode}_${block.value}`, null, null);
+    emit("start", `${props.mode}_${block.value}`, null, null, roundSize.value);
   }
 }
 </script>
@@ -386,6 +398,19 @@ function start() {
           {{ block === "listened" ? listenedLabel : unlistenedLabel }}
         </span>
         <button class="yg-pill text-sm" @click="backToBlock">↺ {{ t("scope.change") }}</button>
+      </div>
+
+      <!-- 每组词数：10 / 20 / 30（三模式共享并记忆上次选择） -->
+      <div class="flex items-center justify-center gap-2 flex-wrap">
+        <span class="text-sm text-gray-500">{{ t("scope.roundSize") }}</span>
+        <button
+          v-for="n in ROUND_SIZES"
+          :key="n"
+          type="button"
+          class="px-3 py-1 rounded-full text-sm font-semibold yg-press border"
+          :class="roundSize === n ? 'bg-teal-600 text-white border-teal-600' : 'bg-white text-slate-600 border-slate-200'"
+          @click="setRoundSize(n)"
+        >{{ n }}</button>
       </div>
 
       <div class="grid grid-cols-3 gap-3">

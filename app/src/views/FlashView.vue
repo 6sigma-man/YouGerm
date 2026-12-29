@@ -2,13 +2,14 @@
 // 听力闪卡（第④项）：三玩法(听德/听英/听中)播对应语言发音,卡片先隐藏答案、可翻面;
 // 每题固定倒计时(默认 2s,用户可调),倒计时内点「下一题」= 已闪过,超时未点 = 失败入闪卡错题本。
 // 双屏选块闸门复用 ListenScopePicker(mode=flash,未闪过/已闪过/闪卡错题本)。作答记录仿听力:已闪过+错题本+SRS。
-// 默认每轮 30 词（与听力/听写一致）。
+// 每组词数可选 10/20/30（默认 30，与听力/听写一致）；完成后生成编号单词清单供一键复制。
 import { ref, computed, watch, onUnmounted } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import { useI18n } from "vue-i18n";
 import { invoke } from "@tauri-apps/api/core";
 import { message } from "../utils/notify";
 import ListenScopePicker from "../components/ListenScopePicker.vue";
+import RoundWordList from "../components/RoundWordList.vue";
 import GenderGuideButton from "../components/GenderGuideButton.vue";
 import type { ContentItem, Question } from "../types";
 import { useUserStore } from "../stores/userStore";
@@ -39,6 +40,8 @@ const flipped = ref(false);
 const question = computed(() => questions.value[idx.value]);
 const item = computed<ContentItem | undefined>(() => question.value?.item);
 const correctCount = computed(() => results.value.filter((x) => x === true).length);
+const roundCount = ref<number>(30);
+const roundWords = computed(() => questions.value.map((q) => q.item.germanWord));
 
 // —— 玩法（听德/听英/听中）持久化 ——
 type PlayMode = "de" | "en" | "zh";
@@ -130,7 +133,7 @@ async function load() {
       feature: feature.value,
       userId: userStore.userId ?? 0,
       source: scope.value.source,
-      count: 30,
+      count: roundCount.value,
       modules: scope.value.modules,
       scenes: scope.value.scenes,
       crossTable: crossTable.value,
@@ -149,8 +152,9 @@ async function load() {
   }
 }
 
-function onStart(source: string, modules: string[] | null, scenes: string[] | null) {
+function onStart(source: string, modules: string[] | null, scenes: string[] | null, count: number) {
   scope.value = { source, modules, scenes };
+  roundCount.value = count;
   load();
 }
 
@@ -264,6 +268,7 @@ onUnmounted(() => {
       <p class="text-lg text-gray-600 mb-6">
         {{ t("review.doneSummary", { correct: correctCount, total: questions.length }) }}
       </p>
+      <RoundWordList :words="roundWords" />
       <div class="flex gap-3">
         <button class="px-6 py-3 rounded-xl border bg-white font-semibold yg-press" @click="changeScope">🔧 {{ t("scope.change") }}</button>
         <button class="px-6 py-3 rounded-xl border bg-white font-semibold yg-press" @click="backHome">⌂ {{ t("common.backHome") }}</button>

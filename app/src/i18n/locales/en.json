@@ -312,6 +312,8 @@
     "mistakeDictate": "Dictation mistakes",
     "mistakeFlash": "Flashcard mistakes",
     "startWithModules": "Start",
+    "roundSize": "Words per round",
+    "roundWords": "Words in this round ({n})",
     "rangeSummary": "Scope: {total} words in total, {n} {block}",
     "change": "Change scope",
     "reset": "Reset all",

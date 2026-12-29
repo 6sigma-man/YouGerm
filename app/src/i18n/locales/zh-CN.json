@@ -312,6 +312,8 @@
     "mistakeDictate": "听写错题本",
     "mistakeFlash": "闪卡错题本",
     "startWithModules": "开始",
+    "roundSize": "每组词数",
+    "roundWords": "本组单词（共 {n} 个）",
     "rangeSummary": "本范围共 {total} 词，当前「{block}」{n} 词",
     "change": "换范围",
     "reset": "一键重置",
