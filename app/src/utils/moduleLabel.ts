@@ -6,6 +6,7 @@
  */
 const GROUP_RE = /^([a-z]\d+)/i;
 const LESSON_RE = /-lesson-([\d-]+)/i;
+const WORDSADDED_RE = /-wordsadded-([\d-]+)/i;
 
 export function moduleGroup(name: string): string {
   const m = name.match(GROUP_RE);
@@ -14,7 +15,11 @@ export function moduleGroup(name: string): string {
 
 export function moduleLesson(name: string): string {
   const m = name.match(LESSON_RE);
-  return m ? m[1] : name;
+  if (m) return m[1];
+  // b12 拆分后的追加词模块（b1-wordsadded-1 / b2-wordsadded-1）用 W 前缀与 lesson 序号区分
+  const w = name.match(WORDSADDED_RE);
+  if (w) return `W${w[1]}`;
+  return name;
 }
 
 export function moduleShort(name: string): string {
@@ -23,7 +28,7 @@ export function moduleShort(name: string): string {
   return group === "•" ? lesson : `${group}-${lesson}`;
 }
 
-/** 模块格子上的短标签：只保留纯数字/数字区间，例如 b12-wordsadded-1 → 1。 */
+/** 模块格子上的短标签：只保留纯数字/数字区间，例如 b1-wordsadded-1 → 1。 */
 export function moduleCellLabel(name: string): string {
   const lesson = moduleLesson(name);
   if (/^\d+(-\d+)*$/.test(lesson)) return lesson;
