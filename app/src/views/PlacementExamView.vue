@@ -3,11 +3,13 @@
 // 原题全部题解与错题专项题解一键复制；错题按「功能+模式」写入现有错题本。
 import { computed, onMounted, onUnmounted, ref, watch, nextTick } from "vue";
 import { useI18n } from "vue-i18n";
+import { useRouter } from "vue-router";
 import { invoke } from "@tauri-apps/api/core";
 import { dialog, message } from "../utils/notify";
 import { errText } from "../utils/errors";
 import { copyText } from "../utils/clipboard";
 import { useUserStore } from "../stores/userStore";
+import { useFeatureStore } from "../stores/featureStore";
 import type { Gender } from "../stores/testStore";
 import type { ContentItem, QuizOption } from "../types";
 import { speakGermanFile, audioKeyOf, shouldWarnNoVoice } from "../utils/tts";
@@ -78,7 +80,9 @@ interface ExamResult extends ExamRecord {
 }
 
 const { t } = useI18n();
+const router = useRouter();
 const userStore = useUserStore();
+const featureStore = useFeatureStore();
 
 const LEVELS = ["A1", "A2", "B1", "B2", "C1"] as const;
 const SECTIONS = [1, 2, 3, 4, 5] as const;
@@ -370,17 +374,37 @@ function backToSelect() {
   phase.value = "select";
   void loadHistory();
 }
+function returnToHomeMenu() {
+  const leave = () => {
+    stopClock();
+    window.clearTimeout(speakTimer);
+    result.value = null;
+    router.push({ name: "workspace", params: { feature: featureStore.currentFeature } });
+  };
+  if (phase.value === "running") {
+    dialog.warning({
+      title: t("placementExam.backHomeMenu"),
+      content: t("placementExam.leaveConfirm"),
+      positiveText: t("common.confirm"),
+      negativeText: t("common.cancel"),
+      onPositiveClick: leave,
+    });
+  } else {
+    leave();
+  }
+}
 </script>
 
 <template>
   <div class="min-h-full flex flex-col">
     <header class="flex items-center justify-between px-6 py-3 bg-white/80 backdrop-blur border-b border-slate-200/70 shadow-sm">
-      <div class="flex items-center gap-2.5">
-        <button class="yg-pill yg-press" @click="backToSelect">
-          {{ phase === "select" ? "⌂" : "←" }} {{ t("placementExam.title") }}
-        </button>
+      <div class="flex items-center gap-2 font-bold text-slate-800">
+        <span class="text-xl">🎓</span> {{ t("placementExam.title") }}
       </div>
       <div class="flex items-center gap-2.5">
+        <button class="yg-pill yg-press font-semibold" @click="returnToHomeMenu">
+          ⌂ {{ t("placementExam.backHomeMenu") }}
+        </button>
         <UsageChip />
         <LangPicker />
         <span class="yg-pill text-sm font-semibold text-slate-700">{{ userStore.username }}</span>
@@ -483,6 +507,9 @@ function backToSelect() {
               :class="remaining <= 0 ? 'bg-rose-600 text-white animate-pulse' : remaining <= 180 ? 'bg-amber-100 text-amber-700' : 'bg-slate-100 text-slate-700'"
               :title="t('placementExam.timer')"
             >⏱ {{ mmss(remaining) }}</span>
+            <button class="yg-pill yg-press text-sm font-semibold" @click="returnToHomeMenu">
+              ⌂ {{ t("placementExam.backHomeMenu") }}
+            </button>
             <button class="yg-pill yg-pill--danger yg-press text-sm" :disabled="submitting" @click="submitExam(false)">
               ✓ {{ t("placementExam.submit") }}
             </button>
@@ -617,7 +644,7 @@ function backToSelect() {
         <p class="text-xs text-slate-400 mt-2">{{ t("placementExam.gradeHint") }}</p>
         <div class="flex flex-wrap justify-center gap-2 mt-4">
           <button class="yg-pill yg-press bg-violet-600 text-white font-bold" @click="backToSelect">↻ {{ t("placementExam.backToLevels") }}</button>
-          <button class="yg-pill yg-press" @click="backToSelect">⌂ {{ t("placementExam.backHome") }}</button>
+          <button class="yg-pill yg-press font-semibold" @click="returnToHomeMenu">⌂ {{ t("placementExam.backHomeMenu") }}</button>
         </div>
       </div>
 

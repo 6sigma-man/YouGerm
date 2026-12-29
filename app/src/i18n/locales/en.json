@@ -1162,6 +1162,8 @@
     "retry": "Retake {level}",
     "levelTaken": "{level}",
     "wrongSuffix": "(wrong: {user})",
-    "points": "{n} pts"
+    "points": "{n} pts",
+    "backHomeMenu": "Back to Home Menu",
+    "leaveConfirm": "This exam has not been submitted. Returning to the home menu will discard your answers. Continue?"
   }
 }

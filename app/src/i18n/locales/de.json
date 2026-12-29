@@ -1162,6 +1162,8 @@
     "retry": "{level} wiederholen",
     "levelTaken": "{level}",
     "wrongSuffix": "(falsch: {user})",
-    "points": "{n} Punkte"
+    "points": "{n} Punkte",
+    "backHomeMenu": "Zurück zum Startmenü",
+    "leaveConfirm": "Die Prüfung wurde noch nicht abgegeben. Bei der Rückkehr zum Startmenü gehen deine Antworten verloren. Fortfahren?"
   }
 }
