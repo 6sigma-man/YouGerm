@@ -26,9 +26,10 @@ export function setVoiceEngine(e: VoiceEngine) {
 
 const SID_KEY = "yg_supertonic_sid";
 const N_SID = 10; // 与后端 supertonic::N_SID 对齐（实测 num_speakers=10）
-const DEFAULT_DE_SID = 6; // 德语标准音色：sid=6 发音最准，统一基线
+// 德语标准音色：设置页「音色 6」按 1 起编号 → 内部 sid=5（全库 @5 预渲染已就位）。
+const DEFAULT_DE_SID = 5;
 
-/** 当前 Supertonic 音色 sid（0..9,默认 6;越界回落 6）。 */
+/** 当前 Supertonic 音色 sid（0..9,默认 5 即界面「音色 6」;越界回落 5）。 */
 export function getSupertonicSid(): number {
   const v = Number.parseInt(localStorage.getItem(SID_KEY) ?? String(DEFAULT_DE_SID), 10);
   return Number.isFinite(v) && v >= 0 && v < N_SID ? v : DEFAULT_DE_SID;

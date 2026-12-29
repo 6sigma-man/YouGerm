@@ -20,8 +20,8 @@ use crate::db::{DbState, ALL_ADJECTIVES_CTE, ALL_SPECIAL_CTE, ALL_VERBS_CTE, ALL
 /// 音频引擎目录名（与前端发音体系对应；"system" 档走 Web Speech，无需文件）。
 /// supertonic=运行期合成引擎(10 音色,见 supertonic.rs)。
 pub const ENGINES: [&str; 1] = ["supertonic"];
-/// 德语默认 Supertonic 音色（实测 sid=6 最标准，与前端 tts.ts DEFAULT_DE_SID 对齐）。
-pub const DEFAULT_DE_SID: i64 = 6;
+/// 德语默认 Supertonic 音色：设置页「音色 6」按 1 起编号，对应内部 sid=5（全库 @5 预渲染已就位；与前端 DEFAULT_DE_SID 对齐）。
+pub const DEFAULT_DE_SID: i64 = 5;
 /// 支持的音频扩展名（制包产物以 ogg 为主，兼容 wav/mp3；aac/m4a 供「纠正发音」上传）。
 const EXTS: [&str; 5] = ["ogg", "mp3", "wav", "aac", "m4a"];
 /// 「纠正发音」允许上传的格式（用户裁定：AAC 或 MP3 或 WAV；m4a 视为 AAC 的容器写法）。
