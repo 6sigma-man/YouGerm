@@ -482,9 +482,12 @@ function returnToHomeMenu() {
                     {{ rec.score }} / {{ rec.maxScore }}
                   </span>
                 </div>
-                <div class="text-xs text-slate-500 mt-0.5 flex items-center justify-between gap-2">
-                  <span>{{ t(gradeKey(rec.grade)) }}</span>
-                  <span>{{ formatDbTime(rec.createdAt) }}</span>
+                <div class="text-xs text-slate-500 mt-1.5 flex flex-wrap items-center gap-1.5">
+                  <span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">{{ t(gradeKey(rec.grade)) }}</span>
+                  <span class="px-2 py-0.5 rounded-full bg-violet-50 text-violet-700 font-semibold">
+                    ⏱ {{ t("placementExam.durationPill", { time: mmss(rec.durationSeconds) }) }}
+                  </span>
+                  <span class="ml-auto text-slate-400">{{ formatDbTime(rec.createdAt) }}</span>
                 </div>
               </button>
             </li>
@@ -636,7 +639,7 @@ function returnToHomeMenu() {
             {{ t("placementExam.correctCount", { n: result.correctCount, total: result.questionCount }) }}
           </span>
           <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">
-            {{ t("placementExam.duration", { mm: String(Math.floor(result.durationSeconds / 60)).padStart(2, "0"), ss: String(result.durationSeconds % 60).padStart(2, "0") }) }}
+            {{ t("placementExam.durationPill", { time: mmss(result.durationSeconds) }) }}
           </span>
           <span v-if="result.timedOut" class="px-3 py-1 rounded-full bg-amber-100 text-amber-700 text-xs font-semibold">
             {{ t("placementExam.timedOutTag") }}

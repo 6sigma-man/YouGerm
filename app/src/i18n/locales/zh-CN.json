@@ -1164,6 +1164,7 @@
     "wrongSuffix": "（答错：{user}）",
     "points": "{n} 分",
     "backHomeMenu": "返回首页菜单",
-    "leaveConfirm": "考试尚未交卷，返回首页菜单将放弃本次作答，确认返回？"
+    "leaveConfirm": "考试尚未交卷，返回首页菜单将放弃本次作答，确认返回？",
+    "durationPill": "用时 {time}"
   }
 }
