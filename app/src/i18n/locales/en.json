@@ -275,7 +275,7 @@
       },
       "placementExam": {
         "name": "Placement Exam",
-        "desc": "A1–C1 five-level exam: 5 sections, 75 questions, 100 points, 30-minute countdown, instant scoring and answer key copy"
+        "desc": "A1–C1 five-level exam: 5 sections, 75 questions, 100 points, 20-minute countdown, instant scoring and answer key copy"
       }
     }
   },
@@ -1091,7 +1091,7 @@
   "placementExam": {
     "cardDesc": "CEFR A1–C1 placement test · 5 sections, 75 questions, 100 points",
     "title": "Placement Exam",
-    "subtitle": "Randomized CEFR A1–C1 paper · 5 sections, 75 questions · 100 points · 30 min recommended",
+    "subtitle": "Randomized CEFR A1–C1 paper · 5 sections, 75 questions · 100 points · 20 min recommended",
     "selectLevel": "Choose a level",
     "levelDesc": "Questions are drawn randomly from the selected level; all 75 words in a paper are unique",
     "start": "Start Exam",
@@ -1099,7 +1099,7 @@
     "noHistory": "No exam records yet — pick a level to begin",
     "questionCount": "75 questions",
     "maxScore": "100 points",
-    "recommended": "30 min recommended",
+    "recommended": "20 min recommended",
     "scoring": "Scoring",
     "scoreRule": "Below 80: Fail · 80–94: Pass · 95–100: Excellent; wrong answers are added to the matching feature/mode mistake book",
     "sections": "Paper structure",

@@ -114,6 +114,13 @@ const stats = [
 const changelog: ChangeEntry[] = [
   {
     date: "2026-12-29",
+    kind: "opt",
+    zh: "分级考试推荐完成时间由 30 分钟统一调整为 20 分钟：后端 get_placement_exam_config、前端倒计时与选级页/副标题/项目介绍三语文案同步更新，归零仍自动交卷评分。",
+    en: "Shortened the Placement Exam recommended completion time from 30 to 20 minutes: backend get_placement_exam_config, the front-end countdown, and all level-page/subtitle/feature-catalog copy in three languages are aligned; timeout still auto-submits for scoring.",
+    de: "Empfohlene Bearbeitungszeit des Einstufungstests von 30 auf 20 Minuten verkürzt: Backend get_placement_exam_config, Frontend-Countdown sowie Niveau-, Untertitel- und Funktionsbeschreibungen in drei Sprachen wurden angepasst; bei Ablauf wird weiterhin automatisch abgegeben und bewertet.",
+  },
+  {
+    date: "2026-12-29",
     kind: "fix",
     zh: "修复考试记录及全站时间显示偏差：SQLite CURRENT_TIMESTAMP / datetime('now') 存 UTC（北京时间比显示值快 8 小时），此前界面直接展示原始字符串导致分级考试记录等时间不准。新增本地时区格式化工具，统一转换分级考试记录、个人测试历史、导入历史、排行榜日期、时间胶囊与回收站删除时间；数据库 UTC 口径不变，旧记录自动按本地时间正确显示。",
     en: "Fixed UTC time display across the app (including Placement Exam records): SQLite CURRENT_TIMESTAMP / datetime('now') stores UTC, so raw strings appeared 8 hours behind in UTC+8 regions. Added a local-timezone formatter applied to exam history, test history, import history, leaderboard dates, capsules and recycle-bin deletion times; the database keeps its UTC convention and existing records now display correctly.",

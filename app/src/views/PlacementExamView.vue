@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// 分级考试（CEFR A1-C1）：选级 → 30 分钟倒计时内完成 5 大题 75 题 → 自动交卷评分 →
+// 分级考试（CEFR A1-C1）：选级 → 20 分钟倒计时内完成 5 大题 75 题 → 自动交卷评分 →
 // 原题全部题解与错题专项题解一键复制；错题按「功能+模式」写入现有错题本。
 import { computed, onMounted, onUnmounted, ref, watch, nextTick } from "vue";
 import { useI18n } from "vue-i18n";
@@ -88,7 +88,7 @@ const featureStore = useFeatureStore();
 const LEVELS = ["A1", "A2", "B1", "B2", "C1"] as const;
 const SECTIONS = [1, 2, 3, 4, 5] as const;
 const UMLAUTS = ["ä", "ö", "ü", "ß", "é"] as const;
-const FALLBACK_SECONDS = 30 * 60;
+const FALLBACK_SECONDS = 20 * 60;
 
 const phase = ref<"select" | "running" | "result">("select");
 const config = ref<ExamConfig | null>(null);

@@ -14,8 +14,8 @@ use crate::commands::{
 use crate::db::DbState;
 use crate::models::{ContentItem, Feature, QuizOption};
 
-/// 推荐完成时长（30 分钟）；倒计时归零自动交卷。
-pub const RECOMMENDED_SECONDS: i64 = 30 * 60;
+/// 推荐完成时长（20 分钟）；倒计时归零自动交卷。
+pub const RECOMMENDED_SECONDS: i64 = 20 * 60;
 pub const EXAM_LEVELS: [&str; 5] = ["A1", "A2", "B1", "B2", "C1"];
 pub const EXAM_QUESTION_COUNT: usize = 75;
 pub const EXAM_MAX_SCORE: i32 = 100;

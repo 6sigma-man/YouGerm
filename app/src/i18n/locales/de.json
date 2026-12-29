@@ -275,7 +275,7 @@
       },
       "placementExam": {
         "name": "Einstufungstest",
-        "desc": "Einstufungstest A1–C1: 5 Teile, 75 Fragen, 100 Punkte, 30-Minuten-Countdown, automatische Bewertung und kopierbare Lösungen"
+        "desc": "Einstufungstest A1–C1: 5 Teile, 75 Fragen, 100 Punkte, 20-Minuten-Countdown, automatische Bewertung und kopierbare Lösungen"
       }
     }
   },
@@ -1091,7 +1091,7 @@
   "placementExam": {
     "cardDesc": "Einstufungstest A1–C1 · 5 Teile, 75 Fragen, 100 Punkte",
     "title": "Einstufungstest",
-    "subtitle": "Zufällig generierte Prüfung A1–C1 · 5 Teile, 75 Fragen · 100 Punkte · 30 Min. empfohlen",
+    "subtitle": "Zufällig generierte Prüfung A1–C1 · 5 Teile, 75 Fragen · 100 Punkte · 20 Min. empfohlen",
     "selectLevel": "Niveau wählen",
     "levelDesc": "Die Wörter werden zufällig aus dem gewählten Niveau gezogen; alle 75 Wörter einer Prüfung sind verschieden",
     "start": "Prüfung starten",
@@ -1099,7 +1099,7 @@
     "noHistory": "Noch keine Prüfung — wähle ein Niveau",
     "questionCount": "75 Fragen",
     "maxScore": "100 Punkte",
-    "recommended": "30 Min. empfohlen",
+    "recommended": "20 Min. empfohlen",
     "scoring": "Bewertung",
     "scoreRule": "Unter 80: Nicht bestanden · 80–94: Bestanden · 95–100: Sehr gut; Fehler landen im passenden Fehlerheft",
     "sections": "Prüfungsaufbau",
