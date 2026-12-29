@@ -38,6 +38,13 @@ const scopeBlockLabel = computed(() =>
       ? t("test.sourceMistake")
       : t("test.sourceUntested"),
 );
+// 未勾选范围时给出明确提示，避免底部显示「本范围共 0 词」与上方卡片词数冲突
+const scopeHint = computed(() => {
+  if (block.value === "mistake") return "";
+  if (scope.value === "modules" && selectedModules.value.length === 0) return t("test.needModule");
+  if (scope.value === "scenes" && selectedScenes.value.length === 0) return t("scene.needScene");
+  return "";
+});
 
 const countOptions = [10, 20, 30, 50, 100, "all"] as const;
 const count = ref<number | "all">(10);
@@ -212,7 +219,10 @@ async function refreshCount() {
       scopeTotal.value = block.value !== "mistake" ? total : n;
     }
   } catch (e) {
-    if (seq === countSeq) error.value = errText(e);
+    if (seq !== countSeq) return;
+    wordCount.value = 0;
+    scopeTotal.value = 0;
+    error.value = errText(e);
   }
 }
 
@@ -375,7 +385,10 @@ async function start() {
         />
       </div>
 
-      <div class="text-sm text-gray-600">
+      <div v-if="scopeHint" class="text-sm text-amber-600 font-semibold">
+        {{ scopeHint }}
+      </div>
+      <div v-else class="text-sm text-gray-600">
         {{ t("scope.rangeSummary", { total: scopeTotal, block: scopeBlockLabel, n: wordCount }) }}
       </div>
 

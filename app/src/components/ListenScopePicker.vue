@@ -79,7 +79,10 @@ async function loadCounts() {
     ]);
     if (seq !== countsSeq) return;
     counts.value = { all, listened, unlistened, mistake };
-    scopeTotal.value = all;
+    // 重置/重载时只更新当前生效范围的总数，避免把已选场景/模块的总数覆盖成全库词数
+    if (scope.value === "all") scopeTotal.value = all;
+    else if (scope.value === "modules") refreshModulesCount();
+    else if (scope.value === "scenes") refreshScenesCount();
   } finally {
     if (seq === countsSeq) loading.value = false;
   }
@@ -120,6 +123,18 @@ const liveCount = computed(() => {
 // 本范围总词数（块口径之外的全集），与单个模块/场景卡片总词数对齐
 const liveTotal = computed(() => scopeTotal.value ?? 0);
 const liveBlockLabel = computed(() => (block.value === "listened" ? listenedLabel.value : unlistenedLabel.value));
+// 尚未勾选范围时给出明确提示，不再把空选渲染成「本范围共 0 词，当前「X」0 词」
+const rangeHint = computed(() => {
+  if (scope.value === "modules") {
+    if (!picked.value.length) return t("test.needModule");
+    if (modulesCount.value === null) return t("common.loading");
+  }
+  if (scope.value === "scenes") {
+    if (!pickedScenes.value.length) return t("scene.needScene");
+    if (scenesCount.value === null) return t("common.loading");
+  }
+  return "";
+});
 
 function setScope(s: Scope) {
   scope.value = s;
@@ -162,7 +177,12 @@ function refreshModulesCount() {
         scopeTotal.value = total;
       }
     })
-    .catch(() => { if (seq === modulesCountSeq) modulesCount.value = null; });
+    .catch((e) => {
+      if (seq !== modulesCountSeq) return;
+      modulesCount.value = null;
+      scopeTotal.value = null;
+      message.error(errText(e));
+    });
 }
 
 function toggleModule(name: string) {
@@ -205,7 +225,12 @@ function refreshScenesCount() {
         scopeTotal.value = total;
       }
     })
-    .catch(() => { if (seq === scenesCountSeq) scenesCount.value = null; });
+    .catch((e) => {
+      if (seq !== scenesCountSeq) return;
+      scenesCount.value = null;
+      scopeTotal.value = null;
+      message.error(errText(e));
+    });
 }
 
 function toggleScene(id: string) {
@@ -408,7 +433,8 @@ function start() {
         @replace="replaceScenes"
       />
 
-      <p class="text-sm text-gray-600">
+      <p v-if="rangeHint" class="text-sm text-amber-600 font-semibold">{{ rangeHint }}</p>
+      <p v-else class="text-sm text-gray-600">
         {{ t("scope.rangeSummary", { total: liveTotal, block: liveBlockLabel, n: liveCount }) }}
       </p>
       <p v-if="error" class="text-red-600 text-sm">{{ error }}</p>

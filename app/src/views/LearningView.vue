@@ -90,6 +90,12 @@ const scopeCount = computed(() =>
 // 单个模块/场景卡片显示总词数；底部同时给出本范围总数与当前学习块词数，避免口径看起来矛盾
 const scopeTotal = computed(() => scopeCounts.value.learned + scopeCounts.value.unlearned);
 const scopeBlockLabel = computed(() => t(status.value === "learned" ? "learning.learned" : "learning.unlearned"));
+// 未勾选范围时给出明确提示，避免底部显示「本范围共 0 词」与上方卡片词数冲突
+const scopeHint = computed(() => {
+  if (scope.value === "modules" && selectedModules.value.length === 0) return t("test.needModule");
+  if (scope.value === "scenes" && selectedScenes.value.length === 0) return t("scene.needScene");
+  return "";
+});
 
 // ---- 学完特效（阶段45）：本组最后一题作答后播 10 秒「魔音一号」（学习模式固定，不看正确率）----
 const finished = ref(false);
@@ -155,7 +161,9 @@ async function refreshScopeCount() {
     });
     if (seq === scopeCountSeq) scopeCounts.value = counts;
   } catch (e) {
-    if (seq === scopeCountSeq) message.error(errText(e));
+    if (seq !== scopeCountSeq) return;
+    scopeCounts.value = { learned: 0, unlearned: 0, mistake: 0 };
+    message.error(errText(e));
   }
 }
 
@@ -594,7 +602,10 @@ watch(view, (v) => {
         @replace="replaceScenes"
       />
 
-      <p class="text-center text-gray-600 mb-4">
+      <p v-if="scopeHint" class="text-center text-sm text-amber-600 font-semibold mb-4">
+        {{ scopeHint }}
+      </p>
+      <p v-else class="text-center text-gray-600 mb-4">
         {{ t("scope.rangeSummary", { total: scopeTotal, block: scopeBlockLabel, n: scopeCount }) }}
       </p>
 

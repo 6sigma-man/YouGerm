@@ -106,7 +106,7 @@ async function refreshCount() {
       (scope.value === "modules" && selectedModules.value.length === 0) ||
       (scope.value === "scenes" && selectedScenes.value.length === 0)
     ) {
-      count.value = 0;
+      count.value = null;
       return;
     }
     const n = await invoke<number>("get_word_count", {

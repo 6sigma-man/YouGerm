@@ -1039,12 +1039,33 @@ pub fn get_word_count(
     cross_table: Option<bool>,
 ) -> Result<i64, String> {
     let conn = state.conn.lock().map_err(|e| e.to_string())?;
-    let cross = cross_active(feature, cross_table.unwrap_or(false), scenes.as_deref());
+    get_word_count_core(
+        &conn,
+        feature,
+        &source,
+        user_id,
+        modules.as_deref(),
+        scenes.as_deref(),
+        cross_table.unwrap_or(false),
+    )
+}
+
+/// 词数统计核心（与命令同口径，供回归测试直接验证选块 × 模块/场景计数）。
+fn get_word_count_core(
+    conn: &Connection,
+    feature: Feature,
+    source: &str,
+    user_id: Option<i64>,
+    modules: Option<&[String]>,
+    scenes: Option<&[String]>,
+    cross_table: bool,
+) -> Result<i64, String> {
+    let cross = cross_active(feature, cross_table, scenes);
     let (v, c) = (view_of(feature, cross), cte_of(feature, cross));
-    let mods = modules.unwrap_or_default();
-    let scs = scenes.unwrap_or_default();
-    let mod_frag = module_filter(Some(&mods));
-    let scene_frag = scene_filter(feature, Some(&scs), cross);
+    let mods = modules.unwrap_or(&[]);
+    let scs = scenes.unwrap_or(&[]);
+    let mod_frag = module_filter(Some(mods));
+    let scene_frag = scene_filter(feature, Some(scs), cross);
     if source == "tested" || source == "untested" {
         // 测试选块（阶段31;阶段35 对齐学习模式二屏）：按历史作答明细分区,可叠加自选模块/场景
         let uid = user_id.ok_or("tested/untested 来源需要 user_id")?;
@@ -1066,7 +1087,7 @@ pub fn get_word_count(
         let sql = format!("{c} SELECT COUNT(*) FROM {v} w WHERE {frag}{scene_frag}");
         conn.query_row(&sql, [], |r| r.get(0))
             .map_err(|e| e.to_string())
-    } else if let Some((mode, kind)) = parse_mode_source(&source) {
+    } else if let Some((mode, kind)) = parse_mode_source(source) {
         // 听力/听写选围词数（listen_*/dictate_*）：块口径 + 可叠加自选模块/场景
         let uid = user_id.ok_or("听力/听写选围需要 user_id")?;
         let op = if kind == "unlistened" { "NOT IN" } else { "IN" };
@@ -1081,7 +1102,8 @@ pub fn get_word_count(
         } else {
             format!(" WHERE 1=1{extra}")
         };
-        conn.query_row(&format!("{c} SELECT COUNT(*) FROM {v}{where_clause}"), [], |r| r.get(0))
+        // scene_frag 的 EXISTS 子查询以 w.id 关联当前视图，必须给 {v} 起别名 w
+        conn.query_row(&format!("{c} SELECT COUNT(*) FROM {v} w{where_clause}"), [], |r| r.get(0))
             .map_err(|e| e.to_string())
     }
 }
@@ -5050,6 +5072,77 @@ mod tests {
         };
         assert_eq!(count_of(&scenes_all), 2, "名词场景卡片统计两张 words 行");
         assert_eq!(count_of(&scenes_plural), 1, "复数场景卡片只统计可出复数题的词");
+    }
+
+    /// 选范围底部「本范围共 X 词」必须与单个场景卡片词数一致；
+    /// 「当前「块」Y 词」是该范围的块内子集，不能出现卡片 131 而底部 0/0 的错位。
+    #[test]
+    fn scene_scope_count_matches_scene_card_and_dictate_block_is_subset() {
+        let conn = crate::db::tests::setup_layered_db();
+        conn.execute(
+            "INSERT INTO main.users(id,username,password_hash,is_admin) VALUES(1,'u1','x',0)",
+            [],
+        )
+        .unwrap();
+        let sub: String = conn
+            .query_row("SELECT id FROM scene_sub ORDER BY sort_order LIMIT 1", [], |r| r.get(0))
+            .unwrap();
+        let main: String = conn
+            .query_row("SELECT main_id FROM scene_sub WHERE id=?1", [&sub], |r| r.get(0))
+            .unwrap();
+        for i in 0..3 {
+            conn.execute(
+                "INSERT INTO main.words(id,german_word,gender,meaning_zh) VALUES(?1,?2,'der','基数词回归')",
+                params![1000500 + i, format!("Zahl{i}")],
+            )
+            .unwrap();
+            conn.execute(
+                "INSERT INTO main.word_scene(table_name,row_id,main_id,sub_id,source) VALUES('words',?1,?2,?3,'auto')",
+                params![1000500 + i, main, sub],
+            )
+            .unwrap();
+        }
+        // 一条跨表关联词（形容词），用于验证跨表开关下卡片与底部总数同步
+        conn.execute(
+            "INSERT INTO main.adjectives(id,german_word,meaning_zh) VALUES(1000600,'ZahlAdj','基数词回归')",
+            [],
+        )
+        .unwrap();
+        conn.execute(
+            "INSERT INTO main.word_scene(table_name,row_id,main_id,sub_id,source) VALUES('adjectives',1000600,?1,?2,'auto')",
+            params![main, sub],
+        )
+        .unwrap();
+        conn.execute(
+            "INSERT INTO main.listen_progress(user_id,word_id,feature,mode) VALUES(1,1000500,'noun','dictate')",
+            [],
+        )
+        .unwrap();
+
+        let card_count = |cross: bool| -> i64 {
+            let list = scene::list_scenes_of(&conn, "words", cross, scene::cte_view_of("words")).unwrap();
+            list.iter()
+                .find(|m| m.id == main)
+                .unwrap()
+                .subs
+                .iter()
+                .find(|s| s.id == sub)
+                .unwrap()
+                .count
+        };
+        let scs = [sub.clone()];
+        assert_eq!(card_count(false), 3, "单表场景卡片应统计 3 个名词");
+        assert_eq!(get_word_count_core(&conn, Feature::Noun, "db", None, None, Some(&scs), false).unwrap(), 3);
+        assert_eq!(
+            get_word_count_core(&conn, Feature::Noun, "dictate_unlistened", Some(1), None, Some(&scs), false).unwrap(),
+            2
+        );
+        assert_eq!(
+            get_word_count_core(&conn, Feature::Noun, "dictate_listened", Some(1), None, Some(&scs), false).unwrap(),
+            1
+        );
+        assert_eq!(card_count(true), 4, "跨表场景卡片应统计 4 个关联词");
+        assert_eq!(get_word_count_core(&conn, Feature::Noun, "db", None, None, Some(&scs), true).unwrap(), 4);
     }
 
     /// 并列复数词形只取首项，且与解析空/占位值口径一致。

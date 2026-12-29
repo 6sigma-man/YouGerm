@@ -130,6 +130,13 @@ const stats = [
 // 更新变动说明：新条目追加在最前（倒序），一次维护三语，无需改模板。
 const changelog: ChangeEntry[] = [
   {
+    date: "2026-12-29",
+    kind: "fix",
+    zh: "修复「选择场景后底部本范围共 0 词」的底层错误：后端 get_word_count 在 source=db 且带场景过滤时漏写视图别名 w，导致 SQL 报 no such column: w.id；选范围组件静默吞掉异常并停留在 0/0，与上方场景卡片（如基数词 131 词）矛盾。现已补齐别名并同步修复听写/听力/闪卡、学习、测试与导出四处选范围界面：未勾选模块/场景时改为明确提示先选择，计数失败显示错误并清零旧值，重置进度按当前范围刷新总数；另补场景卡片数与底部总数一致性的回归测试。",
+    en: "Fixed the root cause of \"0 words in scope\" after selecting a scene: backend get_word_count omitted the view alias w when source=db had a scene filter, causing SQL error no such column: w.id; the scope picker silently swallowed the error and stayed at 0/0, contradicting scene cards (e.g. Cardinal Numbers 131). The alias is now added, and all four scope pickers (dictation/listening/flashcards, learning, test setup, export) were aligned: unselected scopes show an explicit selection prompt, failed count queries surface an error and clear stale values, and progress resets refresh the active scope total. Added a regression test asserting scene card counts match the scope total.",
+    de: "Ursache für „0 Wörter im Bereich“ nach der Szenenauswahl behoben: Backend get_word_count ließ bei source=db mit Szenenfilter den View-Alias w aus, was zu no such column: w.id führte; die Bereichsauswahl verschluckte den Fehler still und blieb bei 0/0 im Widerspruch zu den Szenenkarten (z. B. Grundzahlen 131). Der Alias wurde ergänzt und alle vier Bereichsauswahlen (Diktat/Hören/Karten, Lernen, Testkonfiguration, Export) vereinheitlicht: ohne Auswahl erscheint ein klarer Hinweis, fehlgeschlagene Zählabfragen melden einen Fehler und verwerfen veraltete Werte, Fortschritts-Reset aktualisiert die Gesamtzahl des aktiven Bereichs. Zusätzlich wurde ein Regressionstest für die Übereinstimmung von Szenenkarte und Bereichsanzahl ergänzt.",
+  },
+  {
     date: "2026-12-28",
     kind: "opt",
     zh: "分类体系升级至 v9：为 c1-word 16 组共 2,117 个新词（名词 766、动词 764、形容词 494、特殊词 93）完成场景归类并写入精确规则；新增 8 个 C1 专属子场景（诉讼审判与犯罪惩治、军事编制与武器装备、宗教仪式与人生礼仪、疾病诊疗与药物预防、数学与基础科学学科、拍卖交易与珠宝珍品、船舶海事与航运、岩石矿物与荒野地貌），子场景总数增至 134；同时从既有词释义挖掘 2,235 条高精度语义关键词，既有词归类保持不变。",
