@@ -1,0 +1,35 @@
+﻿word,key,kroko_cer,whisper_cer,kroko_de,whisper_de
+aussichtslos,adjective_1001356,0.083,0.083,Aussichtslo,Aussicht los.
+Chor,noun_1000008,0.25,0.8,Cor,Quark.
+Einkaufspassage,noun_1000012,0.133,0.211,Einkaufspassa,Einen Kaufspassager.
+Etage,noun_1000065,0.0,0.0,Etage,Etage
+Garage,noun_1000125,0.0,0.0,Garage,Garage
+Schuh,noun_1000372,0.0,0.2,Schuh,Schu.
+Jeans,noun_1000577,0.0,0.0,Jeans,Jeans
+Poulet,noun_1000753,0.5,0.667,Puli,Kuli
+Chaussee,noun_1001009,0.0,0.625,Chaussee,Schossi
+Jazz,noun_1001125,1.0,1.0,Tschüss,Tschüss
+Jazzfan,noun_1001257,0.571,0.375,Jasphin,Jays Fan
+Ferienjob,noun_1002002,0.111,0.111,Ferienjo,Ferienjab
+Filmregisseur,noun_1002474,0.0,0.0,Filmregisseur,Filmregisseur
+Jackett,noun_1002561,0.0,0.143,Jackett,Jacket
+Passagier,noun_1002601,0.0,0.222,Passagier,Passage
+Teenager,noun_1004058,0.0,0.0,Teenager,Teenager
+Jogginghose,noun_1004127,0.091,0.5,Jugginghose,Schraugunghose
+Wissensmanager,noun_1004313,0.214,0.0,Wissensmana,Wissensmanager
+Show,noun_1004386,0.0,0.6,Show,Schau
+Annonce,noun_1004437,0.429,0.571,Annalse,Annals
+Bart,noun_1004458,0.5,1.0,but,- - - - - - - -
+Passagierin,noun_1004653,0.091,0.091,Passagieren,Passagieren.
+Reportage,noun_1004688,0.0,0.111,Reportage,Repotage
+Chefetage,noun_1004763,0.0,0.1,Chefetage,Chef Etage
+Demontage,noun_1004860,0.0,0.0,Demontage,Demontage
+These,noun_1004934,0.0,0.5,These,Teezer
+Bosheit,noun_1005731,0.0,0.625,Bosheit,Bursight.
+Regime,noun_1006112,0.0,0.5,Regime,Rézim
+Sabotage,noun_1006136,0.0,0.5,Sabotage,Zabotascha
+Zeitungscollage,noun_231,0.133,0.267,Zeitungscolla,Zitonskollage
+Elektronikingenieurin,noun_280,0.0,0.333,Elektronikingenieurin,Enektonik-Engineuren
+CD,noun_492,0.0,1.0,CD,3
+WG,noun_703,0.0,1.0,WG,Biki.
+joggen,verb_232,0.5,0.5,Joban,Jeden

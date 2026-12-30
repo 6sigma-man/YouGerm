@@ -1,0 +1,647 @@
+[
+  {
+    "key": "noun_1003003",
+    "word": "Hommage",
+    "ipa": "[ɔˈmaːʒə]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1001122",
+    "word": "Radrennen",
+    "ipa": "[ˈʁaːtˌʁɛnən]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1004696",
+    "word": "Saison",
+    "ipa": "[sɛˈzɔ̃ː]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "special_24",
+    "word": "um",
+    "ipa": "[ʊm]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "special_221",
+    "word": "er",
+    "ipa": "[eːɐ̯]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "special_225",
+    "word": "ihr",
+    "ipa": "[iːɐ̯]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "special_265",
+    "word": "Grüezi",
+    "ipa": "[ˈɡʁyːɛt͡si]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1005760",
+    "word": "Dossier",
+    "ipa": "[dɔˈsi̯eː]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "adjective_1000928",
+    "word": "inner",
+    "ipa": "[ˈɪ.nɐ]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1001273",
+    "word": "Restaurantmanager",
+    "ipa": "[ʁɛstoˈʁɑ̃ːˌmɛnɪdʒɐ]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1004285",
+    "word": "Recherche",
+    "ipa": "[ʁeˈʃɛʁ.ʃə]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_492",
+    "word": "CD",
+    "ipa": "[t͡seː ˈdeː]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1004458",
+    "word": "Bart",
+    "ipa": "[baːɐ̯t]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1004934",
+    "word": "These",
+    "ipa": "[ˈteːzə]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_306",
+    "word": "Orangensaft",
+    "ipa": "[oˈʁɑ̃ːʒn̩zaft]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1002865",
+    "word": "Bauingenieur",
+    "ipa": "[ˈbaʊ̯ʔɪnʒeˈnyːɐ̯]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1001274",
+    "word": "Restaurantmanagerin",
+    "ipa": "[ʁɛstoˈʁɑ̃ːˌmɛnɪdʒəʁɪn]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_620",
+    "word": "Journal",
+    "ipa": "[ʒʊʁˈnaːl]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1000125",
+    "word": "Garage",
+    "ipa": "[ɡaˈʁaːʒə]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_245",
+    "word": "Restaurant",
+    "ipa": "[ʁɛstoˈʁɑ̃ː]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_26",
+    "word": "Ingenieur",
+    "ipa": "[ɪnʒeˈni̯øːɐ̯]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1000748",
+    "word": "Haerdoepfel",
+    "ipa": "[ˈhɛʁtˌʔœpfl̩]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "verb_1000247",
+    "word": "engagieren",
+    "ipa": "[ɑ̃ɡaˈʒiːʁən]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_280",
+    "word": "Elektronikingenieurin",
+    "ipa": "[elɛkˈtʁoːnɪkʔɪnʒeˌni̯øːʁɪn]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_417",
+    "word": "Tongji",
+    "ipa": "[ˈtɔŋd͡ʒi]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_558",
+    "word": "Regisseur",
+    "ipa": "[ʁeʒɪˈsyːɐ̯]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_653",
+    "word": "Judo",
+    "ipa": "[ˈdʒuːdo]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1000951",
+    "word": "Au-pair",
+    "ipa": "[oˈpɛːɐ̯]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1001758",
+    "word": "Regie",
+    "ipa": "[ʁeˈʒiː]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1002474",
+    "word": "Filmregisseur",
+    "ipa": "[ˈfɪlmʁeʒɪˌsøːɐ̯]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1004688",
+    "word": "Reportage",
+    "ipa": "[ʁepɔʁˈtaːʒə]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1006112",
+    "word": "Regime",
+    "ipa": "[ʁeˈʒiːm]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "verb_1001597",
+    "word": "arrangieren",
+    "ipa": "[aʁãˈʒiːʁən]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "adjective_1000102",
+    "word": "orange",
+    "ipa": "[oˈʁɑ̃ːʒə]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "special_1000346",
+    "word": "eher",
+    "ipa": "[ˈeːɐ]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_190",
+    "word": "Guangzhou",
+    "ipa": "[ˈɡu̯aŋdʒoʊ̯]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1000522",
+    "word": "Orange",
+    "ipa": "[oˈʁaŋʒə]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1001807",
+    "word": "Theaterregisseur",
+    "ipa": "[teˈaːtɐʁeʒiˈsœʁ]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1004293",
+    "word": "Segway",
+    "ipa": "[ˈsɛɡ.weɪ̯]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "verb_232",
+    "word": "joggen",
+    "ipa": "[ˈdʒɔɡən]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1003237",
+    "word": "Engagement",
+    "ipa": "[anˈɡaːʒmənt]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1001298",
+    "word": "Geocaching",
+    "ipa": "[ˈdʒiːoʊˌkæʃɪŋ]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  },
+  {
+    "key": "noun_1003696",
+    "word": "Ohr",
+    "ipa": "[oːɐ̯]",
+    "voices": [
+      "de-DE-KatjaNeural",
+      "de-DE-ConradNeural",
+      "de-DE-TanjaNeural",
+      "de-DE-ChristophNeural",
+      "de-AT-IngridNeural",
+      "de-AT-JonasNeural",
+      "de-CH-LeniNeural",
+      "de-CH-JanNeural"
+    ]
+  }
+]

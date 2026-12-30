@@ -1,0 +1,906 @@
+[
+  {
+    "key": "noun_26",
+    "word": "Ingenieur",
+    "ipa": "[ɪnʒeˈni̯øːɐ̯]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Ingenieur"
+    ]
+  },
+  {
+    "key": "noun_189",
+    "word": "Beijing",
+    "ipa": "[ˈbeɪ̯dʒɪŋ]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Beijing"
+    ]
+  },
+  {
+    "key": "noun_190",
+    "word": "Guangzhou",
+    "ipa": "[ˈɡu̯aŋdʒoʊ̯]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Guangzhou"
+    ]
+  },
+  {
+    "key": "noun_194",
+    "word": "Nanjing",
+    "ipa": "[nanˈdʒɪŋ]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Nanjing"
+    ]
+  },
+  {
+    "key": "noun_231",
+    "word": "Zeitungscollage",
+    "ipa": "[ˈt͡saɪ̯tʊŋsˌkɔlaːʒə]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Zeitungscollage"
+    ]
+  },
+  {
+    "key": "noun_245",
+    "word": "Restaurant",
+    "ipa": "[ʁɛstoˈʁɑ̃ː]",
+    "base_per": 0.857,
+    "reason": "high_per",
+    "variants": [
+      "Restaurant",
+      "Restorang",
+      "Restaurang"
+    ]
+  },
+  {
+    "key": "noun_274",
+    "word": "Job",
+    "ipa": "[d͡ʒɔp]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Job"
+    ]
+  },
+  {
+    "key": "noun_280",
+    "word": "Elektronikingenieurin",
+    "ipa": "[elɛkˈtʁoːnɪkʔɪnʒeˌni̯øːʁɪn]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Elektronikingenieurin"
+    ]
+  },
+  {
+    "key": "noun_306",
+    "word": "Orangensaft",
+    "ipa": "[oˈʁɑ̃ːʒn̩zaft]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Orangensaft"
+    ]
+  },
+  {
+    "key": "noun_417",
+    "word": "Tongji",
+    "ipa": "[ˈtɔŋd͡ʒi]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Tongji"
+    ]
+  },
+  {
+    "key": "noun_492",
+    "word": "CD",
+    "ipa": "[t͡seː ˈdeː]",
+    "base_per": 0.75,
+    "reason": "high_per",
+    "variants": [
+      "CD",
+      "Zeh-Deh",
+      "C D"
+    ]
+  },
+  {
+    "key": "noun_558",
+    "word": "Regisseur",
+    "ipa": "[ʁeʒɪˈsyːɐ̯]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Regisseur"
+    ]
+  },
+  {
+    "key": "noun_559",
+    "word": "DJ",
+    "ipa": "[ˈdiːdʒɛɪ̯]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "DJ"
+    ]
+  },
+  {
+    "key": "noun_620",
+    "word": "Journal",
+    "ipa": "[ʒʊʁˈnaːl]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Journal"
+    ]
+  },
+  {
+    "key": "noun_653",
+    "word": "Judo",
+    "ipa": "[ˈdʒuːdo]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Judo"
+    ]
+  },
+  {
+    "key": "noun_703",
+    "word": "WG",
+    "ipa": "[veːˈɡeː]",
+    "base_per": 0.75,
+    "reason": "high_per",
+    "variants": [
+      "WG",
+      "Weh-Geh",
+      "W G"
+    ]
+  },
+  {
+    "key": "noun_1000008",
+    "word": "Chor",
+    "ipa": "[koːɐ̯]",
+    "base_per": 1.0,
+    "reason": "high_per",
+    "variants": [
+      "Chor",
+      "Koor",
+      "Kohr"
+    ]
+  },
+  {
+    "key": "noun_1000012",
+    "word": "Einkaufspassage",
+    "ipa": "[ˈaɪ̯nkaʊ̯fs.paˌsaːʒə]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Einkaufspassage"
+    ]
+  },
+  {
+    "key": "noun_1000065",
+    "word": "Etage",
+    "ipa": "[eˈtaːʒə]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Etage"
+    ]
+  },
+  {
+    "key": "noun_1000125",
+    "word": "Garage",
+    "ipa": "[ɡaˈʁaːʒə]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Garage"
+    ]
+  },
+  {
+    "key": "noun_1000358",
+    "word": "Sportmanager",
+    "ipa": "[ˈʃpɔʁtmanɛdʒɐ]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Sportmanager"
+    ]
+  },
+  {
+    "key": "noun_1000372",
+    "word": "Schuh",
+    "ipa": "[ʃuː]",
+    "base_per": 1.0,
+    "reason": "high_per",
+    "variants": [
+      "Schuh"
+    ]
+  },
+  {
+    "key": "noun_1000522",
+    "word": "Orange",
+    "ipa": "[oˈʁaŋʒə]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Orange"
+    ]
+  },
+  {
+    "key": "noun_1000577",
+    "word": "Jeans",
+    "ipa": "[dʒiːns]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Jeans"
+    ]
+  },
+  {
+    "key": "noun_1000748",
+    "word": "Haerdoepfel",
+    "ipa": "[ˈhɛʁtˌʔœpfl̩]",
+    "base_per": 0.75,
+    "reason": "high_per",
+    "variants": [
+      "Haerdoepfel",
+      "Herzöpfel"
+    ]
+  },
+  {
+    "key": "noun_1000753",
+    "word": "Poulet",
+    "ipa": "[puˈleː]",
+    "base_per": 0.75,
+    "reason": "high_per",
+    "variants": [
+      "Poulet",
+      "Pu-leh"
+    ]
+  },
+  {
+    "key": "noun_1000864",
+    "word": "Journalistin",
+    "ipa": "[ʒʊʁnaˈlɪstɪn]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Journalistin"
+    ]
+  },
+  {
+    "key": "noun_1000951",
+    "word": "Au-pair",
+    "ipa": "[oˈpɛːɐ̯]",
+    "base_per": 0.75,
+    "reason": "high_per",
+    "variants": [
+      "Au-pair",
+      "O-pähr"
+    ]
+  },
+  {
+    "key": "noun_1001009",
+    "word": "Chaussee",
+    "ipa": "[ʃoˈseː]",
+    "base_per": 1.0,
+    "reason": "high_per",
+    "variants": [
+      "Chaussee",
+      "Schaussee",
+      "Scho-see"
+    ]
+  },
+  {
+    "key": "noun_1001122",
+    "word": "Radrennen",
+    "ipa": "[ˈʁaːtˌʁɛnən]",
+    "base_per": 0.875,
+    "reason": "high_per",
+    "variants": [
+      "Radrennen",
+      "Rad-rennen"
+    ]
+  },
+  {
+    "key": "noun_1001125",
+    "word": "Jazz",
+    "ipa": "[dʒɛs]",
+    "base_per": 1.0,
+    "reason": "high_per+zh",
+    "variants": [
+      "Jazz",
+      "Dschäss",
+      "Jäss"
+    ]
+  },
+  {
+    "key": "noun_1001257",
+    "word": "Jazzfan",
+    "ipa": "[ˈdʒɛsˌfɛn]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Jazzfan"
+    ]
+  },
+  {
+    "key": "noun_1001273",
+    "word": "Restaurantmanager",
+    "ipa": "[ʁɛstoˈʁɑ̃ːˌmɛnɪdʒɐ]",
+    "base_per": 0.769,
+    "reason": "high_per+zh",
+    "variants": [
+      "Restaurantmanager",
+      "Restaurang-manager"
+    ]
+  },
+  {
+    "key": "noun_1001274",
+    "word": "Restaurantmanagerin",
+    "ipa": "[ʁɛstoˈʁɑ̃ːˌmɛnɪdʒəʁɪn]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Restaurantmanagerin"
+    ]
+  },
+  {
+    "key": "noun_1001298",
+    "word": "Geocaching",
+    "ipa": "[ˈdʒiːoʊˌkæʃɪŋ]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Geocaching"
+    ]
+  },
+  {
+    "key": "noun_1001504",
+    "word": "Büromanagement",
+    "ipa": "[ˈbyːʁoːˌmanɪdʒmənt]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Büromanagement"
+    ]
+  },
+  {
+    "key": "noun_1001758",
+    "word": "Regie",
+    "ipa": "[ʁeˈʒiː]",
+    "base_per": 0.75,
+    "reason": "high_per+zh",
+    "variants": [
+      "Regie"
+    ]
+  },
+  {
+    "key": "noun_1001807",
+    "word": "Theaterregisseur",
+    "ipa": "[teˈaːtɐʁeʒiˈsœʁ]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Theaterregisseur"
+    ]
+  },
+  {
+    "key": "noun_1002002",
+    "word": "Ferienjob",
+    "ipa": "[ˈfeːʁiənˌdʒɔp]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Ferienjob"
+    ]
+  },
+  {
+    "key": "noun_1002474",
+    "word": "Filmregisseur",
+    "ipa": "[ˈfɪlmʁeʒɪˌsøːɐ̯]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Filmregisseur"
+    ]
+  },
+  {
+    "key": "noun_1002561",
+    "word": "Jackett",
+    "ipa": "[ʒaˈkɛt]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Jackett"
+    ]
+  },
+  {
+    "key": "noun_1002601",
+    "word": "Passagier",
+    "ipa": "[ˌpasaˈʒiːɐ̯]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Passagier"
+    ]
+  },
+  {
+    "key": "noun_1002865",
+    "word": "Bauingenieur",
+    "ipa": "[ˈbaʊ̯ʔɪnʒeˈnyːɐ̯]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Bauingenieur"
+    ]
+  },
+  {
+    "key": "noun_1003003",
+    "word": "Hommage",
+    "ipa": "[ɔˈmaːʒə]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Hommage"
+    ]
+  },
+  {
+    "key": "noun_1003237",
+    "word": "Engagement",
+    "ipa": "[anˈɡaːʒmənt]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Engagement"
+    ]
+  },
+  {
+    "key": "noun_1003242",
+    "word": "Eventmanagerin",
+    "ipa": "[iˈvɛntˌmanɪdʒɐʁɪn]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Eventmanagerin"
+    ]
+  },
+  {
+    "key": "noun_1003289",
+    "word": "Projektmanagement",
+    "ipa": "[pʁoˈjɛktˌmænɪdʒmənt]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Projektmanagement"
+    ]
+  },
+  {
+    "key": "noun_1003290",
+    "word": "Projektmanagerin",
+    "ipa": "[pʁoˈjɛktˌmænɪdʒəʁɪn]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Projektmanagerin"
+    ]
+  },
+  {
+    "key": "noun_1003529",
+    "word": "Ingenieurwissenschaft",
+    "ipa": "[ɪnʒeˈnjøːɐ̯ˌvɪsənʃaft]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Ingenieurwissenschaft"
+    ]
+  },
+  {
+    "key": "noun_1003696",
+    "word": "Ohr",
+    "ipa": "[oːɐ̯]",
+    "base_per": 1.0,
+    "reason": "high_per",
+    "variants": [
+      "Ohr"
+    ]
+  },
+  {
+    "key": "noun_1004058",
+    "word": "Teenager",
+    "ipa": "[ˈtiː.nˌeɪ̯.dʒɐ]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Teenager"
+    ]
+  },
+  {
+    "key": "noun_1004126",
+    "word": "Jobwechsel",
+    "ipa": "[ˈdʒɔpˌvɛksl̩]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Jobwechsel"
+    ]
+  },
+  {
+    "key": "noun_1004127",
+    "word": "Jogginghose",
+    "ipa": "[ˈdʒɔɡɪŋˌhoːzə]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Jogginghose"
+    ]
+  },
+  {
+    "key": "noun_1004248",
+    "word": "Informationsmanagement",
+    "ipa": "[ɪnfɔʁmaˈtsiːoːnsˌmɛnɪdʒmənt]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Informationsmanagement"
+    ]
+  },
+  {
+    "key": "noun_1004285",
+    "word": "Recherche",
+    "ipa": "[ʁeˈʃɛʁ.ʃə]",
+    "base_per": 0.857,
+    "reason": "high_per",
+    "variants": [
+      "Recherche"
+    ]
+  },
+  {
+    "key": "noun_1004293",
+    "word": "Segway",
+    "ipa": "[ˈsɛɡ.weɪ̯]",
+    "base_per": 0.8,
+    "reason": "high_per",
+    "variants": [
+      "Segway",
+      "Seg-wei"
+    ]
+  },
+  {
+    "key": "noun_1004313",
+    "word": "Wissensmanager",
+    "ipa": "[ˈvɪs.n̩sˌmɛ.nɛ.dʒɐ]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Wissensmanager"
+    ]
+  },
+  {
+    "key": "noun_1004386",
+    "word": "Show",
+    "ipa": "[ʃoː]",
+    "base_per": 2.5,
+    "reason": "high_per",
+    "variants": [
+      "Show",
+      "Schow",
+      "Scho"
+    ]
+  },
+  {
+    "key": "noun_1004437",
+    "word": "Annonce",
+    "ipa": "[aˈnɔ̃ːs]",
+    "base_per": 0.75,
+    "reason": "high_per",
+    "variants": [
+      "Annonce",
+      "Annonss"
+    ]
+  },
+  {
+    "key": "noun_1004458",
+    "word": "Bart",
+    "ipa": "[baːɐ̯t]",
+    "base_per": 0.75,
+    "reason": "high_per",
+    "variants": [
+      "Bart"
+    ]
+  },
+  {
+    "key": "noun_1004577",
+    "word": "Journalist",
+    "ipa": "[ˌʒʊʁnaˈlɪst]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Journalist"
+    ]
+  },
+  {
+    "key": "noun_1004653",
+    "word": "Passagierin",
+    "ipa": "[pasadʒiˈriːn]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Passagierin"
+    ]
+  },
+  {
+    "key": "noun_1004688",
+    "word": "Reportage",
+    "ipa": "[ʁepɔʁˈtaːʒə]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Reportage"
+    ]
+  },
+  {
+    "key": "noun_1004696",
+    "word": "Saison",
+    "ipa": "[sɛˈzɔ̃ː]",
+    "base_per": 1.0,
+    "reason": "high_per",
+    "variants": [
+      "Saison",
+      "Säson",
+      "Seh-son"
+    ]
+  },
+  {
+    "key": "noun_1004763",
+    "word": "Chefetage",
+    "ipa": "[ʃɛfaˈtaːʒə]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Chefetage"
+    ]
+  },
+  {
+    "key": "noun_1004860",
+    "word": "Demontage",
+    "ipa": "[demoˈtaːʒə]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Demontage"
+    ]
+  },
+  {
+    "key": "noun_1004934",
+    "word": "These",
+    "ipa": "[ˈteːzə]",
+    "base_per": 0.75,
+    "reason": "high_per",
+    "variants": [
+      "These"
+    ]
+  },
+  {
+    "key": "noun_1005217",
+    "word": "Montageband",
+    "ipa": "[mɔnˈtaːʒəˌbant]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Montageband"
+    ]
+  },
+  {
+    "key": "noun_1005731",
+    "word": "Bosheit",
+    "ipa": "[ˈboːshaɪ̯t]",
+    "base_per": 1.0,
+    "reason": "high_per",
+    "variants": [
+      "Bosheit"
+    ]
+  },
+  {
+    "key": "noun_1005760",
+    "word": "Dossier",
+    "ipa": "[dɔˈsi̯eː]",
+    "base_per": 0.8,
+    "reason": "high_per",
+    "variants": [
+      "Dossier",
+      "Dossieh"
+    ]
+  },
+  {
+    "key": "noun_1005950",
+    "word": "Journalismus",
+    "ipa": "[ʒʊʁnaˈlɪsmʊs]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Journalismus"
+    ]
+  },
+  {
+    "key": "noun_1006010",
+    "word": "Management",
+    "ipa": "[ˈmænɪdʒmənt]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Management"
+    ]
+  },
+  {
+    "key": "noun_1006112",
+    "word": "Regime",
+    "ipa": "[ʁeˈʒiːm]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Regime"
+    ]
+  },
+  {
+    "key": "noun_1006136",
+    "word": "Sabotage",
+    "ipa": "[zaboˈtaːʒə]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "Sabotage"
+    ]
+  },
+  {
+    "key": "verb_232",
+    "word": "joggen",
+    "ipa": "[ˈdʒɔɡən]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "joggen"
+    ]
+  },
+  {
+    "key": "verb_1000247",
+    "word": "engagieren",
+    "ipa": "[ɑ̃ɡaˈʒiːʁən]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "engagieren"
+    ]
+  },
+  {
+    "key": "verb_1000712",
+    "word": "jobben",
+    "ipa": "[ˈdʒɔbn̩]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "jobben"
+    ]
+  },
+  {
+    "key": "verb_1001597",
+    "word": "arrangieren",
+    "ipa": "[aʁãˈʒiːʁən]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "arrangieren"
+    ]
+  },
+  {
+    "key": "adjective_1000102",
+    "word": "orange",
+    "ipa": "[oˈʁɑ̃ːʒə]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "orange"
+    ]
+  },
+  {
+    "key": "adjective_1000698",
+    "word": "budgetverantwortlich",
+    "ipa": "[bʊˈdʒɛtˌfɛʁˌantvɔʁtlɪç]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "budgetverantwortlich"
+    ]
+  },
+  {
+    "key": "adjective_1000755",
+    "word": "engagiert",
+    "ipa": "[ɛnɡaˈʒiːɐ̯t]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "engagiert"
+    ]
+  },
+  {
+    "key": "adjective_1000928",
+    "word": "inner",
+    "ipa": "[ˈɪ.nɐ]",
+    "base_per": 1.0,
+    "reason": "high_per",
+    "variants": [
+      "inner"
+    ]
+  },
+  {
+    "key": "adjective_1001356",
+    "word": "aussichtslos",
+    "ipa": "[ˈaʊ̯s.ʒɪçt.loːs]",
+    "base_per": null,
+    "reason": "+zh",
+    "variants": [
+      "aussichtslos"
+    ]
+  },
+  {
+    "key": "special_24",
+    "word": "um",
+    "ipa": "[ʊm]",
+    "base_per": 1.0,
+    "reason": "high_per",
+    "variants": [
+      "um"
+    ]
+  },
+  {
+    "key": "special_221",
+    "word": "er",
+    "ipa": "[eːɐ̯]",
+    "base_per": 1.0,
+    "reason": "high_per",
+    "variants": [
+      "er"
+    ]
+  },
+  {
+    "key": "special_225",
+    "word": "ihr",
+    "ipa": "[iːɐ̯]",
+    "base_per": 1.0,
+    "reason": "high_per",
+    "variants": [
+      "ihr"
+    ]
+  },
+  {
+    "key": "special_265",
+    "word": "Grüezi",
+    "ipa": "[ˈɡʁyːɛt͡si]",
+    "base_per": 1.167,
+    "reason": "high_per",
+    "variants": [
+      "Grüezi"
+    ]
+  },
+  {
+    "key": "special_1000346",
+    "word": "eher",
+    "ipa": "[ˈeːɐ]",
+    "base_per": 1.0,
+    "reason": "high_per",
+    "variants": [
+      "eher"
+    ]
+  }
+]

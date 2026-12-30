@@ -1,6 +1,8 @@
 """Build the release voice pack (scheme B: 16 kHz mono 16-bit WAV, keeps sid=5 = UI Voice 6).
 
-Source: <repo>/voice_data/voices/de/supertonic/*@5-*.wav plus <repo>/voice_data/supertonic/{data,bin}
+Source: <repo>/voice_data/voices/de/supertonic/*@5-*.wav,
+        <repo>/voice_data/voices/override/de/* (IPA-verified pronunciation corrections),
+        plus <repo>/voice_data/supertonic/{data,bin}
 Output: <repo>/app/release/voice_pack_v1.2.3.tar.gz with paths rooted at app/src-tauri/resources/voice_data/...
 Note: Settings UI numbers voices from 1, so "Voice 6" is internal sid=5 (the default German voice).
 """
@@ -17,6 +19,7 @@ import wave
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SRC_WAV = ROOT / "voice_data" / "voices" / "de" / "supertonic"
+SRC_OVERRIDE = ROOT / "voice_data" / "voices" / "override" / "de"
 SRC_DATA = ROOT / "voice_data" / "supertonic" / "data"
 SRC_BIN = ROOT / "voice_data" / "supertonic" / "bin"
 OUT = ROOT / "app" / "release" / "voice_pack_v1.2.3.tar.gz"
@@ -60,6 +63,11 @@ def main() -> None:
             count += 1
             if count % 2000 == 0:
                 print(f"  {count}/{len(files)} ({time.time() - t0:.0f}s)", flush=True)
+        if SRC_OVERRIDE.is_dir():
+            overrides = sorted(p for p in SRC_OVERRIDE.iterdir() if p.is_file() and p.suffix.lower() in (".wav", ".mp3", ".m4a", ".aac", ".ogg"))
+            for p in overrides:
+                tf.add(p, arcname=f"resources/voice_data/voices/override/de/{p.name}")
+            print(f"  included {len(overrides)} override WAVs", flush=True)
         for folder in ("data", "bin"):
             src = SRC_DATA if folder == "data" else SRC_BIN
             for p in sorted(src.rglob("*")):

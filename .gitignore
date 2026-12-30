@@ -1,5 +1,6 @@
 # 大型二进制 / 本机数据，不进 git（由 GitHub Release 语音包资产提供）
 voice_data/
+scripts/ipa_shards/
 backups/
 __pycache__/
 _tmp_*
