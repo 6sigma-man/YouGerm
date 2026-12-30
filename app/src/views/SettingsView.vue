@@ -760,6 +760,27 @@ onUnmounted(() => {
         <h2 class="text-xl font-bold text-slate-800 mb-1">🎚️ {{ t("settings.selectEngineTitle") }}</h2>
         <p class="text-sm text-slate-500 mb-4">{{ t("settings.selectEngineDesc") }}</p>
 
+        <!-- 德语发音方案：默认 Supertonic 音色 6（全库预渲染）+ 已修复纠正发音恒优先 -->
+        <div class="yg-card p-4 mb-4">
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span class="text-sm font-semibold text-slate-800">🇩🇪 {{ t("settings.dePolicyTitle") }}</span>
+            <span class="text-xs font-semibold text-blue-600">{{ activeLabel("de") }}</span>
+          </div>
+          <p class="text-xs text-slate-500 mb-3">{{ t("settings.dePolicyDesc") }}</p>
+          <div class="flex flex-wrap gap-2">
+            <button
+              class="yg-pill yg-press text-xs py-1.5 px-3"
+              :class="cfg.de.engine === 'supertonic' && cfg.de.sid === 5 ? 'bg-blue-500 text-white font-semibold' : 'bg-slate-100 text-slate-700'"
+              :disabled="auditioning"
+              @click="pickConfig('de', 'supertonic', 5)"
+            >✓ {{ t("settings.deUseRecommended") }}</button>
+            <button
+              class="yg-pill yg-press text-xs py-1.5 px-3 bg-slate-100 text-slate-700"
+              @click="router.push('/words')"
+            >🛠️ {{ t("settings.deManageOverrides") }}</button>
+          </div>
+        </div>
+
         <!-- 答题快捷键（阶段38）：学习/测试页 1/2/3 作答、←/→ 切题、空格发音 -->
         <div class="yg-card p-4 mb-4 flex items-center justify-between gap-3">
           <div class="min-w-0">

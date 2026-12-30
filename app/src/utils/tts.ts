@@ -1,5 +1,6 @@
 // 发音体系调度器（阶段35）：德语离线发音两档——①运行期合成 supertonic / ②系统语音 system（Piper 已整体移除）。
-// 全局唯一发音入口 speakGermanFile：按当前配置走运行期合成（后端 base64 载荷 → data URL 播放），
+// 全局唯一发音入口 speakGermanFile：纠正发音覆盖层（已修复单词）永远最优先；其余按当前配置走
+// Supertonic（AI）· 音色 6 运行期合成（后端 base64 载荷 → data URL 播放），
 // 合成不可用自动降级到 Web Speech 系统语音,绝不断音。偏好存 localStorage,切换即时全局生效。
 
 import { invoke } from "@tauri-apps/api/core";
@@ -12,12 +13,12 @@ export type VoiceEngine = "supertonic" | "system";
 
 const PREF_KEY = "yg_voice_engine";
 
-/** 当前发音体系（默认 system:德语 Supertonic 合成存在词首缺音,暂不作默认;用户仍可在配置页手动选回）。
- * 有明确记录时尊重选择(supertonic/system 原样返回);无记录/非法值(含存量 piper)一律回落系统语音。 */
+/** 当前发音体系（默认 supertonic：全库 @5 预渲染已就位，且纠正发音覆盖层优先；用户可手动改选系统语音）。
+ * 有明确记录时尊重选择(supertonic/system 原样返回);无记录/非法值(含存量 piper)回落 Supertonic。 */
 export function getVoiceEngine(): VoiceEngine {
   const v = localStorage.getItem(PREF_KEY);
   if (v === "supertonic" || v === "system") return v;
-  return "system";
+  return "supertonic";
 }
 
 export function setVoiceEngine(e: VoiceEngine) {
@@ -58,7 +59,7 @@ const LANG_ENGINE_KEY: Record<SpeakLang, string> = {
   zh: "yg_voice_engine_zh",
 };
 const LANG_ENGINE_DEFAULT: Record<SpeakLang, LangEngine> = {
-  de: "system", // 德语 Supertonic 合成词首缺音,默认系统语音;可手动切回
+  de: "supertonic", // 德语默认 Supertonic（AI）· 音色 6（sid=5），纠正发音覆盖层始终优先
   en: "supertonic", // 英文 Supertonic 现可用
   zh: "system", // 中文 Kokoro/VITS 待模型落地,先系统保底
 };
@@ -410,7 +411,7 @@ export function speakGermanFile(
     if (r !== "ok" && shouldWarnNoVoice()) warnNoVoice();
   };
   // 解析出一段可播放的 data URL：先探测纠正发音覆盖层(阶段44)——它必须排在引擎判定之前,
-  // 否则德语默认的 system 档下「上传后发音被修改」不成立；无覆盖层时才按偏好走合成(不可用回系统语音)。
+  // 保证已修复单词不受任何引擎/音色偏好影响；无覆盖层时才按偏好走合成(不可用回系统语音)。
   // 慢速恒由下方 playbackRate=0.65 统一实现,合成侧固定 1.0×(不叠加 length_scale,避免双重放慢)。
   const resolve = async (): Promise<string | null> => {
     const ovr = await fetchOverride(audioKey);

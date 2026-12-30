@@ -114,6 +114,13 @@ const stats = [
 const changelog: ChangeEntry[] = [
   {
     date: "2026-12-30",
+    kind: "opt",
+    zh: "德语发音默认配置定为「Supertonic（AI）· 音色 6（内部 sid=5）」：全库 11,671 个 @5 预渲染音频覆盖绝大多数词条，已修复的 107 条纠正发音（voices/override/de）在播放链最前端自动优先、与引擎/音色/语速无关；设置页「发音引擎」新增德语发音方案卡片，提供「使用 Supertonic · 音色 6」与「管理单词纠正发音」快捷按钮，仍可在三级选择树改选系统语音。",
+    en: "Set the default German pronunciation to Supertonic (AI) · Voice 6 (internal sid=5): all 11,671 @5 pre-rendered clips cover the corpus and 107 verified pronunciation overrides (voices/override/de) are always served first, independent of engine/voice/speed. The Settings → Voice Engine tab now includes a German policy card with quick buttons for “Use Supertonic · Voice 6” and “Manage word overrides”; the system voice remains selectable in the three-level tree.",
+    de: "Standardaussprache für Deutsch auf Supertonic (AI) · Stimme 6 (intern sid=5) gesetzt: Alle 11.671 @5-Vor-Render-Clips decken den Wortschatz ab, 107 verifizierte Einzelkorrekturen (voices/override/de) stehen unabhängig von Engine/Stimme/Tempo immer an erster Stelle. Der Reiter „Stimm-Engine“ enthält nun eine deutsche Regelkarte mit den Schnellbuttons „Supertonic · Stimme 6 verwenden“ und „Wortkorrekturen verwalten“; die Systemstimme bleibt im dreistufigen Baum wählbar.",
+  },
+  {
+    date: "2026-12-30",
     kind: "fix",
     zh: "第三轮真实偏差补修：合并音标校对（audio_wrong/mixed 23 词）、中等 PER 真偏差（62 词）与双 ASR 真错读（26 词）共 96 个待修词，用 asyncio 协程生成 845 个候选（8 种 Edge 德语语音 + 定向拼写替身），4 进程音素 PER + 4 进程双 ASR 分片筛选（约 8 分钟），新增安装 39 条 override，累计 107 条（Goethe、Charakter、Onkel、Zoo、Stewardess、Pädagoge、Paradies、krächzen 等）。剩余 57 词中 46 词最佳候选仍不达音素门禁（多为法语鼻音/ɐ̯ 表示差异或超短词），11 词音素达标但双 ASR 一致错读，按防回归原则保留基线；已用 4 进程并行重采样重建发布语音包（11,671 个 @5 WAV + 107 条 override，22 秒完成）并同步安装版资源目录。",
     en: "Third targeted correction pass: merged 96 real-deviation words from IPA proofreading (23), mid-PER triage (62) and dual-ASR triage (26); asyncio generated 845 candidates (8 Edge German voices plus targeted spelling variants) and 4-process phoneme PER plus 4-process dual ASR screened them in ~8 minutes. Installed 39 more overrides (107 total; Goethe, Charakter, Onkel, Zoo, Stewardess, Pädagoge, Paradies, krächzen, etc.). Of the remaining 57 words, 46 still miss the phoneme gate (mostly French nasals, ɐ̯ representation or ultra-short words) and 11 pass phonemes but are consistently misread by both ASRs, so they stay on baseline to avoid regressions; rebuilt the release voice pack with 4-process parallel resampling (11,671 @5 WAVs + 107 overrides in 22 s) and synced the installed-app resource directory.",
