@@ -1,0 +1,90 @@
+{
+  "total": 11671,
+  "elapsed_seconds": 1400.2,
+  "per_mean": 0.209,
+  "per_p50": 0.182,
+  "per_p90": 0.429,
+  "per_p99": 0.75,
+  "per_ge_050": 1026,
+  "per_ge_075": 131,
+  "first_missing": 900,
+  "target_words": {
+    "Ski": {
+      "key": "noun_270",
+      "table": "words",
+      "id": "270",
+      "german_word": "Ski",
+      "ipa_ref": "[ʃiː]",
+      "ref_phonemes": "ʃ iː",
+      "hyp_phonemes": "ʃ iː",
+      "per": "0.0",
+      "first_missing": "0"
+    },
+    "Sandwich": {
+      "key": "noun_1000024",
+      "table": "words",
+      "id": "1000024",
+      "german_word": "Sandwich",
+      "ipa_ref": "[ˈzɛntvɪt͡ʃ]",
+      "ref_phonemes": "z ɛ n t v ɪ tʃ",
+      "hyp_phonemes": "z ɛ n t v ɪ t",
+      "per": "0.143",
+      "first_missing": "0"
+    },
+    "Etage": {
+      "key": "noun_1000065",
+      "table": "words",
+      "id": "1000065",
+      "german_word": "Etage",
+      "ipa_ref": "[eˈtaːʒə]",
+      "ref_phonemes": "e t aː ʒ ə",
+      "hyp_phonemes": "eː t aː G ə",
+      "per": "0.4",
+      "first_missing": "0"
+    },
+    "Taxifahrer": {
+      "key": "noun_1000197",
+      "table": "words",
+      "id": "1000197",
+      "german_word": "Taxifahrer",
+      "ipa_ref": "[ˈtaksiˌfaːʁɐ]",
+      "ref_phonemes": "t a k s i f aː R ɐ",
+      "hyp_phonemes": "t a k z iː f a r ə",
+      "per": "0.556",
+      "first_missing": "0"
+    },
+    "Show": {
+      "key": "noun_1004386",
+      "table": "words",
+      "id": "1004386",
+      "german_word": "Show",
+      "ipa_ref": "[ʃoː]",
+      "ref_phonemes": "ʃ oː",
+      "hyp_phonemes": "s o n G 5",
+      "per": "2.5",
+      "first_missing": "1"
+    },
+    "Regie": {
+      "key": "noun_1001758",
+      "table": "words",
+      "id": "1001758",
+      "german_word": "Regie",
+      "ipa_ref": "[ʁeˈʒiː]",
+      "ref_phonemes": "R e ʒ iː",
+      "hyp_phonemes": "r e G i",
+      "per": "0.75",
+      "first_missing": "1"
+    },
+    "Garage": {
+      "key": "noun_1000125",
+      "table": "words",
+      "id": "1000125",
+      "german_word": "Garage",
+      "ipa_ref": "[ɡaˈʁaːʒə]",
+      "ref_phonemes": "G a R aː ʒ ə",
+      "hyp_phonemes": "G a r a G",
+      "per": "0.667",
+      "first_missing": "0"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+remaining high PER 88
+noun_1005324|Fond|[fɔ̃ː]|1.5|f ɔː|f ɔ n t
+noun_285|Ensemble|[ɑ̃ˈsɑ̃ːbl̩]|1.4|ɑ s ɑː b l|ɛ n z ɛ m p l ə
+noun_432|Grand Prix|[ɡʁɑ̃ ˈpʁiː]|1.333|G R ɑ p R iː|k r a n p r ɪ k s
+noun_247|Euro|[ˈɔʏ̯ʁo]|1.25|ɔ y R o|p ɑ j r uː
+noun_417|Tongji|[ˈtɔŋd͡ʒi]|1.2|t ɔ ŋ dʒ i|t o n G 5 ŋ j i5
+special_265|Grüezi|[ˈɡʁyːɛt͡si]|1.167|G R yː ɛ ts i|G r uː j ə t z iː
+noun_1003696|Ohr|[oːɐ̯]|1.0|oː ɐ|o
+noun_1003496|Charme|[ˈʃaʁm]|1.0|ʃ a R m|tʃ aː m ə
+noun_1001125|Jazz|[dʒɛs]|1.0|dʒ ɛ s|ja ts
+special_225|ihr|[iːɐ̯]|1.0|iː ɐ|ja
+adjective_1000719|ober|[ˈoːbɐ]|1.0|oː b ɐ|o p
+special_1000346|eher|[ˈeːɐ]|1.0|eː ɐ|a
+special_221|er|[eːɐ̯]|1.0|eː ɐ|b ɛ
+verb_1000284|gucken|[ˈɡʊkn̩]|1.0|G ʊ k n|k o p ə n
+noun_1002942|Bürger|[ˈbʏʁɡɐ]|1.0|b y R G ɐ|p ə5 G k a5
+noun_1004696|Saison|[sɛˈzɔ̃ː]|1.0|s ɛ z ɔː|z aɪ z oː n
+noun_1004690|Rohr|[ʁoːɐ̯]|1.0|R oː ɐ|r o
+special_24|um|[ʊm]|1.0|ʊ m|p o m
+adjective_1000928|inner|[ˈɪ.nɐ]|1.0|ɪ n ɐ|b i n a
+adjective_1000102|orange|[oˈʁɑ̃ːʒə]|1.0|o R ɑː ʒ ə|oː r a n dʒ ə
+noun_1004667|Frites|[fʁiːt]|1.0|f R iː t|f r aɪ t ə s
+special_241|euer|[ˈɔʏ̯ɐ]|1.0|ɔ y ɐ|o ja
+noun_1005842|Fonds|[fõː]|1.0|f õ ː|f ɔ n s
+noun_1003003|Hommage|[ɔˈmaːʒə]|1.0|ɔ m aː ʒ ə|h o m a dʒ
+noun_1003752|Angel|[ˈaŋl̩]|1.0|a ŋ l|a n G əl
+noun_1000766|Champignon|[ˈʃɑ̃ːpɪnjõː]|0.875|ʃ ɑː p ɪ n j õ ː|tʃ a m p i n o n
+noun_1001122|Radrennen|[ˈʁaːtˌʁɛnən]|0.875|R aː t R ɛ n ə n|r a d r ɪ n
+noun_245|Restaurant|[ʁɛstoˈʁɑ̃ː]|0.857|R ɛ s t o R ɑː|r ɛ ʃ t ɔ r a n
+noun_1004285|Recherche|[ʁeˈʃɛʁ.ʃə]|0.857|R e ʃ ɛ R ʃ ə|r ɪ ʃ j ɛ ç ɛ
+verb_1001136|befürworten|[bəˈfyːɐ̯tn̩]|0.857|b ə f yː ɐ t n|b ə f uː R v ɔ R t ə n
+adjective_1000943|surreal|[sʏ.ʁeˈaːl]|0.833|s y R e aː l|z uː r eː a l
+noun_1001904|Brauerei|[bʁaʊ̯əˈʁaɪ̯]|0.833|b R aʊ ə R aɪ|p r ɑː w ə q aɪ
+noun_1001115|Feuerwehr|[ˈfɔɪ̯ɐˌveːɐ̯]|0.833|f ɔɪ ɐ v eː ɐ|f ɔ j ɜ v ɛ
+noun_1003955|Börse|[ˈbœʁzə]|0.8|b œ R z ə|p ɛ z ɐ
+special_1000328|überaus|[yːbɐˈaʊ̯s]|0.8|yː b ɐ aʊ s|y b ə r ɑː s
+verb_19|fragen|[ˈfʁaːɡn̩]|0.8|f R aː G n|ʃ r ɑː G ə n
+noun_1005760|Dossier|[dɔˈsi̯eː]|0.8|d ɔ s ie ː|t o s i a
+noun_1000324|Pension|[pɑ̃ˈsjɔ̃]|0.8|p ɑ s j ɔ|p ɛ n z j oː
+noun_1005763|Drohung|[ˈdʁoːʊŋ]|0.8|d R oː ʊ ŋ|d r oː h u ŋ k
+noun_1001952|Dessert|[dɛˈsɛːɐ̯]|0.8|d ɛ s ɛː ɐ|d e z aː t
+noun_1004293|Segway|[ˈsɛɡ.weɪ̯]|0.8|s ɛ G w eɪ|s ɪ k v aɪ
+verb_1000186|bügeln|[ˈbyːɡl̩n]|0.8|b yː G l n|b uː G ʌ n ɪ m
+verb_1001951|leugnen|[ˈlɔʏ̯ɡn̩]|0.8|l ɔ y G n|l ɔ k n ə m
+noun_1001431|Teufel|[ˈtɔʏfl̩]|0.8|t ɔ y f l|t oʊ f ə n
+noun_1004183|Treue|[ˈtʁɔʏ̯.ə]|0.8|t R ɔ y ə|t r oː
+noun_1005426|Bachelor|[ˈbaːtʃəlɐ]|0.8|b aː tʃ əl ɐ|b a x l ɔ
+noun_1002066|Neues|[ˈnɔʏəs]|0.8|n ɔ y ə s|n oʊ z
+noun_1001734|Cowboy|[ˈkaʊ̯bɔʏ]|0.8|k aʊ b ɔ y|k ɑː l b oː
+adjective_1001208|verfügbar|[fɛɐ̯ˈfyːɡbaːɐ̯]|0.778|f ɛ ɐ f yː G b aː ɐ|f a s uː t b a
+noun_1001273|Restaurantmanager|[ʁɛstoˈʁɑ̃ːˌmɛnɪdʒɐ]|0.769|R ɛ s t o R ɑː m ɛ n ɪ dʒ ɐ|r ɛ s t oː ʊ n t t m a n a G a
+noun_1000474|Pfeffer|[ˈpfɛfɐ]|0.75|pf ɛ f ɐ|s eː f a
+noun_1004160|Reue|[ˈʁɔʏ̯.ə]|0.75|R ɔ y ə|r ɔ j
+noun_1002324|Rechnen|[ˈʁɛçn̩]|0.75|R ɛ ç n|r ɛ ç n ə n
+noun_1005347|Styropor|[styʁoˈpoːɐ̯]|0.75|s t y R o p oː ɐ|ʃ t uː r ʊ p ɔ R
+noun_1000809|Eglifilet|[ˈeːɡliˌfiˌleː]|0.75|eː G l i f i l eː|ɪ k l iː f iː l ɪ t
+noun_1000948|Rätsel|[ˈʁɛːt͡sl̩]|0.75|R ɛː ts l|r ɛ ts əl
+noun_204|Übung|[ˈyːbʊŋ]|0.75|yː b ʊ ŋ|y b o ŋ k
+noun_1001758|Regie|[ʁeˈʒiː]|0.75|R e ʒ iː|r e G i
+verb_1001025|jagen|[ˈjaːɡn̩]|0.75|ja ː G n|j ɑː G ə n
+noun_1005016|Gummireifen|[ˈɡʊmiˌʁaɪ̯fn̩]|0.75|G ʊ m i R aɪ f n|k ʊ m iː R R r aɪ s ə n
+noun_420|Chemie|[çeˈmiː]|0.75|ç e m iː|ɕ i m i
+verb_1000214|reden|[ˈʁeːdn̩]|0.75|R eː d n|d r eː d ə n
+verb_1000532|rutschen|[ˈʁʊtʃn̩]|0.75|R ʊ tʃ n|r u tʃ ə n
+noun_1003434|Rahmen|[ˈʁaːmn̩]|0.75|R aː m n|r a m ə n
+noun_1002308|Rasen|[ˈʁaːzn̩]|0.75|R aː z n|r a z ə n
+noun_680|Chaos|[ˈkaɔ̯s]|0.75|k a ɔ s|k ɑː z
+noun_1000753|Poulet|[puˈleː]|0.75|p u l eː|p oː l ɪ t
+noun_1004656|Perron|[pɛˈʁɔ̃ː]|0.75|p ɛ R ɔː|p e R oː n
+noun_1001833|Premiere|[pʁəˈmi̯ɛːʁə]|0.75|p R ə m i ɛː R ə|p R r i m iː r əl
+noun_1004837|Zeug|[tsɔʏk]|0.75|ts ɔ y k|ts oʊ G
+noun_1004458|Bart|[baːɐ̯t]|0.75|b aː ɐ t|b a d
+noun_1001516|Maurer|[ˈmaʊʁɐ]|0.75|m aʊ R ɐ|m ɑː r a
+noun_25|Hunger|[ˈhʊŋɐ]|0.75|h ʊ ŋ ɐ|h u ŋ G a
+noun_1000401|Kitesurfen|[ˈkaɪ̯tsœʁfən]|0.75|k aɪ ts œ R f ə n|k iː t ə z uː R x ə n
+adjective_1000461|treu|[tʁɔʏ]|0.75|t R ɔ y|t oː
+noun_1003649|Fahrer|[ˈfaːʁɐ]|0.75|f aː R ɐ|f a x a
+noun_1002099|Verbraucher|[fɛɐ̯ˈbʁaʊxɐ]|0.75|f ɛ ɐ b R aʊ x ɐ|f ɛ R b R ɑː l ts n ə
+noun_26|Ingenieur|[ɪnʒeˈni̯øːɐ̯]|0.75|ɪ n ʒ e n i øː ɐ|ɪ ŋ G ə n j ɔ
+noun_1000477|Grad|[ɡʁaːt]|0.75|G R aː t|G r a d
+noun_1004437|Annonce|[aˈnɔ̃ːs]|0.75|a n ɔː s|a n ɔ n ts
+adjective_1000905|äußer|[ˈɔʏ̯.sɐ]|0.75|ɔ y s ɐ|oɪ s a
+verb_1000144|lösen|[ˈløːzn̩]|0.75|l øː z n|b l ø z ə n
+noun_1000951|Au-pair|[oˈpɛːɐ̯]|0.75|o p ɛː ɐ|aʊ p ɛ
+noun_1000736|Steuer|[ˈʃtɔɪ̯ɐ]|0.75|ʃ t ɔɪ ɐ|ʃ t ɔ j ɜ
+noun_1000989|Cousin|[kuˈzɛ̃ː]|0.75|k u z ɛː|k ɔ z ɪ n
+noun_1000748|Haerdoepfel|[ˈhɛʁtˌʔœpfl̩]|0.75|h ɛ R t ʔ œ pf l|h ɛ d ʊ pf ə n
+noun_1002005|Hügel|[ˈhyːɡl̩]|0.75|h yː G l|h i5 G ə n
+noun_1006096|Psychiater|[psyˈki̯aːtɐ]|0.75|p s y k i aː t ɐ|p z ɪ x ja ː t a

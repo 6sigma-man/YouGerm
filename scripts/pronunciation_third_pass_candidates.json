@@ -1,0 +1,6781 @@
+[
+  {
+    "key": "adjective_1000156",
+    "word": "geehrt",
+    "ipa": "[ɡəˈʔeːɐ̯t]",
+    "ref_phonemes": "G ə ʔ eː ɐ t",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "geehrt",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "geehrt",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "geehrt",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "geehrt",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "geehrt",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "geehrt",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "geehrt",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "geehrt",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "adjective_1000826",
+    "word": "langlebig",
+    "ipa": "[ˈlaŋˌleːbɪç]",
+    "ref_phonemes": "l a ŋ l eː b ɪ ç",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "langlebig",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "langlebig",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "langlebig",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "langlebig",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "langlebig",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "langlebig",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "langlebig",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "langlebig",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "adjective_1000849",
+    "word": "vehement",
+    "ipa": "[ve.heˈmɛnt]",
+    "ref_phonemes": "v e h e m ɛ n t",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "vehement",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "vehement",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "vehement",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "vehement",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "vehement",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "vehement",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "vehement",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "vehement",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "adjective_1000877",
+    "word": "heutig",
+    "ipa": "[ˈhɔʏ̯.tɪç]",
+    "ref_phonemes": "h ɔ y t ɪ ç",
+    "base_per": 0.333,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "heutig",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "heutig",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "heutig",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "heutig",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "heutig",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "heutig",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "heutig",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "heutig",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "adjective_1000883",
+    "word": "kurlos",
+    "ipa": "[ˈkuː.ɐ̯.loːs]",
+    "ref_phonemes": "k uː ɐ l oː s",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "kurlos",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "kurlos",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "kurlos",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "kurlos",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "kurlos",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "kurlos",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "kurlos",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "kurlos",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "adjective_1001042",
+    "word": "fahrend",
+    "ipa": "[ˈfaː.ʁənt]",
+    "ref_phonemes": "f aː R ə n t",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "fahrend",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "fahrend",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "fahrend",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "fahrend",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "fahrend",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "fahrend",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "fahrend",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "fahrend",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "adjective_1001139",
+    "word": "amourös",
+    "ipa": "[amuˈʁøːs]",
+    "ref_phonemes": "a m u R øː s",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "amourös",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "amourös",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "amourös",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "amourös",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "amourös",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "amourös",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "amourös",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "amourös",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "adjective_1001508",
+    "word": "irres",
+    "ipa": "[ˈɪʁəs]",
+    "ref_phonemes": "ɪ R ə s",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "irres",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "irres",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "irres",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "irres",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "irres",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "irres",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "irres",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "irres",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "adjective_1001737",
+    "word": "untoter",
+    "ipa": "[ˈʊnˌtoːtɐ]",
+    "ref_phonemes": "ʊ n t oː t ɐ",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "untoter",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "untoter",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "untoter",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "untoter",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "untoter",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "untoter",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "untoter",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "untoter",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000021",
+    "word": "Paradies",
+    "ipa": "[paʁaˈdiːs]",
+    "ref_phonemes": "p a R a d iː s",
+    "base_per": 0.429,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Paradies",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Paradies",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Paradies",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Paradies",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Paradies",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Paradies",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Paradies",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Paradies",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000141",
+    "word": "Aerobic",
+    "ipa": "[ɛːˈʁoːbɪk]",
+    "ref_phonemes": "ɛː R oː b ɪ k",
+    "base_per": 0.667,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Aerobic",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Aerobic",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Aerobic",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Aerobic",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Aerobic",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Aerobic",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Aerobic",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Aerobic",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Äro-bik",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Äro-bik:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000154",
+    "word": "Call",
+    "ipa": "[kɔːl]",
+    "ref_phonemes": "k ɔː l",
+    "base_per": 0.333,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Call",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Call",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Call",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Call",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Call",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Call",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Call",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Call",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Kall",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Kall:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000224",
+    "word": "Bus",
+    "ipa": "[bʊs]",
+    "ref_phonemes": "b ʊ s",
+    "base_per": 0.333,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Bus",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Bus",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Bus",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Bus",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Bus",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Bus",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Bus",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Bus",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Buss",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Buss:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000263",
+    "word": "Querstraße",
+    "ipa": "[ˈkveːɐ̯ˌʃtʁaːsə]",
+    "ref_phonemes": "k v eː ɐ ʃ t R aː s ə",
+    "base_per": 0.4,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Querstraße",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Querstraße",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Querstraße",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Querstraße",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Querstraße",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Querstraße",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Querstraße",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Querstraße",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000287",
+    "word": "Zoo",
+    "ipa": "[t͡soː]",
+    "ref_phonemes": "ts oː",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Zoo",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Zoo",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Zoo",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Zoo",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Zoo",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Zoo",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Zoo",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Zoo",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Tsoo",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Tsoo:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000316",
+    "word": "Allgäu",
+    "ipa": "[ˈalɡɔʏ̯]",
+    "ref_phonemes": "a l G ɔ y",
+    "base_per": 0.6,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Allgäu",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Allgäu",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Allgäu",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Allgäu",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Allgäu",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Allgäu",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Allgäu",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Allgäu",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000705",
+    "word": "Burger",
+    "ipa": "[ˈbœʁɡɐ]",
+    "ref_phonemes": "b œ R G ɐ",
+    "base_per": 0.6,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Burger",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Burger",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Burger",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Burger",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Burger",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Burger",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Burger",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Burger",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000748",
+    "word": "Haerdoepfel",
+    "ipa": "[ˈhɛʁtˌʔœpfl̩]",
+    "ref_phonemes": "h ɛ R t ʔ œ pf l",
+    "base_per": 0.75,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Haerdoepfel",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Haerdoepfel",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Haerdoepfel",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Haerdoepfel",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Haerdoepfel",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Haerdoepfel",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Haerdoepfel",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Haerdoepfel",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Herzöpfel",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Herzöpfel:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Härde-öpfel",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Härde-öpfel:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000753",
+    "word": "Poulet",
+    "ipa": "[puˈleː]",
+    "ref_phonemes": "p u l eː",
+    "base_per": 0.75,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Poulet",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Poulet",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Poulet",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Poulet",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Poulet",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Poulet",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Poulet",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Poulet",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Pu-leh",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Pu-leh:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Puleh",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Puleh:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000805",
+    "word": "Rahmsauce",
+    "ipa": "[ˈʁaːmˌzoːsə]",
+    "ref_phonemes": "R aː m z oː s ə",
+    "base_per": 0.714,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Rahmsauce",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Rahmsauce",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Rahmsauce",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Rahmsauce",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Rahmsauce",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Rahmsauce",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Rahmsauce",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Rahmsauce",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Rahm-sauce",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Rahm-sauce:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000838",
+    "word": "Verb",
+    "ipa": "[vɛʁp]",
+    "ref_phonemes": "v ɛ R p",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Verb",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Verb",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Verb",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Verb",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Verb",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Verb",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Verb",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Verb",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000870",
+    "word": "Buckinghamshire",
+    "ipa": "[ˈbʌkɪŋəmʃə]",
+    "ref_phonemes": "b ʌ k ɪ ŋ ə m ʃ ə",
+    "base_per": 0.556,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Buckinghamshire",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Buckinghamshire",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Buckinghamshire",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Buckinghamshire",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Buckinghamshire",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Buckinghamshire",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Buckinghamshire",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Buckinghamshire",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Bucking-ham-shire",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Bucking-ham-shire:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000951",
+    "word": "Au-pair",
+    "ipa": "[oˈpɛːɐ̯]",
+    "ref_phonemes": "o p ɛː ɐ",
+    "base_per": 0.75,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Au-pair",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Au-pair",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Au-pair",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Au-pair",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Au-pair",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Au-pair",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Au-pair",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Au-pair",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "O-pähr",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:O-pähr:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "O-pair",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:O-pair:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1000991",
+    "word": "Onkel",
+    "ipa": "[ˈɔŋkl̩]",
+    "ref_phonemes": "ɔ ŋ k l",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Onkel",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Onkel",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Onkel",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Onkel",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Onkel",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Onkel",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Onkel",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Onkel",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1001122",
+    "word": "Radrennen",
+    "ipa": "[ˈʁaːtˌʁɛnən]",
+    "ref_phonemes": "R aː t R ɛ n ə n",
+    "base_per": 0.875,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Radrennen",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Radrennen",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Radrennen",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Radrennen",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Radrennen",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Radrennen",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Radrennen",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Radrennen",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Rad-rennen",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Rad-rennen:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Rad-ren-nen",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Rad-ren-nen:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1001125",
+    "word": "Jazz",
+    "ipa": "[dʒɛs]",
+    "ref_phonemes": "dʒ ɛ s",
+    "base_per": 1.0,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Jazz",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Jazz",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Jazz",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Jazz",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Jazz",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Jazz",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Jazz",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Jazz",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Dschäss",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Dschäss:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Jäss",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Jäss:de-AT-JonasNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v10",
+        "text": "Dschas",
+        "voice": "de-CH-JanNeural",
+        "source": "spelling:Dschas:de-CH-JanNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1001273",
+    "word": "Restaurantmanager",
+    "ipa": "[ʁɛstoˈʁɑ̃ːˌmɛnɪdʒɐ]",
+    "ref_phonemes": "R ɛ s t o R ɑː m ɛ n ɪ dʒ ɐ",
+    "base_per": 0.769,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Restaurantmanager",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Restaurantmanager",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Restaurantmanager",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Restaurantmanager",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Restaurantmanager",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Restaurantmanager",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Restaurantmanager",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Restaurantmanager",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Restaurang-manager",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Restaurang-manager:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Restaurant-manedscher",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Restaurant-manedscher:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1001659",
+    "word": "Dirndl",
+    "ipa": "[ˈdɪʁndl̩]",
+    "ref_phonemes": "d ɪ R n d l",
+    "base_per": 0.667,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Dirndl",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Dirndl",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Dirndl",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Dirndl",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Dirndl",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Dirndl",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Dirndl",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Dirndl",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1001711",
+    "word": "Eierwerfen",
+    "ipa": "[ˈaɪ̯ɐˌvɛʁfn̩]",
+    "ref_phonemes": "aɪ ɐ v ɛ R f n",
+    "base_per": 0.714,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Eierwerfen",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Eierwerfen",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Eierwerfen",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Eierwerfen",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Eierwerfen",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Eierwerfen",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Eierwerfen",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Eierwerfen",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1001758",
+    "word": "Regie",
+    "ipa": "[ʁeˈʒiː]",
+    "ref_phonemes": "R e ʒ iː",
+    "base_per": 0.75,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Regie",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Regie",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Regie",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Regie",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Regie",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Regie",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Regie",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Regie",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Reschie",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Reschie:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1001952",
+    "word": "Dessert",
+    "ipa": "[dɛˈsɛːɐ̯]",
+    "ref_phonemes": "d ɛ s ɛː ɐ",
+    "base_per": 0.8,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Dessert",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Dessert",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Dessert",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Dessert",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Dessert",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Dessert",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Dessert",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Dessert",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Dessähr",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Dessähr:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Des-sär",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Des-sär:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1001967",
+    "word": "Restaurantfachfrau",
+    "ipa": "[ʁɛstoˈʁɑ̃ːfaxfʁaʊ]",
+    "ref_phonemes": "R ɛ s t o R ɑː f a x f R aʊ",
+    "base_per": 0.615,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Restaurantfachfrau",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Restaurantfachfrau",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Restaurantfachfrau",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Restaurantfachfrau",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Restaurantfachfrau",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Restaurantfachfrau",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Restaurantfachfrau",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Restaurantfachfrau",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Restaurang-fachfrau",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Restaurang-fachfrau:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1002485",
+    "word": "Bachelorabschluss",
+    "ipa": "[ˈbætʃəlɐˌapʃlʊs]",
+    "ref_phonemes": "b æ tʃ əl ɐ a p ʃ l ʊ s",
+    "base_per": 0.636,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Bachelorabschluss",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Bachelorabschluss",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Bachelorabschluss",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Bachelorabschluss",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Bachelorabschluss",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Bachelorabschluss",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Bachelorabschluss",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Bachelorabschluss",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Bätschelor-abschluss",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Bätschelor-abschluss:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1002488",
+    "word": "Karriereweg",
+    "ipa": "[kaˈʁi̯eːʁəveːk]",
+    "ref_phonemes": "k a R ie ː R ə v eː k",
+    "base_per": 0.6,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Karriereweg",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Karriereweg",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Karriereweg",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Karriereweg",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Karriereweg",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Karriereweg",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Karriereweg",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Karriereweg",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Karriere-weg",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Karriere-weg:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1002941",
+    "word": "Paella",
+    "ipa": "[paˈeːlja]",
+    "ref_phonemes": "p a eː l ja",
+    "base_per": 0.6,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Paella",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Paella",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Paella",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Paella",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Paella",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Paella",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Paella",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Paella",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Pa-el-ja",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Pa-el-ja:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1003000",
+    "word": "Juryvorsitz",
+    "ipa": "[ˈjyːʁiˌfoːɐ̯ˌzɪts]",
+    "ref_phonemes": "j yː R i f oː ɐ z ɪ ts",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Juryvorsitz",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Juryvorsitz",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Juryvorsitz",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Juryvorsitz",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Juryvorsitz",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Juryvorsitz",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Juryvorsitz",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Juryvorsitz",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1003003",
+    "word": "Hommage",
+    "ipa": "[ɔˈmaːʒə]",
+    "ref_phonemes": "ɔ m aː ʒ ə",
+    "base_per": 1.0,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Hommage",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Hommage",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Hommage",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Hommage",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Hommage",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Hommage",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Hommage",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Hommage",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Ohmahsche",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Ohmahsche:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "O-mahsch",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:O-mahsch:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1003331",
+    "word": "Alleinernährer",
+    "ipa": "[aˈlaɪ̯nɛɐ̯ˌnɛːʁɐ]",
+    "ref_phonemes": "a l aɪ n ɛ ɐ n ɛː R ɐ",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Alleinernährer",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Alleinernährer",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Alleinernährer",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Alleinernährer",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Alleinernährer",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Alleinernährer",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Alleinernährer",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Alleinernährer",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Allein-ernährer",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Allein-ernährer:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1003496",
+    "word": "Charme",
+    "ipa": "[ˈʃaʁm]",
+    "ref_phonemes": "ʃ a R m",
+    "base_per": 1.0,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Charme",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Charme",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Charme",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Charme",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Charme",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Charme",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Charme",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Charme",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Scharm",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Scharm:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Schahrm",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Schahrm:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1003562",
+    "word": "Ökologe",
+    "ipa": "[øːkoˈloːɡə]",
+    "ref_phonemes": "øː k o l oː G ə",
+    "base_per": 0.571,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Ökologe",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Ökologe",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Ökologe",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Ökologe",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Ökologe",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Ökologe",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Ökologe",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Ökologe",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1003565",
+    "word": "Pädagoge",
+    "ipa": "[pɛdaˈɡoːɡə]",
+    "ref_phonemes": "p ɛ d a G oː G ə",
+    "base_per": 0.625,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Pädagoge",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Pädagoge",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Pädagoge",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Pädagoge",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Pädagoge",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Pädagoge",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Pädagoge",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Pädagoge",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1003665",
+    "word": "Irreales",
+    "ipa": "[ˈɪʁeːˌaːləs]",
+    "ref_phonemes": "ɪ R eː aː l ə s",
+    "base_per": 0.571,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Irreales",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Irreales",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Irreales",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Irreales",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Irreales",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Irreales",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Irreales",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Irreales",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1003770",
+    "word": "Charakter",
+    "ipa": "[kaˈʁaktɐ]",
+    "ref_phonemes": "k a R a k t ɐ",
+    "base_per": 0.714,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Charakter",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Charakter",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Charakter",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Charakter",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Charakter",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Charakter",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Charakter",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Charakter",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004241",
+    "word": "Hai",
+    "ipa": "[haɪ]",
+    "ref_phonemes": "h aɪ",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Hai",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Hai",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Hai",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Hai",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Hai",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Hai",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Hai",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Hai",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Ha-i",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Ha-i:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004285",
+    "word": "Recherche",
+    "ipa": "[ʁeˈʃɛʁ.ʃə]",
+    "ref_phonemes": "R e ʃ ɛ R ʃ ə",
+    "base_per": 0.857,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Recherche",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Recherche",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Recherche",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Recherche",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Recherche",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Recherche",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Recherche",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Recherche",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Reschär-sche",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Reschär-sche:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004293",
+    "word": "Segway",
+    "ipa": "[ˈsɛɡ.weɪ̯]",
+    "ref_phonemes": "s ɛ G w eɪ",
+    "base_per": 0.8,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Segway",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Segway",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Segway",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Segway",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Segway",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Segway",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Segway",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Segway",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Seg-wei",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Seg-wei:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004404",
+    "word": "Mathe",
+    "ipa": "[ˈmaːtə]",
+    "ref_phonemes": "m aː t ə",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Mathe",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Mathe",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Mathe",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Mathe",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Mathe",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Mathe",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Mathe",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Mathe",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Ma-the",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Ma-the:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Maate",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Maate:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004437",
+    "word": "Annonce",
+    "ipa": "[aˈnɔ̃ːs]",
+    "ref_phonemes": "a n ɔː s",
+    "base_per": 0.75,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Annonce",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Annonce",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Annonce",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Annonce",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Annonce",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Annonce",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Annonce",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Annonce",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Annonss",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Annonss:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "A-nongss",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:A-nongss:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004480",
+    "word": "Bub",
+    "ipa": "[buːp]",
+    "ref_phonemes": "b uː p",
+    "base_per": 0.667,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Bub",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Bub",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Bub",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Bub",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Bub",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Bub",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Bub",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Bub",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Buhp",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Buhp:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004487",
+    "word": "Couvert",
+    "ipa": "[kuˈvɛːɐ̯]",
+    "ref_phonemes": "k u v ɛː ɐ",
+    "base_per": 0.6,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Couvert",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Couvert",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Couvert",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Couvert",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Couvert",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Couvert",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Couvert",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Couvert",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Ku-vähr",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Ku-vähr:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Kovert",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Kovert:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004527",
+    "word": "Fauteuil",
+    "ipa": "[foˈtœj]",
+    "ref_phonemes": "f o t œ j",
+    "base_per": 0.6,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Fauteuil",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Fauteuil",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Fauteuil",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Fauteuil",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Fauteuil",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Fauteuil",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Fauteuil",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Fauteuil",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Fo-töj",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Fo-töj:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004579",
+    "word": "Kabel",
+    "ipa": "[ˈkaːbl̩]",
+    "ref_phonemes": "k aː b l",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Kabel",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Kabel",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Kabel",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Kabel",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Kabel",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Kabel",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Kabel",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Kabel",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Ka-bel",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Ka-bel:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004667",
+    "word": "Frites",
+    "ipa": "[fʁiːt]",
+    "ref_phonemes": "f R iː t",
+    "base_per": 1.0,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Frites",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Frites",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Frites",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Frites",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Frites",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Frites",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Frites",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Frites",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Freet",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Freet:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Frit",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Frit:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004696",
+    "word": "Saison",
+    "ipa": "[sɛˈzɔ̃ː]",
+    "ref_phonemes": "s ɛ z ɔː",
+    "base_per": 1.0,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Saison",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Saison",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Saison",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Saison",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Saison",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Saison",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Saison",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Saison",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Säson",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Säson:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Seh-son",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Seh-son:de-AT-JonasNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v10",
+        "text": "Seh-zon",
+        "voice": "de-CH-JanNeural",
+        "source": "spelling:Seh-zon:de-CH-JanNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004731",
+    "word": "Steward",
+    "ipa": "[ˈstjuːɐ̯t]",
+    "ref_phonemes": "s t ju ː ɐ t",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Steward",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Steward",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Steward",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Steward",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Steward",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Steward",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Steward",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Steward",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Stew-ard",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Stew-ard:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004732",
+    "word": "Stewardess",
+    "ipa": "[ˈstjuːɐ̯dɛs]",
+    "ref_phonemes": "s t ju ː ɐ d ɛ s",
+    "base_per": 0.625,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Stewardess",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Stewardess",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Stewardess",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Stewardess",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Stewardess",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Stewardess",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Stewardess",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Stewardess",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Stew-ardess",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Stew-ardess:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1004904",
+    "word": "Neurologe",
+    "ipa": "[nɔʁoˈloːɡə]",
+    "ref_phonemes": "n ɔ R o l oː G ə",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Neurologe",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Neurologe",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Neurologe",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Neurologe",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Neurologe",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Neurologe",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Neurologe",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Neurologe",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1005041",
+    "word": "Souveränitätsrecht",
+    "ipa": "[sɔvɛʁɛniˈtɛːtsˌʁɛçt]",
+    "ref_phonemes": "s ɔ v ɛ R ɛ n i t ɛː ts R ɛ ç t",
+    "base_per": 0.533,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Souveränitätsrecht",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Souveränitätsrecht",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Souveränitätsrecht",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Souveränitätsrecht",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Souveränitätsrecht",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Souveränitätsrecht",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Souveränitätsrecht",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Souveränitätsrecht",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Souveränitäts-recht",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Souveränitäts-recht:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1005056",
+    "word": "Diglossie",
+    "ipa": "[ʈɪɡlɔˈsiː]",
+    "ref_phonemes": "ʈ ɪ G l ɔ s iː",
+    "base_per": 0.571,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Diglossie",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Diglossie",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Diglossie",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Diglossie",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Diglossie",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Diglossie",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Diglossie",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Diglossie",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Diglos-sie",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Diglos-sie:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1005361",
+    "word": "Pfandgeber",
+    "ipa": "[ˈpfantˌɡeːbɐ]",
+    "ref_phonemes": "pf a n t G eː b ɐ",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Pfandgeber",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Pfandgeber",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Pfandgeber",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Pfandgeber",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Pfandgeber",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Pfandgeber",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Pfandgeber",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Pfandgeber",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_1005760",
+    "word": "Dossier",
+    "ipa": "[dɔˈsi̯eː]",
+    "ref_phonemes": "d ɔ s ie ː",
+    "base_per": 0.8,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Dossier",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Dossier",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Dossier",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Dossier",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Dossier",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Dossier",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Dossier",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Dossier",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Dossieh",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Dossieh:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Dos-see",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Dos-see:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_1006256",
+    "word": "Vakuum",
+    "ipa": "[ˈvaːkuʊm]",
+    "ref_phonemes": "v aː k u ʊ m",
+    "base_per": 0.667,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Vakuum",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Vakuum",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Vakuum",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Vakuum",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Vakuum",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Vakuum",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Vakuum",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Vakuum",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Va-ku-um",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Va-ku-um:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_195",
+    "word": "Harbin",
+    "ipa": "[haʁˈbiːn]",
+    "ref_phonemes": "h a R b iː n",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Harbin",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Harbin",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Harbin",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Harbin",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Harbin",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Harbin",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Harbin",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Harbin",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_248",
+    "word": "Oper",
+    "ipa": "[ˈoːpɐ]",
+    "ref_phonemes": "oː p ɐ",
+    "base_per": 0.667,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Oper",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Oper",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Oper",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Oper",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Oper",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Oper",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Oper",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Oper",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "O-per",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:O-per:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "O-pa",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:O-pa:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_26",
+    "word": "Ingenieur",
+    "ipa": "[ɪnʒeˈni̯øːɐ̯]",
+    "ref_phonemes": "ɪ n ʒ e n i øː ɐ",
+    "base_per": 0.75,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Ingenieur",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Ingenieur",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Ingenieur",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Ingenieur",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Ingenieur",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Ingenieur",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Ingenieur",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Ingenieur",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "In-sche-niör",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:In-sche-niör:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Ingenjör",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Ingenjör:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_296",
+    "word": "Tee",
+    "ipa": "[teː]",
+    "ref_phonemes": "t eː",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Tee",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Tee",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Tee",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Tee",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Tee",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Tee",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Tee",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Tee",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Te-e",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Te-e:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_363",
+    "word": "Milchkaffee",
+    "ipa": "[ˈmɪlçkafe]",
+    "ref_phonemes": "m ɪ l ç k a f e",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Milchkaffee",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Milchkaffee",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Milchkaffee",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Milchkaffee",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Milchkaffee",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Milchkaffee",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Milchkaffee",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Milchkaffee",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_406",
+    "word": "Goethe",
+    "ipa": "[ˈɡøːtə]",
+    "ref_phonemes": "G øː t ə",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Goethe",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Goethe",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Goethe",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Goethe",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Goethe",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Goethe",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Goethe",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Goethe",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Gö-the",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Gö-the:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_417",
+    "word": "Tongji",
+    "ipa": "[ˈtɔŋd͡ʒi]",
+    "ref_phonemes": "t ɔ ŋ dʒ i",
+    "base_per": 1.2,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Tongji",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Tongji",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Tongji",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Tongji",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Tongji",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Tongji",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Tongji",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Tongji",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Tong-dschi",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Tong-dschi:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "noun_545",
+    "word": "Basar",
+    "ipa": "[baˈzaːɐ̯]",
+    "ref_phonemes": "b a z aː ɐ",
+    "base_per": 0.6,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Basar",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Basar",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Basar",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Basar",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Basar",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Basar",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Basar",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Basar",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "noun_560",
+    "word": "Seoul",
+    "ipa": "[seˈuːl]",
+    "ref_phonemes": "s e uː l",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Seoul",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Seoul",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Seoul",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Seoul",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Seoul",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Seoul",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Seoul",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Seoul",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "special_1000059",
+    "word": "Gruezi",
+    "ipa": "[ˈɡʁyət͡si]",
+    "ref_phonemes": "G R y ə ts i",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Gruezi",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Gruezi",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Gruezi",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Gruezi",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Gruezi",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Gruezi",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Gruezi",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Gruezi",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Grüezi",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Grüezi:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Grüe-zi",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Grüe-zi:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "special_1000139",
+    "word": "igitt",
+    "ipa": "[iˈɡɪt]",
+    "ref_phonemes": "i G ɪ t",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "igitt",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "igitt",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "igitt",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "igitt",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "igitt",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "igitt",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "igitt",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "igitt",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "I-gitt",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:I-gitt:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "special_1000346",
+    "word": "eher",
+    "ipa": "[ˈeːɐ]",
+    "ref_phonemes": "eː ɐ",
+    "base_per": 1.0,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "eher",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "eher",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "eher",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "eher",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "eher",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "eher",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "eher",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "eher",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Ee-er",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Ee-er:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "E-er",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:E-er:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "special_1000787",
+    "word": "seither",
+    "ipa": "[zaɪ̯tˈheːɐ̯]",
+    "ref_phonemes": "z aɪ th eː ɐ",
+    "base_per": 0.6,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "seither",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "seither",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "seither",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "seither",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "seither",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "seither",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "seither",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "seither",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "special_1000788",
+    "word": "seltsamerweise",
+    "ipa": "[ˈzɛltsɐˌvaɪ̯zə]",
+    "ref_phonemes": "z ɛ l ts ɐ v aɪ z ə",
+    "base_per": 0.667,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "seltsamerweise",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "seltsamerweise",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "seltsamerweise",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "seltsamerweise",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "seltsamerweise",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "seltsamerweise",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "seltsamerweise",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "seltsamerweise",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "special_190",
+    "word": "Um",
+    "ipa": "[ʊm]",
+    "ref_phonemes": "ʊ m",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Um",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Um",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Um",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Um",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Um",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Um",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Um",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Um",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Umm",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Umm:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "special_221",
+    "word": "er",
+    "ipa": "[eːɐ̯]",
+    "ref_phonemes": "eː ɐ",
+    "base_per": 1.0,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "er",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "er",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "er",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "er",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "er",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "er",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "er",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "er",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "E-er",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:E-er:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Ehr",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Ehr:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "special_225",
+    "word": "ihr",
+    "ipa": "[iːɐ̯]",
+    "ref_phonemes": "iː ɐ",
+    "base_per": 1.0,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "ihr",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "ihr",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "ihr",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "ihr",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "ihr",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "ihr",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "ihr",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "ihr",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Ih-er",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Ih-er:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "I-ehr",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:I-ehr:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "special_24",
+    "word": "um",
+    "ipa": "[ʊm]",
+    "ref_phonemes": "ʊ m",
+    "base_per": 1.0,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "um",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "um",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "um",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "um",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "um",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "um",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "um",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "um",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Umm",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Umm:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "special_265",
+    "word": "Grüezi",
+    "ipa": "[ˈɡʁyːɛt͡si]",
+    "ref_phonemes": "G R yː ɛ ts i",
+    "base_per": 1.167,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "Grüezi",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "Grüezi",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "Grüezi",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "Grüezi",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "Grüezi",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "Grüezi",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "Grüezi",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "Grüezi",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Grüe-zi",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Grüe-zi:de-DE-KatjaNeural",
+        "kind": "spelling"
+      },
+      {
+        "id": "v09",
+        "text": "Gruezi",
+        "voice": "de-AT-JonasNeural",
+        "source": "spelling:Gruezi:de-AT-JonasNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "verb_1000445",
+    "word": "formen",
+    "ipa": "[ˈfɔʁmən]",
+    "ref_phonemes": "f ɔ R m ə n",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "formen",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "formen",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "formen",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "formen",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "formen",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "formen",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "formen",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "formen",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "verb_1000513",
+    "word": "checken",
+    "ipa": "[ˈtʃɛkn̩]",
+    "ref_phonemes": "tʃ ɛ k n",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "checken",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "checken",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "checken",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "checken",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "checken",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "checken",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "checken",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "checken",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "Tsche-ken",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:Tsche-ken:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "verb_1000608",
+    "word": "warnen",
+    "ipa": "[ˈvaʁnən]",
+    "ref_phonemes": "v a R n ə n",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "warnen",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "warnen",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "warnen",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "warnen",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "warnen",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "warnen",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "warnen",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "warnen",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "verb_1000817",
+    "word": "zuordnen",
+    "ipa": "[ˈtsuːˌɔʁdn̩]",
+    "ref_phonemes": "ts uː ɔ R d n",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "zuordnen",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "zuordnen",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "zuordnen",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "zuordnen",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "zuordnen",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "zuordnen",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "zuordnen",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "zuordnen",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "verb_1000872",
+    "word": "beurteilen",
+    "ipa": "[bɔʏ̯ˈtaɪ̯lən]",
+    "ref_phonemes": "b ɔ y t aɪ l ə n",
+    "base_per": 0.375,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "beurteilen",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "beurteilen",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "beurteilen",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "beurteilen",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "beurteilen",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "beurteilen",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "beurteilen",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "beurteilen",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "verb_1001103",
+    "word": "mahnen",
+    "ipa": "[ˈmaːnən]",
+    "ref_phonemes": "m aː n ə n",
+    "base_per": 0.6,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "mahnen",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "mahnen",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "mahnen",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "mahnen",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "mahnen",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "mahnen",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "mahnen",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "mahnen",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "verb_1001413",
+    "word": "vervierfachen",
+    "ipa": "[fɛɐ̯ˈfiːɐ̯ˌfaxn̩]",
+    "ref_phonemes": "f ɛ ɐ f iː ɐ f a x n",
+    "base_per": 0.6,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "vervierfachen",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "vervierfachen",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "vervierfachen",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "vervierfachen",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "vervierfachen",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "vervierfachen",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "vervierfachen",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "vervierfachen",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "verb_1001838",
+    "word": "fahnden",
+    "ipa": "[ˈfaːndn̩]",
+    "ref_phonemes": "f aː n d n",
+    "base_per": 0.6,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "fahnden",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "fahnden",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "fahnden",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "fahnden",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "fahnden",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "fahnden",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "fahnden",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "fahnden",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "verb_1001922",
+    "word": "injizieren",
+    "ipa": "[ɪnjɪˈtsiːʁən]",
+    "ref_phonemes": "ɪ n j ɪ ts iː R ə n",
+    "base_per": 0.333,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "injizieren",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "injizieren",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "injizieren",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "injizieren",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "injizieren",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "injizieren",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "injizieren",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "injizieren",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "verb_1001936",
+    "word": "klirren",
+    "ipa": "[ˈklɪʁən]",
+    "ref_phonemes": "k l ɪ R ə n",
+    "base_per": 0.333,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "klirren",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "klirren",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "klirren",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "klirren",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "klirren",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "klirren",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "klirren",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "klirren",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "verb_1001944",
+    "word": "krächzen",
+    "ipa": "[ˈkʁɛçtsən]",
+    "ref_phonemes": "k R ɛ ç ts ə n",
+    "base_per": 0.571,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "krächzen",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "krächzen",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "krächzen",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "krächzen",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "krächzen",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "krächzen",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "krächzen",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "krächzen",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v08",
+        "text": "kräch-zen",
+        "voice": "de-DE-KatjaNeural",
+        "source": "spelling:kräch-zen:de-DE-KatjaNeural",
+        "kind": "spelling"
+      }
+    ]
+  },
+  {
+    "key": "verb_1001958",
+    "word": "missachten",
+    "ipa": "[mɪsˈʔaxtn̩]",
+    "ref_phonemes": "m ɪ s ʔ a x t n",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "missachten",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "missachten",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "missachten",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "missachten",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "missachten",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "missachten",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "missachten",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "missachten",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "verb_1001993",
+    "word": "queren",
+    "ipa": "[ˈkveːʁən]",
+    "ref_phonemes": "k v eː R ə n",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "queren",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "queren",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "queren",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "queren",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "queren",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "queren",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "queren",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "queren",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "verb_1002038",
+    "word": "segnen",
+    "ipa": "[ˈzɛɡn̩]",
+    "ref_phonemes": "z ɛ G n",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "segnen",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "segnen",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "segnen",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "segnen",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "segnen",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "segnen",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "segnen",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "segnen",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  },
+  {
+    "key": "verb_1002189",
+    "word": "verunglücken",
+    "ipa": "[fɛɐ̯ˈʊŋɡlʏkn̩]",
+    "ref_phonemes": "f ɛ ɐ ʊ ŋ G l y k n",
+    "base_per": 0.5,
+    "candidates": [
+      {
+        "id": "v00",
+        "text": "verunglücken",
+        "voice": "de-DE-KatjaNeural",
+        "source": "voice:de-DE-KatjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v01",
+        "text": "verunglücken",
+        "voice": "de-DE-ConradNeural",
+        "source": "voice:de-DE-ConradNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v02",
+        "text": "verunglücken",
+        "voice": "de-DE-TanjaNeural",
+        "source": "voice:de-DE-TanjaNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v03",
+        "text": "verunglücken",
+        "voice": "de-DE-ChristophNeural",
+        "source": "voice:de-DE-ChristophNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v04",
+        "text": "verunglücken",
+        "voice": "de-AT-IngridNeural",
+        "source": "voice:de-AT-IngridNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v05",
+        "text": "verunglücken",
+        "voice": "de-AT-JonasNeural",
+        "source": "voice:de-AT-JonasNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v06",
+        "text": "verunglücken",
+        "voice": "de-CH-LeniNeural",
+        "source": "voice:de-CH-LeniNeural",
+        "kind": "base_voice"
+      },
+      {
+        "id": "v07",
+        "text": "verunglücken",
+        "voice": "de-CH-JanNeural",
+        "source": "voice:de-CH-JanNeural",
+        "kind": "base_voice"
+      }
+    ]
+  }
+]

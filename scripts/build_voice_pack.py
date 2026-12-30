@@ -16,6 +16,7 @@ import re
 import tarfile
 import time
 import wave
+from concurrent.futures import ProcessPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SRC_WAV = ROOT / "voice_data" / "voices" / "de" / "supertonic"
@@ -52,17 +53,18 @@ def main() -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     tmp = OUT.with_suffix(".tar.gz.part")
     count = 0
+    # 多进程并行重采样，主进程单写 tar（无并发写同一归档的锁冲突）；imap 保序且内存有界。
     with tarfile.open(tmp, "w:gz", compresslevel=6) as tf:
-        for p in files:
-            name = SID_RE.sub(f"@{SID_TO}-s", p.name, count=1)
-            data = resample_wav(p)
-            info = tarfile.TarInfo(f"resources/voice_data/voices/de/supertonic/{name}")
-            info.size = len(data)
-            info.mtime = int(p.stat().st_mtime)
-            tf.addfile(info, io.BytesIO(data))
-            count += 1
-            if count % 2000 == 0:
-                print(f"  {count}/{len(files)} ({time.time() - t0:.0f}s)", flush=True)
+        with ProcessPoolExecutor(max_workers=4) as pool:
+            for p, data in zip(files, pool.map(resample_wav, files, chunksize=32)):
+                name = SID_RE.sub(f"@{SID_TO}-s", p.name, count=1)
+                info = tarfile.TarInfo(f"resources/voice_data/voices/de/supertonic/{name}")
+                info.size = len(data)
+                info.mtime = int(p.stat().st_mtime)
+                tf.addfile(info, io.BytesIO(data))
+                count += 1
+                if count % 2000 == 0:
+                    print(f"  {count}/{len(files)} ({time.time() - t0:.0f}s)", flush=True)
         if SRC_OVERRIDE.is_dir():
             overrides = sorted(p for p in SRC_OVERRIDE.iterdir() if p.is_file() and p.suffix.lower() in (".wav", ".mp3", ".m4a", ".aac", ".ogg"))
             for p in overrides:

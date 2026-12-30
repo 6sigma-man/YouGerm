@@ -1,0 +1,1060 @@
+﻿key,word,asr_verdict,kroko_de,kroko_cer,whisper_de,whisper_cer,ipa_per,category,needs_fix,evidence
+noun_1004480,Bub,CONFIRMED_MISMATCH,Pop,1.0,Pop,1.0,0.667,true_misreading,1,K='Pop'(1.0) | 双ASR一致作 Pop；PER 0.667，/buːp/ 被读成 /pɔp/
+special_225,ihr,CONFIRMED_MISMATCH,Ja,1.0,Ja.,1.0,1.0,true_misreading,1,K='Ja'(1.0) | 双ASR一致作 Ja/Ja.；PER 1.0，/iːɐ̯/ 被读成 /jaː/（高PER 88 词）
+noun_296,Tee,CONFIRMED_MISMATCH,T,0.667,t,0.667,0.5,homophone_or_spelling,0,K='T'(0.667) | T 为德语字母名 Tee 的同音拼写，PER 0.5 属音素口径差异
+noun_1000287,Zoo,CONFIRMED_MISMATCH,Zu,0.667,zu,0.667,0.5,true_misreading,1,K='Zu'(0.667) | 双ASR一致作 Zu/zu；PER 0.5，/t͡soː/ 被读成 /tsuː/（德语词 zu）
+noun_535,Venedig,CONFIRMED_MISMATCH,Fähne dich,0.6,Fähne dich.,0.6,0.0,homophone_or_spelling,0,K='Fähne dich'(0.6) | W='Fähne dich.'(0.6) | PER=0.0 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+noun_248,Oper,CONFIRMED_MISMATCH,Opa,0.5,Opa,0.5,0.667,true_misreading,1,K='Opa'(0.5) | 双ASR一致作 Opa；PER 0.667，/ˈoːpɐ/ 被读成 /ˈoːpa/（真实词 Opa）
+noun_271,Jahr,CONFIRMED_MISMATCH,Ja,0.5,Ja,0.5,0.333,homophone_or_spelling,0,K='Ja'(0.5) | W='Ja'(0.5) | PER=0.333 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+noun_1000154,Call,CONFIRMED_MISMATCH,Karl,0.5,Karl,0.5,0.333,true_misreading,1,K='Karl'(0.5) | 双ASR一致作 Karl；PER 0.333，/kɔːl/ 被读成 /kal/（真实词 Karl）
+noun_1000536,Ei,CONFIRMED_MISMATCH,Hi,0.5,Hi,0.5,0.0,asr_noise,0,K='Hi'(0.5) | PER 0.0，音频与 IPA [aɪ̯] 完全一致，ASR 添加 h 误识为 Hi
+noun_1002662,Camper,CONFIRMED_MISMATCH,Kampa,0.5,Kampa,0.5,0.4,homophone_or_spelling,0,K='Kampa'(0.5) | W='Kampa'(0.5) | PER=0.4 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+noun_1004566,Haar,CONFIRMED_MISMATCH,Ha,0.5,Ha!,0.5,0.667,homophone_or_spelling,0,K='Ha'(0.5) | W='Ha!'(0.5) | PER=0.667 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+special_1000052,ok,CONFIRMED_MISMATCH,Okay,0.5,Okay,0.5,0.333,homophone_or_spelling,0,K='Okay'(0.5) | W='Okay'(0.5) | PER=0.333 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+verb_1001896,hellsehen,CONFIRMED_MISMATCH,Helsin,0.444,Helsin,0.444,0.286,homophone_or_spelling,0,K='Helsin'(0.444) | W='Helsin'(0.444) | PER=0.286 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+adjective_1000928,inner,CONFIRMED_MISMATCH,Inna,0.4,Inna,0.4,1.0,needs_ipa_check,0,K='Inna'(0.4) | PER 1.0（高PER 88 词），IPA [ˈɪ.nɐ] 含异常音节点，hyp b i n a，双ASR作 Inna；先校对 IPA 再判
+special_1000772,jener,CONFIRMED_MISMATCH,Jena,0.4,Jena,0.4,0.25,homophone_or_spelling,0,K='Jena'(0.4) | W='Jena'(0.4) | PER=0.25 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+adjective_1001737,untoter,CONFIRMED_MISMATCH,Ein Untoter,0.364,ein Untoter,0.364,0.5,homophone_or_spelling,0,K='Ein Untoter'(0.364) | W='ein Untoter'(0.364) | PER=0.5 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+noun_195,Harbin,CONFIRMED_MISMATCH,Haben,0.333,haben,0.333,0.5,true_misreading,1,K='Haben'(0.333) | 双ASR一致作 Haben/haben；PER 0.5，/haʁˈbiːn/ 被读成 /ˈhaːbn̩/
+noun_776,Rad,CONFIRMED_MISMATCH,Rat,0.333,Rat,0.333,0.333,homophone_or_spelling,0,K='Rat'(0.333) | W='Rat'(0.333) | PER=0.333 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+noun_1004241,Hai,CONFIRMED_MISMATCH,Hi,0.333,Hi,0.333,0.5,homophone_or_spelling,0,K='Hi'(0.333) | W='Hi'(0.333) | PER=0.5 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+noun_1005242,Klonen,CONFIRMED_MISMATCH,Klon,0.333,Klon,0.333,0.333,homophone_or_spelling,0,K='Klon'(0.333) | W='Klon'(0.333) | PER=0.333 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+noun_1005611,Ahn,CONFIRMED_MISMATCH,An,0.333,an,0.333,0.5,homophone_or_spelling,0,K='An'(0.333) | W='an'(0.333) | PER=0.5 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+verb_1000027,planen,CONFIRMED_MISMATCH,Plan,0.333,Plan,0.333,0.333,homophone_or_spelling,0,K='Plan'(0.333) | W='Plan'(0.333) | PER=0.333 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+verb_1000445,formen,CONFIRMED_MISMATCH,Form,0.333,Form,0.333,0.5,homophone_or_spelling,0,K='Form'(0.333) | W='Form'(0.333) | PER=0.5 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+verb_1000511,filmen,CONFIRMED_MISMATCH,Film,0.333,Film,0.333,0.333,homophone_or_spelling,0,K='Film'(0.333) | W='Film'(0.333) | PER=0.333 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+verb_1001068,lohnen,CONFIRMED_MISMATCH,Lohn,0.333,Lohn,0.333,0.4,homophone_or_spelling,0,K='Lohn'(0.333) | W='Lohn'(0.333) | PER=0.4 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+verb_1001103,mahnen,CONFIRMED_MISMATCH,Mann,0.333,Mann,0.333,0.6,true_misreading,1,K='Mann'(0.333) | 双ASR一致作 Mann；PER 0.6，/ˈmaːnən/ 被读成 /man/
+verb_1001230,fangen,CONFIRMED_MISMATCH,Fang,0.333,Fang,0.333,0.4,homophone_or_spelling,0,K='Fang'(0.333) | W='Fang'(0.333) | PER=0.4 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+verb_1001775,einweihen,CONFIRMED_MISMATCH,Ein Wein,0.333,Ein Wein.,0.333,0.2,homophone_or_spelling,0,K='Ein Wein'(0.333) | W='Ein Wein.'(0.333) | PER=0.2 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+adjective_1000775,nah,CONFIRMED_MISMATCH,Na,0.333,na,0.333,0.5,homophone_or_spelling,0,K='Na'(0.333) | W='na'(0.333) | PER=0.5 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+special_1000286,dar,CONFIRMED_MISMATCH,Da,0.333,da,0.333,0.333,homophone_or_spelling,0,K='Da'(0.333) | W='da'(0.333) | PER=0.333 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+adjective_1000568,lebendig,CONFIRMED_MISMATCH,Leben dich,0.3,Leben dich.,0.3,0.0,homophone_or_spelling,0,K='Leben dich'(0.3) | W='Leben dich.'(0.3) | PER=0.0 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+adjective_1001338,abstoßend,CONFIRMED_MISMATCH,Abstoß,0.3,Abstoß,0.3,0.333,homophone_or_spelling,0,K='Abstoß'(0.3) | W='Abstoß'(0.3) | PER=0.333 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+noun_1003562,Ökologe,CONFIRMED_MISMATCH,Ökolo,0.286,Ökolo,0.286,0.571,true_misreading,1,K='Ökolo'(0.286) | 双ASR一致作 Ökolo；PER 0.571，/øːkoˈloːɡə/ 被读成 /ykuːloː/，-ge 尾音节丢失
+verb_1000339,betonen,CONFIRMED_MISMATCH,Beton,0.286,Beton,0.286,0.286,homophone_or_spelling,0,K='Beton'(0.286) | W='Beton'(0.286) | PER=0.286 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+verb_1000436,stammen,CONFIRMED_MISMATCH,Stamm,0.286,Stamm.,0.286,0.167,homophone_or_spelling,0,K='Stamm'(0.286) | W='Stamm.'(0.286) | PER=0.167 | 双ASR 一致但为同音/词尾清化或屈折差异，音频可接受
+verb_1001936,klirren,CONFIRMED_MISMATCH,Klären,0.286,Klären,0.286,0.333,true_misreading,1,K='Klären'(0.286) | 双ASR一致作 Klären；PER 0.333，/ˈklɪʁən/ 被读成 /ˈklɛːʁən/
+special_1000738,derart,CONFIRMED_MISMATCH,Der Rat,0.286,der Rat,0.286,0.667,needs_ipa_check,0,K='Der Rat'(0.286) | IPA [deːɐ̯ˈaːʁt] 疑似漏写 /ʁ/（标准 [dəˈʁaːʁt]），双ASR 作 Der Rat/der Rat，PER 0.667；需先校对 IPA
+noun_1000874,Kuh,SUSPECT,Q,1.0,Cool,1.0,0.0,asr_noise,0,K='Q'(1.0) | W='Cool'(1.0) | PER=0.0 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_10,für,SUSPECT,,1.0,Sure,0.75,0.333,asr_noise,0,K=''(1.0) | W='Sure'(0.75) | PER=0.333 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_21,sich,SUSPECT,,1.0,See,0.75,0.0,asr_noise,0,K=''(1.0) | W='See'(0.75) | PER=0.0 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_24,um,SUSPECT,,1.0,Boom,0.75,1.0,needs_ipa_check,0,K=''(1.0) | PER 1.0（高PER 88 词），Kroko 空白、Whisper Boom，hyp p o m 与 IPA [ʊm] 差距过大；短功能词需先核对 IPA/音频
+special_171,die,SUSPECT,,1.0,D.,0.667,0.0,asr_noise,0,K=''(1.0) | W='D.'(0.667) | PER=0.0 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_221,er,SUSPECT,,1.0,ja,1.0,1.0,needs_ipa_check,0,K=''(1.0) | PER 1.0（高PER 88 词），Kroko 空白、Whisper ja，hyp b ɛ 与 IPA [eːɐ̯] 完全不符；先核对 IPA/音频
+special_223,es,SUSPECT,,1.0,S,0.5,0.0,asr_noise,0,K=''(1.0) | W='S'(0.5) | PER=0.0 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_190,Um,SUSPECT,,1.0,1,1.0,0.5,asr_noise,0,K=''(1.0) | W='1'(1.0) | PER=0.5 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_1000346,eher,SUSPECT,Ja,1.0,E.,0.75,1.0,needs_ipa_check,0,K='Ja'(1.0) | PER 1.0（高PER 88 词），Kroko Ja、Whisper E.，hyp a 与 IPA [ˈeːɐ] 完全不符；先核对 IPA/音频
+special_1000339,beid,SUSPECT,Byte,0.75,Bite,0.75,0.333,homophone_or_spelling,0,K='Byte'(0.75) | W='Bite'(0.75) | PER=0.333 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_679,Bad,SUSPECT,but,0.667,"""Bat""",0.333,0.667,asr_noise,0,"K='but'(0.667) | W='""Bat""'(0.333) | PER=0.667 | 已生效文本映射 Bad→Bahd，音频已重生成，ASR 报告为旧音频结果"
+noun_1005202,Winkel,SUSPECT,Vincor,0.667,vinker,0.333,0.2,homophone_or_spelling,0,K='Vincor'(0.667) | W='vinker'(0.333) | PER=0.2 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+verb_1001423,ausdehnen,SUSPECT,Aus,0.667,Aus den.,0.444,0.286,asr_noise,0,K='Aus'(0.667) | W='Aus den.'(0.444) | PER=0.286 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+verb_1002038,segnen,SUSPECT,Second,0.667,Zeiten,0.5,0.5,needs_ipa_check,0,K='Second'(0.667) | IPA [ˈzɛɡn̩] 缺词尾 schwa，hyp z ɛ k ə n，PER 0.5，双ASR Second/Zeiten 不一致；需先校对 IPA
+adjective_1000111,nächst,SUSPECT,Next,0.667,nix,0.833,0.4,asr_noise,0,K='Next'(0.667) | W='nix'(0.833) | PER=0.4 | 双ASR 均高 CER 且彼此分歧、为音译/幻觉分词，属 ASR 噪声
+adjective_1000122,weh,SUSPECT,W,0.667,V.,1.0,0.0,asr_noise,0,K='W'(0.667) | W='V.'(1.0) | PER=0.0 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_1000059,Gruezi,SUSPECT,Guitsi,0.667,Kuwazi,0.667,0.5,homophone_or_spelling,0,K='Guitsi'(0.667) | Guitsi/Kuwazi 为 Grüezi 拼读近似，音频可接受
+noun_1002620,Morteratschgletscher,SUSPECT,Mortsch,0.65,Motorradskliczer,0.55,0.308,asr_noise,0,K='Mortsch'(0.65) | W='Motorradskliczer'(0.55) | PER=0.308 | 双ASR 均高 CER 且彼此分歧、为音译/幻觉分词，属 ASR 噪声
+noun_1004527,Fauteuil,SUSPECT,VTuell,0.625,Faltreul,0.375,0.6,homophone_or_spelling,0,K='VTuell'(0.625) | W='Faltreul'(0.375) | PER=0.6 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1003693,Monoskibobfahrerin,SUSPECT,Moloskybop,0.611,Moloski Bobfather,0.333,0.438,asr_noise,0,K='Moloskybop'(0.611) | 长复合词被 ASR 截断并产生幻觉分词，属 ASR 噪声
+noun_545,Basar,SUSPECT,Bazza,0.6,Bazaar,0.333,0.6,homophone_or_spelling,0,K='Bazza'(0.6) | W='Bazaar'(0.333) | PER=0.6 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000991,Onkel,SUSPECT,Oncur,0.6,Unker,0.4,0.5,homophone_or_spelling,0,K='Oncur'(0.6) | W='Unker'(0.4) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1003456,Taekwondo,SUSPECT,Tagwundung,0.6,TAK FON,0.556,0.375,asr_noise,0,K='Tagwundung'(0.6) | W='TAK FON'(0.556) | PER=0.375 | 双ASR 均高 CER 且彼此分歧、为音译/幻觉分词，属 ASR 噪声
+noun_1004013,Magd,SUSPECT,Markt,0.6,Macht.,0.6,0.25,asr_noise,0,K='Markt'(0.6) | W='Macht.'(0.6) | PER=0.25 | 双ASR 均高 CER 且彼此分歧、为音译/幻觉分词，属 ASR 噪声
+noun_1004485,Coiffeuse,SUSPECT,Käufhäuser,0.6,Klafe Pfizer,0.833,0.429,asr_noise,0,K='Käufhäuser'(0.6) | W='Klafe Pfizer'(0.833) | PER=0.429 | 双ASR 均高 CER 且彼此分歧、为音译/幻觉分词，属 ASR 噪声
+noun_1005058,Eurobarometer-Studie,SUSPECT,Eurobaro,0.6,Europa rum et astudier.,0.364,0.471,asr_noise,0,K='Eurobaro'(0.6) | 长复合词 ASR 截断，属 ASR 噪声
+noun_1005400,Luchs,SUSPECT,Lux,0.6,Looks,0.6,0.25,asr_noise,0,K='Lux'(0.6) | W='Looks'(0.6) | PER=0.25 | 双ASR 均高 CER 且彼此分歧、为音译/幻觉分词，属 ASR 噪声
+special_320,ca.,SUSPECT,Circa,0.6,Zio K.,1.0,0.4,asr_noise,0,K='Circa'(0.6) | W='Zio K.'(1.0) | PER=0.4 | 已生效文本映射 ca.→circa，音频已重生成，ASR 报告为旧音频结果
+special_1000139,igitt,SUSPECT,I get,0.6,und geht,0.75,0.5,homophone_or_spelling,0,K='I get'(0.6) | I get/und geht 为 igitt 近同音分词，音频可接受
+noun_1000951,Au-pair,SUSPECT,"Oh, Per",0.571,Opaire,0.571,0.75,needs_ipa_check,0,"K='Oh, Per'(0.571) | PER 0.75（高PER 88 词），双ASR 听为 Oh, Per/Opaire（/o pɛʁ/，符合 IPA [oˈpɛːɐ̯]），但音素识别为 aʊ p ɛ；IPA 与音素证据冲突"
+verb_1002246,wiehern,SUSPECT,Viren,0.571,Vien,0.571,0.4,homophone_or_spelling,0,K='Viren'(0.571) | W='Vien'(0.571) | PER=0.4 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+special_1000787,seither,SUSPECT,Sei da,0.571,Seite,0.286,0.6,uncertain,0,K='Sei da'(0.571) | 双ASR 作 Sei da/Seite 不一致，PER 0.6，证据不足
+noun_1001659,Dirndl,SUSPECT,Die Ernte,0.556,diente,0.5,0.667,uncertain,0,K='Die Ernte'(0.556) | 双ASR 作 Die Ernte/diente 不一致，PER 0.667，证据不足
+noun_1002177,Wochenendbeziehung,SUSPECT,Was nennt Bezieh,0.556,Was nennt Beziehung?,0.368,0.231,asr_noise,0,K='Was nennt Bezieh'(0.556) | PER 0.231 音频与 IPA 吻合，ASR 分词幻觉，属 ASR 噪声
+noun_1003770,Charakter,SUSPECT,Chacta,0.556,c'e'akt'e,0.556,0.714,homophone_or_spelling,0,K='Chacta'(0.556) | Chacta/c'e'akt'e 为 Charakter 拼读近似，音频可接受
+noun_1003874,Renaissancegemälde,SUSPECT,Renais Sanz,0.556,Renaisanzige Mälte,0.278,0.4,asr_noise,0,K='Renais Sanz'(0.556) | 长复合词被 ASR 截断并产生幻觉分词，属 ASR 噪声
+noun_1000141,Aerobic,SUSPECT,Heier Robit,0.545,Herr Robets.,0.636,0.667,true_misreading,1,K='Heier Robit'(0.545) | 双ASR作 Heier Robit/Herr Robets；PER 0.667，/ɛːˈʁoːbɪk/ 被读成 /aɪ̯ʁoˈbɪtʃ/
+noun_1002488,Karriereweg,SUSPECT,Kaja weg,0.545,Kaijavik,0.727,0.6,true_misreading,1,K='Kaja weg'(0.545) | 双ASR作 Kaja weg/Kaijavik；PER 0.6，/kaˈʁi̯eːʁəveːk/ 被读成 /kajɔvɛk/
+noun_1004240,Glasschleiferei,SUSPECT,Gleichschleif,0.533,Lass schleichs euch ein.,0.522,0.364,asr_noise,0,K='Gleichschleif'(0.533) | W='Lass schleichs euch ein.'(0.522) | PER=0.364 | 双ASR 均高 CER 且彼此分歧、为音译/幻觉分词，属 ASR 噪声
+noun_1005577,achthundertachtundsiebzig,SUSPECT,Achthundert Hach,0.52,870,1.0,0.1,asr_noise,0,K='Achthundert Hach'(0.52) | W='870'(1.0) | PER=0.1 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_297,Café,SUSPECT,Kafe,0.5,Kata,0.75,0.25,asr_noise,0,K='Kafe'(0.5) | W='Kata'(0.75) | PER=0.25 | 已生效文本映射 Café→Cafe，音频已重生成，ASR 报告为旧音频结果
+noun_1000316,Allgäu,SUSPECT,Algor,0.5,Alkohol,0.714,0.6,asr_noise,0,K='Algor'(0.5) | 双ASR 对 Allgäu 分歧且均为无关词，属 ASR 噪声
+noun_1000838,Verb,SUSPECT,Färb,0.5,Fapp,1.0,0.5,homophone_or_spelling,0,K='Färb'(0.5) | Färb 为 Verb 词尾清化同音，Fapp 为误识，音频可接受
+noun_1001125,Jazz,SUSPECT,Jetz,0.5,jetzt,0.6,1.0,true_misreading,1,K='Jetz'(0.5) | 双ASR一致作 Jetz/jetzt；PER 1.0，/dʒɛs/ 被读成 /jɛtst/（高PER 88 词）
+noun_1001477,Mediendesignhochschule,SUSPECT,Mediendesig,0.5,mit ihm die Seichnachschule.,0.481,0.294,asr_noise,0,K='Mediendesig'(0.5) | 长复合词 ASR 截断，属 ASR 噪声
+noun_1002178,Fon,SUSPECT,Vorn,0.5,Fonds.,0.4,0.333,asr_noise,0,K='Vorn'(0.5) | 双ASR 分歧、均为拼读猜测，属 ASR 噪声
+noun_1003331,Alleinernährer,SUSPECT,Alleine,0.5,Allein an der,0.357,0.5,asr_noise,0,K='Alleine'(0.5) | 长复合词 ASR 截断，属 ASR 噪声
+noun_1004375,EG,SUSPECT,Eger,0.5,Ega,0.333,0.333,homophone_or_spelling,0,K='Eger'(0.5) | W='Ega'(0.333) | PER=0.333 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1004384,Fan,SUSPECT,Fahren,0.5,Fun,0.333,0.333,asr_noise,0,K='Fahren'(0.5) | Fan→Fun/Fahren 为短词 ASR 分歧，映射 Faan 已生效，属 ASR 噪声
+noun_1005104,Frustesser,SUSPECT,Fußtesta,0.5,Großtäser,0.5,0.375,asr_noise,0,K='Fußtesta'(0.5) | 双ASR 分歧、均为分词幻觉，属 ASR 噪声
+noun_1005236,Anophelesmücke,SUSPECT,Anoffles Mü,0.5,Anoffice Möcker,0.467,0.25,asr_noise,0,K='Anoffles Mü'(0.5) | 长复合词 ASR 截断，属 ASR 噪声
+noun_1005866,Geldgeber,SUSPECT,Geld gemacht,0.5,Kältke,0.778,0.125,asr_noise,0,K='Geld gemacht'(0.5) | 双ASR 分歧、均为分词幻觉，属 ASR 噪声
+noun_1006256,Vakuum,SUSPECT,Faku,0.5,Farco,0.833,0.667,homophone_or_spelling,0,K='Faku'(0.5) | Faku/Farco 为 Vakuum 的 v→f 拼读近似，音频可接受
+verb_1000608,warnen,SUSPECT,Wahn,0.5,Wann?,0.333,0.5,homophone_or_spelling,0,K='Wahn'(0.5) | W='Wann?'(0.333) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+verb_1000859,ärgen,SUSPECT,Ergner,0.5,Agna,0.8,0.4,asr_noise,0,K='Ergner'(0.5) | W='Agna'(0.8) | PER=0.4 | 双ASR 均高 CER 且彼此分歧、为音译/幻觉分词，属 ASR 噪声
+verb_1001376,anhäufen,SUSPECT,Anhus,0.5,Anhorsten,0.444,0.286,asr_noise,0,K='Anhus'(0.5) | 双ASR 分歧、均为分词幻觉，属 ASR 噪声
+verb_1001993,queren,SUSPECT,Kern,0.5,Kien,0.667,0.5,uncertain,0,K='Kern'(0.5) | 双ASR 作 Kern/Kien 不一致，PER 0.5，证据不足
+adjective_1000156,geehrt,SUSPECT,Gerd,0.5,Get,0.5,0.5,homophone_or_spelling,0,K='Gerd'(0.5) | Gerd/Get 为 geehrt 近同音，音频可接受
+special_1000060,mitenand,SUSPECT,Mitn,0.5,Mietland,0.375,0.125,homophone_or_spelling,0,K='Mitn'(0.5) | W='Mietland'(0.375) | PER=0.125 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+special_1000360,je,SUSPECT,Ye,0.5,Ja,0.5,0.0,asr_noise,0,K='Ye'(0.5) | W='Ja'(0.5) | PER=0.0 | 双ASR 均高 CER 且彼此分歧、为音译/幻觉分词，属 ASR 噪声
+noun_1005586,neunhundertneunundneunzig,SUSPECT,Neunhundertne,0.48,999,1.0,0.292,asr_noise,0,K='Neunhundertne'(0.48) | W='999'(1.0) | PER=0.292 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_1000609,eintausendeinhundertelfte,SUSPECT,Eintausendein,0.48,1.000 111.000.,1.0,0.2,asr_noise,0,K='Eintausendein'(0.48) | W='1.000 111.000.'(1.0) | PER=0.2 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_145,neunundzwanzigste,SUSPECT,Neunundzw,0.471,29.,1.0,0.176,asr_noise,0,K='Neunundzw'(0.471) | W='29.'(1.0) | PER=0.176 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1002763,Vokabellernen,SUSPECT,Fukabellan,0.462,Fuka Belanan,0.538,0.417,homophone_or_spelling,0,K='Fukabellan'(0.462) | W='Fuka Belanan'(0.538) | PER=0.417 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1001119,Kaninchenzüchterverein,SUSPECT,Kaninchen Züch,0.455,Kann in den Züchter verreihen.,0.31,0.389,asr_noise,0,K='Kaninchen Züch'(0.455) | PER 0.389，长复合词 ASR 截断/分词幻觉，属 ASR 噪声
+noun_1005898,Handgranate,SUSPECT,Handgarner,0.455,Handgarnat,0.273,0.455,homophone_or_spelling,0,K='Handgarner'(0.455) | 双ASR 作 Handgarner/Handgarnat，为 Handgranate 拼读近似/词尾弱化，音频可接受
+noun_209,Diphthong,SUSPECT,Diftone,0.444,Difftone,0.444,0.0,homophone_or_spelling,0,K='Diftone'(0.444) | W='Difftone'(0.444) | PER=0.0 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000805,Rahmsauce,SUSPECT,Rams aus,0.444,Rams out.,0.556,0.714,true_misreading,1,K='Rams aus'(0.444) | 双ASR作 Rams aus/Rams out.；PER 0.714，/ˈʁaːmˌzoːsə/ 被读成 /ʁams aʊ̯s/
+noun_1006244,Unfallort,SUSPECT,Unverlor,0.444,und verloren.,0.583,0.375,asr_noise,0,K='Unverlor'(0.444) | 双ASR 分歧、均为分词幻觉，属 ASR 噪声
+verb_1000817,zuordnen,SUSPECT,Zur Orten,0.444,Zwarten,0.5,0.5,asr_noise,0,K='Zur Orten'(0.444) | 双ASR 分歧、均为分词幻觉，属 ASR 噪声
+verb_1001838,fahnden,SUSPECT,Vorhanden,0.444,Fanten,0.286,0.6,asr_noise,0,K='Vorhanden'(0.444) | 双ASR 分歧、均为分词幻觉，属 ASR 噪声
+verb_1001944,krächzen,SUSPECT,Kachtzehn,0.444,Karzen,0.5,0.571,asr_noise,0,K='Kachtzehn'(0.444) | W='Karzen'(0.5) | PER=0.571 | 已生效文本映射 krächzen→kräch-zen，音频已重生成，ASR 报告为旧音频结果
+special_265,Grüezi,SUSPECT,Grüet sie,0.444,grötsie,0.571,1.167,true_misreading,1,K='Grüet sie'(0.444) | 双ASR作 Grüet sie/grötsie；PER 1.167，/ˈɡʁyːɛt͡si/ 被读成 /ɡruːjətziː/（ü→u，高PER 88 词）
+noun_1004437,Annonce,SUSPECT,Anons,0.429,an uns,0.571,0.75,needs_ipa_check,0,K='Anons'(0.429) | PER 0.75（高PER 88 词），IPA [aˈnɔ̃ːs] 含法语鼻化元音，双ASR 作 Anons/an uns；先核对 IPA 再判
+noun_1004487,Couvert,SUSPECT,Kowert,0.429,Corvette,0.375,0.6,asr_noise,0,K='Kowert'(0.429) | 已生效文本映射 Couvert→Kovert，音频已重生成，ASR 报告为旧音频结果
+noun_1005170,Bewältigungsstrategie,SUSPECT,Bewältigungs,0.429,Bewelte Konstrategie,0.333,0.111,asr_noise,0,K='Bewältigungs'(0.429) | W='Bewelte Konstrategie'(0.333) | PER=0.111 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1005361,Pfandgeber,SUSPECT,Pfand hier bar,0.429,Santhibra,0.7,0.5,asr_noise,0,K='Pfand hier bar'(0.429) | Pfandgeber 被 ASR 拆分为 Pfand hier bar/Santhibra，属孤立分词幻觉噪声
+noun_1005760,Dossier,SUSPECT,Dosia,0.429,Dossia,0.286,0.8,needs_ipa_check,0,K='Dosia'(0.429) | PER 0.8（高PER 88 词），IPA [dɔˈsi̯eː]，双ASR 作 Dosia/Dossia 为拼读近似；先核对 IPA 再判
+noun_1005830,Feindseligkeit,SUSPECT,Feindlichke,0.429,Feinzlichkeit,0.357,0.25,asr_noise,0,K='Feindlichke'(0.429) | 长复合词 ASR 截断，属 ASR 噪声
+verb_1000568,schämen,SUSPECT,Schem,0.429,Schirm,0.571,0.2,asr_noise,0,K='Schem'(0.429) | PER 0.2，Schem/Schirm 为 ASR 短词误识，属 ASR 噪声
+verb_1001661,beehren,SUSPECT,Bären,0.429,Peren,0.429,0.429,homophone_or_spelling,0,K='Bären'(0.429) | W='Peren'(0.429) | PER=0.429 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1000104,neblig,SUSPECT,Niblich,0.429,Nöblisch.,0.5,0.167,homophone_or_spelling,0,K='Niblich'(0.429) | W='Nöblisch.'(0.5) | PER=0.167 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1000342,eklig,SUSPECT,Ecklich,0.429,Eklisch,0.429,0.4,homophone_or_spelling,0,K='Ecklich'(0.429) | W='Eklisch'(0.429) | PER=0.4 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1000840,solid,SUSPECT,So litt,0.429,Zolett,0.667,0.4,homophone_or_spelling,0,K='So litt'(0.429) | W='Zolett'(0.667) | PER=0.4 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1000883,kurlos,SUSPECT,Chorlos,0.429,Koulos,0.333,0.5,homophone_or_spelling,0,K='Chorlos'(0.429) | W='Koulos'(0.333) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1005477,Dreihundertdreiunddreißig,SUSPECT,Dreihundertdrei,0.423,330,1.0,0.19,asr_noise,0,K='Dreihundertdrei'(0.423) | W='330'(1.0) | PER=0.19 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005145,Pestizidbelastung,SUSPECT,Pestizidbe,0.412,Pestitz die Pfanne.,0.5,0.067,asr_noise,0,K='Pestizidbe'(0.412) | W='Pestitz die Pfanne.'(0.5) | PER=0.067 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1004044,Säuglingssterblichkeit,SUSPECT,Säuglingsster,0.409,Söklingstöplichkeit,0.318,0.158,asr_noise,0,K='Säuglingsster'(0.409) | W='Söklingstöplichkeit'(0.318) | PER=0.158 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_560,Seoul,SUSPECT,Sohl,0.4,Zul,0.6,0.5,homophone_or_spelling,0,K='Sohl'(0.4) | W='Zul'(0.6) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000813,Glace,SUSPECT,Glass,0.4,+,1.0,0.2,asr_noise,0,K='Glass'(0.4) | W='+'(1.0) | PER=0.2 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1000870,Buckinghamshire,SUSPECT,Booking am She,0.4,booking am sigre,0.375,0.556,homophone_or_spelling,0,K='Booking am She'(0.4) | W='booking am sigre'(0.375) | PER=0.556 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1001711,Eierwerfen,SUSPECT,Eierwehr,0.4,iover,0.7,0.714,homophone_or_spelling,0,K='Eierwehr'(0.4) | W='iover'(0.7) | PER=0.714 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1001930,Nomen,SUSPECT,Nom,0.4,Norm,0.6,0.4,asr_noise,0,K='Nom'(0.4) | W='Norm'(0.6) | PER=0.4 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1003296,Säge,SUSPECT,Segel,0.4,Zäger,0.4,0.25,homophone_or_spelling,0,K='Segel'(0.4) | W='Zäger'(0.4) | PER=0.25 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1003721,Snowboardfahren,SUSPECT,Snowboard,0.4,Snowboard Fan,0.267,0.417,asr_noise,0,K='Snowboard'(0.4) | W='Snowboard Fan'(0.267) | PER=0.417 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1004404,Mathe,SUSPECT,Matt,0.4,mat,0.4,0.5,true_misreading,1,K='Matt'(0.4) | 双ASR一致作 Matt/mat；PER 0.5，/ˈmaːtə/ 被读成 /mat/（真实词 Matt）
+noun_1004579,Kabel,SUSPECT,Caber,0.4,Cabr,0.6,0.5,homophone_or_spelling,0,K='Caber'(0.4) | W='Cabr'(0.6) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1004732,Stewardess,SUSPECT,Stevadis,0.4,Stuades.,0.4,0.625,homophone_or_spelling,0,K='Stevadis'(0.4) | W='Stuades.'(0.4) | PER=0.625 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1005118,Venenentzündung,SUSPECT,Venentzün,0.4,Weinen Zündung,0.267,0.231,homophone_or_spelling,0,K='Venentzün'(0.4) | W='Weinen Zündung'(0.267) | PER=0.231 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1005209,GPS-System,SUSPECT,GPS-Sy,0.4,GPS-State,0.3,0.417,asr_noise,0,K='GPS-Sy'(0.4) | W='GPS-State'(0.3) | PER=0.417 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1005585,achthundertachtundachtzig,SUSPECT,Achthundert Acht,0.4,888,1.0,0.105,asr_noise,0,K='Achthundert Acht'(0.4) | W='888'(1.0) | PER=0.105 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+verb_1000584,wehen,SUSPECT,Wen,0.4,Vien,0.6,0.25,homophone_or_spelling,0,K='Wen'(0.4) | W='Vien'(0.6) | PER=0.25 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+verb_1001843,festbinden,SUSPECT,Fest bin,0.4,der hat,0.9,0.444,asr_noise,0,K='Fest bin'(0.4) | W='der hat'(0.9) | PER=0.444 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+verb_1001958,missachten,SUSPECT,Mir sagten,0.4,mit Sachen,0.3,0.5,homophone_or_spelling,0,K='Mir sagten'(0.4) | W='mit Sachen'(0.3) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1001508,irres,SUSPECT,Iris,0.4,Erras,0.4,0.5,homophone_or_spelling,0,K='Iris'(0.4) | W='Erras'(0.4) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1001692,undercover,SUSPECT,Underkorwa,0.4,Unterkörper,0.455,0.375,homophone_or_spelling,0,K='Underkorwa'(0.4) | W='Unterkörper'(0.455) | PER=0.375 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+special_1000336,aller,SUSPECT,Alla,0.4,"""Ala""",0.6,0.333,homophone_or_spelling,0,"K='Alla'(0.4) | W='""Ala""'(0.6) | PER=0.333 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受"
+noun_1001967,Restaurantfachfrau,SUSPECT,Restaurant war,0.389,Reste an der Frau,0.444,0.615,homophone_or_spelling,0,K='Restaurant war'(0.389) | W='Reste an der Frau'(0.444) | PER=0.615 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1003053,Verwaltungssprache,SUSPECT,Verwaltungs,0.389,Fahre mit dem Sprache.,0.571,0.188,asr_noise,0,K='Verwaltungs'(0.389) | W='Fahre mit dem Sprache.'(0.571) | PER=0.188 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1003785,Erpressungsversuch,SUSPECT,Erpressungs,0.389,Abrechungsfasur,0.556,0.0,asr_noise,0,K='Erpressungs'(0.389) | W='Abrechungsfasur'(0.556) | PER=0.0 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1000969,Luisenstraße,SUSPECT,Läusenstra,0.385,Neuesen Straße,0.267,0.364,homophone_or_spelling,0,K='Läusenstra'(0.385) | W='Neuesen Straße'(0.267) | PER=0.364 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1003512,Feuilletonist,SUSPECT,Feueleton,0.385,File-Etonist,0.308,0.4,homophone_or_spelling,0,K='Feueleton'(0.385) | W='File-Etonist'(0.308) | PER=0.4 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1004988,Werbekampagne,SUSPECT,Wer bekam Pa,0.385,Wer bekommt Parkne?,0.389,0.167,asr_noise,0,K='Wer bekam Pa'(0.385) | W='Wer bekommt Parkne?'(0.389) | PER=0.167 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1005515,einundvierzig,SUSPECT,Einundwir,0.385,41,1.0,0.091,asr_noise,0,K='Einundwir'(0.385) | W='41'(1.0) | PER=0.091 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005739,Chefinspektor,SUSPECT,Schiffinspekt,0.385,Schiff Inspector,0.312,0.231,homophone_or_spelling,0,K='Schiffinspekt'(0.385) | W='Schiff Inspector'(0.312) | PER=0.231 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1001558,Außenhandelskauffrau,SUSPECT,Außenhandels,0.381,"Außen und ist kauf, Frau.",0.292,0.267,asr_noise,0,"K='Außenhandels'(0.381) | W='Außen und ist kauf, Frau.'(0.292) | PER=0.267 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声"
+noun_1000922,Wirrwarr,SUSPECT,Wer war,0.375,Viava,0.75,0.333,homophone_or_spelling,0,K='Wer war'(0.375) | W='Viava'(0.75) | PER=0.333 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1003031,Lernpate,SUSPECT,Lärmpath,0.375,Lampart,0.625,0.375,homophone_or_spelling,0,K='Lärmpath'(0.375) | W='Lampart'(0.625) | PER=0.375 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1004105,Essayist,SUSPECT,Es seist,0.375,Assist,0.375,0.167,homophone_or_spelling,0,K='Es seist'(0.375) | W='Assist'(0.375) | PER=0.167 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1004696,Saison,SUSPECT,Sei Sohn,0.375,Seisson,0.286,1.0,true_misreading,1,K='Sei Sohn'(0.375) | 双ASR作 Sei Sohn/Seisson；PER 1.0，/sɛˈzɔ̃ː/ 被读成 /zaɪ̯ˈzoːn/（高PER 88 词）
+noun_1004986,Sirenengesang,SUSPECT,Sie irreningesan,0.375,Sirenige sahen.,0.429,0.417,homophone_or_spelling,0,K='Sie irreningesan'(0.375) | W='Sirenige sahen.'(0.429) | PER=0.417 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1005925,Hypothek,SUSPECT,Hypotech,0.375,Who protect?,0.636,0.429,homophone_or_spelling,0,K='Hypotech'(0.375) | W='Who protect?'(0.636) | PER=0.429 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+verb_1002212,vorsehen,SUSPECT,Vorsinn,0.375,Forson,0.5,0.429,homophone_or_spelling,0,K='Vorsinn'(0.375) | W='Forson'(0.5) | PER=0.429 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1000849,vehement,SUSPECT,Ferment,0.375,Fimment,0.5,0.5,true_misreading,1,K='Ferment'(0.375) | 双ASR作 Ferment/Fimment；PER 0.5，/ve.heˈmɛnt/ 被读成 /føˈmɛnt/（真实词 Ferment）
+noun_1003715,Querschnittslähmung,SUSPECT,Kehrschnittsläh,0.368,Kirschnitzlemmung,0.368,0.308,homophone_or_spelling,0,K='Kehrschnittsläh'(0.368) | W='Kirschnitzlemmung'(0.368) | PER=0.308 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_358,Café-Kette,SUSPECT,Kaffeekette,0.364,Kaffekette,0.3,0.375,homophone_or_spelling,0,K='Kaffeekette'(0.364) | W='Kaffekette'(0.3) | PER=0.375 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_363,Milchkaffee,SUSPECT,Milchkay,0.364,Mich kass.,0.545,0.5,homophone_or_spelling,0,K='Milchkay'(0.364) | W='Mich kass.'(0.545) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000263,Querstraße,SUSPECT,Kehrstraß,0.364,Kerstraß,0.273,0.4,true_misreading,1,K='Kehrstraß'(0.364) | 双ASR作 Kehrstraß/Kerstraß；PER 0.4，qu /kv/ 被读成 /k/（真实词 Kehr）
+noun_1000452,Berufsbild,SUSPECT,Berufsspiel,0.364,Parof Spell,0.636,0.4,homophone_or_spelling,0,K='Berufsspiel'(0.364) | W='Parof Spell'(0.636) | PER=0.4 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000748,Haerdoepfel,SUSPECT,Herrdupfel,0.364,Adupfel,0.455,0.75,homophone_or_spelling,0,K='Herrdupfel'(0.364) | W='Adupfel'(0.455) | PER=0.75 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1001083,pädagogisch,SUSPECT,Pädagog,0.364,Peter Gugges,0.833,0.111,asr_noise,0,K='Pädagog'(0.364) | W='Peter Gugges'(0.833) | PER=0.111 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+special_1000315,geradewegs,SUSPECT,Gerade wäch,0.364,Gradwex,0.4,0.4,homophone_or_spelling,0,K='Gerade wäch'(0.364) | W='Gradwex'(0.4) | PER=0.4 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1003813,Hofzeremoniell,SUSPECT,Hoff zeremoni,0.357,Hoffz armonial.,0.429,0.308,homophone_or_spelling,0,K='Hoff zeremoni'(0.357) | W='Hoffz armonial.'(0.429) | PER=0.308 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1005298,Atomüllbildung,SUSPECT,Atommüllbil,0.357,Atomulbillion,0.429,0.083,homophone_or_spelling,0,K='Atommüllbil'(0.357) | W='Atomulbillion'(0.429) | PER=0.083 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1005476,Neunundzwanzig,SUSPECT,Neunundzw,0.357,29,1.0,0.154,asr_noise,0,K='Neunundzw'(0.357) | W='29'(1.0) | PER=0.154 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005519,fünfundvierzig,SUSPECT,Fünfundvi,0.357,45,1.0,0.077,asr_noise,0,K='Fünfundvi'(0.357) | W='45'(1.0) | PER=0.077 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005538,fünfundsechzig,SUSPECT,Fünfundse,0.357,65,1.0,0.0,asr_noise,0,K='Fünfundse'(0.357) | W='65'(1.0) | PER=0.0 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005564,vierundneunzig,SUSPECT,Vier rundneun,0.357,94,1.0,0.231,asr_noise,0,K='Vier rundneun'(0.357) | W='94'(1.0) | PER=0.231 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1001976,Geburtstagsliedes,SUSPECT,Geburtstags,0.353,Gebotstagsleaders,0.294,0.2,asr_noise,0,K='Geburtstags'(0.353) | W='Gebotstagsleaders'(0.294) | PER=0.2 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1005061,EU-Mitgliedschaft,SUSPECT,EU-Mitglied,0.353,Ehe mit Litschaft,0.294,0.167,asr_noise,0,K='EU-Mitglied'(0.353) | W='Ehe mit Litschaft'(0.294) | PER=0.167 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+adjective_1000454,ergotherapeutisch,SUSPECT,Ergotherape,0.353,und guter Apportes,0.722,0.357,asr_noise,0,K='Ergotherape'(0.353) | W='und guter Apportes'(0.722) | PER=0.357 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1005581,vierhundertvierundvierzig,SUSPECT,Vierhundert wie rundwirt sich,0.345,424,1.0,0.238,asr_noise,0,K='Vierhundert wie rundwirt sich'(0.345) | W='424'(1.0) | PER=0.238 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_406,Goethe,SUSPECT,Guete,0.333,Gweiter,0.571,0.5,true_misreading,1,K='Guete'(0.333) | 双ASR作 Guete/Gweiter；PER 0.5，/ˈɡøːtə/ 被读成 /ɡweɪ̯tə/
+noun_632,Madagassisch,SUSPECT,Madagass,0.333,Maragasses,0.333,0.1,asr_noise,0,K='Madagass'(0.333) | W='Maragasses'(0.333) | PER=0.1 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1000224,Bus,SUSPECT,Bos,0.333,Boss,0.5,0.333,true_misreading,1,K='Bos'(0.333) | 双ASR作 Bos/Boss；PER 0.333，/bʊs/ 被读成 /bɔs/（英语 Boss）
+noun_1000682,Arm,SUSPECT,Am,0.333,um,0.667,0.333,homophone_or_spelling,0,K='Am'(0.333) | W='um'(0.667) | PER=0.333 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000705,Burger,SUSPECT,Burga,0.333,Boka,0.833,0.6,homophone_or_spelling,0,K='Burga'(0.333) | W='Boka'(0.833) | PER=0.6 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000752,Hendl,SUSPECT,Händel,0.333,Händle,0.333,0.2,homophone_or_spelling,0,K='Händel'(0.333) | W='Händle'(0.333) | PER=0.2 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000753,Poulet,SUSPECT,Polit,0.333,Paulett,0.286,0.75,true_misreading,1,K='Polit'(0.333) | 双ASR作 Polit/Paulett；PER 0.75，/puˈleː/ 被读成 /poːˈliːt/（真实词 Polit，高PER 88 词）
+noun_1001122,Radrennen,SUSPECT,Radren,0.333,Radrin,0.444,0.875,true_misreading,1,K='Radren'(0.333) | 双ASR作 Radren/Radrin；PER 0.875，/ˈʁaːtˌʁɛnən/ 尾音节丢失（高PER 88 词）
+noun_1001279,Rumpsteak,SUSPECT,Rumsteg,0.333,Rumpstig,0.333,0.25,homophone_or_spelling,0,K='Rumsteg'(0.333) | W='Rumpstig'(0.333) | PER=0.25 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1001809,Nagel,SUSPECT,Nagger,0.333,Nacker,0.5,0.25,homophone_or_spelling,0,K='Nagger'(0.333) | W='Nacker'(0.5) | PER=0.25 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1002582,Transportkosten,SUSPECT,Transportk,0.333,Transportkuss,0.267,0.214,asr_noise,0,K='Transportk'(0.333) | W='Transportkuss'(0.267) | PER=0.214 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1003287,Postskriptum,SUSPECT,Postkrypt,0.333,Post crypto,0.417,0.273,homophone_or_spelling,0,K='Postkrypt'(0.333) | W='Post crypto'(0.417) | PER=0.273 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1003696,Ohr,SUSPECT,Oh,0.333,Oah!,0.667,1.0,needs_ipa_check,0,K='Oh'(0.333) | PER 1.0（高PER 88 词），IPA [oːɐ̯]，双ASR 作 Oh/Oah!；r 元音化脱落与 IPA 口径需先核对
+noun_1004293,Segway,SUSPECT,Segwei,0.333,Sick Wei,0.75,0.8,needs_ipa_check,0,K='Segwei'(0.333) | PER 0.8（高PER 88 词），双ASR 作 Segwei/Sick Wei 为拼读近似；先核对 IPA/音素口径再判
+noun_1004365,Umweltbelastung,SUSPECT,Umweltbela,0.333,Umwelpe Lasto,0.4,0.0,asr_noise,0,K='Umweltbela'(0.333) | W='Umwelpe Lasto'(0.4) | PER=0.0 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1004691,Rüebli,SUSPECT,Röbli,0.333,Replay,0.667,0.333,asr_noise,0,K='Röbli'(0.333) | PER 0.333，音素 hyp r y b l i 与 IPA [ˈryːəbli] 基本一致，ASR 作 Röbli/Replay 属识别噪声
+noun_1004850,Zvieri,SUSPECT,Zwiri,0.333,Zwere.,0.5,0.2,homophone_or_spelling,0,K='Zwiri'(0.333) | W='Zwere.'(0.5) | PER=0.2 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1005663,Aufgebot,SUSPECT,Aufgebund,0.333,Auf Kabor,0.444,0.0,homophone_or_spelling,0,K='Aufgebund'(0.333) | W='Auf Kabor'(0.444) | PER=0.0 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+verb_36,lernen,SUSPECT,Lern,0.333,le an,0.5,0.333,asr_noise,0,K='Lern'(0.333) | W='le an'(0.5) | PER=0.333 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+verb_38,leihen,SUSPECT,Laien,0.333,Lion,0.5,0.0,homophone_or_spelling,0,K='Laien'(0.333) | W='Lion'(0.5) | PER=0.0 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+verb_1000809,touren,SUSPECT,Turn,0.333,Torn,0.333,0.4,homophone_or_spelling,0,K='Turn'(0.333) | W='Torn'(0.333) | PER=0.4 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+verb_1002045,sinnen,SUSPECT,Sinn,0.333,sin,0.5,0.4,asr_noise,0,K='Sinn'(0.333) | W='sin'(0.5) | PER=0.4 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+verb_1002261,zollen,SUSPECT,Zoll,0.333,Zorn,0.5,0.4,asr_noise,0,K='Zoll'(0.333) | W='Zorn'(0.5) | PER=0.4 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+adjective_66,nordwestlich,SUSPECT,Nordwest,0.333,notwässlich,0.333,0.0,asr_noise,0,K='Nordwest'(0.333) | W='notwässlich'(0.333) | PER=0.0 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+adjective_91,arm,SUSPECT,Am,0.333,um,0.667,0.333,homophone_or_spelling,0,K='Am'(0.333) | W='um'(0.667) | PER=0.333 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1000257,tot,SUSPECT,Tod,0.333,taut,0.5,0.0,homophone_or_spelling,0,K='Tod'(0.333) | W='taut'(0.5) | PER=0.0 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1000877,heutig,SUSPECT,Häufig,0.333,heute ich,0.444,0.333,true_misreading,1,K='Häufig'(0.333) | Kroko 作 Häufig；PER 0.333，/ˈhɔʏ̯tɪç/ 被读成 /ˈhaʊ̯tɪç/（真实词 Häufig）
+adjective_1000964,eifersüchtig,SUSPECT,Eißersücht,0.333,Rechersechtig,0.308,0.222,homophone_or_spelling,0,K='Eißersücht'(0.333) | W='Rechersechtig'(0.308) | PER=0.222 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1001203,ideell,SUSPECT,Idel,0.333,Ideal,0.333,0.4,homophone_or_spelling,0,K='Idel'(0.333) | W='Ideal'(0.333) | PER=0.4 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+special_1000335,all,SUSPECT,Al,0.333,l,0.667,0.0,asr_noise,0,K='Al'(0.333) | W='l'(0.667) | PER=0.0 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_1000341,bevor,SUSPECT,Before,0.333,B4,0.8,0.2,homophone_or_spelling,0,K='Before'(0.333) | W='B4'(0.8) | PER=0.2 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+special_1000600,einhundertelfte,SUSPECT,Einhunderthäl,0.333,100 Hälfte,0.733,0.231,homophone_or_spelling,0,K='Einhunderthäl'(0.333) | W='100 Hälfte'(0.733) | PER=0.231 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1003703,Politikwissenschaft,SUSPECT,Politikwissen,0.316,Politik sind schafft.,0.35,0.4,asr_noise,0,K='Politikwissen'(0.316) | W='Politik sind schafft.'(0.35) | PER=0.4 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1005863,Gehirnerschütterung,SUSPECT,Gehirnerschüt,0.316,Geh ja eine Sütterung.,0.429,0.0,asr_noise,0,K='Gehirnerschüt'(0.316) | W='Geh ja eine Sütterung.'(0.429) | PER=0.0 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1005007,Anwesenheitszeit,SUSPECT,Anwesenheit,0.312,Und wie ist Night Said?,0.682,0.333,asr_noise,0,K='Anwesenheit'(0.312) | W='Und wie ist Night Said?'(0.682) | PER=0.333 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+adjective_1000022,einundzwanzigste,SUSPECT,Einundzwanz,0.312,21.,1.0,0.067,asr_noise,0,K='Einundzwanz'(0.312) | W='21.'(1.0) | PER=0.067 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_156,einundzwanzigste,SUSPECT,Einundzwanz,0.312,21.,1.0,0.067,asr_noise,0,K='Einundzwanz'(0.312) | W='21.'(1.0) | PER=0.067 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_576,Luxemburgisch,SUSPECT,Luxemburg,0.308,Luxem Bockisch,0.286,0.0,asr_noise,0,K='Luxemburg'(0.308) | W='Luxem Bockisch'(0.286) | PER=0.0 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1000330,Stadturlauber,SUSPECT,Staturlau,0.308,Stattuolaure,0.308,0.2,homophone_or_spelling,0,K='Staturlau'(0.308) | W='Stattuolaure'(0.308) | PER=0.2 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000804,Schweinssteak,SUSPECT,Schweinstär,0.308,Schweinsturg,0.308,0.444,homophone_or_spelling,0,K='Schweinstär'(0.308) | W='Schweinsturg'(0.308) | PER=0.444 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1002220,Apfelbäumchen,SUSPECT,Apfelbäum,0.308,Absolbombsen,0.538,0.222,asr_noise,0,K='Apfelbäum'(0.308) | W='Absolbombsen'(0.538) | PER=0.222 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1003291,Projektteam,SUSPECT,Projektthemen,0.308,Projektieren,0.333,0.2,homophone_or_spelling,0,K='Projektthemen'(0.308) | W='Projektieren'(0.333) | PER=0.2 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1003729,Versandkosten,SUSPECT,Versandko,0.308,Er sind kosten.,0.286,0.167,asr_noise,0,K='Versandko'(0.308) | W='Er sind kosten.'(0.286) | PER=0.167 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+verb_1001413,vervierfachen,SUSPECT,Revierfach,0.308,probier fahren,0.5,0.6,homophone_or_spelling,0,K='Revierfach'(0.308) | W='probier fahren'(0.5) | PER=0.6 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+verb_1002189,verunglücken,SUSPECT,Warum Glücken,0.308,Farum gelocken,0.429,0.5,homophone_or_spelling,0,K='Warum Glücken'(0.308) | W='Farum gelocken'(0.429) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1001725,unregelmäßig,SUSPECT,Unregelmä,0.308,Unregeln es sich.,0.375,0.182,asr_noise,0,K='Unregelmä'(0.308) | W='Unregeln es sich.'(0.375) | PER=0.182 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_749,Donnerstagnachmittag,SUSPECT,Donnerstagnach,0.3,Donna stark nach Mittag,0.261,0.312,asr_noise,0,K='Donnerstagnach'(0.3) | W='Donna stark nach Mittag'(0.261) | PER=0.312 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1000315,Seenplatte,SUSPECT,Wemplatte,0.3,Wem Platte,0.3,0.25,homophone_or_spelling,0,K='Wemplatte'(0.3) | W='Wem Platte'(0.3) | PER=0.25 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000795,Vorspiisä,SUSPECT,Vorspieße,0.3,Forschbiese,0.545,0.375,homophone_or_spelling,0,K='Vorspieße'(0.3) | W='Forschbiese'(0.545) | PER=0.375 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1002851,Verfolgung,SUSPECT,Verfolg,0.3,verfolge,0.3,0.111,asr_noise,0,K='Verfolg'(0.3) | W='verfolge'(0.3) | PER=0.111 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1003665,Irreales,SUSPECT,Irreal ist,0.3,die Realis,0.4,0.571,homophone_or_spelling,0,K='Irreal ist'(0.3) | W='die Realis'(0.4) | PER=0.571 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1005056,Diglossie,SUSPECT,Die Glossi,0.3,Dich los sie,0.333,0.571,homophone_or_spelling,0,K='Die Glossi'(0.3) | W='Dich los sie'(0.333) | PER=0.571 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+verb_1000872,beurteilen,SUSPECT,Vorteilen,0.3,Bortein,0.4,0.375,true_misreading,1,K='Vorteilen'(0.3) | 双ASR作 Vorteilen/Bortein；PER 0.375，/bɔʏ̯ˈtaɪ̯lən/ 被读成 /ˈfoːʁtaɪ̯ln/（真实词 Vorteilen）
+verb_1001889,gutheißen,SUSPECT,Gut heiß,0.3,Guteis,0.4,0.167,asr_noise,0,K='Gut heiß'(0.3) | W='Guteis'(0.4) | PER=0.167 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+verb_1001922,injizieren,SUSPECT,Initiieren,0.3,Initien,0.4,0.333,true_misreading,1,K='Initiieren'(0.3) | 双ASR作 Initiieren/Initien；PER 0.333，/ɪnjɪˈtsiːʁən/ 被读成 /ɪniːˈtsiːən/（真实词 initiieren）
+adjective_1000826,langlebig,SUSPECT,Langlippig,0.3,langlebisch,0.273,0.5,homophone_or_spelling,0,K='Langlippig'(0.3) | W='langlebisch'(0.273) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1001545,makellos,SUSPECT,Marquellos,0.3,Maquelos,0.375,0.429,homophone_or_spelling,0,K='Marquellos'(0.3) | W='Maquelos'(0.375) | PER=0.429 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1001763,urkomisch,SUSPECT,Oh komisch,0.3,Ruhumisch.,0.444,0.143,homophone_or_spelling,0,K='Oh komisch'(0.3) | W='Ruhumisch.'(0.444) | PER=0.143 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000791,Schafkäsetascherl,SUSPECT,Schafkäsetar,0.294,Schaffke Sitarschal,0.368,0.417,homophone_or_spelling,0,K='Schafkäsetar'(0.294) | W='Schaffke Sitarschal'(0.368) | PER=0.417 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000796,Morchelcrèmesuppe,SUSPECT,Morchelcremes,0.294,Mochelle creme super,0.4,0.308,homophone_or_spelling,0,K='Morchelcremes'(0.294) | W='Mochelle creme super'(0.4) | PER=0.308 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1004286,Recyclingprogramm,SUSPECT,Recycling-Prog,0.294,Ressecklinm Programm,0.3,0.4,asr_noise,0,K='Recycling-Prog'(0.294) | W='Ressecklinm Programm'(0.3) | PER=0.4 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1004765,Ehegatensplitting,SUSPECT,Ehegattensplit,0.294,Egotens blitting.,0.294,0.231,homophone_or_spelling,0,K='Ehegattensplit'(0.294) | W='Egotens blitting.'(0.294) | PER=0.231 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1004951,Wachstumseinbruch,SUSPECT,Wachstumsein,0.294,Wachst du um seinen Bruch?,0.32,0.214,asr_noise,0,K='Wachstumsein'(0.294) | W='Wachst du um seinen Bruch?'(0.32) | PER=0.214 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1005155,Infektionserreger,SUSPECT,Infektionser,0.294,Insektion sehr rückgag.,0.409,0.353,asr_noise,0,K='Infektionser'(0.294) | W='Insektion sehr rückgag.'(0.409) | PER=0.353 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+special_106,dreiundzwanzigste,SUSPECT,Dreiundzwanz,0.294,23.,1.0,0.062,asr_noise,0,K='Dreiundzwanz'(0.294) | W='23.'(1.0) | PER=0.062 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_110,fünfundzwanzigste,SUSPECT,Fünfundzwanz,0.294,25.,1.0,0.118,asr_noise,0,K='Fünfundzwanz'(0.294) | W='25.'(1.0) | PER=0.118 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_117,vierundzwanzigste,SUSPECT,Vierundzwanz,0.294,24.,1.0,0.188,asr_noise,0,K='Vierundzwanz'(0.294) | W='24.'(1.0) | PER=0.188 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_138,achtundzwanzigste,SUSPECT,Achtundzwanz,0.294,28.,1.0,0.125,asr_noise,0,K='Achtundzwanz'(0.294) | W='28.'(1.0) | PER=0.125 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_157,zweiundzwanzigste,SUSPECT,Zweiundzwanz,0.294,22.,1.0,0.125,asr_noise,0,K='Zweiundzwanz'(0.294) | W='22.'(1.0) | PER=0.125 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_578,Niederländisch,SUSPECT,Niederländ,0.286,Niederlandes,0.286,0.1,asr_noise,0,K='Niederländ'(0.286) | W='Niederlandes'(0.286) | PER=0.1 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1000156,Chefin,SUSPECT,Chiffin,0.286,Ziffern,0.714,0.4,homophone_or_spelling,0,K='Chiffin'(0.286) | W='Ziffern'(0.714) | PER=0.4 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000847,Gepard,SUSPECT,Gepaart,0.286,Gepat,0.333,0.333,homophone_or_spelling,0,K='Gepaart'(0.286) | W='Gepat'(0.333) | PER=0.333 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1002508,Aufmerksamkeit,SUSPECT,Aufmerksam,0.286,Auf Maxim-Key,0.643,0.083,asr_noise,0,K='Aufmerksam'(0.286) | W='Auf Maxim-Key'(0.643) | PER=0.083 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1004962,Askese,SUSPECT,Askisel,0.286,Askez.,0.333,0.167,homophone_or_spelling,0,K='Askisel'(0.286) | W='Askez.'(0.333) | PER=0.167 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1005553,zweiundachtzig,SUSPECT,Zweiundach,0.286,82,1.0,0.182,asr_noise,0,K='Zweiundach'(0.286) | W='82'(1.0) | PER=0.182 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005556,fünfundachtzig,SUSPECT,Fünfundach,0.286,85,1.0,0.083,asr_noise,0,K='Fünfundach'(0.286) | W='85'(1.0) | PER=0.083 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005570,einhunderteins,SUSPECT,Einhundert Ti,0.286,100 Teins,0.643,0.091,homophone_or_spelling,0,K='Einhundert Ti'(0.286) | W='100 Teins'(0.643) | PER=0.091 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1005966,Kochsalzlösung,SUSPECT,Kochsalzlö,0.286,Kochseitslösung,0.267,0.25,asr_noise,0,K='Kochsalzlö'(0.286) | W='Kochseitslösung'(0.267) | PER=0.25 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+verb_1001462,quicken,SUSPECT,Klicken,0.286,KICKN,0.429,0.0,homophone_or_spelling,0,K='Klicken'(0.286) | W='KICKN'(0.429) | PER=0.0 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1000909,beseelt,SUSPECT,Besält,0.286,BZeld,0.571,0.167,homophone_or_spelling,0,K='Besält'(0.286) | W='BZeld'(0.571) | PER=0.167 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1001042,fahrend,SUSPECT,Fahnd,0.286,Fand,0.429,0.5,homophone_or_spelling,0,K='Fahnd'(0.286) | W='Fand'(0.429) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1001139,amourös,SUSPECT,Amores,0.286,am Russ,0.571,0.5,homophone_or_spelling,0,K='Amores'(0.286) | W='am Russ'(0.571) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+adjective_1001173,angelsächsisch,SUSPECT,Angelsächs,0.286,Angle 60,0.714,0.222,asr_noise,0,K='Angelsächs'(0.286) | W='Angle 60'(0.714) | PER=0.222 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+adjective_1001417,entzwei,SUSPECT,N zwei,0.286,N2,0.857,0.167,homophone_or_spelling,0,K='N zwei'(0.286) | W='N2'(0.857) | PER=0.167 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+special_1000418,kontinuierlich,SUSPECT,Kontinuier,0.286,Continuialisch,0.286,0.167,asr_noise,0,K='Kontinuier'(0.286) | W='Continuialisch'(0.286) | PER=0.167 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1000919,Rhabarbermarmelade,SUSPECT,Rhabarber Marme,0.278,Rababamamelade,0.278,0.333,asr_noise,0,K='Rhabarber Marme'(0.278) | W='Rababamamelade'(0.278) | PER=0.333 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1005041,Souveränitätsrecht,SUSPECT,Souveränitäts,0.278,So war einitätsrecht.,0.3,0.533,asr_noise,0,K='Souveränitäts'(0.278) | 长复合词 ASR 截断，属 ASR 噪声
+special_124,sechsundzwanzigste,SUSPECT,Sechsundzwanz,0.278,26.,1.0,0.118,asr_noise,0,K='Sechsundzwanz'(0.278) | W='26.'(1.0) | PER=0.118 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1000676,Arbeitessen,SUSPECT,Arbeites,0.273,Arbeiter so.,0.364,0.333,asr_noise,0,K='Arbeites'(0.273) | W='Arbeiter so.'(0.364) | PER=0.333 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1000798,Salatteller,SUSPECT,Salatella,0.273,Zalatela,0.455,0.444,homophone_or_spelling,0,K='Salatella'(0.273) | W='Zalatela'(0.455) | PER=0.444 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1000807,Kalbspätzli,SUSPECT,Kalb Spätz,0.273,Keips Spezle,0.667,0.2,asr_noise,0,K='Kalb Spätz'(0.273) | W='Keips Spezle'(0.667) | PER=0.2 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1002604,Ostseeküste,SUSPECT,Ostseekü,0.273,Was ziehe küsste?,0.5,0.0,asr_noise,0,K='Ostseekü'(0.273) | W='Was ziehe küsste?'(0.5) | PER=0.0 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1003000,Juryvorsitz,SUSPECT,Jurivorsi,0.273,Yuri Forzits,0.5,0.5,homophone_or_spelling,0,K='Jurivorsi'(0.273) | W='Yuri Forzits'(0.5) | PER=0.5 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1003188,Startchance,SUSPECT,Startschanz,0.273,Statt chants,0.333,0.444,homophone_or_spelling,0,K='Startschanz'(0.273) | W='Statt chants'(0.333) | PER=0.444 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1004263,Meerestiefe,SUSPECT,Meeresstie,0.273,Meeres Dief,0.273,0.333,homophone_or_spelling,0,K='Meeresstie'(0.273) | W='Meeres Dief'(0.273) | PER=0.333 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1005095,Ausbuchtung,SUSPECT,Ausbucht,0.273,Ausbruch,0.455,0.375,asr_noise,0,K='Ausbucht'(0.273) | W='Ausbruch'(0.455) | PER=0.375 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+verb_1000847,umgestalten,SUSPECT,Umgestal,0.273,umgesteilt.,0.364,0.1,asr_noise,0,K='Umgestal'(0.273) | W='umgesteilt.'(0.364) | PER=0.1 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+adjective_1000290,teamfähig,SUSPECT,Tee anfähig,0.273,Tee am Fisch,0.583,0.429,homophone_or_spelling,0,K='Tee anfähig'(0.273) | W='Tee am Fisch'(0.583) | PER=0.429 | ASR 为词面拼读近似/词尾清化或同音变体，音频可接受
+noun_1001608,Ergotherapeuten,SUSPECT,Ergotherape,0.267,Ergote Arbeiten,0.333,0.462,asr_noise,0,K='Ergotherape'(0.267) | W='Ergote Arbeiten'(0.333) | PER=0.462 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1002164,Luxusrestaurant,SUSPECT,Luxusrestau,0.267,Luxusresch dochand.,0.444,0.462,asr_noise,0,K='Luxusrestau'(0.267) | W='Luxusresch dochand.'(0.444) | PER=0.462 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+noun_1005507,zweiunddreißig,SUSPECT,Zweiunddrei,0.267,32 32,1.0,0.083,asr_noise,0,K='Zweiunddrei'(0.267) | W='32 32'(1.0) | PER=0.083 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005508,dreiunddreißig,SUSPECT,Dreiunddrei,0.267,33,1.0,0.0,asr_noise,0,K='Dreiunddrei'(0.267) | W='33'(1.0) | PER=0.0 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005510,fünfunddreißig,SUSPECT,Fünfunddrei,0.267,35,1.0,0.077,asr_noise,0,K='Fünfunddrei'(0.267) | W='35'(1.0) | PER=0.077 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005513,achtunddreißig,SUSPECT,Achtunddrei,0.267,38,1.0,0.167,asr_noise,0,K='Achtunddrei'(0.267) | W='38'(1.0) | PER=0.167 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005514,neununddreißig,SUSPECT,Neununddrei,0.267,39.,1.0,0.231,asr_noise,0,K='Neununddrei'(0.267) | W='39.'(1.0) | PER=0.231 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005530,sechsundfünfzig,SUSPECT,Sechsundfün,0.267,56,1.0,0.0,asr_noise,0,K='Sechsundfün'(0.267) | W='56'(1.0) | PER=0.0 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005557,sechsundachtzig,SUSPECT,Sechsundach,0.267,86,1.0,0.083,asr_noise,0,K='Sechsundach'(0.267) | W='86'(1.0) | PER=0.083 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+noun_1005978,Kriegserklärung,SUSPECT,Kriegserklä,0.267,Krieg sa klare Rund.,0.421,0.214,asr_noise,0,K='Kriegserklä'(0.267) | W='Krieg sa klare Rund.'(0.421) | PER=0.214 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+adjective_1000973,mittelalterlich,SUSPECT,Mittelalter,0.267,Metall-Alte-Lis,0.467,0.091,asr_noise,0,K='Mittelalter'(0.267) | W='Metall-Alte-Lis'(0.467) | PER=0.091 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+special_1000709,Zehntausendstel,SUSPECT,Zehntausend,0.267,10.000 Stell,0.8,0.3,asr_noise,0,K='Zehntausend'(0.267) | W='10.000 Stell'(0.8) | PER=0.3 | 长词/复合词被 ASR 截断且另一套产生幻觉分词，属 ASR 噪声
+special_131,siebenundzwanzigste,SUSPECT,Siebenundzwanz,0.263,27.,1.0,0.118,asr_noise,0,K='Siebenundzwanz'(0.263) | W='27.'(1.0) | PER=0.118 | 双ASR 高 CER 且含数字/空白/单字符/标点输出，属孤立词识别噪声
+special_1,an,ASR_DISAGREE,,1.0,An.,0.0,0.0,asr_noise,0,K=''(1.0) | W='An.'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符
+special_2,auf,ASR_DISAGREE,,1.0,auf,0.0,0.0,asr_noise,0,K=''(1.0) | W='auf'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符
+special_6,dass,ASR_DISAGREE,,1.0,Das,0.25,0.0,asr_noise,0,K=''(1.0) | W='Das'(0.25) | PER=0.0 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符，长复合词截断
+special_7,des,ASR_DISAGREE,,1.0,des,0.0,0.0,asr_noise,0,K=''(1.0) | W='des'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符
+special_14,in,ASR_DISAGREE,,1.0,In,0.0,0.0,asr_noise,0,K=''(1.0) | W='In'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符
+special_26,von,ASR_DISAGREE,,1.0,von,0.0,0.0,asr_noise,0,K=''(1.0) | W='von'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符
+special_158,und,ASR_DISAGREE,,1.0,und,0.0,0.0,asr_noise,0,K=''(1.0) | W='und'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符
+special_170,der,ASR_DISAGREE,,1.0,der,0.0,0.333,asr_noise,0,K=''(1.0) | W='der'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符
+special_172,das,ASR_DISAGREE,,1.0,Das,0.0,0.333,asr_noise,0,K=''(1.0) | W='Das'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符
+special_180,ein,ASR_DISAGREE,,1.0,ein,0.0,0.0,asr_noise,0,K=''(1.0) | W='ein'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符
+special_195,auch,ASR_DISAGREE,,1.0,Alch,0.25,0.0,asr_noise,0,K=''(1.0) | W='Alch'(0.25) | PER=0.0 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符
+special_210,den,ASR_DISAGREE,,1.0,den,0.0,0.333,asr_noise,0,K=''(1.0) | W='den'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符
+special_1000000,ab,ASR_DISAGREE,,1.0,ab,0.0,0.0,asr_noise,0,K=''(1.0) | W='ab'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；Kroko 空白/单字符
+noun_255,Rhein-Main-Airport,ASR_DISAGREE,Rime A,0.722,Rheinmein Airport,0.111,0.583,asr_noise,0,K='Rime A'(0.722) | W='Rheinmein Airport'(0.111) | PER=0.583 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_64,Tschad,ASR_DISAGREE,Chart,0.667,tschat,0.167,0.667,asr_noise,0,K='Chart'(0.667) | W='tschat'(0.167) | PER=0.667 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_206,Phonetikvorkurs,ASR_DISAGREE,Vornig Vork,0.667,Fondertikvorkurs,0.25,0.286,asr_noise,0,K='Vornig Vork'(0.667) | W='Fondertikvorkurs'(0.25) | PER=0.286 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_467,Kuli,ASR_DISAGREE,Coulet,0.667,Kuli,0.0,0.25,asr_noise,0,K='Coulet'(0.667) | W='Kuli'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004876,Geiz,ASR_DISAGREE,Guides,0.667,Geiz,0.0,0.0,asr_noise,0,K='Guides'(0.667) | W='Geiz'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+adjective_102,nächst-,ASR_DISAGREE,Next,0.667,Nächste.,0.143,0.4,asr_noise,0,K='Next'(0.667) | W='Nächste.'(0.143) | PER=0.4 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003804,Glaseinsatz,ASR_DISAGREE,Klar sein S,0.636,Glaseinsatz,0.0,0.4,asr_noise,0,K='Klar sein S'(0.636) | W='Glaseinsatz'(0.0) | PER=0.4 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+verb_1001468,kreieren,ASR_DISAGREE,Krayon,0.625,Kreiern,0.125,0.714,asr_noise,0,K='Krayon'(0.625) | W='Kreiern'(0.125) | PER=0.714 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000790,Püree,ASR_DISAGREE,Pyré,0.6,puree,0.2,0.0,asr_noise,0,K='Pyré'(0.6) | W='puree'(0.2) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001238,Speed,ASR_DISAGREE,Spät,0.6,Speed,0.0,0.0,asr_noise,0,K='Spät'(0.6) | W='Speed'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004081,Abbau,ASR_DISAGREE,Abo,0.6,Abau,0.2,0.5,asr_noise,0,K='Abo'(0.6) | W='Abau'(0.2) | PER=0.5 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+special_1000235,allzu,ASR_DISAGREE,Also,0.6,Alzu,0.2,0.0,asr_noise,0,K='Also'(0.6) | W='Alzu'(0.2) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004788,Religionszugehörigkeit,ASR_DISAGREE,Religions,0.591,Religion zu Gehörigkeit,0.087,0.333,asr_noise,0,K='Religions'(0.591) | W='Religion zu Gehörigkeit'(0.087) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001960,Weihnachtsvorbereitungen,ASR_DISAGREE,Weihnachts,0.583,Weihnachtsvorbereitungen,0.0,0.111,asr_noise,0,K='Weihnachts'(0.583) | W='Weihnachtsvorbereitungen'(0.0) | PER=0.111 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001601,Europameisterschaft,ASR_DISAGREE,Europame,0.579,Europameisterschaft,0.0,0.4,asr_noise,0,K='Europame'(0.579) | W='Europameisterschaft'(0.0) | PER=0.4 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005342,Hauswirtschaftsraum,ASR_DISAGREE,Hauswirt,0.579,Hauswirtschaftsraum,0.0,0.154,asr_noise,0,K='Hauswirt'(0.579) | W='Hauswirtschaftsraum'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003102,Migrationshintergrund,ASR_DISAGREE,Migration,0.571,Migration-Cintergrund,0.095,0.3,asr_noise,0,K='Migration'(0.571) | W='Migration-Cintergrund'(0.095) | PER=0.3 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003351,Beratungsgesellschaft,ASR_DISAGREE,Beratungs,0.571,Beratungsgesellschaft,0.0,0.118,asr_noise,0,K='Beratungs'(0.571) | W='Beratungsgesellschaft'(0.0) | PER=0.118 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004719,Sozialarbeiter,ASR_DISAGREE,Sozial,0.571,Sozialarbeiter,0.0,0.5,asr_noise,0,K='Sozial'(0.571) | W='Sozialarbeiter'(0.0) | PER=0.5 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002051,Fußballweltmeisterschaft,ASR_DISAGREE,Fußball-Welt,0.56,Fußballweltmeisterschaft,0.0,0.053,asr_noise,0,K='Fußball-Welt'(0.56) | W='Fußballweltmeisterschaft'(0.0) | PER=0.053 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001092,Simultanübersetzer,ASR_DISAGREE,Simultan,0.556,Simultanübersetzer.,0.0,0.375,asr_noise,0,K='Simultan'(0.556) | W='Simultanübersetzer.'(0.0) | PER=0.375 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003262,Grundvoraussetzung,ASR_DISAGREE,Grundvor,0.556,Grundvoraussetzung,0.0,0.2,asr_noise,0,K='Grundvor'(0.556) | W='Grundvoraussetzung'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004165,Schale,ASR_DISAGREE,Charlotte,0.556,Schale,0.0,0.0,asr_noise,0,K='Charlotte'(0.556) | W='Schale'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005139,Wohlstandsgesellschaft,ASR_DISAGREE,Wohlstands,0.545,Wohlstandsgesellschaft,0.0,0.059,asr_noise,0,K='Wohlstands'(0.545) | W='Wohlstandsgesellschaft'(0.0) | PER=0.059 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001726,davonkommen,ASR_DISAGREE,Davon,0.545,davon kommen,0.083,0.3,asr_noise,0,K='Davon'(0.545) | W='davon kommen'(0.083) | PER=0.3 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001215,abteilungsübergreifend,ASR_DISAGREE,Abteilungs,0.545,Abteilungsübergreifend,0.0,0.176,asr_noise,0,K='Abteilungs'(0.545) | W='Abteilungsübergreifend'(0.0) | PER=0.176 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001184,Nationalsozialist,ASR_DISAGREE,National,0.529,Nationalsoziales,0.118,0.412,asr_noise,0,K='National'(0.529) | W='Nationalsoziales'(0.118) | PER=0.412 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006274,Vermisstenanzeige,ASR_DISAGREE,Vermischten,0.529,Vermischten Anzeige,0.158,0.143,asr_noise,0,K='Vermischten'(0.529) | W='Vermischten Anzeige'(0.158) | PER=0.143 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000799,Pouletbruststreifen,ASR_DISAGREE,Politbrust,0.526,Politbruststreifen,0.105,0.286,asr_noise,0,K='Politbrust'(0.526) | W='Politbruststreifen'(0.105) | PER=0.286 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003971,Eisenbahngeschichte,ASR_DISAGREE,Eisenbahn,0.526,Eisenbahngeschichte,0.0,0.154,asr_noise,0,K='Eisenbahn'(0.526) | W='Eisenbahngeschichte'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004966,Wegwerfgesellschaft,ASR_DISAGREE,Wegwerbges,0.526,Wegwerbgesellschaft,0.053,0.062,asr_noise,0,K='Wegwerbges'(0.526) | W='Wegwerbgesellschaft'(0.053) | PER=0.062 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002587,Lebensmitteltransport,ASR_DISAGREE,Lebensmitt,0.524,Lebensmittel transport,0.045,0.111,asr_noise,0,K='Lebensmitt'(0.524) | W='Lebensmittel transport'(0.045) | PER=0.111 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003315,Veranstaltungsagentur,ASR_DISAGREE,Veranstalt,0.524,Veranstaltungsagentur,0.0,0.389,asr_noise,0,K='Veranstalt'(0.524) | W='Veranstaltungsagentur'(0.0) | PER=0.389 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006214,Telefonaufzeichnungen,ASR_DISAGREE,Telefonauf,0.524,Telefonaufzeichnungen,0.0,0.118,asr_noise,0,K='Telefonauf'(0.524) | W='Telefonaufzeichnungen'(0.0) | PER=0.118 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001295,Antibiotika-resistent,ASR_DISAGREE,Antibiotik,0.524,Antibiotika-Resistent,0.0,0.4,asr_noise,0,K='Antibiotik'(0.524) | W='Antibiotika-Resistent'(0.0) | PER=0.4 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001542,Wirtschaftswissenschaft,ASR_DISAGREE,Wirtschafts,0.522,Wirtschaftswissenschaft,0.0,0.067,asr_noise,0,K='Wirtschafts'(0.522) | W='Wirtschaftswissenschaft'(0.0) | PER=0.067 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_38,Libanon,ASR_DISAGREE,Lieber nun,0.5,Lebanon,0.143,0.286,asr_noise,0,K='Lieber nun'(0.5) | W='Lebanon'(0.143) | PER=0.286 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_207,Alphabet,ASR_DISAGREE,Alfarbe,0.5,Alphabet,0.0,0.429,asr_noise,0,K='Alfarbe'(0.5) | W='Alphabet'(0.0) | PER=0.429 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_366,Sprite,ASR_DISAGREE,Spalt,0.5,spite,0.167,0.2,asr_noise,0,K='Spalt'(0.5) | W='spite'(0.167) | PER=0.2 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_449,Nationalmannschaft,ASR_DISAGREE,Nationalm,0.5,Nationalmannschaft,0.0,0.2,asr_noise,0,K='Nationalm'(0.5) | W='Nationalmannschaft'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000021,Paradies,ASR_DISAGREE,Partys,0.5,parties,0.25,0.429,true_misreading,1,K='Partys'(0.5) | Kroko Partys / Whisper parties（CER 0.5/0.25）；双ASR一致指向 Partys，PER 0.429
+noun_1000579,Schal,ASR_DISAGREE,Charle,0.5,Schal,0.0,0.0,asr_noise,0,K='Charle'(0.5) | W='Schal'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001581,Keeper,ASR_DISAGREE,Kepa,0.5,Kieper,0.167,0.5,asr_noise,0,K='Kepa'(0.5) | W='Kieper'(0.167) | PER=0.5 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002148,Korkenzieher,ASR_DISAGREE,Kokons here,0.5,Korkensier,0.25,0.222,asr_noise,0,K='Kokons here'(0.5) | W='Korkensier'(0.25) | PER=0.222 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002191,Held,ASR_DISAGREE,Hält,0.5,Held,0.0,0.0,asr_noise,0,K='Hält'(0.5) | W='Held'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002267,Dienstleistungsbereich,ASR_DISAGREE,Dienstleist,0.5,Dienstleistungsbereich,0.0,0.118,asr_noise,0,K='Dienstleist'(0.5) | W='Dienstleistungsbereich'(0.0) | PER=0.118 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002322,Boot,ASR_DISAGREE,But,0.5,boot,0.0,0.333,asr_noise,0,K='But'(0.5) | W='boot'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002992,Kleinkriminellenstudie,ASR_DISAGREE,Kleinkrimin,0.5,Kleinkriminellen Studie,0.043,0.158,asr_noise,0,K='Kleinkrimin'(0.5) | W='Kleinkriminellen Studie'(0.043) | PER=0.158 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003092,Akkusativergänzung,ASR_DISAGREE,Akkusativ,0.5,Akkusativagentzung,0.222,0.167,asr_noise,0,K='Akkusativ'(0.5) | W='Akkusativagentzung'(0.222) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003445,Sozialhilfeempfänger,ASR_DISAGREE,Sozialhilf,0.5,Sozialhilfeempfänger,0.0,0.412,asr_noise,0,K='Sozialhilf'(0.5) | W='Sozialhilfeempfänger'(0.0) | PER=0.412 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004715,Serviceangestellte,ASR_DISAGREE,Servicean,0.5,Serviss angestellt.,0.222,0.25,asr_noise,0,K='Servicean'(0.5) | W='Serviss angestellt.'(0.222) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005149,Kot,ASR_DISAGREE,Gott,0.5,kott,0.25,0.333,asr_noise,0,K='Gott'(0.5) | W='kott'(0.25) | PER=0.333 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005383,Inversionswetterlage,ASR_DISAGREE,Inversions,0.5,Infosionswetterlage,0.15,0.333,asr_noise,0,K='Inversions'(0.5) | W='Infosionswetterlage'(0.15) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000698,budgetverantwortlich,ASR_DISAGREE,Budget veran,0.5,Budget verantwortlich.,0.048,0.111,asr_noise,0,K='Budget veran'(0.5) | W='Budget verantwortlich.'(0.048) | PER=0.111 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001760,unzurechnungsfähig,ASR_DISAGREE,Unzurechn,0.5,Unzurechnungsfähig,0.0,0.267,asr_noise,0,K='Unzurechn'(0.5) | W='Unzurechnungsfähig'(0.0) | PER=0.267 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002956,Jugendaustauschprogramm,ASR_DISAGREE,Jugendaustau,0.478,Jugend-Austauschprogramm,0.042,0.111,asr_noise,0,K='Jugendaustau'(0.478) | W='Jugend-Austauschprogramm'(0.042) | PER=0.111 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002963,Lebensmittelunternehmen,ASR_DISAGREE,Lebensmittel,0.478,Lebensmittelunternehmen,0.0,0.167,asr_noise,0,K='Lebensmittel'(0.478) | W='Lebensmittelunternehmen'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005068,Bevölkerungsentwicklung,ASR_DISAGREE,Bevölkerungs,0.478,Bevölkerungsentwicklung,0.0,0.15,asr_noise,0,K='Bevölkerungs'(0.478) | W='Bevölkerungsentwicklung'(0.0) | PER=0.15 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002368,Schulsozialarbeiterin,ASR_DISAGREE,Schulsozial,0.476,Schulsozialarbeitern,0.048,0.222,asr_noise,0,K='Schulsozial'(0.476) | W='Schulsozialarbeitern'(0.048) | PER=0.222 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000831,naturwissenschaftlich,ASR_DISAGREE,Naturwissen,0.476,Naturwissenschaftlich.,0.0,0.125,asr_noise,0,K='Naturwissen'(0.476) | W='Naturwissenschaftlich.'(0.0) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002124,Telefongesellschaft,ASR_DISAGREE,Telefonges,0.474,Telefongesellschaft,0.0,0.188,asr_noise,0,K='Telefonges'(0.474) | W='Telefongesellschaft'(0.0) | PER=0.188 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002149,Zertifikatstraining,ASR_DISAGREE,Zertifikat,0.474,Zertifikatstreining,0.053,0.25,asr_noise,0,K='Zertifikat'(0.474) | W='Zertifikatstreining'(0.053) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002331,Arbeitsgemeinschaft,ASR_DISAGREE,Arbeitsgem,0.474,Arbeitsgemeinschaft,0.0,0.071,asr_noise,0,K='Arbeitsgem'(0.474) | W='Arbeitsgemeinschaft'(0.0) | PER=0.071 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003556,Nationalsozialismus,ASR_DISAGREE,Nationalso,0.474,Nationalsozialismus,0.0,0.263,asr_noise,0,K='Nationalso'(0.474) | W='Nationalsozialismus'(0.0) | PER=0.263 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003793,Freizeitmöglichkeit,ASR_DISAGREE,Freizeitmö,0.474,Freizeitmöglichkeit,0.0,0.2,asr_noise,0,K='Freizeitmö'(0.474) | W='Freizeitmöglichkeit'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004005,Kanzlerinkandidatin,ASR_DISAGREE,Kanzlerink,0.474,Kanzlerin Kandidaten,0.1,0.263,asr_noise,0,K='Kanzlerink'(0.474) | W='Kanzlerin Kandidaten'(0.1) | PER=0.263 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004163,Sauerstoffverbrauch,ASR_DISAGREE,Sauerstoff,0.474,Sauerstoffe braun.,0.211,0.071,asr_noise,0,K='Sauerstoff'(0.474) | W='Sauerstoffe braun.'(0.211) | PER=0.071 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003376,Existenzsicherung,ASR_DISAGREE,Existenzs,0.471,Existenz sich rung.,0.111,0.25,asr_noise,0,K='Existenzs'(0.471) | W='Existenz sich rung.'(0.111) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_577,Nationalsprache,ASR_DISAGREE,National,0.467,Nationalsprach.,0.067,0.357,asr_noise,0,K='National'(0.467) | W='Nationalsprach.'(0.067) | PER=0.357 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002759,Ferienangebot,ASR_DISAGREE,Für Ihnen Angeb,0.467,Ferienangabot,0.077,0.231,asr_noise,0,K='Für Ihnen Angeb'(0.467) | W='Ferienangabot'(0.077) | PER=0.231 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004762,CD-ROM-Laufwerk,ASR_DISAGREE,CD-Rumlau,0.467,CD-ROM-Laufwerk,0.0,0.143,asr_noise,0,K='CD-Rumlau'(0.467) | W='CD-ROM-Laufwerk'(0.0) | PER=0.143 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_357,St. Petersburg,ASR_DISAGREE,Sankt Petersb,0.462,St. Petersburg,0.0,0.214,asr_noise,0,K='Sankt Petersb'(0.462) | W='St. Petersburg'(0.0) | PER=0.214 | 已生效文本映射 St. Petersburg→Sankt Petersburg，音频已重生成，ASR 报告为旧音频结果
+noun_1001499,Teamfähigkeit,ASR_DISAGREE,TM-Fähigk,0.462,Tiermfähigkeit,0.143,0.4,asr_noise,0,K='TM-Fähigk'(0.462) | W='Tiermfähigkeit'(0.143) | PER=0.4 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1006163,Selbstachtung,ASR_DISAGREE,Selbststart,0.462,Selbststachtung,0.133,0.091,asr_noise,0,K='Selbststart'(0.462) | W='Selbststachtung'(0.133) | PER=0.091 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004248,Informationsmanagement,ASR_DISAGREE,Informations,0.455,Informationsmanagement,0.0,0.143,asr_noise,0,K='Informations'(0.455) | W='Informationsmanagement'(0.0) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004853,Aufmerksamkeitsstörung,ASR_DISAGREE,Aufmerksamke,0.455,Aufmerksamkeitsstörung,0.0,0.294,asr_noise,0,K='Aufmerksamke'(0.455) | W='Aufmerksamkeitsstörung'(0.0) | PER=0.294 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001544,magnetische,ASR_DISAGREE,Magnet,0.455,Magnettischer,0.154,0.0,asr_noise,0,K='Magnet'(0.455) | W='Magnettischer'(0.154) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_352,Kaffeehaus-tradition,ASR_DISAGREE,Kaffeehaust,0.45,Kaffee aus Tradition,0.05,0.188,asr_noise,0,K='Kaffeehaust'(0.45) | W='Kaffee aus Tradition'(0.05) | PER=0.188 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004767,Einverdienerhaushalt,ASR_DISAGREE,Ein Verdiener,0.45,Ein verdiene Haushalt.,0.095,0.125,asr_noise,0,K='Ein Verdiener'(0.45) | W='Ein verdiene Haushalt.'(0.095) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004909,Personengesellschaft,ASR_DISAGREE,Personenges,0.45,Persönengsellschaft,0.1,0.118,asr_noise,0,K='Personenges'(0.45) | W='Persönengsellschaft'(0.1) | PER=0.118 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001463,Gemäldeausstellung,ASR_DISAGREE,Gemäldeaus,0.444,gemeldausstellung,0.111,0.133,asr_noise,0,K='Gemäldeaus'(0.444) | W='gemeldausstellung'(0.111) | PER=0.133 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002283,Sozialgesetzgebung,ASR_DISAGREE,Sozialgese,0.444,Sozialgesetzgebung,0.0,0.188,asr_noise,0,K='Sozialgese'(0.444) | W='Sozialgesetzgebung'(0.0) | PER=0.188 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002370,Mathematiklehrerin,ASR_DISAGREE,Mathematik,0.444,Mathematikleeren,0.167,0.375,asr_noise,0,K='Mathematik'(0.444) | W='Mathematikleeren'(0.167) | PER=0.375 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002996,Grundschullehrerin,ASR_DISAGREE,Grundschul,0.444,Grundschulderin,0.222,0.357,asr_noise,0,K='Grundschul'(0.444) | W='Grundschulderin'(0.222) | PER=0.357 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004491,Diskothek,ASR_DISAGREE,Discotech,0.444,Diskothek,0.0,0.25,asr_noise,0,K='Discotech'(0.444) | W='Diskothek'(0.0) | PER=0.25 | 已生效文本映射 Diskothek→Dis-co-thek，音频已重生成，ASR 报告为旧音频结果
+noun_1005194,Start-Stopp-System,ASR_DISAGREE,Start-Stop,0.444,Start-Stopsystem,0.111,0.286,asr_noise,0,K='Start-Stop'(0.444) | W='Start-Stopsystem'(0.111) | PER=0.286 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001130,Volkstanzfreunde,ASR_DISAGREE,Volksstandsfre,0.438,Volksstandsfreunde,0.167,0.133,asr_noise,0,K='Volksstandsfre'(0.438) | W='Volksstandsfreunde'(0.167) | PER=0.133 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004893,Marketingexperte,ASR_DISAGREE,Marketing,0.438,Marketing-Experte,0.059,0.125,asr_noise,0,K='Marketing'(0.438) | W='Marketing-Experte'(0.059) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001193,Unterhaltungselektronik,ASR_DISAGREE,Unterhaltungs,0.435,Unterhaltung selektronik.,0.042,0.136,asr_noise,0,K='Unterhaltungs'(0.435) | W='Unterhaltung selektronik.'(0.042) | PER=0.136 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_182,Oman,ASR_DISAGREE,Oh Mann,0.429,Oman,0.0,0.25,asr_noise,0,K='Oh Mann'(0.429) | W='Oman'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000441,Reiseverkehrskauffrau,ASR_DISAGREE,Reiseverkehr,0.429,Reise Verkehrskaufraue,0.136,0.188,asr_noise,0,K='Reiseverkehr'(0.429) | W='Reise Verkehrskaufraue'(0.136) | PER=0.188 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000442,Reiseverkehrskaufmann,ASR_DISAGREE,Reiseverkehr,0.429,Reise Verkehrskaufmann,0.045,0.176,asr_noise,0,K='Reiseverkehr'(0.429) | W='Reise Verkehrskaufmann'(0.045) | PER=0.176 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001068,Informationsbroschüre,ASR_DISAGREE,Informations,0.429,Informationsbrotschöre,0.091,0.158,asr_noise,0,K='Informations'(0.429) | W='Informationsbrotschöre'(0.091) | PER=0.158 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002320,Inuit,ASR_DISAGREE,Inno it,0.429,Inuit,0.0,0.5,asr_noise,0,K='Inno it'(0.429) | W='Inuit'(0.0) | PER=0.5 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002627,Landwirtschaft,ASR_DISAGREE,Landwirt,0.429,Landwirtschaft,0.0,0.0,asr_noise,0,K='Landwirt'(0.429) | W='Landwirtschaft'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003150,Infinitivkonstruktion,ASR_DISAGREE,Infinitivkon,0.429,Infinitiv Konstruktion.,0.045,0.15,asr_noise,0,K='Infinitivkon'(0.429) | W='Infinitiv Konstruktion.'(0.045) | PER=0.15 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003220,Baumwolltasche,ASR_DISAGREE,Baumvolta,0.429,Baumwolltache,0.071,0.0,asr_noise,0,K='Baumvolta'(0.429) | W='Baumwolltache'(0.071) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003423,Leistungsbereitschaft,ASR_DISAGREE,Leistungsber,0.429,Leistungsbereitschaft,0.0,0.067,asr_noise,0,K='Leistungsber'(0.429) | W='Leistungsbereitschaft'(0.0) | PER=0.067 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003648,Extremsportart,ASR_DISAGREE,Extremsp,0.429,extrem sportat,0.143,0.267,asr_noise,0,K='Extremsp'(0.429) | W='extrem sportat'(0.143) | PER=0.267 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004465,Billett,ASR_DISAGREE,Billard,0.429,Billet,0.143,0.2,asr_noise,0,K='Billard'(0.429) | W='Billet'(0.143) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005072,Bevölkerungsexplosion,ASR_DISAGREE,Bevölkerungs,0.429,Bevölkerungs-Explosion,0.045,0.19,asr_noise,0,K='Bevölkerungs'(0.429) | W='Bevölkerungs-Explosion'(0.045) | PER=0.19 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000463,zusammenkommen,ASR_DISAGREE,Zusammen,0.429,Zusammenkommen.,0.0,0.083,asr_noise,0,K='Zusammen'(0.429) | W='Zusammenkommen.'(0.0) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001328,zustandekommen,ASR_DISAGREE,Zustande,0.429,Zustände kommen.,0.133,0.167,asr_noise,0,K='Zustande'(0.429) | W='Zustände kommen.'(0.133) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000197,nachdem,ASR_DISAGREE,Nach,0.429,Nachdem,0.0,0.167,asr_noise,0,K='Nach'(0.429) | W='Nachdem'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000906,Kooperationspartner,ASR_DISAGREE,Kooperation,0.421,Kooperation Spartner,0.05,0.316,asr_noise,0,K='Kooperation'(0.421) | W='Kooperation Spartner'(0.05) | PER=0.316 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001366,Volksmusiksendungen,ASR_DISAGREE,Volksmusiks,0.421,Volksmusik Sendungen,0.05,0.056,asr_noise,0,K='Volksmusiks'(0.421) | W='Volksmusik Sendungen'(0.05) | PER=0.056 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001903,Produktionsstandort,ASR_DISAGREE,Produktions,0.421,Produktionstandort,0.053,0.25,asr_noise,0,K='Produktions'(0.421) | W='Produktionstandort'(0.053) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001978,Streichholzkästchen,ASR_DISAGREE,Streichholz,0.421,Streichholzkästchen,0.0,0.0,asr_noise,0,K='Streichholz'(0.421) | W='Streichholzkästchen'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002097,Verbraucherzentrale,ASR_DISAGREE,Verbraucher,0.421,Verbrauch jetzt zentrale.,0.25,0.25,asr_noise,0,K='Verbraucher'(0.421) | W='Verbrauch jetzt zentrale.'(0.25) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002860,Zukunftsperspektive,ASR_DISAGREE,Zukunftsper,0.421,Zukunftsperspektive,0.0,0.167,asr_noise,0,K='Zukunftsper'(0.421) | W='Zukunftsperspektive'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003248,Fingerspitzengefühl,ASR_DISAGREE,Fingerspitz,0.421,Finger Spitzengefühl,0.05,0.214,asr_noise,0,K='Fingerspitz'(0.421) | W='Finger Spitzengefühl'(0.05) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003310,Textilunternehmerin,ASR_DISAGREE,Textilunter,0.421,Textilunternehmerin,0.0,0.333,asr_noise,0,K='Textilunter'(0.421) | W='Textilunternehmerin'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003577,Relativitätstheorie,ASR_DISAGREE,Relativität,0.421,Relativitätstheorie,0.0,0.375,asr_noise,0,K='Relativität'(0.421) | W='Relativitätstheorie'(0.0) | PER=0.375 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003923,Verkaufsausstellung,ASR_DISAGREE,Verkaufsaus,0.421,Verkaufsausstellung,0.0,0.133,asr_noise,0,K='Verkaufsaus'(0.421) | W='Verkaufsausstellung'(0.0) | PER=0.133 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004766,Einfühlungsvermögen,ASR_DISAGREE,Einfühlungs,0.421,Einfüllungsvermögen,0.053,0.2,asr_noise,0,K='Einfühlungs'(0.421) | W='Einfüllungsvermögen'(0.053) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000600,französischsprachig,ASR_DISAGREE,Französisch,0.421,Französischsprachig,0.0,0.188,asr_noise,0,K='Französisch'(0.421) | W='Französischsprachig'(0.0) | PER=0.188 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001311,Werbeagentur,ASR_DISAGREE,Baerbergent,0.417,Werbergen Tour,0.214,0.462,asr_noise,0,K='Baerbergent'(0.417) | W='Werbergen Tour'(0.214) | PER=0.462 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005204,Energieversorgungssystem,ASR_DISAGREE,Energieversorg,0.417,Energieversorgungssystem,0.0,0.045,asr_noise,0,K='Energieversorg'(0.417) | W='Energieversorgungssystem'(0.0) | PER=0.045 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001057,distanzieren,ASR_DISAGREE,Distanz,0.417,Distanzieren.,0.0,0.091,asr_noise,0,K='Distanz'(0.417) | W='Distanzieren.'(0.0) | PER=0.091 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001961,mobilisieren,ASR_DISAGREE,Mobilis,0.417,Mobilisieren.,0.0,0.3,asr_noise,0,K='Mobilis'(0.417) | W='Mobilisieren.'(0.0) | PER=0.3 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001181,Navigationssystem,ASR_DISAGREE,Navigation,0.412,Navigationssystem,0.0,0.176,asr_noise,0,K='Navigation'(0.412) | W='Navigationssystem'(0.0) | PER=0.176 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003507,Experimentallabor,ASR_DISAGREE,Experiment,0.412,Experimentalabor,0.059,0.176,asr_noise,0,K='Experiment'(0.412) | W='Experimentalabor'(0.059) | PER=0.176 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005064,Arm-Reich-Gefälle,ASR_DISAGREE,Armreichge,0.412,am reiche Fälle,0.235,0.333,asr_noise,0,K='Armreichge'(0.412) | W='am reiche Fälle'(0.235) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002355,Ausbildungsmöglichkeit,ASR_DISAGREE,Ausbildungsmö,0.409,Ausbildungsmöglichkeit,0.0,0.118,asr_noise,0,K='Ausbildungsmö'(0.409) | W='Ausbildungsmöglichkeit'(0.0) | PER=0.118 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003156,Konzentrationsleistung,ASR_DISAGREE,Konzentration,0.409,Konzentrationsleistung,0.0,0.1,asr_noise,0,K='Konzentration'(0.409) | W='Konzentrationsleistung'(0.0) | PER=0.1 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004953,Warenwirtschaftssystem,ASR_DISAGREE,Bahnwirtschafts,0.409,Bahnwirtschaft System.,0.182,0.389,asr_noise,0,K='Bahnwirtschafts'(0.409) | W='Bahnwirtschaft System.'(0.182) | PER=0.389 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004957,Wirtschaftsunternehmen,ASR_DISAGREE,Wirtschaftsun,0.409,Wirtschaftsunternehmen,0.0,0.125,asr_noise,0,K='Wirtschaftsun'(0.409) | W='Wirtschaftsunternehmen'(0.0) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000284,Touristeninformation,ASR_DISAGREE,Touristeninf,0.4,Touristeninformation,0.0,0.105,asr_noise,0,K='Touristeninf'(0.4) | W='Touristeninformation'(0.0) | PER=0.105 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000658,Volkssport,ASR_DISAGREE,Volksbar,0.4,Volkspot,0.2,0.1,asr_noise,0,K='Volksbar'(0.4) | W='Volkspot'(0.2) | PER=0.1 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001402,Nationaltheater,ASR_DISAGREE,Nationaltä,0.4,Nationalt Heter,0.133,0.385,asr_noise,0,K='Nationaltä'(0.4) | W='Nationalt Heter'(0.133) | PER=0.385 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001444,Kulturstadtjahr,ASR_DISAGREE,Kultur statt,0.4,Kulturstadt ja.,0.2,0.385,asr_noise,0,K='Kultur statt'(0.4) | W='Kulturstadt ja.'(0.2) | PER=0.385 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002256,Berufsgenossenschaft,ASR_DISAGREE,Berufsgenoss,0.4,Berufsgenossenschaft,0.0,0.188,asr_noise,0,K='Berufsgenoss'(0.4) | W='Berufsgenossenschaft'(0.0) | PER=0.188 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002279,Bergarbeitersiedlung,ASR_DISAGREE,Bergarbeiter,0.4,Begarweiter Siedlung,0.15,0.294,asr_noise,0,K='Bergarbeiter'(0.4) | W='Begarweiter Siedlung'(0.15) | PER=0.294 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002855,Farsi,ASR_DISAGREE,Fazi,0.4,Fasi,0.2,0.4,asr_noise,0,K='Fazi'(0.4) | W='Fasi'(0.2) | PER=0.4 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003024,Inder,ASR_DISAGREE,Inda,0.4,Inder,0.0,0.25,asr_noise,0,K='Inda'(0.4) | W='Inder'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003355,Bevölkerungswachstum,ASR_DISAGREE,Bevölkerungs,0.4,Bevölkerungswachstum,0.0,0.353,asr_noise,0,K='Bevölkerungs'(0.4) | W='Bevölkerungswachstum'(0.0) | PER=0.353 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004369,Vertriebsmitarbeiter,ASR_DISAGREE,Vertriebsmit,0.4,Vertriebsmitarbeiter,0.0,0.357,asr_noise,0,K='Vertriebsmit'(0.4) | W='Vertriebsmitarbeiter'(0.0) | PER=0.357 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004651,Paradeiser,ASR_DISAGREE,Padeisa,0.4,Paradise,0.2,0.375,asr_noise,0,K='Padeisa'(0.4) | W='Paradise'(0.2) | PER=0.375 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004995,Forstwirtschaft,ASR_DISAGREE,Forstwirt,0.4,Fostwirtschaft,0.067,0.083,asr_noise,0,K='Forstwirt'(0.4) | W='Fostwirtschaft'(0.067) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005141,Einsparungspotential,ASR_DISAGREE,Einsparungsp,0.4,Einsparungspotenzial,0.05,0.278,asr_noise,0,K='Einsparungsp'(0.4) | W='Einsparungspotenzial'(0.05) | PER=0.278 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005310,Einspeisegesetz,ASR_DISAGREE,Einspeise,0.4,Einspaisergesetz,0.125,0.0,asr_noise,0,K='Einspeise'(0.4) | W='Einspaisergesetz'(0.125) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001141,diagnostizieren,ASR_DISAGREE,diagnosti,0.4,der agnostizieren.,0.176,0.333,asr_noise,0,K='diagnosti'(0.4) | W='der agnostizieren.'(0.176) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000721,ökologisch,ASR_DISAGREE,Ökolog,0.4,Ökologisch,0.0,0.25,asr_noise,0,K='Ökolog'(0.4) | W='Ökologisch'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000805,zirka,ASR_DISAGREE,Circa,0.4,Zirka,0.0,0.2,asr_noise,0,K='Circa'(0.4) | W='Zirka'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_11,Dominikanische Republik,ASR_DISAGREE,Dominikanische,0.391,Dominikanischer Republik,0.042,0.35,asr_noise,0,K='Dominikanische'(0.391) | W='Dominikanischer Republik'(0.042) | PER=0.35 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003677,Kommunikationsfähigkeit,ASR_DISAGREE,Kommunikations,0.391,Kommunikationsfähigkeit,0.0,0.25,asr_noise,0,K='Kommunikations'(0.391) | W='Kommunikationsfähigkeit'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_345,Marketingabteilung,ASR_DISAGREE,Marketingab,0.389,Marketingabteilung,0.0,0.125,asr_noise,0,K='Marketingab'(0.389) | W='Marketingabteilung'(0.0) | PER=0.125 | 已生效文本映射 Marketingabteilung→Marketing Abteilung，音频已重生成，ASR 报告为旧音频结果
+noun_1001269,Restaurantkritiker,ASR_DISAGREE,Restaurantk,0.389,Restaurants Kritiker,0.1,0.571,asr_noise,0,K='Restaurantk'(0.389) | W='Restaurants Kritiker'(0.1) | PER=0.571 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001655,Valentinstagskarte,ASR_DISAGREE,Valentinsta,0.389,Valentin Stachskarte,0.15,0.167,asr_noise,0,K='Valentinsta'(0.389) | W='Valentin Stachskarte'(0.15) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003113,Aufgabenverteilung,ASR_DISAGREE,Aufgabenver,0.389,Aufgampferteilung,0.222,0.133,asr_noise,0,K='Aufgabenver'(0.389) | W='Aufgampferteilung'(0.222) | PER=0.133 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004868,Exportorientierung,ASR_DISAGREE,Exportorien,0.389,Exportorientierung,0.0,0.059,asr_noise,0,K='Exportorien'(0.389) | W='Exportorientierung'(0.0) | PER=0.059 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006165,Selbstverteidigung,ASR_DISAGREE,Selbstverte,0.389,Selbstverteidigung,0.0,0.125,asr_noise,0,K='Selbstverte'(0.389) | W='Selbstverteidigung'(0.0) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000704,familienfreundlich,ASR_DISAGREE,Familienfre,0.389,Familienfreundlich,0.0,0.188,asr_noise,0,K='Familienfre'(0.389) | W='Familienfreundlich'(0.0) | PER=0.188 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000111,selbstverständlich,ASR_DISAGREE,Selbstverst,0.389,Selbstverständlich.,0.0,0.059,asr_noise,0,K='Selbstverst'(0.389) | W='Selbstverständlich.'(0.0) | PER=0.059 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000491,Kantinenessen,ASR_DISAGREE,Kantine mes,0.385,Kantinenissen,0.077,0.167,asr_noise,0,K='Kantine mes'(0.385) | W='Kantinenissen'(0.077) | PER=0.167 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003615,Vortragsreihe,ASR_DISAGREE,Vortrags,0.385,Vortragsrei,0.154,0.3,asr_noise,0,K='Vortrags'(0.385) | W='Vortragsrei'(0.154) | PER=0.3 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000040,fotografieren,ASR_DISAGREE,Fotograf,0.385,fotografieren,0.0,0.25,asr_noise,0,K='Fotograf'(0.385) | W='fotografieren'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000301,aktualisieren,ASR_DISAGREE,Aktualis,0.385,aktualisieren,0.0,0.167,asr_noise,0,K='Aktualis'(0.385) | W='aktualisieren'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000591,konzentrieren,ASR_DISAGREE,Konzentr,0.385,konzentrieren,0.0,0.0,asr_noise,0,K='Konzentr'(0.385) | W='konzentrieren'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000703,harmonisieren,ASR_DISAGREE,harmonis,0.385,harmonisieren,0.0,0.0,asr_noise,0,K='harmonis'(0.385) | W='harmonisieren'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000955,stabilisieren,ASR_DISAGREE,Stabilis,0.385,stabilisieren.,0.0,0.25,asr_noise,0,K='Stabilis'(0.385) | W='stabilisieren.'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001106,reproduzieren,ASR_DISAGREE,reproduz,0.385,Reproduzieren.,0.0,0.25,asr_noise,0,K='reproduz'(0.385) | W='Reproduzieren.'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001113,signalisieren,ASR_DISAGREE,Signalis,0.385,signalisieren,0.0,0.0,asr_noise,0,K='Signalis'(0.385) | W='signalisieren'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001406,dramatisieren,ASR_DISAGREE,Dramatis,0.385,dramatisieren.,0.0,0.25,asr_noise,0,K='Dramatis'(0.385) | W='dramatisieren.'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001434,manifestieren,ASR_DISAGREE,Manifest,0.385,Manifestieren,0.0,0.083,asr_noise,0,K='Manifest'(0.385) | W='Manifestieren'(0.0) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001479,substituieren,ASR_DISAGREE,Substitu,0.385,Substitutieren,0.071,0.417,asr_noise,0,K='Substitu'(0.385) | W='Substitutieren'(0.071) | PER=0.417 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001732,desinfizieren,ASR_DISAGREE,Desinfiz,0.385,Desinfizieren.,0.0,0.333,asr_noise,0,K='Desinfiz'(0.385) | W='Desinfizieren.'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1002065,symbolisieren,ASR_DISAGREE,Symbolis,0.385,Symbolizien,0.231,0.167,asr_noise,0,K='Symbolis'(0.385) | W='Symbolizien'(0.231) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000140,orientalische,ASR_DISAGREE,Oriental,0.385,orientalische,0.0,0.364,asr_noise,0,K='Oriental'(0.385) | W='orientalische'(0.0) | PER=0.364 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000271,kaufmännische,ASR_DISAGREE,Kaufmänn,0.385,Kaufmanischer,0.231,0.0,asr_noise,0,K='Kaufmänn'(0.385) | W='Kaufmanischer'(0.231) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001200,konsumfixiert,ASR_DISAGREE,Konsumfiz,0.385,Konsum fixiert.,0.071,0.385,asr_noise,0,K='Konsumfiz'(0.385) | W='Konsum fixiert.'(0.071) | PER=0.385 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001557,Außenhandelskaufmann,ASR_DISAGREE,Außenhandels,0.381,Außenhandelskaufmann,0.0,0.267,asr_noise,0,K='Außenhandels'(0.381) | W='Außenhandelskaufmann'(0.0) | PER=0.267 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003231,Durchsetzungsvermögen,ASR_DISAGREE,Durchsetzungs,0.381,Durchsetzungsvermögen,0.0,0.294,asr_noise,0,K='Durchsetzungs'(0.381) | W='Durchsetzungsvermögen'(0.0) | PER=0.294 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003500,Durchschnittsdeutsche,ASR_DISAGREE,Durchschnitts,0.381,Durchschnittsdeutsche,0.0,0.385,asr_noise,0,K='Durchschnitts'(0.381) | W='Durchschnittsdeutsche'(0.0) | PER=0.385 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003514,Forschungseinrichtung,ASR_DISAGREE,Forschungsein,0.381,Forschungsein Richtung,0.045,0.312,asr_noise,0,K='Forschungsein'(0.381) | W='Forschungsein Richtung'(0.045) | PER=0.312 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003529,Ingenieurwissenschaft,ASR_DISAGREE,Ingenieurwiss,0.381,Ingenieurwissenschaft,0.0,0.235,asr_noise,0,K='Ingenieurwiss'(0.381) | W='Ingenieurwissenschaft'(0.0) | PER=0.235 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004257,Krankenhausaufenthalt,ASR_DISAGREE,Krankenhausau,0.381,Krankenhausaufenthalt,0.0,0.176,asr_noise,0,K='Krankenhausau'(0.381) | W='Krankenhausaufenthalt'(0.0) | PER=0.176 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000840,Possessivartikel,ASR_DISAGREE,Possessive Art,0.375,Posissivartikel.,0.125,0.357,asr_noise,0,K='Possessive Art'(0.375) | W='Posissivartikel.'(0.125) | PER=0.357 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002470,Fanmeile,ASR_DISAGREE,Vermeile,0.375,Fameile,0.125,0.286,asr_noise,0,K='Vermeile'(0.375) | W='Fameile'(0.125) | PER=0.286 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004022,Nationalfeiertag,ASR_DISAGREE,Nationalfe,0.375,Nationalfeiertag,0.0,0.429,asr_noise,0,K='Nationalfe'(0.375) | W='Nationalfeiertag'(0.0) | PER=0.429 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005203,Ausgangsposition,ASR_DISAGREE,Ausgangspo,0.375,Ausgangsposition,0.0,0.214,asr_noise,0,K='Ausgangspo'(0.375) | W='Ausgangsposition'(0.0) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005330,Abfallwirtschaft,ASR_DISAGREE,Abfallwirt,0.375,Apfalwirtschaft,0.125,0.0,asr_noise,0,K='Abfallwirt'(0.375) | W='Apfalwirtschaft'(0.125) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000771,disqualifizieren,ASR_DISAGREE,Disqualifi,0.375,Disqualifizieren.,0.0,0.133,asr_noise,0,K='Disqualifi'(0.375) | W='Disqualifizieren.'(0.0) | PER=0.133 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001379,zulangen,ASR_DISAGREE,Zu lang,0.375,Zulangen,0.0,0.0,asr_noise,0,K='Zu lang'(0.375) | W='Zulangen'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001334,abartig,ASR_DISAGREE,Erwartig,0.375,Abartig,0.0,0.571,asr_noise,0,K='Erwartig'(0.375) | W='Abartig'(0.0) | PER=0.571 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000344,Touristenattraktion,ASR_DISAGREE,Touristenatt,0.368,Touristenattraktion,0.0,0.25,asr_noise,0,K='Touristenatt'(0.368) | W='Touristenattraktion'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002584,Schadstoffbelastung,ASR_DISAGREE,Schadstoffbe,0.368,Schadstoffbelastung,0.0,0.077,asr_noise,0,K='Schadstoffbe'(0.368) | W='Schadstoffbelastung'(0.0) | PER=0.077 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002655,Windgeschwindigkeit,ASR_DISAGREE,Wenn Geschwindig,0.368,Wengeschwindigkeit,0.105,0.062,asr_noise,0,K='Wenn Geschwindig'(0.368) | W='Wengeschwindigkeit'(0.105) | PER=0.062 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003343,Automobilhersteller,ASR_DISAGREE,Automobilher,0.368,Automobilhersteller,0.0,0.125,asr_noise,0,K='Automobilher'(0.368) | W='Automobilhersteller'(0.0) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004768,Einwohnermeldeamt,ASR_DISAGREE,"Ein Wohner, meine Da",0.368,Ein Wohnermeldamt,0.118,0.143,asr_noise,0,"K='Ein Wohner, meine Da'(0.368) | W='Ein Wohnermeldamt'(0.118) | PER=0.143 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS"
+noun_530,Italienisch,ASR_DISAGREE,Italien,0.364,Italienisch,0.0,0.333,asr_noise,0,K='Italien'(0.364) | W='Italienisch'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_572,Französisch,ASR_DISAGREE,Französ,0.364,Französisch,0.0,0.111,asr_noise,0,K='Französ'(0.364) | W='Französisch'(0.0) | PER=0.111 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002264,Zollverein,ASR_DISAGREE,Zwölfereien,0.364,Zollverein,0.0,0.5,asr_noise,0,K='Zwölfereien'(0.364) | W='Zollverein'(0.0) | PER=0.5 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003097,Selbstverständlichkeit,ASR_DISAGREE,Selbstverständ,0.364,Selbstverständlichkeit,0.0,0.05,asr_noise,0,K='Selbstverständ'(0.364) | W='Selbstverständlichkeit'(0.0) | PER=0.05 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004211,Astronomein,ASR_DISAGREE,Astronummer,0.364,Astronomalen,0.25,0.0,asr_noise,0,K='Astronummer'(0.364) | W='Astronomalen'(0.25) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004256,Krankenakte,ASR_DISAGREE,Krankennack,0.364,Krankenakte,0.0,0.2,asr_noise,0,K='Krankennack'(0.364) | W='Krankenakte'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005066,Demographie,ASR_DISAGREE,Demograf,0.364,Demografie,0.182,0.111,asr_noise,0,K='Demograf'(0.364) | W='Demografie'(0.182) | PER=0.111 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005228,Leichtbau-Konstruktion,ASR_DISAGREE,Leichtbaukonst,0.364,Leichtbaukonstruktion,0.045,0.111,asr_noise,0,K='Leichtbaukonst'(0.364) | W='Leichtbaukonstruktion'(0.045) | PER=0.111 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000127,medizinisch,ASR_DISAGREE,Medizin,0.364,Medizinisch,0.0,0.222,asr_noise,0,K='Medizin'(0.364) | W='Medizinisch'(0.0) | PER=0.222 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000131,telefonisch,ASR_DISAGREE,Telefon,0.364,Telefonis,0.182,0.222,asr_noise,0,K='Telefon'(0.364) | W='Telefonis'(0.182) | PER=0.222 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000309,ausländisch,ASR_DISAGREE,Ausländ,0.364,Ausländisch,0.0,0.125,asr_noise,0,K='Ausländ'(0.364) | W='Ausländisch'(0.0) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000360,automatisch,ASR_DISAGREE,Automat,0.364,Automatisch,0.0,0.25,asr_noise,0,K='Automat'(0.364) | W='Automatisch'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000591,afrikanisch,ASR_DISAGREE,Afrikan,0.364,Afrikanisch,0.0,0.222,asr_noise,0,K='Afrikan'(0.364) | W='Afrikanisch'(0.0) | PER=0.222 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000665,lexikalisch,ASR_DISAGREE,Lexikal,0.364,lexikalisch,0.0,0.0,asr_noise,0,K='Lexikal'(0.364) | W='lexikalisch'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000841,theoretisch,ASR_DISAGREE,Theoret,0.364,Theoretisch,0.0,0.375,asr_noise,0,K='Theoret'(0.364) | W='Theoretisch'(0.0) | PER=0.375 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001592,rassistisch,ASR_DISAGREE,Rassist,0.364,Rassistisch.,0.0,0.125,asr_noise,0,K='Rassist'(0.364) | W='Rassistisch.'(0.0) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000108,telefonisch,ASR_DISAGREE,Telefon,0.364,Telefonis,0.182,0.222,asr_noise,0,K='Telefon'(0.364) | W='Telefonis'(0.182) | PER=0.222 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000009,Industriestadt,ASR_DISAGREE,Industrie,0.357,Industrie statt.,0.133,0.077,asr_noise,0,K='Industrie'(0.357) | W='Industrie statt.'(0.133) | PER=0.077 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000213,Alexanderplatz,ASR_DISAGREE,Alexander,0.357,Alexanderplatz,0.0,0.154,asr_noise,0,K='Alexander'(0.357) | W='Alexanderplatz'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000880,Umgangssprache,ASR_DISAGREE,Umgangssp,0.357,Umgangsprache,0.071,0.25,asr_noise,0,K='Umgangssp'(0.357) | W='Umgangsprache'(0.071) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001425,Universalgenie,ASR_DISAGREE,Universal,0.357,Universalgenie,0.0,0.385,asr_noise,0,K='Universal'(0.357) | W='Universalgenie'(0.0) | PER=0.385 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003454,Suchtkrankheit,ASR_DISAGREE,Suchkrank,0.357,Such Krankheit,0.071,0.182,asr_noise,0,K='Suchkrank'(0.357) | W='Such Krankheit'(0.071) | PER=0.182 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003705,Preisvergleich,ASR_DISAGREE,Preisverg,0.357,Preisvergleich,0.0,0.091,asr_noise,0,K='Preisverg'(0.357) | W='Preisvergleich'(0.0) | PER=0.091 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003892,Spazierengehen,ASR_DISAGREE,Spazieren,0.357,Spazieren gehen.,0.067,0.083,asr_noise,0,K='Spazieren'(0.357) | W='Spazieren gehen.'(0.067) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005186,3D-Drucker,ASR_DISAGREE,Drei D-Drucker,0.357,3. Drucker,0.1,0.4,asr_noise,0,K='Drei D-Drucker'(0.357) | W='3. Drucker'(0.1) | PER=0.4 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+verb_1000279,spezialisieren,ASR_DISAGREE,Spezialis,0.357,Spezialisieren,0.0,0.231,asr_noise,0,K='Spezialis'(0.357) | W='Spezialisieren'(0.0) | PER=0.231 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000454,transportieren,ASR_DISAGREE,Transport,0.357,Transportieren,0.0,0.154,asr_noise,0,K='Transport'(0.357) | W='Transportieren'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001293,identifizieren,ASR_DISAGREE,Identifiz,0.357,identifizieren.,0.0,0.231,asr_noise,0,K='Identifiz'(0.357) | W='identifizieren.'(0.0) | PER=0.231 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001430,pasteurisieren,ASR_DISAGREE,Pasteuris,0.357,Pasteurisieren.,0.0,0.167,asr_noise,0,K='Pasteuris'(0.357) | W='Pasteurisieren.'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001460,popularisieren,ASR_DISAGREE,Popularis,0.357,Popularisieren,0.0,0.154,asr_noise,0,K='Popularis'(0.357) | W='Popularisieren'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001968,neutralisieren,ASR_DISAGREE,Neutralis,0.357,neutralisieren,0.0,0.417,asr_noise,0,K='Neutralis'(0.357) | W='neutralisieren'(0.0) | PER=0.417 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1002008,repräsentieren,ASR_DISAGREE,repräsent,0.357,Representieren.,0.071,0.308,asr_noise,0,K='repräsent'(0.357) | W='Representieren.'(0.071) | PER=0.308 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1002073,traumatisieren,ASR_DISAGREE,Traumatis,0.357,traumatisieren,0.0,0.25,asr_noise,0,K='Traumatis'(0.357) | W='traumatisieren'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001296,bioartifiziell,ASR_DISAGREE,Bioartifi,0.357,Biotifiziell,0.143,0.308,asr_noise,0,K='Bioartifi'(0.357) | W='Biotifiziell'(0.143) | PER=0.308 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001554,melancholische,ASR_DISAGREE,Melanchol,0.357,Melancholische,0.0,0.182,asr_noise,0,K='Melanchol'(0.357) | W='Melancholische'(0.0) | PER=0.182 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000788,seltsamerweise,ASR_DISAGREE,Seltsamer,0.357,seltsammerweise,0.067,0.667,asr_noise,0,K='Seltsamer'(0.357) | W='seltsammerweise'(0.067) | PER=0.667 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001114,Tischtennisverein,ASR_DISAGREE,Tischtennis,0.353,Tischdennisverein,0.059,0.143,asr_noise,0,K='Tischtennis'(0.353) | W='Tischdennisverein'(0.059) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001273,Restaurantmanager,ASR_DISAGREE,Restaurant Ma,0.353,Restorant Manager,0.176,0.769,needs_ipa_check,0,K='Restaurant Ma'(0.353) | PER 0.769（高PER 88 词），IPA [ʁɛstoˈʁɑ̃ːˌmɛnɪdʒɐ] 含法语鼻化元音，Kroko 截断、Whisper 拼写近似；先核对 IPA
+noun_1001512,Auslandstätigkeit,ASR_DISAGREE,Auslandstet,0.353,Auslandstätigkeit,0.0,0.143,asr_noise,0,K='Auslandstet'(0.353) | W='Auslandstätigkeit'(0.0) | PER=0.143 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002479,Naturwissenschaft,ASR_DISAGREE,Naturwissen,0.353,Naturwissenschaft,0.0,0.154,asr_noise,0,K='Naturwissen'(0.353) | W='Naturwissenschaft'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002611,Energieproduktion,ASR_DISAGREE,Energieprod,0.353,Energieproduktion,0.0,0.125,asr_noise,0,K='Energieprod'(0.353) | W='Energieproduktion'(0.0) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003050,Eidgenossenschaft,ASR_DISAGREE,Eidgenossen,0.353,Eidgenossenschaft,0.0,0.083,asr_noise,0,K='Eidgenossen'(0.353) | W='Eidgenossenschaft'(0.0) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003280,Markenunternehmen,ASR_DISAGREE,Markenunter,0.353,Markenunternehmen,0.0,0.357,asr_noise,0,K='Markenunter'(0.353) | W='Markenunternehmen'(0.0) | PER=0.357 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003657,Gebirgslandschaft,ASR_DISAGREE,Gebirgsland,0.353,Gebirgslandschaft,0.0,0.0,asr_noise,0,K='Gebirgsland'(0.353) | W='Gebirgslandschaft'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003662,Hilfsbereitschaft,ASR_DISAGREE,Hilfsbereit,0.353,Hilfsbereitschaft,0.0,0.077,asr_noise,0,K='Hilfsbereit'(0.353) | W='Hilfsbereitschaft'(0.0) | PER=0.077 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004301,Tränenflüssigkeit,ASR_DISAGREE,Tränenflüss,0.353,Tränenflüssigkeit,0.0,0.2,asr_noise,0,K='Tränenflüss'(0.353) | W='Tränenflüssigkeit'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005144,Aufklärungsarbeit,ASR_DISAGREE,Aufklärungs,0.353,Aufklärungsarbeit,0.0,0.071,asr_noise,0,K='Aufklärungs'(0.353) | W='Aufklärungsarbeit'(0.0) | PER=0.071 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005823,Familientradition,ASR_DISAGREE,Familientra,0.353,Familienradition,0.059,0.125,asr_noise,0,K='Familientra'(0.353) | W='Familienradition'(0.059) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001063,umweltverträglich,ASR_DISAGREE,Umweltvertr,0.353,umweltverträglich,0.0,0.188,asr_noise,0,K='Umweltvertr'(0.353) | W='umweltverträglich'(0.0) | PER=0.188 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001190,Schallplattenspieler,ASR_DISAGREE,Schallplatten,0.35,Schalplatte Spieler,0.1,0.154,asr_noise,0,K='Schallplatten'(0.35) | W='Schalplatte Spieler'(0.1) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002530,Geschäftsverhandlung,ASR_DISAGREE,Geschäftsverh,0.35,Geschäftsverhandlung,0.0,0.125,asr_noise,0,K='Geschäftsverh'(0.35) | W='Geschäftsverhandlung'(0.0) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003273,Kommunikationsstärke,ASR_DISAGREE,Kommunikation,0.35,Kommunikationsstärke,0.0,0.158,asr_noise,0,K='Kommunikation'(0.35) | W='Kommunikationsstärke'(0.0) | PER=0.158 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003298,Stellenausschreibung,ASR_DISAGREE,Stellenaussch,0.35,Stell ihn aus Schreibung.,0.208,0.214,asr_noise,0,K='Stellenaussch'(0.35) | W='Stell ihn aus Schreibung.'(0.208) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001141,arbeitserlaubnisfrei,ASR_DISAGREE,Arbeitserlaub,0.35,Arbeitserlaubnis frei,0.048,0.118,asr_noise,0,K='Arbeitserlaub'(0.35) | W='Arbeitserlaubnis frei'(0.048) | PER=0.118 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002922,Landwirtschaftsminister,ASR_DISAGREE,Landwirtschafts,0.348,Landwirtschaftsminister,0.0,0.167,asr_noise,0,K='Landwirtschafts'(0.348) | W='Landwirtschaftsminister'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003239,Entwicklungsperspektive,ASR_DISAGREE,Entwicklungsper,0.348,Entwicklungsperspektive,0.0,0.048,asr_noise,0,K='Entwicklungsper'(0.348) | W='Entwicklungsperspektive'(0.0) | PER=0.048 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_282,Medizintechnologie,ASR_DISAGREE,Medizintechn,0.333,Medizintechnologie,0.0,0.25,asr_noise,0,K='Medizintechn'(0.333) | W='Medizintechnologie'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_370,Spezi,ASR_DISAGREE,Spitzi,0.333,Spezie.,0.167,0.4,asr_noise,0,K='Spitzi'(0.333) | W='Spezie.'(0.167) | PER=0.4 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_388,Starbucks,ASR_DISAGREE,Starbux,0.333,Starbucks,0.0,0.375,asr_noise,0,K='Starbux'(0.333) | W='Starbucks'(0.0) | PER=0.375 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_390,Coffee Bean,ASR_DISAGREE,Coffeebienen,0.333,Coffee Bean,0.0,0.0,asr_noise,0,K='Coffeebienen'(0.333) | W='Coffee Bean'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_533,Yoruba,ASR_DISAGREE,Yuroba,0.333,Yuruba,0.167,0.167,asr_noise,0,K='Yuroba'(0.333) | W='Yuruba'(0.167) | PER=0.167 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_541,Sofia,ASR_DISAGREE,Sophia,0.333,Sofia,0.0,0.2,asr_noise,0,K='Sophia'(0.333) | W='Sofia'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000139,Fliege,ASR_DISAGREE,Pflege,0.333,Flieger,0.143,0.0,asr_noise,0,K='Pflege'(0.333) | W='Flieger'(0.143) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000219,Bär,ASR_DISAGREE,Bar,0.333,Bär,0.0,0.667,asr_noise,0,K='Bar'(0.333) | W='Bär'(0.0) | PER=0.667 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000363,Aktiengesellschaft,ASR_DISAGREE,Aktiengesell,0.333,Aktiengesellschaft,0.0,0.071,asr_noise,0,K='Aktiengesell'(0.333) | W='Aktiengesellschaft'(0.0) | PER=0.071 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000445,Qualitätskontrolle,ASR_DISAGREE,Qualitätskon,0.333,Qualitätskontrolle,0.0,0.125,asr_noise,0,K='Qualitätskon'(0.333) | W='Qualitätskontrolle'(0.0) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000594,Minimemo,ASR_DISAGREE,Minimimum,0.333,Minimumor,0.222,0.375,asr_noise,0,K='Minimimum'(0.333) | W='Minimumor'(0.222) | PER=0.375 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001072,Kolonialzeit,ASR_DISAGREE,Kolonial,0.333,Kolonialzeit,0.0,0.364,asr_noise,0,K='Kolonial'(0.333) | W='Kolonialzeit'(0.0) | PER=0.364 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001265,Toast,ASR_DISAGREE,Thorst,0.333,Toast,0.0,0.5,asr_noise,0,K='Thorst'(0.333) | W='Toast'(0.0) | PER=0.5 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001316,Internetsprache,ASR_DISAGREE,Internetsp,0.333,Internetsprache,0.0,0.25,asr_noise,0,K='Internetsp'(0.333) | W='Internetsprache'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001456,Kleinstadtidyll,ASR_DISAGREE,Kleinstadt Tid,0.333,Kleinstadt-Hydöl,0.25,0.154,asr_noise,0,K='Kleinstadt Tid'(0.333) | W='Kleinstadt-Hydöl'(0.25) | PER=0.154 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001738,Exporthit,ASR_DISAGREE,Exporte,0.333,exportat,0.222,0.111,asr_noise,0,K='Exporte'(0.333) | W='exportat'(0.222) | PER=0.111 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001758,Regie,ASR_DISAGREE,Riggie,0.333,Regier,0.167,0.75,asr_noise,0,K='Riggie'(0.333) | W='Regier'(0.167) | PER=0.75 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001887,Supermarktregal,ASR_DISAGREE,Supermarkt,0.333,Supermarktregal,0.0,0.214,asr_noise,0,K='Supermarkt'(0.333) | W='Supermarktregal'(0.0) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001987,Küchenteam,ASR_DISAGREE,Küchenthemen,0.333,Küchentheam,0.091,0.0,asr_noise,0,K='Küchenthemen'(0.333) | W='Küchentheam'(0.091) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002050,Regierung,ASR_DISAGREE,Regier,0.333,Regierungen,0.182,0.286,asr_noise,0,K='Regier'(0.333) | W='Regierungen'(0.182) | PER=0.286 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002054,Silvesterfeuerwerk,ASR_DISAGREE,Silvesterfeu,0.333,Silvester Feuerwehr,0.158,0.333,asr_noise,0,K='Silvesterfeu'(0.333) | W='Silvester Feuerwehr'(0.158) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002249,Berufstätige,ASR_DISAGREE,Berufsstät,0.333,Berufstätige,0.0,0.25,asr_noise,0,K='Berufsstät'(0.333) | W='Berufstätige'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002287,Renntier,ASR_DISAGREE,Rent hier,0.333,Rentier,0.125,0.5,asr_noise,0,K='Rent hier'(0.333) | W='Rentier'(0.125) | PER=0.5 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002454,Betriebsmannschaft,ASR_DISAGREE,Betriebsmann,0.333,Betriebsmannschaft,0.0,0.0,asr_noise,0,K='Betriebsmann'(0.333) | W='Betriebsmannschaft'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002631,Weltklimakonferenz,ASR_DISAGREE,Weltklimakon,0.333,Weltklimakonferenz,0.0,0.111,asr_noise,0,K='Weltklimakon'(0.333) | W='Weltklimakonferenz'(0.0) | PER=0.111 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002643,Skigebiet,ASR_DISAGREE,Ski gebe,0.333,Skigabit,0.222,0.0,asr_noise,0,K='Ski gebe'(0.333) | W='Skigabit'(0.222) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002821,Migrantenschicksal,ASR_DISAGREE,Migrantensch,0.333,Migrantenschicksal,0.0,0.133,asr_noise,0,K='Migrantensch'(0.333) | W='Migrantenschicksal'(0.0) | PER=0.133 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002843,Industrialisierung,ASR_DISAGREE,Industrialis,0.333,Industrialisierung,0.0,0.294,asr_noise,0,K='Industrialis'(0.333) | W='Industrialisierung'(0.0) | PER=0.294 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002859,Amerikanisch,ASR_DISAGREE,Amerikan,0.333,amerikanisch,0.0,0.3,asr_noise,0,K='Amerikan'(0.333) | W='amerikanisch'(0.0) | PER=0.3 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002941,Paella,ASR_DISAGREE,Peila,0.333,Paella,0.0,0.6,asr_noise,0,K='Peila'(0.333) | W='Paella'(0.0) | PER=0.6 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003013,Betriebswirtschaft,ASR_DISAGREE,Betriebswirt,0.333,Betriebswirtschaft,0.0,0.0,asr_noise,0,K='Betriebswirt'(0.333) | W='Betriebswirtschaft'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003374,Erstrebenswerte,ASR_DISAGREE,Erstrebens,0.333,Erstrebenzwerte,0.067,0.143,asr_noise,0,K='Erstrebens'(0.333) | W='Erstrebenzwerte'(0.067) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003397,Haushaltstätigkeit,ASR_DISAGREE,Haushaltstät,0.333,Haushaltsdätigkeit,0.056,0.067,asr_noise,0,K='Haushaltstät'(0.333) | W='Haushaltsdätigkeit'(0.056) | PER=0.067 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003437,Ressource,ASR_DISAGREE,Ressorts,0.333,Ressource,0.0,0.571,asr_noise,0,K='Ressorts'(0.333) | W='Ressource'(0.0) | PER=0.571 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003508,Experimentieren,ASR_DISAGREE,Experiment,0.333,Experimentieren.,0.0,0.0,asr_noise,0,K='Experiment'(0.333) | W='Experimentieren.'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003545,Leistungsfähigkeit,ASR_DISAGREE,Leistungsfäh,0.333,Leistungsfähigkeit,0.0,0.143,asr_noise,0,K='Leistungsfäh'(0.333) | W='Leistungsfähigkeit'(0.0) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003550,Militarisierung,ASR_DISAGREE,Militarisi,0.333,Militarisierung,0.0,0.357,asr_noise,0,K='Militarisi'(0.333) | W='Militarisierung'(0.0) | PER=0.357 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003681,Kreditkartenbetrug,ASR_DISAGREE,Kreditkarten,0.333,Kreditkartenbetrug,0.0,0.312,asr_noise,0,K='Kreditkarten'(0.333) | W='Kreditkartenbetrug'(0.0) | PER=0.312 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003754,Aschersleben,ASR_DISAGREE,Aschers Le,0.333,Aschersleben,0.0,0.25,asr_noise,0,K='Aschers Le'(0.333) | W='Aschersleben'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003854,Musikveranstaltung,ASR_DISAGREE,Musikveranst,0.333,Musikveranstaltung,0.0,0.118,asr_noise,0,K='Musikveranst'(0.333) | W='Musikveranstaltung'(0.0) | PER=0.118 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003894,Sportveranstaltung,ASR_DISAGREE,Sportveranst,0.333,Sportveranstaltung,0.0,0.059,asr_noise,0,K='Sportveranst'(0.333) | W='Sportveranstaltung'(0.0) | PER=0.059 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003975,Erdgeschosswohnung,ASR_DISAGREE,Erdgeschossw,0.333,Erdgeschosswohnung,0.0,0.231,asr_noise,0,K='Erdgeschossw'(0.333) | W='Erdgeschosswohnung'(0.0) | PER=0.231 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004028,Parteivorsitzender,ASR_DISAGREE,Parteivorsit,0.333,Partei versitzender.,0.105,0.133,asr_noise,0,K='Parteivorsit'(0.333) | W='Partei versitzender.'(0.105) | PER=0.133 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004042,Rundfunkanstalt,ASR_DISAGREE,Rundfunkan,0.333,Rundfunk anstalt.,0.062,0.2,asr_noise,0,K='Rundfunkan'(0.333) | W='Rundfunk anstalt.'(0.062) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004061,Tränenpalast,ASR_DISAGREE,Trennenpala,0.333,Trin Palast,0.25,0.167,asr_noise,0,K='Trennenpala'(0.333) | W='Trin Palast'(0.25) | PER=0.167 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004076,Westkleidung,ASR_DISAGREE,Bestkleid,0.333,Best Kleidung,0.154,0.1,asr_noise,0,K='Bestkleid'(0.333) | W='Best Kleidung'(0.154) | PER=0.1 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004157,Rechtswissenschaft,ASR_DISAGREE,Rechtswissen,0.333,Rechtswissenschaft,0.0,0.167,asr_noise,0,K='Rechtswissen'(0.333) | W='Rechtswissenschaft'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004227,Digitalisierung,ASR_DISAGREE,Digitalisi,0.333,Digitalisierung,0.0,0.154,asr_noise,0,K='Digitalisi'(0.333) | W='Digitalisierung'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004334,Forschungsinstitut,ASR_DISAGREE,Forschungsin,0.333,Forschungsinstitut,0.0,0.143,asr_noise,0,K='Forschungsin'(0.333) | W='Forschungsinstitut'(0.0) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004612,Kuvert,ASR_DISAGREE,Qvert,0.333,Kuvert,0.0,0.4,asr_noise,0,K='Qvert'(0.333) | W='Kuvert'(0.0) | PER=0.4 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004791,Selbstinszenierung,ASR_DISAGREE,Selbstinszen,0.333,Selbstinzenierung.,0.056,0.2,asr_noise,0,K='Selbstinszen'(0.333) | W='Selbstinzenierung.'(0.056) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004911,Poster,ASR_DISAGREE,Posta,0.333,Poster,0.0,0.4,asr_noise,0,K='Posta'(0.333) | W='Poster'(0.0) | PER=0.4 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005000,Übersetzungsdienst,ASR_DISAGREE,Übersetzungs,0.333,Übersetzung stinst.,0.167,0.143,asr_noise,0,K='Übersetzungs'(0.333) | W='Übersetzung stinst.'(0.167) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005070,Informationsquelle,ASR_DISAGREE,Informations,0.333,Informationsquelle,0.0,0.059,asr_noise,0,K='Informations'(0.333) | W='Informationsquelle'(0.0) | PER=0.059 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005080,Geburtenhäufigkeit,ASR_DISAGREE,Geburtenhäuf,0.333,Gebotenhoffigkeit,0.222,0.286,asr_noise,0,K='Geburtenhäuf'(0.333) | W='Gebotenhoffigkeit'(0.222) | PER=0.286 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005088,Umlagefinanzierung,ASR_DISAGREE,Umlagefinanz,0.333,Umlagefinanzierung.,0.0,0.294,asr_noise,0,K='Umlagefinanz'(0.333) | W='Umlagefinanzierung.'(0.0) | PER=0.294 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005111,Idealgewicht,ASR_DISAGREE,Idealgew,0.333,idealgewicht.,0.0,0.182,asr_noise,0,K='Idealgew'(0.333) | W='idealgewicht.'(0.0) | PER=0.182 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005176,Überforderungstendenz,ASR_DISAGREE,Überforderungs,0.333,Überforderungsdendenz,0.048,0.3,asr_noise,0,K='Überforderungs'(0.333) | W='Überforderungsdendenz'(0.048) | PER=0.3 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005377,Kohlendioxidgehalt,ASR_DISAGREE,Kohlendioxid,0.333,Kolendioxidchalt,0.167,0.278,asr_noise,0,K='Kohlendioxid'(0.333) | W='Kolendioxidchalt'(0.167) | PER=0.278 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005874,Gerichtsvollzieher,ASR_DISAGREE,Gerichtsvoll,0.333,Gerichtsvollzieher,0.0,0.25,asr_noise,0,K='Gerichtsvoll'(0.333) | W='Gerichtsvollzieher'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005942,Intensivstation,ASR_DISAGREE,Intensivst,0.333,Intensivstation,0.0,0.2,asr_noise,0,K='Intensivst'(0.333) | W='Intensivstation'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006053,Nervensystem,ASR_DISAGREE,Nervensy,0.333,Nervensystem,0.0,0.167,asr_noise,0,K='Nervensy'(0.333) | W='Nervensystem'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006186,Staatsanwaltschaft,ASR_DISAGREE,Staatsanwalt,0.333,Staatsanwaltschaft,0.0,0.077,asr_noise,0,K='Staatsanwalt'(0.333) | W='Staatsanwaltschaft'(0.0) | PER=0.077 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000278,mitorganisieren,ASR_DISAGREE,Mitorganis,0.333,mitorganisieren.,0.0,0.143,asr_noise,0,K='Mitorganis'(0.333) | W='mitorganisieren.'(0.0) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000440,perfektionieren,ASR_DISAGREE,Perfektion,0.333,Perfektionieren.,0.0,0.143,asr_noise,0,K='Perfektion'(0.333) | W='Perfektionieren.'(0.0) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000889,pauschalisieren,ASR_DISAGREE,Pauschalis,0.333,pauschalisieren,0.0,0.182,asr_noise,0,K='Pauschalis'(0.333) | W='pauschalisieren'(0.0) | PER=0.182 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000950,revolutionieren,ASR_DISAGREE,Revolution,0.333,Revolutionieren,0.0,0.636,asr_noise,0,K='Revolution'(0.333) | W='Revolutionieren'(0.0) | PER=0.636 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001154,sensibilisieren,ASR_DISAGREE,Sensibilis,0.333,Sensibilisieren,0.0,0.214,asr_noise,0,K='Sensibilis'(0.333) | W='Sensibilisieren'(0.0) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001158,umstrukturieren,ASR_DISAGREE,Umstruktur,0.333,umstrukturieren,0.0,0.214,asr_noise,0,K='Umstruktur'(0.333) | W='umstrukturieren'(0.0) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001193,amüsieren,ASR_DISAGREE,Amüsian,0.333,Amüsien,0.222,0.5,asr_noise,0,K='Amüsian'(0.333) | W='Amüsien'(0.222) | PER=0.5 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+verb_1001418,subventionieren,ASR_DISAGREE,Subvention,0.333,Subventionieren.,0.0,0.385,asr_noise,0,K='Subvention'(0.333) | W='Subventionieren.'(0.0) | PER=0.385 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001477,personalisieren,ASR_DISAGREE,Personalis,0.333,Personalisieren.,0.0,0.071,asr_noise,0,K='Personalis'(0.333) | W='Personalisieren.'(0.0) | PER=0.071 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001902,hereinspazieren,ASR_DISAGREE,Hereinspaz,0.333,her einspazieren.,0.062,0.077,asr_noise,0,K='Hereinspaz'(0.333) | W='her einspazieren.'(0.062) | PER=0.077 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000327,mathematisch,ASR_DISAGREE,Mathemat,0.333,Mathematisch,0.0,0.222,asr_noise,0,K='Mathemat'(0.333) | W='Mathematisch'(0.0) | PER=0.222 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000397,demokratisch,ASR_DISAGREE,Demokrat,0.333,Demokratisch.,0.0,0.3,asr_noise,0,K='Demokrat'(0.333) | W='Demokratisch.'(0.0) | PER=0.3 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000435,unromantisch,ASR_DISAGREE,Unromant,0.333,Unromantisch.,0.0,0.1,asr_noise,0,K='Unromant'(0.333) | W='Unromantisch.'(0.0) | PER=0.1 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000528,systematisch,ASR_DISAGREE,Systemat,0.333,Systematisch,0.0,0.2,asr_noise,0,K='Systemat'(0.333) | W='Systematisch'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000832,qualifiziert,ASR_DISAGREE,Qualifiz,0.333,Qualifiziert.,0.0,0.444,asr_noise,0,K='Qualifiz'(0.333) | W='Qualifiziert.'(0.0) | PER=0.444 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001120,optimistisch,ASR_DISAGREE,Optimist,0.333,optimistisch,0.0,0.2,asr_noise,0,K='Optimist'(0.333) | W='optimistisch'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001230,demografisch,ASR_DISAGREE,Demograf,0.333,demographisch,0.154,0.4,asr_noise,0,K='Demograf'(0.333) | W='demographisch'(0.154) | PER=0.4 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001234,unterernährt,ASR_DISAGREE,Unternäher,0.333,Unternehrt.,0.25,0.455,asr_noise,0,K='Unternäher'(0.333) | W='Unternehrt.'(0.25) | PER=0.455 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+adjective_1001247,psychosomatisch,ASR_DISAGREE,Psychosoma,0.333,psychosomatisch,0.0,0.333,asr_noise,0,K='Psychosoma'(0.333) | W='psychosomatisch'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001332,autokratisch,ASR_DISAGREE,Autokrat,0.333,Autokratisch.,0.0,0.222,asr_noise,0,K='Autokrat'(0.333) | W='Autokratisch.'(0.0) | PER=0.222 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001353,aufständisch,ASR_DISAGREE,Aufständ,0.333,Aufständis,0.167,0.0,asr_noise,0,K='Aufständ'(0.333) | W='Aufständis'(0.167) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001396,disqualifiziert,ASR_DISAGREE,Disqualifi,0.333,Diskqualifiziert.,0.062,0.143,asr_noise,0,K='Disqualifi'(0.333) | W='Diskqualifiziert.'(0.062) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001567,neurologisch,ASR_DISAGREE,Neurolog,0.333,Nörrologisch,0.167,0.2,asr_noise,0,K='Neurolog'(0.333) | W='Nörrologisch'(0.167) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001575,orientalisch,ASR_DISAGREE,Oriental,0.333,orientalisch,0.0,0.2,asr_noise,0,K='Oriental'(0.333) | W='orientalisch'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001681,unaufhörlich,ASR_DISAGREE,Unaufhör,0.333,unauförlich.,0.083,0.2,asr_noise,0,K='Unaufhör'(0.333) | W='unauförlich.'(0.083) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001808,wortwörtlich,ASR_DISAGREE,Wortwört,0.333,Wodewürtlich.,0.25,0.091,asr_noise,0,K='Wortwört'(0.333) | W='Wodewürtlich.'(0.25) | PER=0.091 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_97,zur,ASR_DISAGREE,Zu,0.333,zur,0.0,0.333,asr_noise,0,K='Zu'(0.333) | W='zur'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+special_1000610,eine Million erste,ASR_DISAGREE,Eine Million,0.333,Eine Million Äster,0.167,0.214,asr_noise,0,K='Eine Million'(0.333) | W='Eine Million Äster'(0.167) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005008,Beschäftigungsprogramm,ASR_DISAGREE,Beschäftigungsp,0.318,Beschäftigungsprogramm,0.0,0.056,asr_noise,0,K='Beschäftigungsp'(0.318) | W='Beschäftigungsprogramm'(0.0) | PER=0.056 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005014,Massenarbeitslosigkeit,ASR_DISAGREE,Massenarbeitslo,0.318,Massenarbeitslosigkeit,0.0,0.2,asr_noise,0,K='Massenarbeitslo'(0.318) | W='Massenarbeitslosigkeit'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001149,Freizeitaktivitäten,ASR_DISAGREE,Freizeitaktiv,0.316,Freizeitaktivitäten,0.0,0.353,asr_noise,0,K='Freizeitaktiv'(0.316) | W='Freizeitaktivitäten'(0.0) | PER=0.353 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001274,Restaurantmanagerin,ASR_DISAGREE,Restaurantman,0.316,Restaurant managerin,0.05,0.625,asr_noise,0,K='Restaurantman'(0.316) | W='Restaurant managerin'(0.05) | PER=0.625 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001977,Lieblingsrestaurant,ASR_DISAGREE,Lieblingsrest,0.316,Lieblingsrechterrand,0.25,0.5,asr_noise,0,K='Lieblingsrest'(0.316) | W='Lieblingsrechterrand'(0.25) | PER=0.5 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002523,Kommunikationsregel,ASR_DISAGREE,Kommunikation,0.316,Kommunikationsregel,0.0,0.294,asr_noise,0,K='Kommunikation'(0.316) | W='Kommunikationsregel'(0.0) | PER=0.294 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003447,Spendenbereitschaft,ASR_DISAGREE,Spendenbereit,0.316,Spendenbereitschaft,0.0,0.067,asr_noise,0,K='Spendenbereit'(0.316) | W='Spendenbereitschaft'(0.0) | PER=0.067 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004021,Nachrichtensprecher,ASR_DISAGREE,Nachrichtensp,0.316,Nachrichtensprecher,0.0,0.286,asr_noise,0,K='Nachrichtensp'(0.316) | W='Nachrichtensprecher'(0.0) | PER=0.286 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004777,Kommunikationsgerät,ASR_DISAGREE,Kommunikation,0.316,Kommunikationsgereit,0.1,0.278,asr_noise,0,K='Kommunikation'(0.316) | W='Kommunikationsgereit'(0.1) | PER=0.278 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004800,Umweltverschmutzung,ASR_DISAGREE,Umweltverschm,0.316,Umweltverschmutzung,0.0,0.0,asr_noise,0,K='Umweltverschm'(0.316) | W='Umweltverschmutzung'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004915,Produktivitätsschub,ASR_DISAGREE,Produktivität,0.316,Produktivitätsschub,0.0,0.357,asr_noise,0,K='Produktivität'(0.316) | W='Produktivitätsschub'(0.0) | PER=0.357 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005345,Thermodruckerpapier,ASR_DISAGREE,Thermodrucker,0.316,Thermodrucker Papier,0.05,0.333,asr_noise,0,K='Thermodrucker'(0.316) | W='Thermodrucker Papier'(0.05) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000488,Kantinenbesucher,ASR_DISAGREE,Kantinenbes,0.312,Kantinen Besucher.,0.059,0.286,asr_noise,0,K='Kantinenbes'(0.312) | W='Kantinen Besucher.'(0.059) | PER=0.286 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000854,Sprachenexpertin,ASR_DISAGREE,Sprachenexp,0.312,Sprachen Expert,0.188,0.375,asr_noise,0,K='Sprachenexp'(0.312) | W='Sprachen Expert'(0.188) | PER=0.375 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000859,Englischlehrerin,ASR_DISAGREE,Englisch lehr,0.312,Englischlehrern,0.062,0.25,asr_noise,0,K='Englisch lehr'(0.312) | W='Englischlehrern'(0.062) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001324,Navigationsgerät,ASR_DISAGREE,Navigations,0.312,Navigationsgerät,0.0,0.25,asr_noise,0,K='Navigations'(0.312) | W='Navigationsgerät'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001906,Serienproduktion,ASR_DISAGREE,Serienprodu,0.312,Serin Produktion,0.125,0.2,asr_noise,0,K='Serienprodu'(0.312) | W='Serin Produktion'(0.125) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002473,Weltmeistertitel,ASR_DISAGREE,Weltmeister,0.312,Weltmeister Titel,0.059,0.231,asr_noise,0,K='Weltmeister'(0.312) | W='Weltmeister Titel'(0.059) | PER=0.231 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002487,Marketingbereich,ASR_DISAGREE,Marketingbe,0.312,Marketingbereich,0.0,0.077,asr_noise,0,K='Marketingbe'(0.312) | W='Marketingbereich'(0.0) | PER=0.077 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002585,Energieverbrauch,ASR_DISAGREE,Energieverb,0.312,Energie verbraucht.,0.111,0.154,asr_noise,0,K='Energieverb'(0.312) | W='Energie verbraucht.'(0.111) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002691,Klimakatastrophe,ASR_DISAGREE,Klimakatast,0.312,Klimakatastroph,0.062,0.2,asr_noise,0,K='Klimakatast'(0.312) | W='Klimakatastroph'(0.062) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002946,Generaldirektion,ASR_DISAGREE,Generaldire,0.312,Generaldirektion,0.0,0.25,asr_noise,0,K='Generaldire'(0.312) | W='Generaldirektion'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003026,Integrationsbüro,ASR_DISAGREE,Integration,0.312,Integrationsbüro,0.0,0.188,asr_noise,0,K='Integration'(0.312) | W='Integrationsbüro'(0.0) | PER=0.188 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003266,Innenarchitektur,ASR_DISAGREE,In den Architekt,0.312,Innenarchitektur,0.0,0.286,asr_noise,0,K='In den Architekt'(0.312) | W='Innenarchitektur'(0.0) | PER=0.286 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003439,Sachbeschädigung,ASR_DISAGREE,Sachbeschäd,0.312,Sachbeschädigung,0.0,0.083,asr_noise,0,K='Sachbeschäd'(0.312) | W='Sachbeschädigung'(0.0) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004786,Raumorientierung,ASR_DISAGREE,Raumorienti,0.312,Raumorientierung,0.0,0.385,asr_noise,0,K='Raumorienti'(0.312) | W='Raumorientierung'(0.0) | PER=0.385 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005010,Rationalisierung,ASR_DISAGREE,Rationalisi,0.312,Rationalisierung,0.0,0.533,asr_noise,0,K='Rationalisi'(0.312) | W='Rationalisierung'(0.0) | PER=0.533 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005195,Elektrifizierung,ASR_DISAGREE,Elektrifizi,0.312,Elektrifizierung,0.0,0.357,asr_noise,0,K='Elektrifizi'(0.312) | W='Elektrifizierung'(0.0) | PER=0.357 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005769,Eigentumswohnung,ASR_DISAGREE,Eigentumswo,0.312,Eigentumzwohnung,0.062,0.154,asr_noise,0,K='Eigentumswo'(0.312) | W='Eigentumzwohnung'(0.062) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006079,Polizeipräsidium,ASR_DISAGREE,Polizeipräs,0.312,Polizeipräsidium,0.0,0.286,asr_noise,0,K='Polizeipräs'(0.312) | W='Polizeipräsidium'(0.0) | PER=0.286 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001185,intraindustriell,ASR_DISAGREE,Intraindust,0.312,Interindustriell,0.125,0.143,asr_noise,0,K='Intraindust'(0.312) | W='Interindustriell'(0.125) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_573,Rätoromanisch,ASR_DISAGREE,Rätoroman,0.308,Rätoromanisch,0.0,0.364,asr_noise,0,K='Rätoroman'(0.308) | W='Rätoromanisch'(0.0) | PER=0.364 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000537,Haushaltstipp,ASR_DISAGREE,Haushaltsst,0.308,Haus-Halt-Stimp,0.2,0.333,asr_noise,0,K='Haushaltsst'(0.308) | W='Haus-Halt-Stimp'(0.2) | PER=0.333 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001083,Masterstudium,ASR_DISAGREE,Masterstu,0.308,Masterstudium,0.0,0.364,asr_noise,0,K='Masterstu'(0.308) | W='Masterstudium'(0.0) | PER=0.364 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001139,Naturschützer,ASR_DISAGREE,Naturschü,0.308,Naturschützer,0.0,0.222,asr_noise,0,K='Naturschü'(0.308) | W='Naturschützer'(0.0) | PER=0.222 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001964,Hotelkaufmann,ASR_DISAGREE,Hote Kaufm,0.308,Hote Kaufmann,0.077,0.273,asr_noise,0,K='Hote Kaufm'(0.308) | W='Hote Kaufmann'(0.077) | PER=0.273 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002060,Auslandsbrief,ASR_DISAGREE,Auslandsb,0.308,Auslandsbrief,0.0,0.0,asr_noise,0,K='Auslandsb'(0.308) | W='Auslandsbrief'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003697,Onlinebanking,ASR_DISAGREE,Online-Bank,0.308,Online Abanking,0.133,0.182,asr_noise,0,K='Online-Bank'(0.308) | W='Online Abanking'(0.133) | PER=0.182 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004284,Reaktionszeit,ASR_DISAGREE,Reaktions,0.308,Reaktionszeit,0.0,0.25,asr_noise,0,K='Reaktions'(0.308) | W='Reaktionszeit'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004547,Führerausweis,ASR_DISAGREE,Führeraus,0.308,Führerausweis.,0.0,0.333,asr_noise,0,K='Führeraus'(0.308) | W='Führerausweis.'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004857,Cyber-Mobbing,ASR_DISAGREE,Cybermobb,0.308,Cybermobbing,0.077,0.111,asr_noise,0,K='Cybermobb'(0.308) | W='Cybermobbing'(0.077) | PER=0.111 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005082,Altenquotient,ASR_DISAGREE,Alten Quoti,0.308,Alten Quotient,0.071,0.417,asr_noise,0,K='Alten Quoti'(0.308) | W='Alten Quotient'(0.071) | PER=0.417 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001110,schwarzärgern,ASR_DISAGREE,Schwarzhärg,0.308,Schwarzärgern,0.0,0.3,asr_noise,0,K='Schwarzhärg'(0.308) | W='Schwarzärgern'(0.0) | PER=0.3 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+adjective_1000184,skandinavisch,ASR_DISAGREE,Skandinav,0.308,Scandinavisch,0.077,0.182,asr_noise,0,K='Skandinav'(0.308) | W='Scandinavisch'(0.077) | PER=0.182 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000388,chronologisch,ASR_DISAGREE,Chronolog,0.308,chronologisch,0.0,0.0,asr_noise,0,K='Chronolog'(0.308) | W='chronologisch'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000480,umweltbewusst,ASR_DISAGREE,Umweltbew,0.308,Umwelbewusst,0.077,0.0,asr_noise,0,K='Umweltbew'(0.308) | W='Umwelbewusst'(0.077) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000561,sozialistisch,ASR_DISAGREE,Sozialist,0.308,sozialistisch,0.0,0.273,asr_noise,0,K='Sozialist'(0.308) | W='sozialistisch'(0.0) | PER=0.273 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000692,ausgesprochen,ASR_DISAGREE,Ausgespro,0.308,ausgesprochen,0.0,0.0,asr_noise,0,K='Ausgespro'(0.308) | W='ausgesprochen'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000725,selbstbewusst,ASR_DISAGREE,Selbstbew,0.308,Selbstbewusst,0.0,0.0,asr_noise,0,K='Selbstbew'(0.308) | W='Selbstbewusst'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000869,diszipliniert,ASR_DISAGREE,Disziplin,0.308,Diszipleniert,0.077,0.25,asr_noise,0,K='Disziplin'(0.308) | W='Diszipleniert'(0.077) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000896,unverbindlich,ASR_DISAGREE,Unverbind,0.308,Unverbindlich.,0.0,0.083,asr_noise,0,K='Unverbind'(0.308) | W='Unverbindlich.'(0.0) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000935,philosophisch,ASR_DISAGREE,Philosoph,0.308,Philosophisch,0.0,0.333,asr_noise,0,K='Philosoph'(0.308) | W='Philosophisch'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001007,pessimistisch,ASR_DISAGREE,Pessimist,0.308,pessimistisch,0.0,0.0,asr_noise,0,K='Pessimist'(0.308) | W='pessimistisch'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001080,unrealistisch,ASR_DISAGREE,Unrealist,0.308,unralistisch,0.077,0.182,asr_noise,0,K='Unrealist'(0.308) | W='unralistisch'(0.077) | PER=0.182 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001149,physiologisch,ASR_DISAGREE,Physiolog,0.308,Physiologisch,0.0,0.3,asr_noise,0,K='Physiolog'(0.308) | W='Physiologisch'(0.0) | PER=0.3 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001335,abergläubisch,ASR_DISAGREE,Abergläub,0.308,Aber gläubisch.,0.071,0.6,asr_noise,0,K='Abergläub'(0.308) | W='Aber gläubisch.'(0.071) | PER=0.6 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001684,unbegreiflich,ASR_DISAGREE,Unbegreif,0.308,unbegreiflich.,0.0,0.0,asr_noise,0,K='Unbegreif'(0.308) | W='unbegreiflich.'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001745,unvermeidlich,ASR_DISAGREE,Unvermeid,0.308,Unvermeidlich,0.0,0.182,asr_noise,0,K='Unvermeid'(0.308) | W='Unvermeidlich'(0.0) | PER=0.182 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000266,grundsätzlich,ASR_DISAGREE,Grundsätz,0.308,grundsätzlich,0.0,0.0,asr_noise,0,K='Grundsätz'(0.308) | W='grundsätzlich'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_628,Bibliothek,ASR_DISAGREE,Bibliotech,0.3,Bibliothek,0.0,0.444,asr_noise,0,K='Bibliotech'(0.3) | W='Bibliothek'(0.0) | PER=0.444 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_633,Begrüßung,ASR_DISAGREE,Begrüß,0.3,Begrüßung,0.0,0.125,asr_noise,0,K='Begrüß'(0.3) | W='Begrüßung'(0.0) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_713,Stehlampe,ASR_DISAGREE,Stilllampe,0.3,Stehlamp.,0.111,0.0,asr_noise,0,K='Stilllampe'(0.3) | W='Stehlamp.'(0.111) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001147,Radiohören,ASR_DISAGREE,Radio hör,0.3,Radiohirn,0.2,0.6,asr_noise,0,K='Radio hör'(0.3) | W='Radiohirn'(0.2) | PER=0.6 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001430,Erlkönig,ASR_DISAGREE,Herr König,0.3,Erkönig,0.125,0.125,asr_noise,0,K='Herr König'(0.3) | W='Erkönig'(0.125) | PER=0.125 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001591,Schönheitswettbewerb,ASR_DISAGREE,Schönheitswett,0.3,Schönheitswertbewerb,0.05,0.2,asr_noise,0,K='Schönheitswett'(0.3) | W='Schönheitswertbewerb'(0.05) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001836,Actionfilm,ASR_DISAGREE,Aktion Fil,0.3,Actionfilm,0.0,0.3,asr_noise,0,K='Aktion Fil'(0.3) | W='Actionfilm'(0.0) | PER=0.3 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001914,Aspirin,ASR_DISAGREE,Aspirieren,0.3,aspirin,0.0,0.429,asr_noise,0,K='Aspirieren'(0.3) | W='aspirin'(0.0) | PER=0.429 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002112,Texterin,ASR_DISAGREE,Text darin,0.3,Texterin,0.0,0.333,asr_noise,0,K='Text darin'(0.3) | W='Texterin'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003144,Gestaltung,ASR_DISAGREE,Gestalt,0.3,Gestaltung.,0.0,0.0,asr_noise,0,K='Gestalt'(0.3) | W='Gestaltung.'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003319,Vorstellungsgespräch,ASR_DISAGREE,Vorstellungsge,0.3,Vorstellungsgespräch,0.0,0.118,asr_noise,0,K='Vorstellungsge'(0.3) | W='Vorstellungsgespräch'(0.0) | PER=0.118 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003342,Auswirkung,ASR_DISAGREE,Auswirk,0.3,Auswirkung,0.0,0.0,asr_noise,0,K='Auswirk'(0.3) | W='Auswirkung'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004038,Regierungssprecherin,ASR_DISAGREE,Regierungsspre,0.3,Regierungsspeicherin,0.1,0.176,asr_noise,0,K='Regierungsspre'(0.3) | W='Regierungsspeicherin'(0.1) | PER=0.176 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004931,Steuerungsinstrument,ASR_DISAGREE,Steuerungsinst,0.3,Steuerungsinstrumente,0.048,0.211,asr_noise,0,K='Steuerungsinst'(0.3) | W='Steuerungsinstrumente'(0.048) | PER=0.211 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006305,Vorkehrung,ASR_DISAGREE,Vorkehr,0.3,Vorkerung,0.1,0.125,asr_noise,0,K='Vorkehr'(0.3) | W='Vorkerung'(0.1) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001793,entreißen,ASR_DISAGREE,Endreiß,0.3,Entreiß.,0.2,0.286,asr_noise,0,K='Endreiß'(0.3) | W='Entreiß.'(0.2) | PER=0.286 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001909,hinreißen,ASR_DISAGREE,Hinreis,0.3,hinreiß.,0.2,0.286,asr_noise,0,K='Hinreis'(0.3) | W='hinreiß.'(0.2) | PER=0.286 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001959,mitreißen,ASR_DISAGREE,Mitreis,0.3,mitreiß,0.2,0.286,asr_noise,0,K='Mitreis'(0.3) | W='mitreiß'(0.2) | PER=0.286 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001699,unentwegt,ASR_DISAGREE,Unentdeckt,0.3,unentweckt.,0.2,0.111,asr_noise,0,K='Unentdeckt'(0.3) | W='unentweckt.'(0.2) | PER=0.111 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+special_74,millionste,ASR_DISAGREE,Million,0.3,Millionensten,0.231,0.111,asr_noise,0,K='Million'(0.3) | W='Millionensten'(0.231) | PER=0.111 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001067,Informatikstudent,ASR_DISAGREE,Informatikst,0.294,Informatikstudent,0.0,0.118,asr_noise,0,K='Informatikst'(0.294) | W='Informatikstudent'(0.0) | PER=0.118 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001217,Landeskundekasten,ASR_DISAGREE,Landeskundek,0.294,Landeskunde Kasten,0.056,0.062,asr_noise,0,K='Landeskundek'(0.294) | W='Landeskunde Kasten'(0.056) | PER=0.062 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001251,Systemgastronomie,ASR_DISAGREE,Systemgastro,0.294,System gastronomie.,0.056,0.062,asr_noise,0,K='Systemgastro'(0.294) | W='System gastronomie.'(0.056) | PER=0.062 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001331,Luftverschmutzung,ASR_DISAGREE,Luftverschmu,0.294,Luftwärschmutzung,0.118,0.0,asr_noise,0,K='Luftverschmu'(0.294) | W='Luftwärschmutzung'(0.118) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001955,Vorweihnachtszeit,ASR_DISAGREE,Vor Weihnachts,0.294,Vor Weihnachtszeit,0.056,0.167,asr_noise,0,K='Vor Weihnachts'(0.294) | W='Vor Weihnachtszeit'(0.056) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002616,Fleischproduktion,ASR_DISAGREE,Fleischprodu,0.294,Fleischproduktion,0.0,0.143,asr_noise,0,K='Fleischprodu'(0.294) | W='Fleischproduktion'(0.0) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003016,Selbstbewusstsein,ASR_DISAGREE,Selbstbewuss,0.294,Selbstbewusstsein.,0.0,0.067,asr_noise,0,K='Selbstbewuss'(0.294) | W='Selbstbewusstsein.'(0.0) | PER=0.067 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003427,Mobilfunkanbieter,ASR_DISAGREE,Mobilfunkanb,0.294,Mobilfunkanbieter,0.0,0.2,asr_noise,0,K='Mobilfunkanb'(0.294) | W='Mobilfunkanbieter'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003536,Kindergartenalter,ASR_DISAGREE,Kindergarten,0.294,Kindergartenalter,0.0,0.267,asr_noise,0,K='Kindergarten'(0.294) | W='Kindergartenalter'(0.0) | PER=0.267 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003995,Hilfsorganisation,ASR_DISAGREE,Hilfsorganis,0.294,Hilfsorganisation.,0.0,0.267,asr_noise,0,K='Hilfsorganis'(0.294) | W='Hilfsorganisation.'(0.0) | PER=0.267 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004302,Überzeugungskraft,ASR_DISAGREE,Überzeugungs,0.294,Überzeugungskraft,0.0,0.267,asr_noise,0,K='Überzeugungs'(0.294) | W='Überzeugungskraft'(0.0) | PER=0.267 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004887,Konsumverweigerer,ASR_DISAGREE,Konsumverwei,0.294,Konsumparweigerer,0.118,0.133,asr_noise,0,K='Konsumverwei'(0.294) | W='Konsumparweigerer'(0.118) | PER=0.133 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004973,Medikamentensucht,ASR_DISAGREE,Medikamenten,0.294,Medikamenten sucht.,0.056,0.267,asr_noise,0,K='Medikamenten'(0.294) | W='Medikamenten sucht.'(0.056) | PER=0.267 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005838,Finanzministerium,ASR_DISAGREE,Finanzminist,0.294,Finanzministerium,0.0,0.312,asr_noise,0,K='Finanzminist'(0.294) | W='Finanzministerium'(0.0) | PER=0.312 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006033,Ministerpräsident,ASR_DISAGREE,Ministerpräs,0.294,Ministerpräsident,0.0,0.062,asr_noise,0,K='Ministerpräs'(0.294) | W='Ministerpräsident'(0.0) | PER=0.062 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000175,abwechslungsreich,ASR_DISAGREE,Abwechslungs,0.294,Abwechslungsreich,0.0,0.154,asr_noise,0,K='Abwechslungs'(0.294) | W='Abwechslungsreich'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000752,freundlicherweise,ASR_DISAGREE,Freundlicher,0.294,Freundlicherweise.,0.0,0.214,asr_noise,0,K='Freundlicher'(0.294) | W='Freundlicherweise.'(0.0) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_254,Airport,ASR_DISAGREE,IRPOT,0.286,Airport,0.0,0.667,asr_noise,0,K='IRPOT'(0.286) | W='Airport'(0.0) | PER=0.667 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_438,Mountainbiking,ASR_DISAGREE,Mountain Bik,0.286,Mountain biking,0.067,0.1,asr_noise,0,K='Mountain Bik'(0.286) | W='Mountain biking'(0.067) | PER=0.1 | 已生效文本映射 Mountainbiking→Mountain-Biking，音频已重生成，ASR 报告为旧音频结果
+noun_1000608,Ballsportarten,ASR_DISAGREE,Ballsporttat,0.286,Balsportaten,0.143,0.286,asr_noise,0,K='Ballsporttat'(0.286) | W='Balsportaten'(0.143) | PER=0.286 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000687,Halsentzündung,ASR_DISAGREE,Halsentzün,0.286,Halsentzündung,0.0,0.143,asr_noise,0,K='Halsentzün'(0.286) | W='Halsentzündung'(0.0) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000812,Tröimli,ASR_DISAGREE,Träumli,0.286,Trömli,0.143,0.429,asr_noise,0,K='Träumli'(0.286) | W='Trömli'(0.143) | PER=0.429 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001025,Museumskatalog,ASR_DISAGREE,Museumskat,0.286,Musaumskatalog,0.071,0.214,asr_noise,0,K='Museumskat'(0.286) | W='Musaumskatalog'(0.071) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001076,Kursteilnehmer,ASR_DISAGREE,Kursteilne,0.286,Kurschteilenehmer,0.176,0.273,asr_noise,0,K='Kursteilne'(0.286) | W='Kurschteilenehmer'(0.176) | PER=0.273 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001348,Einkaufsmöglichkeiten,ASR_DISAGREE,Einkaufsmöglich,0.286,Einkaufsmöglichkeiten,0.0,0.188,asr_noise,0,K='Einkaufsmöglich'(0.286) | W='Einkaufsmöglichkeiten'(0.0) | PER=0.188 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001379,Wohnort,ASR_DISAGREE,Wonot,0.286,Wohnort,0.0,0.167,asr_noise,0,K='Wonot'(0.286) | W='Wohnort'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001504,Büromanagement,ASR_DISAGREE,Büromanage,0.286,Büromanagement,0.0,0.308,asr_noise,0,K='Büromanage'(0.286) | W='Büromanagement'(0.0) | PER=0.308 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001748,Wintersemester,ASR_DISAGREE,Winterseme,0.286,Wintersemester,0.0,0.167,asr_noise,0,K='Winterseme'(0.286) | W='Wintersemester'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002081,Teilnehmerzahl,ASR_DISAGREE,Teilnehmer,0.286,Teilnehmerzahl,0.0,0.2,asr_noise,0,K='Teilnehmer'(0.286) | W='Teilnehmerzahl'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002173,Sportfanatiker,ASR_DISAGREE,Sportfanat,0.286,Sportfanartiker,0.067,0.154,asr_noise,0,K='Sportfanat'(0.286) | W='Sportfanartiker'(0.067) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002329,Ordnungsdienst,ASR_DISAGREE,Ordnungsdi,0.286,Ordnungstienst,0.071,0.0,asr_noise,0,K='Ordnungsdi'(0.286) | W='Ordnungstienst'(0.071) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002484,Diplomkaufmann,ASR_DISAGREE,Diplom-Kaufm,0.286,Diplom Kaufmann,0.067,0.167,asr_noise,0,K='Diplom-Kaufm'(0.286) | W='Diplom Kaufmann'(0.067) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002513,Parfümflasche,ASR_DISAGREE,Paar fünflasch,0.286,Parfum Flasche,0.143,0.273,asr_noise,0,K='Paar fünflasch'(0.286) | W='Parfum Flasche'(0.143) | PER=0.273 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002757,Tagesbetreuung,ASR_DISAGREE,Tagesbetre,0.286,Tagesbetreuung,0.0,0.167,asr_noise,0,K='Tagesbetre'(0.286) | W='Tagesbetreuung'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003008,Wanderarbeiter,ASR_DISAGREE,Wandererarbeit,0.286,Wanderer arbeite.,0.25,0.273,asr_noise,0,K='Wandererarbeit'(0.286) | W='Wanderer arbeite.'(0.25) | PER=0.273 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003091,Dativergänzung,ASR_DISAGREE,Dativergän,0.286,Dativergänzung,0.0,0.214,asr_noise,0,K='Dativergän'(0.286) | W='Dativergänzung'(0.0) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003154,Konfliktlösung,ASR_DISAGREE,Konfliktlö,0.286,Konfliktlösung,0.0,0.154,asr_noise,0,K='Konfliktlö'(0.286) | W='Konfliktlösung'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003275,Konzertpianist,ASR_DISAGREE,Konzert Pian,0.286,Konzert Pianes,0.214,0.357,asr_noise,0,K='Konzert Pian'(0.286) | W='Konzert Pianes'(0.214) | PER=0.357 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003293,Referenznummer,ASR_DISAGREE,Referenznu,0.286,Referenz Nummer,0.067,0.417,asr_noise,0,K='Referenznu'(0.286) | W='Referenz Nummer'(0.067) | PER=0.417 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003305,Teambildungsaktivität,ASR_DISAGREE,Teambildungsakt,0.286,Teambildungsaktivität,0.0,0.158,asr_noise,0,K='Teambildungsakt'(0.286) | W='Teambildungsaktivität'(0.0) | PER=0.158 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003402,Internetnutzer,ASR_DISAGREE,Internetnu,0.286,Internetnutzung,0.2,0.273,asr_noise,0,K='Internetnu'(0.286) | W='Internetnutzung'(0.2) | PER=0.273 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003460,Trainingskampf,ASR_DISAGREE,Trainingsk,0.286,Trainingskampf,0.0,0.364,asr_noise,0,K='Trainingsk'(0.286) | W='Trainingskampf'(0.0) | PER=0.364 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003531,Intellektuelle,ASR_DISAGREE,Intellektu,0.286,Intellektuelle,0.0,0.333,asr_noise,0,K='Intellektu'(0.286) | W='Intellektuelle'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003735,Visabestimmung,ASR_DISAGREE,Visa-Bestimm,0.286,Wieso Bestimmung?,0.25,0.167,asr_noise,0,K='Visa-Bestimm'(0.286) | W='Wieso Bestimmung?'(0.25) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003873,Regierungszeit,ASR_DISAGREE,Regierungs,0.286,Regierungszeit,0.0,0.364,asr_noise,0,K='Regierungs'(0.286) | W='Regierungszeit'(0.0) | PER=0.364 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003943,Ausgezeichnete,ASR_DISAGREE,Ausgezeich,0.286,ausgezeichnete.,0.0,0.0,asr_noise,0,K='Ausgezeich'(0.286) | W='ausgezeichnete.'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003958,Bundestagswahl,ASR_DISAGREE,Bundestags,0.286,Bundestagswahl,0.0,0.231,asr_noise,0,K='Bundestags'(0.286) | W='Bundestagswahl'(0.0) | PER=0.231 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003989,Grenzkontrolle,ASR_DISAGREE,Grenzkontr,0.286,Grins Kontrolle,0.2,0.308,asr_noise,0,K='Grenzkontr'(0.286) | W='Grins Kontrolle'(0.2) | PER=0.308 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004077,Wirtschaftshistoriker,ASR_DISAGREE,Wirtschaftshist,0.286,Wirtschaftshistoriker,0.0,0.267,asr_noise,0,K='Wirtschaftshist'(0.286) | W='Wirtschaftshistoriker'(0.0) | PER=0.267 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004172,Silvesternacht,ASR_DISAGREE,Silvestern,0.286,Silvestanacht,0.143,0.083,asr_noise,0,K='Silvestern'(0.286) | W='Silvestanacht'(0.143) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004280,Privathaushalt,ASR_DISAGREE,Privathaus,0.286,Privat aus alt,0.143,0.167,asr_noise,0,K='Privathaus'(0.286) | W='Privat aus alt'(0.143) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004282,Putzgewohnheit,ASR_DISAGREE,Putzgewohn,0.286,putzgewohnheit,0.0,0.091,asr_noise,0,K='Putzgewohn'(0.286) | W='putzgewohnheit'(0.0) | PER=0.091 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004947,Vertriebskanal,ASR_DISAGREE,Vertriebsk,0.286,Vertriebskanal,0.0,0.231,asr_noise,0,K='Vertriebsk'(0.286) | W='Vertriebskanal'(0.0) | PER=0.231 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005175,Versagensangst,ASR_DISAGREE,Versagen san,0.286,Versagen sankst.,0.133,0.25,asr_noise,0,K='Versagen san'(0.286) | W='Versagen sankst.'(0.133) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005190,Schnickschnack,ASR_DISAGREE,"Schnick, Schn",0.286,Schneekschnack,0.143,0.0,asr_noise,0,"K='Schnick, Schn'(0.286) | W='Schneekschnack'(0.143) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断"
+noun_1005394,Libelle,ASR_DISAGREE,Liebele,0.286,libelle,0.0,0.5,asr_noise,0,K='Liebele'(0.286) | W='libelle'(0.0) | PER=0.5 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005396,Absturzbauwerk,ASR_DISAGREE,Absturzbau,0.286,Abstutzbauwerk,0.071,0.077,asr_noise,0,K='Absturzbau'(0.286) | W='Abstutzbauwerk'(0.071) | PER=0.077 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006061,Operationssaal,ASR_DISAGREE,Operations,0.286,Operation Sal,0.143,0.462,asr_noise,0,K='Operations'(0.286) | W='Operation Sal'(0.143) | PER=0.462 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006297,Veteran,ASR_DISAGREE,Federan,0.286,Veteran,0.0,0.714,asr_noise,0,K='Federan'(0.286) | W='Veteran'(0.0) | PER=0.714 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+adjective_1000390,österreichisch,ASR_DISAGREE,Österreich,0.286,Österreichisch,0.0,0.333,asr_noise,0,K='Österreich'(0.286) | W='Österreichisch'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000458,wirtschaftlich,ASR_DISAGREE,Wirtschaft,0.286,Wirtschaftlich,0.0,0.0,asr_noise,0,K='Wirtschaft'(0.286) | W='Wirtschaftlich'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000519,gesundheitlich,ASR_DISAGREE,Gesundheit,0.286,gesundheitlich,0.0,0.0,asr_noise,0,K='Gesundheit'(0.286) | W='gesundheitlich'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000610,unverständlich,ASR_DISAGREE,Unverständ,0.286,Unverständlich.,0.0,0.077,asr_noise,0,K='Unverständ'(0.286) | W='Unverständlich.'(0.0) | PER=0.077 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000739,zielorientiert,ASR_DISAGREE,Zielorient,0.286,zylorientiert,0.143,0.25,asr_noise,0,K='Zielorient'(0.286) | W='zylorientiert'(0.143) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000797,zuversichtlich,ASR_DISAGREE,Zuversicht,0.286,Zuversichtlich.,0.0,0.083,asr_noise,0,K='Zuversicht'(0.286) | W='Zuversichtlich.'(0.0) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000921,gegenständlich,ASR_DISAGREE,Gegenständ,0.286,Gegenständlich.,0.0,0.083,asr_noise,0,K='Gegenständ'(0.286) | W='Gegenständlich.'(0.0) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000975,offensichtlich,ASR_DISAGREE,Offensicht,0.286,Offensichtlich.,0.0,0.1,asr_noise,0,K='Offensicht'(0.286) | W='Offensichtlich.'(0.0) | PER=0.1 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001184,interdependent,ASR_DISAGREE,Interdepen,0.286,Interdepend.,0.214,0.538,asr_noise,0,K='Interdepen'(0.286) | W='Interdepend.'(0.214) | PER=0.538 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001243,leistungsfähig,ASR_DISAGREE,Leistungsf,0.286,Leistungsfähig,0.0,0.182,asr_noise,0,K='Leistungsf'(0.286) | W='Leistungsfähig'(0.0) | PER=0.182 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001308,unerschöpflich,ASR_DISAGREE,Unerschöpf,0.286,Unerschöpflich,0.0,0.2,asr_noise,0,K='Unerschöpf'(0.286) | W='Unerschöpflich'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001555,melodramatisch,ASR_DISAGREE,Melodramat,0.286,Melodramatisch,0.0,0.333,asr_noise,0,K='Melodramat'(0.286) | W='Melodramatisch'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001612,schlussendlich,ASR_DISAGREE,Schlussend,0.286,Schlussendlich.,0.0,0.182,asr_noise,0,K='Schlussend'(0.286) | W='Schlussendlich.'(0.0) | PER=0.182 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001632,spannungsvolle,ASR_DISAGREE,Spannungsv,0.286,Spannungsvolle,0.0,0.0,asr_noise,0,K='Spannungsv'(0.286) | W='Spannungsvolle'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001645,strafrechtlich,ASR_DISAGREE,Strafrecht,0.286,Strafrechtlich.,0.0,0.167,asr_noise,0,K='Strafrecht'(0.286) | W='Strafrechtlich.'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001741,ununterbrochen,ASR_DISAGREE,Ununterbro,0.286,Ununterbrochen,0.0,0.083,asr_noise,0,K='Ununterbro'(0.286) | W='Ununterbrochen'(0.0) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000316,gleichermaßen,ASR_DISAGREE,Gleicherma,0.286,gleichermassen,0.0,0.333,asr_noise,0,K='Gleicherma'(0.286) | W='gleichermassen'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000792,umher,ASR_DISAGREE,"Um, Herr",0.286,umher,0.0,0.6,asr_noise,0,"K='Um, Herr'(0.286) | W='umher'(0.0) | PER=0.6 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS"
+noun_1000026,Gruppenarbeitsraum,ASR_DISAGREE,Gruppenarbeit,0.278,Gruppnarbeitsraum,0.056,0.214,asr_noise,0,K='Gruppenarbeit'(0.278) | W='Gruppnarbeitsraum'(0.056) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000954,Unfallversicherung,ASR_DISAGREE,Unfallversich,0.278,Unfallversicherung,0.0,0.133,asr_noise,0,K='Unfallversich'(0.278) | W='Unfallversicherung'(0.0) | PER=0.133 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000997,Familiengeschichte,ASR_DISAGREE,Familiengesch,0.278,Familiengeschichte,0.0,0.071,asr_noise,0,K='Familiengesch'(0.278) | W='Familiengeschichte'(0.0) | PER=0.071 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001202,Kreditkartennummer,ASR_DISAGREE,Kreditkartenn,0.278,Kreditkartnummer,0.111,0.2,asr_noise,0,K='Kreditkartenn'(0.278) | W='Kreditkartnummer'(0.111) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001437,Lieblingskomponist,ASR_DISAGREE,Lieblingskomp,0.278,Lieblingskomponist,0.0,0.188,asr_noise,0,K='Lieblingskomp'(0.278) | W='Lieblingskomponist'(0.0) | PER=0.188 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001901,Produktionsmethode,ASR_DISAGREE,Produktionsme,0.278,Produktionsmethode,0.0,0.176,asr_noise,0,K='Produktionsme'(0.278) | W='Produktionsmethode'(0.0) | PER=0.176 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002657,Transportcontainer,ASR_DISAGREE,Transportcont,0.278,Transportkontainer,0.056,0.125,asr_noise,0,K='Transportcont'(0.278) | W='Transportkontainer'(0.056) | PER=0.125 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003216,Auslandsaufenthalt,ASR_DISAGREE,Auslandsaufen,0.278,Auslandsaufendhalt,0.056,0.143,asr_noise,0,K='Auslandsaufen'(0.278) | W='Auslandsaufendhalt'(0.056) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003244,Familienverhältnis,ASR_DISAGREE,Familienverhä,0.278,Familienverheiltnis,0.105,0.176,asr_noise,0,K='Familienverhä'(0.278) | W='Familienverheiltnis'(0.105) | PER=0.176 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003489,Berufsentscheidung,ASR_DISAGREE,Berufsentsche,0.278,Beaufsentscheidung,0.056,0.143,asr_noise,0,K='Berufsentsche'(0.278) | W='Beaufsentscheidung'(0.056) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004118,Gesprächspartnerin,ASR_DISAGREE,Gesprächspart,0.278,Gesprächspartnerin,0.0,0.312,asr_noise,0,K='Gesprächspart'(0.278) | W='Gesprächspartnerin'(0.0) | PER=0.312 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004213,Ausbildungsangebot,ASR_DISAGREE,Ausbildungsan,0.278,Ausbildung sind gebot.,0.19,0.0,asr_noise,0,K='Ausbildungsan'(0.278) | W='Ausbildung sind gebot.'(0.19) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004338,Gleichberechtigung,ASR_DISAGREE,Gleichberecht,0.278,Gleichberechtigung.,0.0,0.214,asr_noise,0,K='Gleichberecht'(0.278) | W='Gleichberechtigung.'(0.0) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004873,Finanzierungshilfe,ASR_DISAGREE,Finanzierungs,0.278,Finanzierungshilfe,0.0,0.062,asr_noise,0,K='Finanzierungs'(0.278) | W='Finanzierungshilfe'(0.0) | PER=0.062 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004888,Konsumverweigerung,ASR_DISAGREE,Konsumverweig,0.278,Konsumverweigerung,0.0,0.25,asr_noise,0,K='Konsumverweig'(0.278) | W='Konsumverweigerung'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004932,Sympathieäußerung,ASR_DISAGREE,Sympathieäuß,0.278,sympathieusung,0.222,0.143,asr_noise,0,K='Sympathieäuß'(0.278) | W='sympathieusung'(0.222) | PER=0.143 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005153,Überlebenskünstler,ASR_DISAGREE,Überlebenskün,0.278,Überlebenskünstler.,0.0,0.312,asr_noise,0,K='Überlebenskün'(0.278) | W='Überlebenskünstler.'(0.0) | PER=0.312 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005181,Minimalanforderung,ASR_DISAGREE,Minimalanford,0.278,Minimalanforderung,0.0,0.188,asr_noise,0,K='Minimalanford'(0.278) | W='Minimalanforderung'(0.0) | PER=0.188 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005210,Fahrbahnmarkierung,ASR_DISAGREE,Fahrbahnmarki,0.278,Faban Markierung,0.222,0.357,asr_noise,0,K='Fahrbahnmarki'(0.278) | W='Faban Markierung'(0.222) | PER=0.357 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005216,Produktionsstraße,ASR_DISAGREE,Produktionsst,0.278,Produktionsstraße,0.0,0.294,asr_noise,0,K='Produktionsst'(0.278) | W='Produktionsstraße'(0.0) | PER=0.294 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005996,Lebensversicherung,ASR_DISAGREE,Lebensversich,0.278,Lebensversicherung,0.0,0.25,asr_noise,0,K='Lebensversich'(0.278) | W='Lebensversicherung'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006238,Überwachungskamera,ASR_DISAGREE,Überwachungsk,0.278,Überwachungskamera,0.0,0.2,asr_noise,0,K='Überwachungsk'(0.278) | W='Überwachungskamera'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000734,verhandlungssicher,ASR_DISAGREE,Verhandlungss,0.278,Verhandlungssicher,0.0,0.2,asr_noise,0,K='Verhandlungss'(0.278) | W='Verhandlungssicher'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000222,interessanterweise,ASR_DISAGREE,Interessanter,0.278,Interessanterweise.,0.0,0.267,asr_noise,0,K='Interessanter'(0.278) | W='Interessanterweise.'(0.0) | PER=0.267 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000734,bedauerlicherweise,ASR_DISAGREE,Bedauerlicher,0.278,bedauerlicherweise.,0.0,0.154,asr_noise,0,K='Bedauerlicher'(0.278) | W='bedauerlicherweise.'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000794,unglücklicherweise,ASR_DISAGREE,Unglücklicher,0.278,Unglücklicherweise.,0.0,0.071,asr_noise,0,K='Unglücklicher'(0.278) | W='Unglücklicherweise.'(0.0) | PER=0.071 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_773,Oktoberfest,ASR_DISAGREE,Oktoberf,0.273,Oktober fest.,0.083,0.1,asr_noise,0,K='Oktoberf'(0.273) | W='Oktober fest.'(0.083) | PER=0.1 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000029,Südvorstadt,ASR_DISAGREE,Südvorst,0.273,Südvorstatt,0.091,0.2,asr_noise,0,K='Südvorst'(0.273) | W='Südvorstatt'(0.091) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000747,Erdapfel,ASR_DISAGREE,Herr Dapfel,0.273,Adapfel,0.25,0.714,asr_noise,0,K='Herr Dapfel'(0.273) | W='Adapfel'(0.25) | PER=0.714 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001164,Läuferinnen,ASR_DISAGREE,Läuferin,0.273,Läufar*innen,0.167,0.333,asr_noise,0,K='Läuferin'(0.273) | W='Läufar*innen'(0.167) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001245,Singlebörse,ASR_DISAGREE,Single-Bör,0.273,Single Börse,0.083,0.333,asr_noise,0,K='Single-Bör'(0.273) | W='Single Börse'(0.083) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001298,Geocaching,ASR_DISAGREE,Georkashing,0.273,Geokashing,0.2,0.375,asr_noise,0,K='Georkashing'(0.273) | W='Geokashing'(0.2) | PER=0.375 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002210,Parklücke,ASR_DISAGREE,Paar Glücke,0.273,Packlücker,0.2,0.125,asr_noise,0,K='Paar Glücke'(0.273) | W='Packlücker'(0.2) | PER=0.125 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002591,Spitzengeschwindigkeit,ASR_DISAGREE,Spitzengeschwind,0.273,Spitzengeschwindigkeit,0.0,0.118,asr_noise,0,K='Spitzengeschwind'(0.273) | W='Spitzengeschwindigkeit'(0.0) | PER=0.118 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002830,Lebensweg,ASR_DISAGREE,Lebenszweck,0.273,Lebensweg,0.0,0.111,asr_noise,0,K='Lebenszweck'(0.273) | W='Lebensweg'(0.0) | PER=0.111 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003249,Frauenquote,ASR_DISAGREE,Frauencode,0.273,Frauenquote,0.0,0.2,asr_noise,0,K='Frauencode'(0.273) | W='Frauenquote'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003340,Ausgrenzung,ASR_DISAGREE,Ausgrenz,0.273,Ausgrenzung,0.0,0.0,asr_noise,0,K='Ausgrenz'(0.273) | W='Ausgrenzung'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003433,Ortsverband,ASR_DISAGREE,Ortsverb,0.273,Ortsverband,0.0,0.2,asr_noise,0,K='Ortsverb'(0.273) | W='Ortsverband'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003436,Relativsatz,ASR_DISAGREE,Relativs,0.273,Relativ Satz,0.083,0.1,asr_noise,0,K='Relativs'(0.273) | W='Relativ Satz'(0.083) | PER=0.1 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004568,Hausaufgabe,ASR_DISAGREE,Hausaufg,0.273,Hausaufgabe,0.0,0.111,asr_noise,0,K='Hausaufg'(0.273) | W='Hausaufgabe'(0.0) | PER=0.111 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004601,Girokonto,ASR_DISAGREE,Die Rokonto,0.273,Hierokonto,0.2,0.444,asr_noise,0,K='Die Rokonto'(0.273) | W='Hierokonto'(0.2) | PER=0.444 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004956,Weltuntergangsstimmung,ASR_DISAGREE,Weltuntergangsst,0.273,Weltuntergangsstimmung,0.0,0.056,asr_noise,0,K='Weltuntergangsst'(0.273) | W='Weltuntergangsstimmung'(0.0) | PER=0.056 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005005,Zeitabstand,ASR_DISAGREE,Zeitabst,0.273,Zeitabstand,0.0,0.0,asr_noise,0,K='Zeitabst'(0.273) | W='Zeitabstand'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005348,Tapetenrest,ASR_DISAGREE,Tabenrest,0.273,Tapten Rest,0.182,0.3,asr_noise,0,K='Tabenrest'(0.273) | W='Tapten Rest'(0.182) | PER=0.3 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005628,Ankündigung,ASR_DISAGREE,Ankündig,0.273,Ankündigung,0.0,0.0,asr_noise,0,K='Ankündig'(0.273) | W='Ankündigung'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005635,Anschein,ASR_DISAGREE,Anscheinend,0.273,anschein.,0.0,0.0,asr_noise,0,K='Anscheinend'(0.273) | W='anschein.'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1006243,Unfähigkeit,ASR_DISAGREE,Unfähigk,0.273,Unfähigkeit,0.0,0.222,asr_noise,0,K='Unfähigk'(0.273) | W='Unfähigkeit'(0.0) | PER=0.222 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001659,beauftragen,ASR_DISAGREE,beauftra,0.273,beauftrag.,0.182,0.556,asr_noise,0,K='beauftra'(0.273) | W='beauftrag.'(0.182) | PER=0.556 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000471,ausreichend,ASR_DISAGREE,Ausreich,0.273,ausreichend.,0.0,0.286,asr_noise,0,K='Ausreich'(0.273) | W='ausreichend.'(0.0) | PER=0.286 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001275,dazugehörig,ASR_DISAGREE,Dazu gehöre,0.273,Dazu gehörig,0.083,0.182,asr_noise,0,K='Dazu gehöre'(0.273) | W='Dazu gehörig'(0.083) | PER=0.182 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+special_1000277,irgendwoher,ASR_DISAGREE,"Irgendwo,",0.273,Irgendwoher.,0.0,0.3,asr_noise,0,"K='Irgendwo,'(0.273) | W='Irgendwoher.'(0.0) | PER=0.3 | Whisper PASS、Kroko 高 CER；长复合词截断"
+special_1000278,irgendwohin,ASR_DISAGREE,Irgendwo,0.273,Irgendwo hin.,0.083,0.2,asr_noise,0,K='Irgendwo'(0.273) | W='Irgendwo hin.'(0.083) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_343,Deutschlehrerin,ASR_DISAGREE,Deutschlehr,0.267,Deutschlehrerin,0.0,0.455,asr_noise,0,K='Deutschlehr'(0.267) | W='Deutschlehrerin'(0.0) | PER=0.455 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_672,Einfamilienhaus,ASR_DISAGREE,Ein Familienh,0.267,Ein Familienhaus,0.062,0.083,asr_noise,0,K='Ein Familienh'(0.267) | W='Ein Familienhaus'(0.062) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000801,Bauernbratwurst,ASR_DISAGREE,Bauernbratw,0.267,Bau und Bratwurst,0.235,0.231,asr_noise,0,K='Bauernbratw'(0.267) | W='Bau und Bratwurst'(0.235) | PER=0.231 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000865,Präsidentenwahl,ASR_DISAGREE,Präsidenten,0.267,"Präsidenten, Wahl!",0.062,0.385,asr_noise,0,"K='Präsidenten'(0.267) | W='Präsidenten, Wahl!'(0.062) | PER=0.385 | Whisper PASS、Kroko 高 CER；长复合词截断"
+noun_1001188,Fernsehprogramm,ASR_DISAGREE,Fernsehprog,0.267,Fernsehprogramm,0.0,0.154,asr_noise,0,K='Fernsehprog'(0.267) | W='Fernsehprogramm'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001403,Architekturbüro,ASR_DISAGREE,Architektur,0.267,Architek zur Büro,0.176,0.214,asr_noise,0,K='Architektur'(0.267) | W='Architek zur Büro'(0.176) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001484,Ausbildungszeit,ASR_DISAGREE,Ausbildungs,0.267,Ausbildungszeit,0.0,0.0,asr_noise,0,K='Ausbildungs'(0.267) | W='Ausbildungszeit'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001570,Polizeisprecher,ASR_DISAGREE,Polizeispre,0.267,Polizei-Specher,0.133,0.083,asr_noise,0,K='Polizeispre'(0.267) | W='Polizei-Specher'(0.133) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001760,Kinderkrankheit,ASR_DISAGREE,Kinderkrank,0.267,Kinder Krankheit,0.062,0.167,asr_noise,0,K='Kinderkrank'(0.267) | W='Kinder Krankheit'(0.062) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002130,Supermarktkasse,ASR_DISAGREE,Supermarktk,0.267,Supermarktkasse,0.0,0.154,asr_noise,0,K='Supermarktk'(0.267) | W='Supermarktkasse'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1002364,Lieblingslehrer,ASR_DISAGREE,Lieblingsle,0.267,Lieblingsleber,0.133,0.273,asr_noise,0,K='Lieblingsle'(0.267) | W='Lieblingsleber'(0.133) | PER=0.273 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003002,Migrationsdrama,ASR_DISAGREE,Migrationsd,0.267,Migrationsstramm,0.188,0.2,asr_noise,0,K='Migrationsd'(0.267) | W='Migrationsstramm'(0.188) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003282,Maskenbildnerin,ASR_DISAGREE,Maskenbildn,0.267,Maskenbildnerin,0.0,0.286,asr_noise,0,K='Maskenbildn'(0.267) | W='Maskenbildnerin'(0.0) | PER=0.286 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003682,Kritikfähigkeit,ASR_DISAGREE,Kritikfähig,0.267,Kritikfähigkeit,0.0,0.308,asr_noise,0,K='Kritikfähig'(0.267) | W='Kritikfähigkeit'(0.0) | PER=0.308 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003722,Stadtbibliothek,ASR_DISAGREE,Stadtbiblio,0.267,Stadtbibliothek,0.0,0.154,asr_noise,0,K='Stadtbiblio'(0.267) | W='Stadtbibliothek'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003882,Schicksalschlag,ASR_DISAGREE,Schicksalssch,0.267,Schicksalschlag,0.0,0.273,asr_noise,0,K='Schicksalssch'(0.267) | W='Schicksalschlag'(0.0) | PER=0.273 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004188,Urteilsvermögen,ASR_DISAGREE,Urteilsverm,0.267,Urteilsvermögen,0.0,0.231,asr_noise,0,K='Urteilsverm'(0.267) | W='Urteilsvermögen'(0.0) | PER=0.231 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004237,Geschäftsmodell,ASR_DISAGREE,Geschäftsmo,0.267,Geschäftsmodell.,0.0,0.091,asr_noise,0,K='Geschäftsmo'(0.267) | W='Geschäftsmodell.'(0.0) | PER=0.091 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004261,Lungenkrankheit,ASR_DISAGREE,Lungenkrank,0.267,Lungen Krankheit,0.062,0.083,asr_noise,0,K='Lungenkrank'(0.267) | W='Lungen Krankheit'(0.062) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004779,Lohnsteuerkarte,ASR_DISAGREE,Lohnsteuerk,0.267,Lohnsteuerkarte,0.0,0.231,asr_noise,0,K='Lohnsteuerk'(0.267) | W='Lohnsteuerkarte'(0.0) | PER=0.231 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004790,Selbstdisziplin,ASR_DISAGREE,Selbstdiszi,0.267,Selbstdisciplin,0.067,0.267,asr_noise,0,K='Selbstdiszi'(0.267) | W='Selbstdisciplin'(0.067) | PER=0.267 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1004897,Medienkompetenz,ASR_DISAGREE,Medienkompe,0.267,Medienkompetenz,0.0,0.357,asr_noise,0,K='Medienkompe'(0.267) | W='Medienkompetenz'(0.0) | PER=0.357 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005113,Zuckerkrankheit,ASR_DISAGREE,Zuckerkrank,0.267,Zuckerkrankheit,0.0,0.364,asr_noise,0,K='Zuckerkrank'(0.267) | W='Zuckerkrankheit'(0.0) | PER=0.364 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005122,Body-Maß-Index,ASR_DISAGREE,Bodymass-In,0.267,Body Mass Index,0.0,0.0,asr_noise,0,K='Bodymass-In'(0.267) | W='Body Mass Index'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005124,Nährstoffzufuhr,ASR_DISAGREE,Nährstoffzu,0.267,Nährstoffzufuhr,0.0,0.333,asr_noise,0,K='Nährstoffzu'(0.267) | W='Nährstoffzufuhr'(0.0) | PER=0.333 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005148,Masttierhaltung,ASR_DISAGREE,Mastierhalt,0.267,Masterhaltung,0.133,0.154,asr_noise,0,K='Mastierhalt'(0.267) | W='Masterhaltung'(0.133) | PER=0.154 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005389,Hausmülldeponie,ASR_DISAGREE,Hausmeldepon,0.267,Hausmülleponie,0.067,0.333,asr_noise,0,K='Hausmeldepon'(0.267) | W='Hausmülleponie'(0.067) | PER=0.333 | Whisper PASS、Kroko 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005665,Aufnahmeprüfung,ASR_DISAGREE,Aufnahmeprü,0.267,Aufnahmeprüfung,0.0,0.167,asr_noise,0,K='Aufnahmeprü'(0.267) | W='Aufnahmeprüfung'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005860,Gehaltserhöhung,ASR_DISAGREE,Gehaltserhö,0.267,Gehaltserhöhung,0.0,0.167,asr_noise,0,K='Gehaltserhö'(0.267) | W='Gehaltserhöhung'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006085,Preisverleihung,ASR_DISAGREE,Preisverlei,0.267,Preisverleihung,0.0,0.091,asr_noise,0,K='Preisverlei'(0.267) | W='Preisverleihung'(0.0) | PER=0.091 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006197,Steuererklärung,ASR_DISAGREE,Steuererklä,0.267,Steuererklärung,0.0,0.357,asr_noise,0,K='Steuererklä'(0.267) | W='Steuererklärung'(0.0) | PER=0.357 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006203,Stromversorgung,ASR_DISAGREE,Stromversor,0.267,Stromversorgung,0.0,0.0,asr_noise,0,K='Stromversor'(0.267) | W='Stromversorgung'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006254,Unverschämtheit,ASR_DISAGREE,Unverschämt,0.267,Unverschämtheit,0.0,0.0,asr_noise,0,K='Unverschämt'(0.267) | W='Unverschämtheit'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1006336,Zeitungsartikel,ASR_DISAGREE,Zeitungsart,0.267,Zeitungsartikel,0.0,0.083,asr_noise,0,K='Zeitungsart'(0.267) | W='Zeitungsartikel'(0.0) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1000784,berücksichtigen,ASR_DISAGREE,Berücksicht,0.267,Brücksichtigen,0.067,0.077,asr_noise,0,K='Berücksicht'(0.267) | W='Brücksichtigen'(0.067) | PER=0.077 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001371,vernachlässigen,ASR_DISAGREE,Vernachläss,0.267,benachlässigen.,0.133,0.154,asr_noise,0,K='Vernachläss'(0.267) | W='benachlässigen.'(0.133) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001662,beeinträchtigen,ASR_DISAGREE,beeinträcht,0.267,Beinträchtigen,0.067,0.154,asr_noise,0,K='beeinträcht'(0.267) | W='Beinträchtigen'(0.067) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1001714,bewerkstelligen,ASR_DISAGREE,bewerkstell,0.267,bewerkstelligen.,0.0,0.077,asr_noise,0,K='bewerkstell'(0.267) | W='bewerkstelligen.'(0.0) | PER=0.077 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1002245,wiedergutmachen,ASR_DISAGREE,Wiedergutma,0.267,Wieder gut machen,0.118,0.083,asr_noise,0,K='Wiedergutma'(0.267) | W='Wieder gut machen'(0.118) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1002276,zusammenbrechen,ASR_DISAGREE,Zusammenbre,0.267,Zusammenbrechen.,0.0,0.154,asr_noise,0,K='Zusammenbre'(0.267) | W='Zusammenbrechen.'(0.0) | PER=0.154 | Whisper PASS、Kroko 高 CER；长复合词截断
+verb_1002282,zusammentreffen,ASR_DISAGREE,Zusammentre,0.267,Zusammen treffen.,0.062,0.077,asr_noise,0,K='Zusammentre'(0.267) | W='Zusammen treffen.'(0.062) | PER=0.077 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000059,mecklenburgisch,ASR_DISAGREE,Mecklenburg,0.267,Mecklenburgisch,0.0,0.25,asr_noise,0,K='Mecklenburg'(0.267) | W='Mecklenburgisch'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000231,unterschiedlich,ASR_DISAGREE,Unterschied,0.267,unterschiedlich.,0.0,0.2,asr_noise,0,K='Unterschied'(0.267) | W='unterschiedlich.'(0.0) | PER=0.2 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000362,markenrechtlich,ASR_DISAGREE,Markenrecht,0.267,magenechtlich,0.2,0.231,asr_noise,0,K='Markenrecht'(0.267) | W='magenechtlich'(0.2) | PER=0.231 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000412,verständnisvoll,ASR_DISAGREE,Verständnis,0.267,Verständnisvoll,0.0,0.071,asr_noise,0,K='Verständnis'(0.267) | W='Verständnisvoll'(0.0) | PER=0.071 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000512,karrierebewusst,ASR_DISAGREE,Karrierebew,0.267,Karriere bewusst.,0.062,0.308,asr_noise,0,K='Karrierebew'(0.267) | W='Karriere bewusst.'(0.062) | PER=0.308 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000931,kunsthistorisch,ASR_DISAGREE,Kunsthistor,0.267,Kunsthistorisch,0.0,0.083,asr_noise,0,K='Kunsthistor'(0.267) | W='Kunsthistorisch'(0.0) | PER=0.083 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001072,zukunftsweisend,ASR_DISAGREE,Zukunftswei,0.267,Zukunftsweisend,0.0,0.25,asr_noise,0,K='Zukunftswei'(0.267) | W='Zukunftsweisend'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001431,fortschrittlich,ASR_DISAGREE,Fortschritt,0.267,fortschrittlich,0.0,0.0,asr_noise,0,K='Fortschritt'(0.267) | W='fortschrittlich'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001688,unbeschreiblich,ASR_DISAGREE,Unbeschreib,0.267,Unbeschreiblich.,0.0,0.091,asr_noise,0,K='Unbeschreib'(0.267) | W='Unbeschreiblich.'(0.0) | PER=0.091 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1001743,unverbesserlich,ASR_DISAGREE,Unverbesser,0.267,Unverbesserlich.,0.0,0.167,asr_noise,0,K='Unverbesser'(0.267) | W='Unverbesserlich.'(0.0) | PER=0.167 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000247,ausschließlich,ASR_DISAGREE,Ausschließ,0.267,ausschließlich.,0.0,0.0,asr_noise,0,K='Ausschließ'(0.267) | W='ausschließlich.'(0.0) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+special_1000258,voraussichtlich,ASR_DISAGREE,Voraussicht,0.267,Voraussichtlich.,0.0,0.25,asr_noise,0,K='Voraussicht'(0.267) | W='Voraussichtlich.'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000628,Krankenversicherung,ASR_DISAGREE,Krankenversich,0.263,Krankenversicherung,0.0,0.312,asr_noise,0,K='Krankenversich'(0.263) | W='Krankenversicherung'(0.0) | PER=0.312 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1001352,Verkehrsknotenpunkt,ASR_DISAGREE,Verkehrsknoten,0.263,Verkehrsknotenpunkt,0.0,0.111,asr_noise,0,K='Verkehrsknoten'(0.263) | W='Verkehrsknotenpunkt'(0.0) | PER=0.111 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003201,Wahrnehmungsbereich,ASR_DISAGREE,Wahrnehmungsbe,0.263,Wahrnehmungsbereich,0.0,0.214,asr_noise,0,K='Wahrnehmungsbe'(0.263) | W='Wahrnehmungsbereich'(0.0) | PER=0.214 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003277,Langzeitarbeitslose,ASR_DISAGREE,Langzeitarbeit,0.263,Langzeit Arbeitslose,0.05,0.0,asr_noise,0,K='Langzeitarbeit'(0.263) | W='Langzeit Arbeitslose'(0.05) | PER=0.0 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1003663,Hintergrundgeräusch,ASR_DISAGREE,Hintergrundger,0.263,Hintergrundgeräusch.,0.0,0.25,asr_noise,0,K='Hintergrundger'(0.263) | W='Hintergrundgeräusch.'(0.0) | PER=0.25 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1005011,Steuererleichterung,ASR_DISAGREE,Steuererleicht,0.263,Steuererleichterung,0.0,0.312,asr_noise,0,K='Steuererleicht'(0.263) | W='Steuererleichterung'(0.0) | PER=0.312 | Whisper PASS、Kroko 高 CER；长复合词截断
+adjective_1000999,gesundheitsfördernd,ASR_DISAGREE,Gesundheitsför,0.263,Gesundheitsfördand,0.105,0.067,asr_noise,0,K='Gesundheitsför'(0.263) | W='Gesundheitsfördand'(0.105) | PER=0.067 | Whisper PASS、Kroko 高 CER；长复合词截断
+noun_1000336,Meer,ASR_DISAGREE,Mehr,0.25,Mia,0.75,0.667,asr_noise,0,K='Mehr'(0.25) | W='Mia'(0.75) | PER=0.667 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000450,Tour,ASR_DISAGREE,Tor,0.25,Toa,0.5,0.333,asr_noise,0,K='Tor'(0.25) | W='Toa'(0.5) | PER=0.333 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001708,Küsschen,ASR_DISAGREE,Küssen,0.25,Küsse,0.375,0.333,asr_noise,0,K='Küssen'(0.25) | W='Küsse'(0.375) | PER=0.333 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001799,Szenemagazin,ASR_DISAGREE,Szenemaga,0.25,Cinema gott sind.,0.625,0.083,asr_noise,0,K='Szenemaga'(0.25) | W='Cinema gott sind.'(0.625) | PER=0.083 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1001891,Mus,ASR_DISAGREE,muss,0.25,Mos,0.333,0.333,asr_noise,0,K='muss'(0.25) | W='Mos'(0.333) | PER=0.333 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001928,Erdbeermarmelade,ASR_DISAGREE,Erdbeermarme,0.25,1 BMI.,0.875,0.357,asr_noise,0,K='Erdbeermarme'(0.25) | W='1 BMI.'(0.875) | PER=0.357 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1002481,Berufsausbildung,ASR_DISAGREE,Berufsausbil,0.25,Proofsauce belon,0.688,0.071,asr_noise,0,K='Berufsausbil'(0.25) | W='Proofsauce belon'(0.688) | PER=0.071 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1002887,Sauerkirsche,ASR_DISAGREE,Sakirsche,0.25,"Zack, yesh.",0.75,0.375,asr_noise,0,"K='Sakirsche'(0.25) | W='Zack, yesh.'(0.75) | PER=0.375 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS"
+noun_1003125,Code,ASR_DISAGREE,Kode,0.25,Korder,0.5,0.667,asr_noise,0,K='Kode'(0.25) | W='Korder'(0.5) | PER=0.667 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003253,Garn,ASR_DISAGREE,Gan,0.25,gun,0.5,0.5,asr_noise,0,K='Gan'(0.25) | W='gun'(0.5) | PER=0.5 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003509,Faulenzertum,ASR_DISAGREE,Faulenzerrt,0.25,Fahlen sehr dumm.,0.438,0.5,asr_noise,0,K='Faulenzerrt'(0.25) | W='Fahlen sehr dumm.'(0.438) | PER=0.5 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003565,Pädagoge,ASR_DISAGREE,Pädago,0.25,Perago,0.5,0.625,asr_noise,0,K='Pädago'(0.25) | W='Perago'(0.5) | PER=0.625 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1003864,Pflanzensammlung,ASR_DISAGREE,Pflanzensamm,0.25,Schleinzensammlung,0.278,0.167,asr_noise,0,K='Pflanzensamm'(0.25) | W='Schleinzensammlung'(0.278) | PER=0.167 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1003907,Terrakottafliese,ASR_DISAGREE,Tervakottafli,0.25,Ternakot auf Lise,0.294,0.231,asr_noise,0,K='Tervakottafli'(0.25) | W='Ternakot auf Lise'(0.294) | PER=0.231 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004191,Verzweiflung,ASR_DISAGREE,Verzweifl,0.25,per Zweiflo,0.417,0.0,asr_noise,0,K='Verzweifl'(0.25) | W='per Zweiflo'(0.417) | PER=0.0 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1004276,Oberarm,ASR_DISAGREE,Oberrahm,0.25,Obersam,0.286,0.5,asr_noise,0,K='Oberrahm'(0.25) | W='Obersam'(0.286) | PER=0.5 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004378,Camp,ASR_DISAGREE,Kamp,0.25,Kump,0.5,0.25,asr_noise,0,K='Kamp'(0.25) | W='Kump'(0.5) | PER=0.25 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004458,Bart,ASR_DISAGREE,Bat,0.25,BAD,0.5,0.75,asr_noise,0,K='Bat'(0.25) | W='BAD'(0.5) | PER=0.75 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004731,Steward,ASR_DISAGREE,Stew art,0.25,stuart,0.429,0.5,asr_noise,0,K='Stew art'(0.25) | W='stuart'(0.429) | PER=0.5 | 已生效文本映射 Steward→Stew-ard，音频已重生成，ASR 报告为旧音频结果
+noun_1004825,Wirt,ASR_DISAGREE,Wert,0.25,Wett.,0.5,0.25,asr_noise,0,K='Wert'(0.25) | W='Wett.'(0.5) | PER=0.25 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005006,Routinetätigkeit,ASR_DISAGREE,Routinetätig,0.25,rot in der Tätigkeit,0.3,0.286,asr_noise,0,K='Routinetätig'(0.25) | W='rot in der Tätigkeit'(0.3) | PER=0.286 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1005054,Folklore,ASR_DISAGREE,Folklo,0.25,Vollklauer,0.5,0.143,asr_noise,0,K='Folklo'(0.25) | W='Vollklauer'(0.5) | PER=0.143 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1005337,Ungeziefer,ASR_DISAGREE,Ungeziescher,0.25,Ungezischer.,0.273,0.25,asr_noise,0,K='Ungeziescher'(0.25) | W='Ungezischer.'(0.273) | PER=0.25 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005511,sechsunddreißig,ASR_DISAGREE,Sechsunddrei,0.25,36,1.0,0.077,asr_noise,0,K='Sechsunddrei'(0.25) | W='36'(1.0) | PER=0.077 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005558,siebenundachtzig,ASR_DISAGREE,Siebenundach,0.25,87,1.0,0.167,asr_noise,0,K='Siebenundach'(0.25) | W='87'(1.0) | PER=0.167 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005571,zweihundertzwölf,ASR_DISAGREE,Zweihundertz,0.25,2012.,1.0,0.214,asr_noise,0,K='Zweihundertz'(0.25) | W='2012.'(1.0) | PER=0.214 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005750,Detektei,ASR_DISAGREE,Detecti,0.25,Detekt high.,0.364,0.143,asr_noise,0,K='Detecti'(0.25) | W='Detekt high.'(0.364) | PER=0.143 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+verb_1000542,wegrutschen,ASR_DISAGREE,Wir rutschen,0.25,Wir grü Wir grü,0.8,0.714,asr_noise,0,K='Wir rutschen'(0.25) | W='Wir grü Wir grü'(0.8) | PER=0.714 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+verb_1001119,vereinen,ASR_DISAGREE,Verein,0.25,Fein,0.625,0.5,asr_noise,0,K='Verein'(0.25) | W='Fein'(0.625) | PER=0.5 | Kroko PASS、Whisper 高 CER；长复合词截断
+adjective_1000380,hold,ASR_DISAGREE,Holt,0.25,Halt.,0.5,0.0,asr_noise,0,K='Holt'(0.25) | W='Halt.'(0.5) | PER=0.0 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+adjective_1000792,unpiggerecht,ASR_DISAGREE,Unpickgerech,0.25,unbischgerecht,0.286,0.2,asr_noise,0,K='Unpickgerech'(0.25) | W='unbischgerecht'(0.286) | PER=0.2 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+adjective_1001457,gestrig,ASR_DISAGREE,Gestrich,0.25,gestrichen.,0.4,0.429,asr_noise,0,K='Gestrich'(0.25) | W='gestrichen.'(0.4) | PER=0.429 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+adjective_1001804,wirr,ASR_DISAGREE,Wir,0.25,Wja,0.75,0.667,asr_noise,0,K='Wir'(0.25) | W='Wja'(0.75) | PER=0.667 | Kroko PASS、Whisper 高 CER；长复合词截断
+special_1000279,nirgendwoher,ASR_DISAGREE,Nirgendwo,0.25,Nürgendwo.,0.333,0.455,asr_noise,0,K='Nirgendwo'(0.25) | W='Nürgendwo.'(0.333) | PER=0.455 | Kroko PASS、Whisper 高 CER；长复合词截断
+special_1000354,her,ASR_DISAGREE,Herr,0.25,ja,1.0,0.667,asr_noise,0,K='Herr'(0.25) | W='ja'(1.0) | PER=0.667 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+special_1000777,nichtsdestotrotz,ASR_DISAGREE,Nichtsdestot,0.25,nichts des dort trotz,0.286,0.231,asr_noise,0,K='Nichtsdestot'(0.25) | W='nichts des dort trotz'(0.286) | PER=0.231 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1000421,Körperpflegemarke,ASR_DISAGREE,Körperpflegem,0.235,Körpapfliegermak.,0.353,0.267,asr_noise,0,K='Körperpflegem'(0.235) | W='Körpapfliegermak.'(0.353) | PER=0.267 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1001929,Marillenmarmelade,ASR_DISAGREE,Marillenmarme,0.235,Maul Mamelade,0.353,0.133,asr_noise,0,K='Marillenmarme'(0.235) | W='Maul Mamelade'(0.353) | PER=0.133 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1005289,Wachstumpotential,ASR_DISAGREE,Wachstumspotenzi,0.235,Wachst du im Potenzial?,0.273,0.25,asr_noise,0,K='Wachstumspotenzi'(0.235) | W='Wachst du im Potenzial?'(0.273) | PER=0.25 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005512,siebenunddreißig,ASR_DISAGREE,Siebenunddrei,0.235,37,1.0,0.077,asr_noise,0,K='Siebenunddrei'(0.235) | W='37'(1.0) | PER=0.077 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1001230,Lieblingscafé,ASR_DISAGREE,Lieblingsgar,0.231,Lieblingsgarte,0.286,0.182,asr_noise,0,K='Lieblingsgar'(0.231) | W='Lieblingsgarte'(0.286) | PER=0.182 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001266,Gemüseauflauf,ASR_DISAGREE,Gemüseaufl,0.231,Gemüse auf Lars,0.267,0.182,asr_noise,0,K='Gemüseaufl'(0.231) | W='Gemüse auf Lars'(0.267) | PER=0.182 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1003294,Rohwarenlager,ASR_DISAGREE,Rohwarnlag,0.231,Ruhwanlage,0.308,0.545,asr_noise,0,K='Rohwarnlag'(0.231) | W='Ruhwanlage'(0.308) | PER=0.545 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003976,Examenserfolg,ASR_DISAGREE,Examenserf,0.231,Examance Erfolg,0.267,0.308,asr_noise,0,K='Examenserf'(0.231) | W='Examance Erfolg'(0.267) | PER=0.308 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1004207,Ankunftsabend,ASR_DISAGREE,Ankunftsab,0.231,ein Kunstsabend,0.267,0.364,asr_noise,0,K='Ankunftsab'(0.231) | W='ein Kunstsabend'(0.267) | PER=0.364 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1004958,Wortschöpfung,ASR_DISAGREE,Wortschöpf,0.231,WhatsAppfunk,0.462,0.125,asr_noise,0,K='Wortschöpf'(0.231) | W='WhatsAppfunk'(0.462) | PER=0.125 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1005120,Leberzirrhose,ASR_DISAGREE,Leberzierho,0.231,Lebaziahose,0.308,0.4,asr_noise,0,K='Leberzierho'(0.231) | W='Lebaziahose'(0.308) | PER=0.4 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005313,Lebenselixier,ASR_DISAGREE,Lebenselix,0.231,Leben verlegt sie er.,0.5,0.333,asr_noise,0,K='Lebenselix'(0.231) | W='Leben verlegt sie er.'(0.5) | PER=0.333 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1005561,einundneunzig,ASR_DISAGREE,Einundneun,0.231,91,1.0,0.167,asr_noise,0,K='Einundneun'(0.231) | W='91'(1.0) | PER=0.167 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1006268,Vergrößerung,ASR_DISAGREE,Vergrößer,0.231,Fagrusson,0.615,0.091,asr_noise,0,K='Vergrößer'(0.231) | W='Fagrusson'(0.615) | PER=0.091 | Kroko PASS、Whisper 高 CER；长复合词截断
+verb_1001513,querschießen,ASR_DISAGREE,Kehrschießen,0.231,Körsch-Ease,0.462,0.5,asr_noise,0,K='Kehrschießen'(0.231) | W='Körsch-Ease'(0.462) | PER=0.5 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+verb_1001529,abarbeiten,ASR_DISAGREE,Aber arbeiten,0.231,Aber beiden.,0.273,0.333,asr_noise,0,K='Aber arbeiten'(0.231) | W='Aber beiden.'(0.273) | PER=0.333 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+adjective_1001623,selbstsüchtig,ASR_DISAGREE,Selbstsüch,0.231,Selbstzüchte ich.,0.312,0.167,asr_noise,0,K='Selbstsüch'(0.231) | W='Selbstzüchte ich.'(0.312) | PER=0.167 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_718,Bürostuhl,ASR_DISAGREE,Bürostool,0.222,Brustol,0.444,0.5,asr_noise,0,K='Bürostool'(0.222) | W='Brustol'(0.444) | PER=0.5 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000107,Teddybär,ASR_DISAGREE,Teddybair,0.222,Teddy bear,0.3,0.571,asr_noise,0,K='Teddybair'(0.222) | W='Teddy bear'(0.3) | PER=0.571 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001470,Jahrmarkt,ASR_DISAGREE,"Ja, Markt",0.222,Yamakt,0.444,0.25,asr_noise,0,"K='Ja, Markt'(0.222) | W='Yamakt'(0.444) | PER=0.25 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS"
+noun_1001703,Bumerang,ASR_DISAGREE,Boomerang,0.222,Pummachang,0.5,0.571,asr_noise,0,K='Boomerang'(0.222) | W='Pummachang'(0.5) | PER=0.571 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001867,Vereinigte Staaten,ASR_DISAGREE,Vereinigte Sta,0.222,Feinig des Staaten,0.333,0.357,asr_noise,0,K='Vereinigte Sta'(0.222) | W='Feinig des Staaten'(0.333) | PER=0.357 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1001949,Bratapfel,ASR_DISAGREE,Bartapfel,0.222,bar tappfel,0.273,0.5,asr_noise,0,K='Bartapfel'(0.222) | W='bar tappfel'(0.273) | PER=0.5 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002533,Smalltalk,ASR_DISAGREE,Smalltag,0.222,Smeltag.,0.444,0.286,asr_noise,0,K='Smalltag'(0.222) | W='Smeltag.'(0.444) | PER=0.286 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003389,Fundgrube,ASR_DISAGREE,Fundrobe,0.222,Funtrohbar.,0.6,0.222,asr_noise,0,K='Fundrobe'(0.222) | W='Funtrohbar.'(0.6) | PER=0.222 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003533,Kakerlake,ASR_DISAGREE,Kakerlag,0.222,kaka laak,0.444,0.375,asr_noise,0,K='Kakerlag'(0.222) | W='kaka laak'(0.444) | PER=0.375 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004285,Recherche,ASR_DISAGREE,Rehirche,0.222,Ressjase.,0.667,0.857,needs_ipa_check,0,K='Rehirche'(0.222) | PER 0.857（高PER 88 词），双ASR 作 Rehirche/Ressjase 不一致，IPA [ʁeˈʃɛʁ.ʃə] 含异常点号；先核对 IPA 再判
+noun_1004662,Phantasie,ASR_DISAGREE,Fantasie,0.222,Fantasi,0.333,0.143,asr_noise,0,K='Fantasie'(0.222) | W='Fantasi'(0.333) | PER=0.143 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004862,Drogeriemarktkette,ASR_DISAGREE,Drogeriemarktk,0.222,Dogen remarkt hätte.,0.368,0.312,asr_noise,0,K='Drogeriemarktk'(0.222) | W='Dogen remarkt hätte.'(0.368) | PER=0.312 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1004904,Neurologe,ASR_DISAGREE,Neurolo,0.222,"Na ja, Kolo.",0.8,0.5,asr_noise,0,"K='Neurolo'(0.222) | W='Na ja, Kolo.'(0.8) | PER=0.5 | Kroko PASS、Whisper 高 CER；长复合词截断"
+noun_1005420,Heulsuse,ASR_DISAGREE,Heulsoße,0.222,Heu zu sein.,0.455,0.125,asr_noise,0,K='Heulsoße'(0.222) | W='Heu zu sein.'(0.455) | PER=0.125 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005655,Atheist,ASR_DISAGREE,At heißt,0.222,Attaist,0.286,0.333,asr_noise,0,K='At heißt'(0.222) | W='Attaist'(0.286) | PER=0.333 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+verb_1000782,austeilen,ASR_DISAGREE,Austeil,0.222,Aus Style,0.556,0.429,asr_noise,0,K='Austeil'(0.222) | W='Aus Style'(0.556) | PER=0.429 | Kroko PASS、Whisper 高 CER；长复合词截断
+verb_1001427,entkeimen,ASR_DISAGREE,Endkeime,0.222,Entkim,0.333,0.25,asr_noise,0,K='Endkeime'(0.222) | W='Entkim'(0.333) | PER=0.25 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_588,Bauhaus-Museum,ASR_DISAGREE,Bauhausmuse,0.214,Aus Museum,0.286,0.091,asr_noise,0,K='Bauhausmuse'(0.214) | W='Aus Museum'(0.286) | PER=0.091 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1001148,Zeitunglesen,ASR_DISAGREE,Zeitung listen,0.214,Zeit umlissen,0.385,0.222,asr_noise,0,K='Zeitung listen'(0.214) | W='Zeit umlissen'(0.385) | PER=0.222 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001163,Streckenrekord,ASR_DISAGREE,Streckenrek,0.214,Steckner Rekord,0.267,0.154,asr_noise,0,K='Streckenrek'(0.214) | W='Steckner Rekord'(0.267) | PER=0.154 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1002342,Fachoberschule,ASR_DISAGREE,Fachobersch,0.214,und dann wieder die Schule.,0.654,0.3,asr_noise,0,K='Fachobersch'(0.214) | W='und dann wieder die Schule.'(0.654) | PER=0.3 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1002786,Zahnarzttermin,ASR_DISAGREE,Zahnarztter,0.214,Sein Erstermin,0.5,0.5,asr_noise,0,K='Zahnarztter'(0.214) | W='Sein Erstermin'(0.5) | PER=0.5 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1004082,Alltagssprache,ASR_DISAGREE,Alltagsspra,0.214,Alta-Schsprache,0.267,0.333,asr_noise,0,K='Alltagsspra'(0.214) | W='Alta-Schsprache'(0.267) | PER=0.333 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1004975,Massenphänomen,ASR_DISAGREE,Massenphäno,0.214,Massen vernommen.,0.312,0.455,asr_noise,0,K='Massenphäno'(0.214) | W='Massen vernommen.'(0.312) | PER=0.455 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1005516,zweiundvierzig,ASR_DISAGREE,Zweiundvier,0.214,42,1.0,0.083,asr_noise,0,K='Zweiundvier'(0.214) | W='42'(1.0) | PER=0.083 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005517,dreiundvierzig,ASR_DISAGREE,Dreiundvier,0.214,43,1.0,0.167,asr_noise,0,K='Dreiundvier'(0.214) | W='43'(1.0) | PER=0.167 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005518,vierundvierzig,ASR_DISAGREE,Vierundvier,0.214,24,1.0,0.25,asr_noise,0,K='Vierundvier'(0.214) | W='24'(1.0) | PER=0.25 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005522,achtundvierzig,ASR_DISAGREE,Achtundvier,0.214,88,1.0,0.167,asr_noise,0,K='Achtundvier'(0.214) | W='88'(1.0) | PER=0.167 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005523,neunundvierzig,ASR_DISAGREE,Neunundvier,0.214,49,1.0,0.308,asr_noise,0,K='Neunundvier'(0.214) | W='49'(1.0) | PER=0.308 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005526,zweiundfünfzig,ASR_DISAGREE,Zweiundfünf,0.214,52,1.0,0.0,asr_noise,0,K='Zweiundfünf'(0.214) | W='52'(1.0) | PER=0.0 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005527,dreiundfünfzig,ASR_DISAGREE,Dreiundfünf,0.214,53,1.0,0.0,asr_noise,0,K='Dreiundfünf'(0.214) | W='53'(1.0) | PER=0.0 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005528,vierundfünfzig,ASR_DISAGREE,Vierundfünf,0.214,54,1.0,0.077,asr_noise,0,K='Vierundfünf'(0.214) | W='54'(1.0) | PER=0.077 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005529,fünfundfünfzig,ASR_DISAGREE,Fünfundfünf,0.214,55,1.0,0.071,asr_noise,0,K='Fünfundfünf'(0.214) | W='55'(1.0) | PER=0.071 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005532,achtundfünfzig,ASR_DISAGREE,Achtundfünf,0.214,58,1.0,0.0,asr_noise,0,K='Achtundfünf'(0.214) | W='58'(1.0) | PER=0.0 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005533,neunundfünfzig,ASR_DISAGREE,Neunundfünf,0.214,59,1.0,0.143,asr_noise,0,K='Neunundfünf'(0.214) | W='59'(1.0) | PER=0.143 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005535,zweiundsechzig,ASR_DISAGREE,Zweiundsech,0.214,62,1.0,0.0,asr_noise,0,K='Zweiundsech'(0.214) | W='62'(1.0) | PER=0.0 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005536,dreiundsechzig,ASR_DISAGREE,Dreiundsech,0.214,63,1.0,0.0,asr_noise,0,K='Dreiundsech'(0.214) | W='63'(1.0) | PER=0.0 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005537,vierundsechzig,ASR_DISAGREE,Vierundsech,0.214,64,1.0,0.083,asr_noise,0,K='Vierundsech'(0.214) | W='64'(1.0) | PER=0.083 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005541,achtundsechzig,ASR_DISAGREE,Achtundsech,0.214,68,1.0,0.083,asr_noise,0,K='Achtundsech'(0.214) | W='68'(1.0) | PER=0.083 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005542,neunundsechzig,ASR_DISAGREE,Neunundsech,0.214,69,1.0,0.154,asr_noise,0,K='Neunundsech'(0.214) | W='69'(1.0) | PER=0.154 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005544,zweiundsiebzig,ASR_DISAGREE,Zweiundsieb,0.214,72.,1.0,0.0,asr_noise,0,K='Zweiundsieb'(0.214) | W='72.'(1.0) | PER=0.0 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005545,dreiundsiebzig,ASR_DISAGREE,Dreiundsieb,0.214,73,1.0,0.0,asr_noise,0,K='Dreiundsieb'(0.214) | W='73'(1.0) | PER=0.0 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005546,vierundsiebzig,ASR_DISAGREE,Vierundsieb,0.214,74,1.0,0.083,asr_noise,0,K='Vierundsieb'(0.214) | W='74'(1.0) | PER=0.083 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005547,fünfundsiebzig,ASR_DISAGREE,Fünfundsieb,0.214,75,1.0,0.077,asr_noise,0,K='Fünfundsieb'(0.214) | W='75'(1.0) | PER=0.077 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005550,achtundsiebzig,ASR_DISAGREE,Achtundsieb,0.214,78,1.0,0.083,asr_noise,0,K='Achtundsieb'(0.214) | W='78'(1.0) | PER=0.083 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005551,neunundsiebzig,ASR_DISAGREE,Neunundsieb,0.214,79,1.0,0.154,asr_noise,0,K='Neunundsieb'(0.214) | W='79'(1.0) | PER=0.154 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005555,vierundachtzig,ASR_DISAGREE,Vierhundachtz,0.214,84,1.0,0.182,asr_noise,0,K='Vierhundachtz'(0.214) | W='84'(1.0) | PER=0.182 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点
+noun_1005559,achtundachtzig,ASR_DISAGREE,Achthundachtz,0.214,88,1.0,0.182,asr_noise,0,K='Achthundachtz'(0.214) | W='88'(1.0) | PER=0.182 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点
+noun_1005562,zweiundneunzig,ASR_DISAGREE,Zweiundneun,0.214,92.,1.0,0.154,asr_noise,0,K='Zweiundneun'(0.214) | W='92.'(1.0) | PER=0.154 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005563,dreiundneunzig,ASR_DISAGREE,Dreiundneun,0.214,93,1.0,0.231,asr_noise,0,K='Dreiundneun'(0.214) | W='93'(1.0) | PER=0.231 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005565,fünfundneunzig,ASR_DISAGREE,Fünfundneun,0.214,95,1.0,0.143,asr_noise,0,K='Fünfundneun'(0.214) | W='95'(1.0) | PER=0.143 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005568,achtundneunzig,ASR_DISAGREE,Achtundneun,0.214,98,1.0,0.154,asr_noise,0,K='Achtundneun'(0.214) | W='98'(1.0) | PER=0.154 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005569,neunundneunzig,ASR_DISAGREE,Neunundneun,0.214,99,1.0,0.286,asr_noise,0,K='Neunundneun'(0.214) | W='99'(1.0) | PER=0.286 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点，长复合词截断
+noun_1005660,Aufenthaltsort,ASR_DISAGREE,Aufenthaltss,0.214,Auf und hat es ord.,0.5,0.182,asr_noise,0,K='Aufenthaltss'(0.214) | W='Auf und hat es ord.'(0.5) | PER=0.182 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+adjective_1001621,selbstgefällig,ASR_DISAGREE,Selbstgefäl,0.214,Selbstgeferlich,0.267,0.0,asr_noise,0,K='Selbstgefäl'(0.214) | W='Selbstgeferlich'(0.267) | PER=0.0 | Kroko PASS、Whisper 高 CER；长复合词截断
+special_1000720,zehntausendmal,ASR_DISAGREE,Zehntausend,0.214,10.000 mal,0.786,0.182,asr_noise,0,K='Zehntausend'(0.214) | W='10.000 mal'(0.786) | PER=0.182 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1004940,Update,ASR_DISAGREE,Updat,0.167,obdat,0.5,0.4,asr_noise,0,K='Updat'(0.167) | W='obdat'(0.5) | PER=0.4 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1006217,Testergebnis,ASR_DISAGREE,Testergebn,0.167,Testagapenis,0.417,0.286,asr_noise,0,K='Testergebn'(0.167) | W='Testagapenis'(0.417) | PER=0.286 | Kroko PASS、Whisper 高 CER；长复合词截断
+adjective_1000786,überschüssig,ASR_DISAGREE,Überschüss,0.167,und wasch es ist.,0.688,0.25,asr_noise,0,K='Überschüss'(0.167) | W='und wasch es ist.'(0.688) | PER=0.25 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1003242,Eventmanagerin,ASR_DISAGREE,Eventmanager,0.143,Event Managerin Event Managerin Event Managerin,0.702,0.286,asr_noise,0,K='Eventmanager'(0.143) | W='Event Managerin Event Managerin Event Managerin'(0.702) | PER=0.286 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1005423,Caféteria,ASR_DISAGREE,Cafeteria,0.111,Kaffeterie,0.4,0.222,asr_noise,0,K='Cafeteria'(0.111) | W='Kaffeterie'(0.4) | PER=0.222 | 已生效文本映射 Caféteria→Cafeteria，音频已重生成，ASR 报告为旧音频结果
+noun_1003986,Gemüsebeet,ASR_DISAGREE,Gemüsebett,0.1,Gemüse ein bisschen.,0.579,0.222,asr_noise,0,K='Gemüsebett'(0.1) | W='Gemüse ein bisschen.'(0.579) | PER=0.222 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000935,Theatercafé,ASR_DISAGREE,Theatercaf,0.091,Tjeta-Cuff,0.545,0.556,asr_noise,0,K='Theatercaf'(0.091) | W='Tjeta-Cuff'(0.545) | PER=0.556 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1004769,E-Mail-Anhang,ASR_DISAGREE,E-Mail-Anhan,0.077,Emelantang,0.385,0.222,asr_noise,0,K='E-Mail-Anhan'(0.077) | W='Emelantang'(0.385) | PER=0.222 | 已生效文本映射 E-Mail-Anhang→Email-Anhang，音频已重生成，ASR 报告为旧音频结果
+noun_1001969,Hotelfachfrau,ASR_DISAGREE,Hotelfach Frau,0.071,Hüte fahr Frau,0.357,0.455,asr_noise,0,K='Hotelfach Frau'(0.071) | W='Hüte fahr Frau'(0.357) | PER=0.455 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1001970,Hotelfachleute,ASR_DISAGREE,Hotelfachleut,0.071,Hutte Fahrlote,0.5,0.333,asr_noise,0,K='Hotelfachleut'(0.071) | W='Hutte Fahrlote'(0.5) | PER=0.333 | Kroko PASS、Whisper 高 CER；长复合词截断
+noun_1005575,sechshundertsechsundfünfzig,ASR_DISAGREE,Sechshundert sechsundfünfzig,0.036,656,1.0,0.167,asr_noise,0,K='Sechshundert sechsundfünfzig'(0.036) | W='656'(1.0) | PER=0.167 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点
+special_1000607,achthundertachtundachtzigste,ASR_DISAGREE,Achthundert achtundachtzigste,0.034,888.,1.0,0.136,asr_noise,0,K='Achthundert achtundachtzigste'(0.034) | W='888.'(1.0) | PER=0.136 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点
+noun_245,Restaurant,ASR_DISAGREE,Restaurant,0.0,Restoran.,0.3,0.857,needs_ipa_check,0,K='Restaurant'(0.0) | PER 0.857（高PER 88 词），Kroko 正确作 Restaurant，但 IPA [ʁɛstoˈʁɑ̃ː] 鼻化元音与音素 hyp r ɛ ʃ t ɔ r a n 冲突；先核对 IPA
+noun_518,TV,ASR_DISAGREE,TV,0.0,T-Fall,0.833,0.5,asr_noise,0,K='TV'(0.0) | W='T-Fall'(0.833) | PER=0.5 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000035,Cafeteria,ASR_DISAGREE,Cafeteria,0.0,Kaffetreier,0.545,0.444,asr_noise,0,K='Cafeteria'(0.0) | W='Kaffetreier'(0.545) | PER=0.444 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000103,Service,ASR_DISAGREE,Service,0.0,Zévis,0.714,0.0,asr_noise,0,K='Service'(0.0) | W='Zévis'(0.714) | PER=0.0 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000226,Club,ASR_DISAGREE,Club,0.0,Klop,0.75,0.25,asr_noise,0,K='Club'(0.0) | W='Klop'(0.75) | PER=0.25 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1000478,Appetit,ASR_DISAGREE,Appetit,0.0,Apatiert,0.5,0.333,asr_noise,0,K='Appetit'(0.0) | W='Apatiert'(0.5) | PER=0.333 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002273,Popkonzert,ASR_DISAGREE,Popkonzert,0.0,Pop Concert,0.273,0.0,asr_noise,0,K='Popkonzert'(0.0) | W='Pop Concert'(0.273) | PER=0.0 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1002853,Übersee,ASR_DISAGREE,Übersee,0.0,Übersicht.,0.444,0.4,asr_noise,0,K='Übersee'(0.0) | W='Übersicht.'(0.444) | PER=0.4 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003179,Resümee,ASR_DISAGREE,Resümee,0.0,Resumme,0.286,0.333,asr_noise,0,K='Resümee'(0.0) | W='Resumme'(0.286) | PER=0.333 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1003378,Fairness,ASR_DISAGREE,Fairness,0.0,Fennos,0.625,0.571,asr_noise,0,K='Fairness'(0.0) | W='Fennos'(0.625) | PER=0.571 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004126,Jobwechsel,ASR_DISAGREE,Jobwechsel,0.0,Jobfax,0.7,0.125,asr_noise,0,K='Jobwechsel'(0.0) | W='Jobfax'(0.7) | PER=0.125 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004374,DVD,ASR_DISAGREE,DVD,0.0,d4d,0.333,0.5,asr_noise,0,K='DVD'(0.0) | W='d4d'(0.333) | PER=0.5 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004377,Blog,ASR_DISAGREE,Blog,0.0,Block,0.4,0.25,asr_noise,0,K='Blog'(0.0) | W='Block'(0.4) | PER=0.25 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1004789,Scanner,ASR_DISAGREE,Scanner,0.0,Schena,0.571,0.2,asr_noise,0,K='Scanner'(0.0) | W='Schena'(0.571) | PER=0.2 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005418,Light-Version,ASR_DISAGREE,Light-Version,0.0,Leitversion,0.308,0.1,asr_noise,0,K='Light-Version'(0.0) | W='Leitversion'(0.308) | PER=0.1 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+noun_1005574,fünfhundertfünfundvierzig,ASR_DISAGREE,Fünfhundertfünfundvierzig,0.0,545,1.0,0.087,asr_noise,0,K='Fünfhundertfünfundvierzig'(0.0) | W='545'(1.0) | PER=0.087 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点
+noun_1005576,siebenhundertsiebenundsechzig,ASR_DISAGREE,Siebenhundertsiebenundsechzig,0.0,767.,1.0,0.13,asr_noise,0,K='Siebenhundertsiebenundsechzig'(0.0) | W='767.'(1.0) | PER=0.13 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点
+noun_1005578,neunhundertneunundachtzig,ASR_DISAGREE,Neunhundertneunundachtzig,0.0,989,1.0,0.273,asr_noise,0,K='Neunhundertneunundachtzig'(0.0) | W='989'(1.0) | PER=0.273 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点
+noun_1005582,fünfhundertfünfundfünfzig,ASR_DISAGREE,Fünfhundertfünfundfünfzig,0.0,535,1.0,0.125,asr_noise,0,K='Fünfhundertfünfundfünfzig'(0.0) | W='535'(1.0) | PER=0.125 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点
+noun_1005583,sechshundertsechsundsechzig,ASR_DISAGREE,Sechshundertsechsundsechzig,0.0,666,1.0,0.043,asr_noise,0,K='Sechshundertsechsundsechzig'(0.0) | W='666'(1.0) | PER=0.043 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点
+verb_1000265,bloggen,ASR_DISAGREE,Bloggen,0.0,Blocken,0.286,0.167,asr_noise,0,K='Bloggen'(0.0) | W='Blocken'(0.286) | PER=0.167 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+verb_1000513,checken,ASR_DISAGREE,Checken,0.0,Tekken,0.429,0.5,asr_noise,0,K='Checken'(0.0) | W='Tekken'(0.429) | PER=0.5 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+verb_1001112,shoppen,ASR_DISAGREE,Shoppen,0.0,Schopen,0.286,0.25,asr_noise,0,K='Shoppen'(0.0) | W='Schopen'(0.286) | PER=0.25 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+verb_1001594,appellieren,ASR_DISAGREE,Appellieren,0.0,Apelien,0.364,0.125,asr_noise,0,K='Appellieren'(0.0) | W='Apelien'(0.364) | PER=0.125 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+verb_1001595,applaudieren,ASR_DISAGREE,Applaudieren,0.0,Uploadien,0.5,0.0,asr_noise,0,K='Applaudieren'(0.0) | W='Uploadien'(0.5) | PER=0.0 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+verb_1001787,enthüllen,ASR_DISAGREE,Enthüllen,0.0,Entölen,0.333,0.143,asr_noise,0,K='Enthüllen'(0.0) | W='Entölen'(0.333) | PER=0.143 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+adjective_37,populär,ASR_DISAGREE,Populär,0.0,Popolea,0.429,0.286,asr_noise,0,K='Populär'(0.0) | W='Popolea'(0.429) | PER=0.286 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+adjective_1001293,biochemisch-molekularbiologisch,ASR_DISAGREE,Biochemisch-molekularbiologisch,0.0,Biochemismolekulapieologes,0.29,0.28,asr_noise,0,K='Biochemisch-molekularbiologisch'(0.0) | W='Biochemismolekulapieologes'(0.29) | PER=0.28 | Kroko PASS、Whisper 高 CER；仅单套 ASR 误识，另一套 PASS
+special_1000604,fünfhundertfünfundfünfzigste,ASR_DISAGREE,Fünfhundertfünfundfünfzigste,0.0,555.,1.0,0.111,asr_noise,0,K='Fünfhundertfünfundfünfzigste'(0.0) | W='555.'(1.0) | PER=0.111 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点
+special_1000605,sechshundertsechsundsechzigste,ASR_DISAGREE,Sechshundertsechsundsechzigste,0.0,666.,1.0,0.115,asr_noise,0,K='Sechshundertsechsundsechzigste'(0.0) | W='666.'(1.0) | PER=0.115 | Kroko PASS、Whisper 高 CER；数字形式输出，Whisper 空白/单字符/标点
