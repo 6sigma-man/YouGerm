@@ -14,7 +14,7 @@ env:
   VOICE_ASSET: voice_pack_v1.2.3.tar.gz
   RELEASE_TAG: v1.2.3-installers
   EXPECTED_SID5: "11653"
-  EXPECTED_OVERRIDES: "163"
+  EXPECTED_OVERRIDES: "446"
 
 jobs:
   windows:
