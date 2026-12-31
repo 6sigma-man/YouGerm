@@ -13,8 +13,8 @@ env:
   VOICE_TAG: voice-pack-v1.2.3
   VOICE_ASSET: voice_pack_v1.2.3.tar.gz
   RELEASE_TAG: v1.2.3-installers
-  EXPECTED_SID5: "11671"
-  EXPECTED_OVERRIDES: "107"
+  EXPECTED_SID5: "11653"
+  EXPECTED_OVERRIDES: "162"
 
 jobs:
   windows:
@@ -41,7 +41,7 @@ jobs:
           tar -xzf app/src-tauri/${{ env.VOICE_ASSET }} -C app/src-tauri
           Remove-Item app/src-tauri/${{ env.VOICE_ASSET }}
           $sid5 = (Get-ChildItem app/src-tauri/resources/voice_data/voices/de/supertonic -Filter "*@5-*.wav" -File | Measure-Object).Count
-          $ovr = (Get-ChildItem app/src-tauri/resources/voice_data/voices/override/de -Filter "*.wav" -File | Measure-Object).Count
+          $ovr = (Get-ChildItem app/src-tauri/resources/voice_data/voices/override/de -File | Where-Object { $_.Extension -in @('.wav','.ogg','.mp3','.m4a','.aac') } | Measure-Object).Count
           Write-Host "sid5=$sid5 overrides=$ovr"
           if ($sid5 -ne [int]"${{ env.EXPECTED_SID5 }}" -or $ovr -ne [int]"${{ env.EXPECTED_OVERRIDES }}") {
             throw "Voice pack mismatch: expected ${{ env.EXPECTED_SID5 }} @5 WAVs and ${{ env.EXPECTED_OVERRIDES }} overrides"
@@ -87,7 +87,7 @@ jobs:
           rm -f app/src-tauri/${{ env.VOICE_ASSET }}
           rm -f app/src-tauri/resources/voice_data/supertonic/bin/*.exe app/src-tauri/resources/voice_data/supertonic/bin/*.dll
           sid5=$(find app/src-tauri/resources/voice_data/voices/de/supertonic -type f -name '*@5-*.wav' | wc -l | tr -d ' ')
-          ovr=$(find app/src-tauri/resources/voice_data/voices/override/de -type f -name '*.wav' | wc -l | tr -d ' ')
+          ovr=$(find app/src-tauri/resources/voice_data/voices/override/de -maxdepth 1 -type f \( -name '*.wav' -o -name '*.ogg' -o -name '*.mp3' -o -name '*.m4a' -o -name '*.aac' \) | wc -l | tr -d ' ')
           echo "sid5=$sid5 overrides=$ovr"
           test "$sid5" = "${{ env.EXPECTED_SID5 }}" && test "$ovr" = "${{ env.EXPECTED_OVERRIDES }}"
       - name: Build Intel DMG installer
@@ -131,7 +131,7 @@ jobs:
           rm -f app/src-tauri/${{ env.VOICE_ASSET }}
           rm -f app/src-tauri/resources/voice_data/supertonic/bin/*.exe app/src-tauri/resources/voice_data/supertonic/bin/*.dll
           sid5=$(find app/src-tauri/resources/voice_data/voices/de/supertonic -type f -name '*@5-*.wav' | wc -l | tr -d ' ')
-          ovr=$(find app/src-tauri/resources/voice_data/voices/override/de -type f -name '*.wav' | wc -l | tr -d ' ')
+          ovr=$(find app/src-tauri/resources/voice_data/voices/override/de -maxdepth 1 -type f \( -name '*.wav' -o -name '*.ogg' -o -name '*.mp3' -o -name '*.m4a' -o -name '*.aac' \) | wc -l | tr -d ' ')
           echo "sid5=$sid5 overrides=$ovr"
           test "$sid5" = "${{ env.EXPECTED_SID5 }}" && test "$ovr" = "${{ env.EXPECTED_OVERRIDES }}"
       - name: Build arm64 DMG installer

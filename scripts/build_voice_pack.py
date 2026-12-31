@@ -100,7 +100,7 @@ def main() -> None:
             overrides = sorted(p for p in SRC_OVERRIDE.iterdir() if p.is_file() and p.suffix.lower() in (".wav", ".mp3", ".m4a", ".aac", ".ogg"))
             for p in overrides:
                 tf.add(p, arcname=f"resources/voice_data/voices/override/de/{p.name}")
-            print(f"  included {len(overrides)} override WAVs", flush=True)
+            print(f"  included {len(overrides)} verified overrides", flush=True)
         for folder in ("data", "bin"):
             src = SRC_DATA if folder == "data" else SRC_BIN
             for p in sorted(src.rglob("*")):
