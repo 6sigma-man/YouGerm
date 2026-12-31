@@ -248,6 +248,13 @@ const changelog: ChangeEntry[] = [
   {
     date: "2026-12-28",
     kind: "opt",
+    zh: "分类体系升级至 v9：为 c1-word 16 组共 2,117 个新词（名词 766、动词 764、形容词 494、特殊词 93）完成场景归类并写入精确规则；新增 8 个 C1 专属子场景（诉讼审判与犯罪惩治、军事编制与武器装备、宗教仪式与人生礼仪、疾病诊疗与药物预防、数学与基础科学学科、拍卖交易与珠宝珍品、船舶海事与航运、岩石矿物与荒野地貌），子场景总数增至 134；同时从既有词释义挖掘 2,235 条高精度语义关键词，既有词归类保持不变。",
+    en: "Upgraded the scene taxonomy to v9: assigned scenes and exact-word rules for all 2,117 new words in the 16 c1-word modules (766 nouns, 764 verbs, 494 adjectives, 93 special words). Added 8 C1-specific sub-scenes (Litigation & Criminal Punishment, Military Forces & Weaponry, Religious Rites & Life Ceremonies, Clinical Diseases & Prevention, Mathematics & Fundamental Sciences, Auctions & Valuables, Ships & Maritime, Rocks & Wilderness), bringing the total to 134, plus 2,235 mined high-precision semantic keywords; existing word classifications remain unchanged.",
+    de: "Szenen-Taxonomie auf v9 aktualisiert: Für alle 2.117 neuen Wörter der 16 c1-word-Module (766 Substantive, 764 Verben, 494 Adjektive, 93 Sonderwörter) wurden Szenen und Präzisionsregeln hinterlegt. Acht neue C1-Teilszenen ergänzt (Gerichtsverfahren & Strafverfolgung, Militär & Waffen, Religiöse Riten & Lebenszeremonien, Krankheitsdiagnose & Vorbeugung, Mathematik & Grundlagenwissenschaften, Auktionen & Wertgegenstände, Schiffe & Seefahrt, Gesteine & Wildnis) — insgesamt nun 134 — sowie 2.235 aus bestehenden Bedeutungen abgeleitete Präzisions-Schlüsselwörter; bestehende Zuordnungen bleiben unverändert.",
+  },
+  {
+    date: "2026-12-28",
+    kind: "opt",
     zh: "调整数据导入逻辑：JSON 批量导入单词时默认不再立即做语义场景匹配，只写入词表、不写场景关系，也不会因场景未命中而整批回滚；导入命令保留可选 autoMatch 参数（默认关），显式开启时仍按旧口径校验并一次性报告全部未匹配词。后续可在单词管理中手动指定场景或按需重新匹配。",
     en: "Changed JSON import behavior: batch word imports no longer run semantic scene matching by default — words are written to the vocabulary tables without scene relations and are never rolled back for unmatched scenes. The import command keeps an optional autoMatch flag (off by default); when explicitly enabled, the previous all-or-nothing validation and full unmatched-word report still apply. Scenes can be assigned later in Word Management or matched on demand.",
     de: "Importverhalten angepasst: Beim JSON-Stapelimport wird standardmäßig keine sofortige semantische Szenenzuordnung mehr ausgeführt — Wörter werden ohne Szenenbeziehungen in die Worttabellen geschrieben und nicht wegen fehlender Szenen zurückgerollt. Der Importbefehl behält den optionalen Parameter autoMatch (standardmäßig aus); bei expliziter Aktivierung gelten weiterhin die bisherige Alles-oder-Nichts-Prüfung und der vollständige Bericht nicht zugeordneter Wörter. Szenen lassen sich später in der Wortverwaltung manuell zuweisen oder bei Bedarf neu abgleichen.",
