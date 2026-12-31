@@ -39,6 +39,9 @@ pub fn run() {
             commands::fetch_test_words,
             commands::fetch_learning_words,
             commands::get_learning_counts,
+            // 单词审查（阶段51）：四块计数 + 未审查/已审查取词
+            commands::get_audit_counts,
+            commands::fetch_audit_words,
             commands::list_modules,
             commands::export_words,
             commands::compare_words,
@@ -53,6 +56,7 @@ pub fn run() {
             commands::get_memory_leaderboard,
             commands::get_word_map,
             commands::get_word_table_counts,
+            commands::get_module_type_counts,
             commands::search_word_map,
             commands::get_growth_profile,
             commands::get_seen_growth_stage,

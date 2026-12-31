@@ -32,7 +32,7 @@ function stateClass(i: number) {
       <button
         v-for="(opt, i) in options"
         :key="i"
-        class="yg-press relative rounded-xl p-3 bg-white border-2 border-slate-200 shadow transition min-h-16 flex items-center justify-center"
+        class="yg-press relative h-20 overflow-hidden rounded-xl px-2 py-2 bg-white border-2 border-slate-200 shadow transition flex items-center justify-center"
         :class="stateClass(i)"
         :disabled="revealed"
         :aria-pressed="selected === i"

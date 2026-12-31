@@ -12,7 +12,7 @@ import { useUserStore } from "../stores/userStore";
 import { FEATURE_LIST } from "../stores/featureStore";
 import { errText } from "../utils/errors";
 import { moduleShort, compareModules, wordLevel, CEFR_LEVELS, type WordLevel } from "../utils/moduleLabel";
-import type { WordMapItemDto, WordTableCountsDto, WordMapTableHitsDto } from "../types";
+import type { WordMapItemDto, WordTableCountsDto, WordMapTableHitsDto, ModuleTypeCountDto } from "../types";
 
 const { t } = useI18n();
 const router = useRouter();
@@ -27,6 +27,7 @@ const selected = ref<WordMapItemDto | null>(null);
 
 // 饼图总览与真实库搜索状态
 const dbCounts = ref<WordTableCountsDto | null>(null);
+const modCounts = ref<ModuleTypeCountDto[]>([]);
 const hitTables = ref<Record<string, number[]>>({}); // 物理表名 → 命中 id 集
 const searchActive = ref(false); // 有生效搜索（区分“未搜”与“搜了但零命中”）
 const busy = ref(false);
@@ -114,8 +115,39 @@ function clearSearch() {
 }
 
 async function loadCounts() {
-  dbCounts.value = await invoke<WordTableCountsDto>("get_word_table_counts");
+  try {
+    dbCounts.value = await invoke<WordTableCountsDto>("get_word_table_counts");
+  } catch {
+    dbCounts.value = null; // 总览失败给出空态而非未处理 rejection（审计修复·前端）
+  }
+  try {
+    modCounts.value = await invoke<ModuleTypeCountDto[]>("get_module_type_counts");
+  } catch {
+    modCounts.value = []; // 等级矩阵为增强信息,失败不阻塞总览
+  }
 }
+
+/** 等级×四类词矩阵：A1→C1 + 未标注（仅在有词时出现）；口径与饼图四段一致（words 含阴阳/名词同源）。 */
+interface LevelRow {
+  level: string;
+  total: number;
+  words: number;
+  verbs: number;
+  adjectives: number;
+  special: number;
+}
+const levelMatrix = computed<LevelRow[]>(() => {
+  const rows: LevelRow[] = CEFR_LEVELS.map((lv) => ({ level: lv, total: 0, words: 0, verbs: 0, adjectives: 0, special: 0 }));
+  const byLv: Record<string, LevelRow> = Object.fromEntries(rows.map((r) => [r.level, r]));
+  const none: LevelRow = { level: "", total: 0, words: 0, verbs: 0, adjectives: 0, special: 0 };
+  for (const m of modCounts.value) {
+    const row = byLv[wordLevel(m.module) || ""] ?? none;
+    const field = m.table === "special_words" ? "special" : (m.table as "words" | "verbs" | "adjectives");
+    if (field in row) row[field] += m.count;
+    row.total += m.count;
+  }
+  return none.total > 0 ? [...rows, none] : rows;
+});
 
 const activeMeta = computed(() => FEATURE_LIST.find((f) => f.feature === activeFeature.value)!);
 
@@ -262,6 +294,37 @@ function back() {
             </div>
             <p class="col-span-2 text-xs text-slate-400">{{ t("map.genderNote") }}</p>
           </div>
+        </div>
+
+        <!-- 等级×四类词矩阵：A1-C1 各级词数与名词/动词/形容词/其他分布 -->
+        <div v-if="modCounts.length" class="mt-4 pt-4 border-t border-slate-100">
+          <h3 class="text-sm font-semibold text-slate-600 mb-2">📊 {{ t("map.levelMatrix") }}</h3>
+          <table class="w-full text-sm tabular-nums">
+            <thead>
+              <tr class="text-xs text-slate-400">
+                <th class="text-left font-semibold py-1 pr-2">{{ t("map.colLevel") }}</th>
+                <th class="text-right font-semibold px-2">{{ t("map.colTotal") }}</th>
+                <th v-for="s in PIE_SEGMENTS" :key="s.table" class="text-right font-semibold px-2 whitespace-nowrap">
+                  <i class="w-2 h-2 rounded-full inline-block mr-1" :style="{ background: s.color }"></i>{{ t(s.key) }}
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr v-for="row in levelMatrix" :key="row.level || '_none'" class="border-t border-slate-100">
+                <td class="py-1.5 pr-2">
+                  <span
+                    class="px-2 py-0.5 rounded-full text-xs font-extrabold tracking-wide"
+                    :class="LEVEL_CLS[row.level] || 'bg-slate-600 text-white'"
+                  >{{ row.level || t("map.noModule") }}</span>
+                </td>
+                <td class="text-right font-bold text-slate-800 px-2">{{ row.total }}</td>
+                <td class="text-right text-slate-600 px-2">{{ row.words }}</td>
+                <td class="text-right text-slate-600 px-2">{{ row.verbs }}</td>
+                <td class="text-right text-slate-600 px-2">{{ row.adjectives }}</td>
+                <td class="text-right text-slate-600 px-2">{{ row.special }}</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 

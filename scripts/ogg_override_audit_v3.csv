@@ -1,0 +1,349 @@
+﻿key,word,ipa,base_per,wav_per,ogg_per,kroko_cer,whisper_cer,has_wav,ogg_pass,recommend,notes
+adjective_1000008,jung,[jʊŋ],1.000,0.000,0.667,1.000,0.000,1,0,wav,"ogg_per>0.35; 冲突:wav更优,保留已验证wav"
+adjective_1000021,zwanzigste,[ˈt͡svant͡sɪçstə],0.100,,0.000,0.000,1.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1000097,dunkelblau,[ˈdʊŋkl̩ˌblaʊ̯],0.750,0.125,0.250,0.000,0.091,1,1,wav,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错; 冲突:wav更优,保留已验证wav"
+adjective_1000106,violett,[vi̯oˈlɛt],0.500,,0.167,1.000,0.143,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1000357,köstlich,[ˈkœstlɪç],0.143,,0.143,0.000,0.375,0,0,none,相对基线改善<0.10
+adjective_1000406,dauerhaft,[ˈdaʊɐˌhaft],0.286,,0.143,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1000442,intensiv,[ɪntɛnˈziːf],0.125,,0.125,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1000447,bissfest,[ˈbɪsˌfɛst],0.000,,0.000,0.111,0.125,0,0,none,相对基线改善<0.10
+adjective_1000459,ehemalig,[ˈeːəˌmaːlɪç],0.571,,0.286,0.250,0.375,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1000462,vorbereitet,[ˈfoːɐ̯bəˌʁaɪ̯tət],0.100,,0.200,0.273,0.091,0,0,none,相对基线改善<0.10
+adjective_1000610,unverständlich,[ʊnfɛɐ̯ˈʃtɛntlɪç],0.077,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1000634,anregend,[ˈanˌʁeːɡn̩t],0.286,,0.429,0.125,0.125,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+adjective_1000636,belanglos,[bəˈlaŋˌloːs],0.000,,0.429,0.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+adjective_1000652,gerecht,[ɡəˈʁɛçt],0.167,,0.167,1.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1000678,ungefragt,[ˈʊnɡəfʁaːkt],0.111,,0.222,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1000687,abgelenkt,[ˈapɡəˌlɛŋkt],0.000,,0.500,0.444,0.444,0,0,none,双ASR CER均>0.25
+adjective_1000707,gegenseitig,[ˈɡeːɡn̩ˌzaɪ̯tɪç],0.222,,0.111,0.182,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1000712,handwerklich,[ˈhantˌvɛʁklɪç],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1000723,postalisch,[pɔˈstaːlɪʃ],0.125,,0.125,0.000,0.182,0,0,none,相对基线改善<0.10
+adjective_1000769,kinderreich,[ˈkɪndɐˌʁaɪ̯ç],0.375,,0.250,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1000789,ungebrochen,[ˈʊn.ɡəˌbʁɔx.n̩],0.111,,0.222,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1000829,maßgeblich,[ˈmaːsˌɡɛplɪç],0.222,,0.444,0.000,0.273,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+adjective_1000841,theoretisch,[teoˈʁeːtɪʃ],0.375,,0.250,0.000,0.273,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1000859,zukünftig,[tsuˈkʏnf.tɪç],0.333,,0.111,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1000904,angelehnt,[ˈaŋ.ɡəˌleːnt],0.143,,0.714,0.444,0.444,0,0,none,双ASR CER均>0.25
+adjective_1000908,bedeutend,[bəˈdɔʏ̯.tn̩t],0.375,,0.375,0.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+adjective_1000913,erstarrt,[ɛɐ̯ˈʃtaʁt],0.000,,0.286,1.000,0.250,0,0,none,相对基线改善<0.10
+adjective_1000957,ansteckend,[ˈan.ʃtɛ.kənt],0.111,,0.000,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1000987,ausgereift,[ˈaʊ̯s.ɡə.ʁaɪ̯ft],0.250,,0.125,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1000993,depressiv,[de.pʁɛ.ˈsiːv],0.375,,0.375,0.000,0.100,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+adjective_1001020,unschuldig,[ˈʊn.ʃʊl.dɪç],0.000,,0.000,0.000,0.167,0,0,none,相对基线改善<0.10
+adjective_1001029,anwesend,[ˈanˌveː.zənt],0.000,,0.000,0.000,0.125,0,0,none,相对基线改善<0.10
+adjective_1001038,einleuchtend,[ˈaɪ̯nˌlɔʏ̯ç.tənt],0.200,,0.200,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1001096,chic,[ʃiːk],0.667,,0.333,1.000,0.333,0,0,none,双ASR CER均>0.25
+adjective_1001104,erschöpft,[ɛʁˈʃœpft],0.167,,0.333,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1001109,gewöhnlich,[ɡəˈvøːnlɪç],0.125,,0.125,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1001118,merkwürdig,[mɛʁkˈvʏʁdɪç],0.000,,0.100,0.000,0.700,0,0,none,相对基线改善<0.10
+adjective_1001139,amourös,[amuˈʁøːs],0.500,0.333,0.667,0.143,0.571,1,0,wav,"ogg_per>0.35; 相对基线改善<0.10; 冲突:wav更优,保留已验证wav"
+adjective_1001142,eintönig,[ˈaɪ̯nˌtøːnɪç],0.143,,0.143,0.000,0.111,0,0,none,相对基线改善<0.10
+adjective_1001199,wandbezogen,[ˈvantbəˌtsoːɡn̩],0.100,,0.200,0.000,0.091,0,0,none,相对基线改善<0.10
+adjective_1001214,anhaltend,[ˈanˌhaltn̩t],0.125,,0.125,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1001224,kostspielig,[ˈkɔstˌʃpiːlɪç],0.000,,0.111,0.000,0.385,0,0,none,相对基线改善<0.10
+adjective_1001281,geräuschlos,[ɡəˈʁɔʏ̯ʃloːs],0.222,,0.444,0.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+adjective_1001304,erhältlich,[ɛʁˈhɛltlɪç],0.000,,0.111,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1001334,abartig,[ˈaːpˌaːʁtɪç],0.571,,0.429,0.000,0.000,0,0,none,ogg_per>0.35
+adjective_1001358,barmherzig,[ˈbaʁmˌhɛʁ.t͡sɪç],0.100,,0.100,0.000,0.100,0,0,none,相对基线改善<0.10
+adjective_1001387,bösartig,[ˈbøːsˌaːʁtɪç],0.625,,0.250,0.000,0.125,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1001400,ehrenhaft,[ˈeːʁənˌhaft],0.125,,0.125,0.000,0.200,0,0,none,相对基线改善<0.10
+adjective_1001402,ehrenwert,[ˈeːʁənˌveːɐ̯t],0.250,,0.250,0.000,0.200,0,0,none,相对基线改善<0.10
+adjective_1001406,einfältig,[ˈaɪ̯nˌfɛltɪç],0.125,,0.000,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1001418,erfolglos,[ɛɐ̯ˈfɔlɡloːs],0.000,,0.111,0.000,0.333,0,0,none,相对基线改善<0.10
+adjective_1001419,erpicht,[ɛɐ̯ˈpɪçt],0.000,,0.000,1.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1001439,gebunden,[ɡəˈbʊndən],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1001443,gegenwärtig,[ɡəˈɡɛnˌvɛʁtɪç],0.182,,0.182,0.000,0.091,0,0,none,相对基线改善<0.10
+adjective_1001453,geschmacklos,[ɡəˈʃmakˌloːs],0.000,,0.000,0.000,0.167,0,0,none,相对基线改善<0.10
+adjective_1001462,glamourös,[ɡlamuˈʁøːs],0.375,,0.375,0.000,0.222,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+adjective_1001468,gnadenlos,[ˈɡnaːdn̩ˌloːs],0.125,,0.500,0.000,0.100,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+adjective_1001493,homosexuell,[ˌhɔmɔsɛksuˈɛːl],0.636,,0.455,0.273,0.091,0,0,none,ogg_per>0.35
+adjective_1001498,inbegriffen,[ˈɪnbəˌɡʁɪfən],0.000,,0.100,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1001545,makellos,[ˈmaːkəlˌloːs],0.429,,0.286,0.000,0.375,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1001566,naiv,[naˈiːv],1.000,0.000,0.500,0.000,0.250,1,0,wav,"ogg_per>0.35; 冲突:wav更优,保留已验证wav"
+adjective_1001608,scheu,[ʃɔʏ̯],0.667,,0.667,0.000,0.600,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+adjective_1001647,strategisch,[ʃtʁaˈteːɡɪʃ],0.000,,0.111,0.364,0.000,0,0,none,相对基线改善<0.10
+adjective_1001650,tadellos,[ˈtaːdəˌloːs],0.833,0.000,0.167,0.000,0.222,1,1,wav,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错; 冲突:wav更优,保留已验证wav"
+adjective_1001703,unermüdlich,[ʊnɛɐ̯ˈmyːtlɪç],0.100,,0.200,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1001715,ungestraft,[ʊnɡəˈʃtʁaːft],0.100,,0.200,0.000,0.167,0,0,none,相对基线改善<0.10
+adjective_1001733,untätig,[ʊnˈtɛːtɪç],0.143,,0.143,0.000,0.222,0,0,none,相对基线改善<0.10
+adjective_1001737,untoter,[ˈʊnˌtoːtɐ],0.500,0.333,0.167,0.286,0.571,1,0,wav,"双ASR CER均>0.25; 冲突:ogg双ASR失败,保留已验证wav"
+adjective_1001738,untreu,[ʊnˈtʁɔʏ̯],0.167,,0.667,0.000,0.375,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+adjective_1001740,unüblich,[ˈʊnʔyːplɪç],0.250,,0.250,0.000,0.000,0,0,none,相对基线改善<0.10
+adjective_1001802,widerwillig,[ˈviːdɐˌvɪlɪç],0.222,,0.111,0.000,0.333,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+adjective_1001814,zauberhaft,[ˈtsaʊ̯bɐˌhaft],0.250,,0.125,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+noun_1000008,Chor,[koːɐ̯],1.000,0.333,1.667,0.500,0.875,1,0,wav,"双ASR CER均>0.25; 冲突:ogg双ASR失败,保留已验证wav"
+noun_1000041,Verwaltung,[fɛɐ̯ˈvaltʊŋ],0.000,,0.222,0.636,0.286,0,0,none,双ASR CER均>0.25
+noun_1000065,Etage,[eˈtaːʒə],0.400,0.000,0.600,0.444,0.444,1,0,wav,"双ASR CER均>0.25; 冲突:ogg双ASR失败,保留已验证wav"
+noun_1000081,Pflanze,[ˈp͡flant͡sə],0.167,,0.333,0.364,0.364,0,0,none,双ASR CER均>0.25
+noun_1000112,Chef,[ʃɛf],0.333,,0.667,1.000,0.500,0,0,none,双ASR CER均>0.25
+noun_1000141,Aerobic,[ɛːˈʁoːbɪk],0.667,,0.833,0.364,0.364,0,0,none,双ASR CER均>0.25
+noun_1000281,Techno,[ˈtɛkno],0.400,,0.600,0.400,0.400,0,0,none,双ASR CER均>0.25
+noun_1000287,Zoo,[t͡soː],0.500,0.000,2.000,0.571,1.000,1,0,wav,"双ASR CER均>0.25; 冲突:ogg双ASR失败,保留已验证wav"
+noun_1000290,Hochwasser,[ˈhoːxˌvasɐ],0.286,,0.571,0.500,0.286,0,0,none,双ASR CER均>0.25
+noun_1000316,Allgäu,[ˈalɡɔʏ̯],0.600,,0.400,1.000,1.000,0,0,none,双ASR CER均>0.25
+noun_1000324,Pension,[pɑ̃ˈzi̯oːn],0.667,,0.833,0.364,0.600,0,0,none,双ASR CER均>0.25
+noun_1000368,Reichsmark,[ˈʁaɪ̯çsmaʁk],0.375,,0.500,0.385,0.286,0,0,none,双ASR CER均>0.25
+noun_1000401,Kitesurfen,[ˈkaɪ̯tsœːɐ̯fn̩],1.000,,0.429,0.000,0.500,0,0,none,ogg_per>0.35
+noun_1000402,Skateboarden,[ˈskeːtbɔʁdən],0.400,,0.200,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+noun_1000510,Apfelkuchen,[ˈapfəlkuːxən],0.250,,0.625,0.267,0.267,0,0,none,双ASR CER均>0.25
+noun_1000519,Ketchup,[ˈkɛtʃap],0.200,,0.000,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+noun_1000530,Sauerkraut,[ˈzaʊ̯ɐ̯kʁaʊ̯t],0.571,,0.714,0.500,0.286,0,0,none,双ASR CER均>0.25
+noun_1000547,Pferd,[p͡feːɐ̯t],0.500,,1.000,0.444,0.444,0,0,none,双ASR CER均>0.25
+noun_1000575,Jacke,[ˈjakə],0.667,,1.000,1.000,0.750,0,0,none,双ASR CER均>0.25
+noun_1000595,Wetterwort,[ˈvɛtɐvɔʁt],0.125,,0.625,0.000,0.200,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1000614,Erkältung,[ɛɐ̯ˈkɛltʊŋ],0.000,,0.250,0.308,0.308,0,0,none,双ASR CER均>0.25
+noun_1000703,Zucchini,[t͡sʊˈkiːni],0.500,,0.500,0.333,0.625,0,0,none,双ASR CER均>0.25
+noun_1000732,Pflegeheim,[ˈp͡fleːɡəˌhaɪ̯m],0.125,,0.375,0.385,0.286,0,0,none,双ASR CER均>0.25
+noun_1000742,Vogel,[ˈfoːɡl̩],0.500,,1.000,0.444,0.875,0,0,none,双ASR CER均>0.25
+noun_1000779,Zitroneneis,[t͡siˈtʁoːnənˌʔaɪ̯s],0.273,,0.273,0.000,0.286,0,0,none,相对基线改善<0.10
+noun_1000829,Sydney,[ˈsɪdni],0.600,,0.000,1.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+noun_1000838,Verb,[vɛʁp],0.500,,0.750,1.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1000854,Sprachenexpertin,[ˈʃpʁaːxn̩ʔɛksˌpɛʁtɪn],0.375,,0.250,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+noun_1000870,Buckinghamshire,[ˈbʌkɪŋəmʃə],0.556,,0.667,0.235,0.200,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1000885,Tatsache,[ˈtaːtzaxə],0.143,,0.429,0.333,0.333,0,0,none,双ASR CER均>0.25
+noun_1000934,Pfote,[ˈp͡foːtə],0.250,,0.500,0.444,0.636,0,0,none,双ASR CER均>0.25
+noun_1000989,Cousin,[kuˈzɛ̃ː],0.750,,0.750,0.400,0.700,0,0,none,双ASR CER均>0.25
+noun_1001059,Denglish,[ˈdɛŋlɪʃ],0.167,,0.500,0.385,0.333,0,0,none,双ASR CER均>0.25
+noun_1001122,Radrennen,[ˈʁaːtˌʁɛnən],0.875,,0.750,0.308,0.357,0,0,none,双ASR CER均>0.25
+noun_1001192,Accessoire,[aksɛˈso̯aːɐ],0.500,,0.875,0.385,0.615,0,0,none,双ASR CER均>0.25
+noun_1001205,Absender,[ˈapzɛndɐ],0.286,,0.571,0.333,0.455,0,0,none,双ASR CER均>0.25
+noun_1001230,Lieblingscafé,[ˈliːplɪŋskaˌfeː],0.182,,0.364,0.214,0.500,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1001237,Dating,[ˈdeɪtɪŋ],0.200,,0.000,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+noun_1001282,Kartoffelkroketten,[kaʁˈtɔfl̩kʁoˌkɛtn̩],0.214,,0.286,0.167,0.111,0,0,none,相对基线改善<0.10
+noun_1001322,Skispringen,[ˈʃiːˌʃpʁɪŋən],0.333,,0.333,0.267,0.533,0,0,none,双ASR CER均>0.25
+noun_1001402,Nationaltheater,[natsi̯oˈnaːlteˌaːtɐ],0.385,,0.538,0.733,0.211,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1001415,Szene,[ˈstseːnə],0.400,,0.600,0.444,0.375,0,0,none,双ASR CER均>0.25
+noun_1001550,Facharbeiter,[ˈfaxˌaʁbaɪtɐ],0.556,,0.444,0.429,0.250,0,0,none,ogg_per>0.35
+noun_1001560,Herrchen,[ˈhɛɐ̯çən],0.167,,0.667,0.333,0.455,0,0,none,双ASR CER均>0.25
+noun_1001587,Frauchen,[ˈfʁaʊ̯çən],0.333,,0.667,0.600,0.333,0,0,none,双ASR CER均>0.25
+noun_1001710,Eierklopfen,[ˈaɪ̯ɐˌklɔp͡fn̩],0.429,,0.429,0.000,0.364,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1001758,Regie,[ʁeˈʒiː],0.750,,1.000,1.000,0.444,0,0,none,双ASR CER均>0.25
+noun_1001834,Inception,[ɪnˈsɛpʃən],0.375,,0.375,0.111,0.222,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1001846,Action,[ˈɛkʃn̩],0.750,,0.250,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+noun_1001888,Pflaumenmus,[ˈp͡flaʊ̯mənˌmuːs],0.333,,0.444,0.583,0.357,0,0,none,双ASR CER均>0.25
+noun_1001892,Pflaume,[ˈp͡flaʊ̯mə],0.200,,0.400,0.364,0.364,0,0,none,双ASR CER均>0.25
+noun_1001992,Skifahren,[ˈʃiːfaːʁən],0.714,,0.857,0.308,0.308,0,0,none,双ASR CER均>0.25
+noun_1001997,Skischule,[ˈʃiːʃuːlə],0.333,,0.833,0.000,0.571,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1002174,Chiffre,[ˈʃɪfʁə],0.400,,0.600,0.364,0.545,0,0,none,双ASR CER均>0.25
+noun_1002474,Filmregisseur,[ˈfɪlmʁeʒɪˌsøːɐ̯],0.545,0.182,0.909,0.400,0.778,1,0,wav,"双ASR CER均>0.25; 冲突:ogg双ASR失败,保留已验证wav"
+noun_1002480,Kombination,[kɔmbinaˈtsi̯oːn],0.364,,0.455,0.267,0.267,0,0,none,双ASR CER均>0.25
+noun_1002482,Bachelorstudium,[ˈbætʃəlɐˌʃtuːdi̯ʊm],0.727,,0.818,0.733,0.211,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1002485,Bachelorabschluss,[ˈbætʃəlɐˌapʃlʊs],0.636,,0.545,0.176,0.056,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1002561,Jackett,[ʒaˈkɛt],0.400,0.200,0.000,0.000,0.571,1,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错; 冲突:ogg优于wav≥0.05且过ASR门禁"
+noun_1002643,Skigebiet,[ˈʃiːɡəˌbiːt],0.286,,0.429,0.417,0.538,0,0,none,双ASR CER均>0.25
+noun_1002685,Erdbeben,[ˈeːɐ̯tˌbeːbn̩],0.286,,0.571,0.333,0.333,0,0,none,双ASR CER均>0.25
+noun_1002759,Ferienangebot,[ˈfeːʁiənˌʔanɡəboːt],0.231,,0.385,0.231,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1002825,Reihenfolge,[ˈʁaɪ̯ənˌfɔlɡə],0.375,,0.375,0.267,0.267,0,0,none,双ASR CER均>0.25
+noun_1002889,Schlagsahne,[ˈʃlaːkˌzaːnə],0.375,,0.500,0.267,0.312,0,0,none,双ASR CER均>0.25
+noun_1002910,Verfassung,[fɛɐ̯ˈfasʊŋ],0.000,,0.250,0.286,0.286,0,0,none,双ASR CER均>0.25
+noun_1002950,Rauchverbot,[ˈʁaʊ̯xˌfɛɐ̯ˌboːt],0.111,,0.444,0.462,0.389,0,0,none,双ASR CER均>0.25
+noun_1002990,Milieu,[miˈljøː],0.200,,1.000,0.400,0.800,0,0,none,双ASR CER均>0.25
+noun_1003003,Hommage,[ɔˈmaːʒə],1.000,,0.800,0.364,0.700,0,0,none,双ASR CER均>0.25
+noun_1003188,Startchance,[ˈʃtaʁtˌʃaːn.sə],0.444,,0.667,0.357,0.917,0,0,none,双ASR CER均>0.25
+noun_1003227,Billiglohnland,[ˈbɪlɪçˌloːnˌlant],0.167,,0.250,0.571,0.222,0,0,none,相对基线改善<0.10
+noun_1003389,Fundgrube,[ˈfʊntˌɡʁuːbə],0.222,,0.222,0.308,0.385,0,0,none,双ASR CER均>0.25
+noun_1003405,Karrierechance,[kaˈʁi̯ɛʁəˌʃansə],0.583,,0.417,0.071,0.067,0,0,none,ogg_per>0.35
+noun_1003437,Ressource,[ʁɛˈsɔʁsə],0.571,,0.857,0.308,0.308,0,0,none,双ASR CER均>0.25
+noun_1003455,Szenerie,[stseːnəˈʁiː],0.286,,0.857,0.600,0.400,0,0,none,双ASR CER均>0.25
+noun_1003496,Charme,[ˈʃaʁm],1.000,,1.000,0.400,0.700,0,0,none,双ASR CER均>0.25
+noun_1003768,Brunnen,[ˈbʁʊnən̩],0.000,,0.333,1.000,0.000,0,0,none,相对基线改善<0.10
+noun_1003794,Fuchs,[fʊks],0.500,,1.000,1.000,0.444,0,0,none,双ASR CER均>0.25
+noun_1003864,Pflanzensammlung,[ˈpflan.tsn̩ˌza.mlʊŋ],0.167,,0.167,0.188,0.188,0,0,none,相对基线改善<0.10
+noun_1003871,Realismus,[ʁe.aˈlɪs.mʊs],0.333,,0.556,0.545,0.625,0,0,none,双ASR CER均>0.25
+noun_1004058,Teenager,[ˈtiː.nˌeɪ̯.dʒɐ],0.500,0.333,0.667,0.600,0.333,1,0,wav,"双ASR CER均>0.25; 冲突:ogg双ASR失败,保留已验证wav"
+noun_1004081,Abbau,[ˈapˌbaʊ̯],0.500,,0.500,0.444,0.444,0,0,none,双ASR CER均>0.25
+noun_1004097,Date,[ˈdeːt],0.667,,1.333,0.500,0.500,0,0,none,双ASR CER均>0.25
+noun_1004165,Schale,[ˈʃaː.lə],0.000,,0.500,0.400,0.400,0,0,none,双ASR CER均>0.25
+noun_1004225,Brutgebiet,[ˈbʁuːtɡəˌbiːt],0.222,,0.222,0.000,0.400,0,0,none,相对基线改善<0.10
+noun_1004340,Hauptrolle,[ˈhaʊ̯ptˌʁɔlə],0.250,,0.375,0.286,0.286,0,0,none,双ASR CER均>0.25
+noun_1004382,Bike,[baɪ̯k],0.333,,1.333,0.500,0.500,0,0,none,双ASR CER均>0.25
+noun_1004387,Song,[sɔŋ],0.667,,1.000,1.000,0.500,0,0,none,双ASR CER均>0.25
+noun_1004390,Antwortbogen,[ˈantˌvɔʁtˌboːɡn̩],0.091,,0.091,0.000,0.769,0,0,none,相对基线改善<0.10
+noun_1004431,Absicht,[ˈapˌzɪçt],0.000,,0.333,0.364,0.364,0,0,none,双ASR CER均>0.25
+noun_1004554,Gehsteig,[ˈɡeːˌʃtaɪ̯k],0.167,,0.500,0.333,0.727,0,0,none,双ASR CER均>0.25
+noun_1004817,Volleyball,[ˈvɔːləˌbɔl],0.571,,0.857,0.286,0.357,0,0,none,双ASR CER均>0.25
+noun_1004820,Vorschrift,[ˈfoːɐ̯ˌʃʁɪft],0.000,,0.375,0.286,0.400,0,0,none,双ASR CER均>0.25
+noun_1004918,Provokation,[pʁovokaˈtsi̯oːn],0.273,,0.455,0.267,0.267,0,0,none,双ASR CER均>0.25
+noun_1004919,Puzzle,[ˈpʊzl̩],0.500,,1.500,0.400,0.889,0,0,none,双ASR CER均>0.25
+noun_1005083,Säugling,[ˈzɔʏçlɪŋ],0.286,,0.857,0.333,0.500,0,0,none,双ASR CER均>0.25
+noun_1005095,Ausbuchtung,[ˈaʊ̯sˌbʊxʊŋ],0.286,,0.429,0.583,0.545,0,0,none,双ASR CER均>0.25
+noun_1005096,Abbild,[ˈapˌbɪlt],0.333,,0.500,0.400,0.800,0,0,none,双ASR CER均>0.25
+noun_1005193,Pfeiler,[ˈpfaɪ̯lɐ],0.500,,1.000,0.364,0.875,0,0,none,双ASR CER均>0.25
+noun_1005324,Fond,[fɔ̃ː],1.500,,1.500,0.556,0.750,0,0,none,双ASR CER均>0.25
+noun_1005351,Pfandring,[ˈpfantˌʁɪŋ],0.286,,0.571,1.000,0.444,0,0,none,双ASR CER均>0.25
+noun_1005355,Pfandflasche,[ˈpfantˌflaʃə],0.222,,0.111,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+noun_1005356,Pfanddose,[ˈpfantˌdoːzə],0.250,,0.125,0.000,0.222,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+noun_1005357,Pfandsammler,[ˈpfantˌsamplɐ],0.444,,0.556,0.000,0.250,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1005361,Pfandgeber,[ˈpfantˌɡeːbɐ],0.500,0.250,0.250,0.000,0.500,1,1,wav,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错; 冲突:ogg与wav差<0.05,优先保留已验证wav"
+noun_1005362,Pfandnehmer,[ˈpfantˌneːmɐ],0.250,,0.250,0.000,0.091,0,0,none,相对基线改善<0.10
+noun_1005376,Luftschicht,[ˈlʊftˌʃɪçt],0.000,,0.429,0.267,0.267,0,0,none,双ASR CER均>0.25
+noun_1005404,Widerwille,[ˈviːdɐˌvɪlə],0.250,,0.250,0.000,0.091,0,0,none,相对基线改善<0.10
+noun_1005749,Depot,[deˈpoː],0.500,,1.250,0.444,0.778,0,0,none,双ASR CER均>0.25
+noun_1005842,Fonds,[fõː],1.000,,1.333,0.444,0.800,0,0,none,双ASR CER均>0.25
+noun_1006015,Manuskript,[manuˈskʁɪpt],0.100,,0.400,0.385,0.375,0,0,none,双ASR CER均>0.25
+noun_1006283,Version,[vɛʁˈzi̯oːn],0.286,,0.571,0.364,0.222,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_1006344,Zuflucht,[ˈtsuːˌflʊxt],0.000,,0.286,0.333,0.333,0,0,none,双ASR CER均>0.25
+noun_1006353,Seoul,[sɔʊ̯l],0.750,,0.750,0.200,0.400,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_117,Rücksicht,[ˈʁʏkzɪçt],0.143,,0.429,0.308,0.308,0,0,none,双ASR CER均>0.25
+noun_190,Guangzhou,[ˈɡu̯aŋdʒoʊ̯],0.667,,0.833,1.000,0.556,0,0,none,双ASR CER均>0.25
+noun_238,Reichstag,[ˈʁaɪ̯çsˌtaːk],0.571,,0.571,0.417,0.308,0,0,none,双ASR CER均>0.25
+noun_244,Computer,[kɔmˈpuːtɐ],0.429,,0.857,0.333,0.333,0,0,none,双ASR CER均>0.25
+noun_285,Ensemble,[ɑ̃ˈsɑ̃ːbl̩],1.400,,1.200,0.333,0.333,0,0,none,双ASR CER均>0.25
+noun_297,Café,[kaˈfeː],0.250,,1.000,0.800,0.800,0,0,none,双ASR CER均>0.25
+noun_308,Apfelsaft,[ˈapfl̩zaft],0.143,,0.571,0.545,0.357,0,0,none,双ASR CER均>0.25
+noun_372,Kirschsaft,[ˈkɪʁʃzaft],0.125,,0.375,0.500,0.400,0,0,none,双ASR CER均>0.25
+noun_387,Dresden,[ˈdʁeːsdən],0.429,,0.286,1.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+noun_391,McDonalds,[mɛkˈdɔnalts],0.333,,0.333,0.000,0.615,0,0,none,相对基线改善<0.10
+noun_406,Goethe,[ˈɡøːtə],0.500,0.250,1.000,1.000,0.500,1,0,wav,"双ASR CER均>0.25; 冲突:ogg双ASR失败,保留已验证wav"
+noun_431,Prix,[ˈpʁiː],1.333,0.333,0.667,0.250,0.250,1,0,wav,"ogg_per>0.35; 冲突:wav更优,保留已验证wav"
+noun_432,Grand Prix,[ɡʁɑ̃ ˈpʁiː],1.333,,0.833,0.000,0.200,0,0,none,ogg_per>0.35
+noun_519,Serie,[ˈzeːʁi̯ə],0.750,0.250,0.750,0.444,0.286,1,0,wav,"双ASR CER均>0.25; 冲突:ogg双ASR失败,保留已验证wav"
+noun_525,Single,[ˈsɪŋl̩],0.500,,0.750,0.400,0.400,0,0,none,双ASR CER均>0.25
+noun_560,Seoul,[seˈuːl],0.500,,0.750,0.200,0.400,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_6,Bier,[biːɐ̯],1.000,0.333,1.667,0.500,0.500,1,0,wav,"双ASR CER均>0.25; 冲突:ogg双ASR失败,保留已验证wav"
+noun_618,Kaufhaus,[ˈkaʊfhaʊs],0.000,,0.500,0.333,0.500,0,0,none,双ASR CER均>0.25
+noun_653,Judo,[ˈdʒuːdo],0.750,0.250,1.000,0.500,0.625,1,0,wav,"双ASR CER均>0.25; 冲突:ogg双ASR失败,保留已验证wav"
+noun_686,Toilette,[toaˈlɛtə],0.286,,0.429,0.333,0.333,0,0,none,双ASR CER均>0.25
+noun_746,Montagmorgen,[ˈmoːntaːkˌmɔʁɡn̩],0.273,,0.545,0.538,0.250,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+noun_774,Buffet,[bʏˈfɛ],0.500,,1.000,0.400,0.889,0,0,none,双ASR CER均>0.25
+noun_778,Europäer,[ɔʏ̯ʁoˈpɛːɐ̯],0.571,,0.857,0.600,0.333,0,0,none,双ASR CER均>0.25
+noun_93,Junge,[ˈjʊŋə],0.750,0.250,1.250,0.444,0.167,1,0,wav,"ogg_per>0.35; 相对基线改善<0.10; 冲突:wav更优,保留已验证wav"
+special_1000002,geradeaus,[ɡəˌʁaːdəˈʔaʊ̯s],0.556,,0.333,0.000,0.100,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+special_1000114,zunächst,[tsuˈnɛçst],0.286,,0.143,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+special_1000187,willkommen,[vɪlˈkɔmən],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+special_1000201,gegenseitig,[ˈɡeːɡn̩ˌzaɪ̯tɪç],0.222,,0.111,0.182,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+special_1000233,erfolglos,[ɛɐ̯ˈfɔlɡˌloːs],0.000,,0.111,0.000,0.333,0,0,none,相对基线改善<0.10
+special_1000312,auswendig,[ˈaʊ̯svɛndɪç],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+special_1000369,quer,[kveːɐ̯],0.750,0.250,0.500,1.000,0.200,1,0,wav,"ogg_per>0.35; 冲突:wav更优,保留已验证wav"
+special_1000399,jenseits,[ˈjɛnzaɪ̯ts],0.000,,0.167,0.125,0.000,0,0,none,相对基线改善<0.10
+special_1000411,mithilfe,[ˈmɪtˌhɪlfə],0.000,,0.286,0.111,0.375,0,0,none,相对基线改善<0.10
+special_1000735,bestenfalls,[ˈbɛstn̩ˌfals],0.111,,0.222,0.000,0.000,0,0,none,相对基线改善<0.10
+special_1000755,haufenweise,[ˈhaʊ̯fn̩ˌvaɪ̯zə],0.375,,0.125,0.182,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+special_103,dreißigste,[ˈdʁaɪ̯sɪçstə],0.111,,0.222,0.000,1.000,0,0,none,相对基线改善<0.10
+verb_1,antworten,[ˈantvɔʁtn̩],0.125,,0.125,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000003,entspannen,[ɛntˈʃpanən],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000014,begrüßen,[bəˈɡʁyːsn̩],0.143,,0.286,0.000,0.364,0,0,none,相对基线改善<0.10
+verb_1000018,testen,[ˈtɛstn̩],0.200,,0.200,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000019,dirigieren,[diʁiˈɡiːʁən],0.333,,0.333,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000027,planen,[ˈplaːnən],0.333,,0.000,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1000033,unterrichten,[ʊntɐˈʁɪçtn̩],0.333,,0.333,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000050,einschlafen,[ˈaɪ̯nʃlaːfən],0.375,,0.125,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1000139,pflegen,[ˈp͡fleːɡn̩],0.400,,0.600,0.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1000230,eincremen,[ˈaɪnˌkʁeːmən],0.500,,0.125,0.222,0.111,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1000247,engagieren,[ɑ̃ɡaˈʒiːʁən],0.500,,0.250,0.000,0.100,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1000416,erhalten,[ɛɐ̯ˈhaltn̩],0.143,,0.143,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000460,erledigen,[ɛɐ̯ˈleːdɪɡn̩],0.125,,0.500,0.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1000484,entsetzen,[ɛntˈzɛtsn̩],0.143,,0.143,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000510,abheben,[ˈapˌheːbn̩],0.200,,0.200,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000522,überreden,[yːbɐˈʁeːdn̩],0.429,,0.571,0.000,0.200,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1000529,spinnen,[ˈʃpɪnən],0.333,,0.000,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1000553,abgeben,[ˈapˌɡeːbn̩],0.167,,0.167,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000570,aufheben,[ˈaʊ̯fˌheːbn̩],0.333,,0.167,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1000580,pfeifen,[ˈpfaɪ̯fn̩],0.500,,0.500,0.000,0.714,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1000608,warnen,[ˈvaʁnən],0.500,0.167,0.167,0.000,0.167,1,1,wav,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错; 冲突:ogg与wav差<0.05,优先保留已验证wav"
+verb_1000686,aufwärmen,[ˈaʊ̯fˌvɛʁmən],0.125,,0.125,0.000,0.200,0,0,none,相对基线改善<0.10
+verb_1000689,fürchten,[ˈfʏʁçtən],0.143,,0.571,0.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1000691,aufbewahren,[ˈaʊ̯fbəˌvaːʁən],0.333,,0.222,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1000719,aufhören,[ˈaʊ̯fˌhøːʁən],0.143,,0.286,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000723,anfügen,[ˈanˌfyːɡn̩],0.333,,0.333,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000734,nachholen,[ˈnaːxˌhoːlən],0.250,,0.125,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1000742,aufgeben,[ˈaʊ̯fˌɡeːbn̩],0.167,,0.167,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000753,urteilen,[ˈʊʁˌtaɪ̯lən],0.286,,0.286,0.000,0.400,0,0,none,相对基线改善<0.10
+verb_1000769,flechten,[ˈflɛçtn̩],0.167,,0.167,0.000,0.125,0,0,none,相对基线改善<0.10
+verb_1000811,unterbinden,[ʊntɐˈbɪndn̩],0.333,,0.222,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1000830,einbringen,[ˈaɪ̯nˌbʁɪŋən],0.125,,0.125,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000842,mangeln,[ˈmaŋl̩n],0.400,,0.800,0.000,0.286,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1000848,umrunden,[ʊmˈʁʊndn̩],0.429,,0.286,0.000,0.200,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1000858,anwenden,[ˈanˌvɛndən],0.000,,0.000,0.000,0.125,0,0,none,相对基线改善<0.10
+verb_1000870,beruhigen,[bəˈʁuːɪɡən],0.125,,0.250,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000877,erachten,[ɛʁˈaxtən],0.000,,0.143,0.000,0.111,0,0,none,相对基线改善<0.10
+verb_1000882,flüchten,[ˈflʏçtən],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000929,duften,[ˈdʊftn̩],0.200,,0.200,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000936,entfalten,[ɛntˈfaltn̩],0.125,,0.125,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1000967,verstummen,[fɛɐ̯ˈʃtʊmən],0.111,,0.000,0.000,0.500,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1000979,ausmachen,[ˈaʊ̯smaxn̩],0.167,,0.167,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001066,initiieren,[ɪnitsiˈiːʁən],0.444,,0.333,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001072,streiken,[ˈʃtʁaɪ̯kən],0.000,,0.143,0.000,0.125,0,0,none,相对基线改善<0.10
+verb_1001182,verwählen,[fɛɐ̯ˈvɛːlən],0.125,,0.500,1.000,0.889,0,0,none,双ASR CER均>0.25
+verb_1001189,abbiegen,[ˈapˌbiːɡən],0.143,,0.143,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001264,pflanzen,[ˈpflantsn̩],0.333,,0.333,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001277,abwerten,[ˈapˌvɛʁtn̩],0.143,,0.286,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001280,aufwerten,[ˈaʊfˌvɛʁtn̩],0.143,,0.286,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001341,beschleunigen,[bəˈʃlaɪ̯nɪɡən],0.100,,0.100,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001345,einschränken,[ˈaɪ̯nˌʃʁɛŋkən],0.111,,0.222,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001385,beleben,[bəˈleːbən],0.000,,0.500,0.000,0.125,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1001399,anfallen,[ˈanˌfalən],0.286,,0.000,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001433,bleichen,[ˈblaɪ̯xn̩],0.400,,0.400,0.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1001435,hervorrufen,[ˈhɛʁˌfoːɐ̯ˌʁuːfn̩],0.200,,0.300,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001443,ausbleiben,[ˈaʊsˌblaɪ̯bn̩],0.429,,0.143,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001465,erkunden,[ɛɐ̯ˈkʊndən],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001483,umtreiben,[ˈʊmˌtʁaɪ̯bn̩],0.143,,0.286,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001496,wegwerfen,[ˈvɛkˌvɛʁfn̩],0.125,,0.125,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001500,überschwemmen,[ˌyːbɐˈʃvɛmn̩],0.375,,0.375,0.000,0.071,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1001502,verpesten,[fɛʁˈpɛstn̩],0.500,,0.125,0.000,0.200,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001509,anfertigen,[ˈanˌfɛʁtɪɡn̩],0.111,,0.111,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001524,zurechtfinden,[tsʊˈʁɛçtˌfɪndn̩],0.182,,0.273,0.231,0.000,0,0,none,相对基线改善<0.10
+verb_1001543,absaugen,[ˈapsaʊ̯ɡən],0.429,,0.143,0.000,0.375,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001548,abschirmen,[ˈapʃɪʁmən],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001558,abstreiten,[ˈapʃtʁaɪtən],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001570,anbeten,[ˈanbeːtən],0.143,,0.000,0.000,0.125,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001576,andeuten,[ˈandɔʏ̯tən],0.250,,0.125,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001593,anzünden,[ˈanˌtsʏndn̩],0.143,,0.143,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001609,auflegen,[ˈaʊ̯fˌleːɡn̩],0.167,,0.167,0.000,0.111,0,0,none,相对基线改善<0.10
+verb_1001631,aushändigen,[ˈaʊ̯sˌhɛndɪɡn̩],0.111,,0.111,0.000,0.091,0,0,none,相对基线改善<0.10
+verb_1001633,ausleben,[ˈaʊ̯sˌleːbən],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001634,auslegen,[ˈaʊ̯sˌleːɡn̩],0.167,,0.167,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001643,ausspannen,[ˈaʊ̯sˌʃpanən],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001659,beauftragen,[bəˈʔaʊ̯fʁaːɡn̩],0.556,,0.778,0.000,0.091,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1001671,begutachten,[bəˈɡuːtaxtn̩],0.111,,0.111,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001672,beherbergen,[bəˈhɛʁbɛʁɡn̩],0.200,,0.400,0.000,0.364,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1001676,beiwohnen,[ˈbaɪ̯ˌvoːnən],0.286,,0.000,0.000,0.500,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001678,bekennen,[bəˈkɛnən],0.286,,0.000,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001686,benennen,[bəˈnɛnən],0.286,,0.000,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001708,betätigen,[bəˈtɛːtɪɡn̩],0.250,,0.375,0.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1001726,davonkommen,[dəˈfɔnˌkɔmən],0.300,,0.100,0.000,0.083,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001728,dehydrieren,[dehyˈdiːʁən],0.333,,0.333,0.000,0.286,0,0,none,相对基线改善<0.10
+verb_1001750,durchschneiden,[dʊʁçˈʃnaɪ̯dn̩],0.222,,0.333,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001773,einstufen,[ˈaɪ̯nˌʃtuːfn̩],0.286,,0.143,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001778,entbinden,[ɛntˈbɪndn̩],0.250,,0.125,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001786,entheben,[ɛntˈheːbn̩],0.167,,0.167,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001789,entlarven,[ɛntˈlaʁvn̩],0.375,,0.375,0.000,0.222,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1001790,entledigen,[ɛntˈleːdɪɡn̩],0.111,,0.222,0.000,0.364,0,0,none,相对基线改善<0.10
+verb_1001797,entsenden,[ɛntˈzɛndən],0.000,,0.111,0.000,0.111,0,0,none,相对基线改善<0.10
+verb_1001820,ermutigen,[ɛɐ̯ˈmuːtɪɡn̩],0.250,,0.375,0.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1001823,erörtern,[ɛɐ̯ˈœʁtɐn],0.286,,0.571,0.000,0.111,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1001843,festbinden,[ˈfɛstˌbɪndn̩],0.444,,0.111,0.000,0.300,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001865,bannen,[ˈbanən],0.000,,0.000,1.000,0.000,0,0,none,相对基线改善<0.10
+verb_1001889,gutheißen,[ˈɡuːtˌhaɪ̯sn̩],0.167,,0.167,0.091,0.200,0,0,none,相对基线改善<0.10
+verb_1001890,handhaben,[ˈhandˌhaːbn̩],0.500,,0.500,0.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1001909,hinreißen,[ˈhɪnˌʁaɪ̯sn̩],0.286,,0.286,0.100,0.000,0,0,none,相对基线改善<0.10
+verb_1001936,klirren,[ˈklɪʁən],0.333,0.167,0.333,1.000,0.286,1,0,wav,"双ASR CER均>0.25; 冲突:ogg双ASR失败,保留已验证wav"
+verb_1001948,lauern,[ˈlaʊ̯ɐn],0.750,0.250,0.250,0.000,0.333,1,1,wav,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错; 冲突:ogg与wav差<0.05,优先保留已验证wav"
+verb_1001953,losbinden,[ˈloːsˌbɪndn̩],0.250,,0.125,0.000,0.000,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_1001954,lüften,[ˈlʏftn̩],0.200,,0.200,0.000,0.167,0,0,none,相对基线改善<0.10
+verb_1001958,missachten,[mɪsˈʔaxtn̩],0.500,0.250,0.250,0.000,0.182,1,1,wav,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错; 冲突:ogg与wav差<0.05,优先保留已验证wav"
+verb_1001978,pflügen,[ˈpflyːɡn̩],0.600,,0.600,0.000,0.286,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1002006,reinlegen,[ˈʁaɪ̯nˌleːɡən],0.125,,0.125,0.000,0.111,0,0,none,相对基线改善<0.10
+verb_1002013,rösten,[ˈʁœstn̩],0.600,,0.600,0.000,0.250,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1002038,segnen,[ˈzɛɡn̩],0.500,,0.750,0.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1002039,sehnen,[ˈzeːnən],0.400,,0.000,1.000,0.333,0,0,none,双ASR CER均>0.25
+verb_1002045,sinnen,[ˈzɪnən],0.400,,0.000,1.000,0.333,0,0,none,双ASR CER均>0.25
+verb_1002056,stattgeben,[ˈʃtatˌɡeːbən],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1002063,strömen,[ˈʃtʁøːmən],0.143,,0.143,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1002068,tilgen,[ˈtɪlɡən],0.667,,0.500,0.000,0.500,0,0,none,ogg_per>0.35
+verb_1002085,überlisten,[ˈyːbɐˌlɪstən],0.222,,0.222,0.091,0.000,0,0,none,相对基线改善<0.10
+verb_1002106,untergraben,[ˌʊntɐˈɡʁaːbən],0.400,,0.400,0.000,0.231,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1002113,unterwerfen,[ˌʊntɐˈvɛʁfən],0.300,,0.200,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_1002140,vergraben,[fɛɐ̯ˈɡʁaːbn̩],0.250,,0.375,0.000,0.000,0,0,none,ogg_per>0.35; 相对基线改善<0.10
+verb_1002159,verpfeifen,[fɛɐ̯ˈpfaɪ̯fn̩],0.714,0.143,0.143,0.200,0.182,1,1,wav,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错; 冲突:ogg与wav差<0.05,优先保留已验证wav"
+verb_1002189,verunglücken,[fɛɐ̯ˈʊŋɡlʏkn̩],0.400,0.300,0.200,0.167,0.000,1,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错; 冲突:ogg优于wav≥0.05且过ASR门禁"
+verb_1002221,vorzeigen,[ˈfoːɐ̯ˌtsaɪ̯ɡən],0.125,,0.125,0.444,0.000,0,0,none,相对基线改善<0.10
+verb_1002223,wägen,[ˈvɛːɡən],0.200,,0.200,0.000,0.200,0,0,none,相对基线改善<0.10
+verb_1002251,wüten,[ˈvyːtən],0.200,,0.200,0.000,0.429,0,0,none,相对基线改善<0.10
+verb_1002253,zerlegen,[tsɛʁˈleːɡən],0.000,,0.250,0.000,0.111,0,0,none,相对基线改善<0.10
+verb_1002264,zulegen,[ˈtsuːˌleːɡən],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_104,schwimmen,[ˈʃvɪmən],0.000,,0.000,1.000,0.000,0,0,none,相对基线改善<0.10
+verb_107,stattfinden,[ˈʃtatˌfɪndn̩],0.111,,0.111,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_20,gefallen,[ɡəˈfalən],0.000,,0.000,0.000,0.000,0,0,none,相对基线改善<0.10
+verb_221,einkaufen,[ˈaɪ̯nkaʊ̯fən],0.286,,0.000,0.000,0.250,0,1,ogg,"ogg_per≤0.35且优于基线≥0.10,双ASR未双错"
+verb_232,joggen,[ˈdʒɔɡən],0.400,,0.600,1.000,0.714,0,0,none,双ASR CER均>0.25

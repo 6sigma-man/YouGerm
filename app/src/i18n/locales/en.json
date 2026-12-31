@@ -56,6 +56,7 @@
   "nav": {
     "home": "Home",
     "learning": "Learning",
+    "audit": "Word Audit",
     "test": "Test",
     "leaderboard": "Leaderboard",
     "profile": "Profile",
@@ -679,6 +680,9 @@
     "legendDue": "Due today",
     "goReview": "Go review",
     "overview": "Dictionary overview",
+    "levelMatrix": "Level × word type breakdown",
+    "colLevel": "Level",
+    "colTotal": "Total",
     "dbTotal": "total",
     "typeNoun": "Nouns",
     "typeVerb": "Verbs",
@@ -761,6 +765,29 @@
     "mistakeBook": "Mistake book",
     "changeRange": "Change set",
     "emptyInBlock": "No words in this set"
+  },
+  "audit": {
+    "title": "Word Audit",
+    "pickBlock": "Choose what to audit",
+    "unreviewed": "Unaudited",
+    "reviewed": "Audited",
+    "reviewedAll": "All audited",
+    "pickSubScope": "Pick an audit subset (mistake books can be re-audited; mark correct to remove)",
+    "voiceBook": "Pronunciation mistakes",
+    "writeBook": "Spelling mistakes",
+    "hint": "Judge each card: tapping any pill marks it audited and moves on; words judged wrong also go into the matching mistake book",
+    "voiceGroup": "Pronunciation",
+    "writeGroup": "Spelling",
+    "voiceOk": "Pronounced right",
+    "voiceBad": "Pronounced wrong",
+    "writeOk": "Spelled right",
+    "writeBad": "Spelled wrong",
+    "resetLedger": "Reset audited",
+    "resetLedgerTitle": "Reset audited ledger",
+    "resetLedgerConfirm": "Clear the audited ledger for this feature (unaudited returns to all)? The two mistake books, learning progress and test history stay untouched.",
+    "resetLedgerDone": "Audited ledger cleared",
+    "resetVoiceConfirm": "Empty the pronunciation mistake book for this feature? Only pronunciation mistakes are cleared; the audited ledger and spelling book stay.",
+    "resetWriteConfirm": "Empty the spelling mistake book for this feature? Only spelling mistakes are cleared; the audited ledger and pronunciation book stay."
   },
   "admin": {
     "title": "Admin Data Import",
@@ -905,6 +932,7 @@
     "noneMissing": "All words were found."
   },
   "word": {
+    "tapMe": "Tap me",
     "phonetic": "Phonetic",
     "meaning": "Meaning",
     "single": "Singular",

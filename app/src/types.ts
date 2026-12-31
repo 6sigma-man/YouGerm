@@ -112,12 +112,22 @@ export interface LearningCounts {
   mistake: number;
 }
 
+/** 单词审查（阶段51）四块词数：未审查/已审查 + 发音/书写两本错题。 */
+export interface AuditCounts {
+  reviewed: number;
+  unreviewed: number;
+  voiceWrong: number;
+  writeWrong: number;
+}
+
 /** 单题作答明细（前端提交）。userAnswer 为所选含义文本或冠词；answerMs 该题耗时（阶段33）。 */
 export interface TestDetailDto {
   wordId: number;
   userAnswer: string;
   isCorrect: boolean;
   answerMs: number;
+  /** 跨表测试时该题的原生功能（后端按其写台账，防四表 id 撞号污染） */
+  feature?: string;
 }
 
 export interface TestResult {
@@ -164,6 +174,13 @@ export interface WordTableCountsDto {
   adjectives: number;
   special: number;
   total: number;
+}
+
+/** 词库地图模块×词表词数（顶部等级矩阵数据源；等级由 wordLevel(module) 前端派生）。 */
+export interface ModuleTypeCountDto {
+  table: string;
+  module: string;
+  count: number;
 }
 
 /** 词库地图真实检索命中:每词表命中 id 集(模块图标点亮 + 当前模块点阵高亮)。 */

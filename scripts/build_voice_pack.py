@@ -13,12 +13,19 @@ import io
 import os
 import pathlib
 import re
+import sqlite3
+import sys
 import tarfile
 import time
 import wave
 from concurrent.futures import ProcessPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from audit_pronunciation import ACCENTS, DE_MAPPING, KEY_PREFIX, merged_words, short_hash
+
+BASE_DB = ROOT / "app" / "src-tauri" / "resources" / "base.db"
+OVERLAY_DB = pathlib.Path(os.environ.get("APPDATA", "")) / "com.yougerm.app" / "yougerm_overlay.db"
 SRC_WAV = ROOT / "voice_data" / "voices" / "de" / "supertonic"
 SRC_OVERRIDE = ROOT / "voice_data" / "voices" / "override" / "de"
 SRC_DATA = ROOT / "voice_data" / "supertonic" / "data"
@@ -28,6 +35,23 @@ SID_FROM = 5
 SID_TO = 5  # 与前端默认音色「音色 6」(内部 sid=5) 一致，不再重命名为 @0
 OUT_RATE = 16000
 SID_RE = re.compile(r"@(\d+)-s")
+
+
+def active_wav_names() -> set[str]:
+    """Only pack @5 WAVs that belong to currently merged vocabulary (no orphan audio)."""
+    main_db = OVERLAY_DB if OVERLAY_DB.is_file() else BASE_DB
+    conn = sqlite3.connect(str(main_db))
+    try:
+        conn.execute("ATTACH ? AS base", (str(BASE_DB),))
+        names: set[str] = set()
+        for table, wid, word, _ in merged_words(conn):
+            text = DE_MAPPING.get(word.strip(), "")
+            if not text:
+                text = "".join(ACCENTS.get(c, c) for c in word.strip())
+            names.add(f"{KEY_PREFIX[table]}_{wid}@5-s1.00-h{short_hash(text)[:8]}.wav")
+        return names
+    finally:
+        conn.close()
 
 
 def resample_wav(path: pathlib.Path) -> bytes:
@@ -48,8 +72,15 @@ def resample_wav(path: pathlib.Path) -> bytes:
 
 def main() -> None:
     t0 = time.time()
-    files = sorted(p for p in SRC_WAV.glob("*.wav") if SID_RE.search(p.name) and int(SID_RE.search(p.name).group(1)) == SID_FROM)
-    print(f"found {len(files)} sid={SID_FROM} German WAVs", flush=True)
+    active = active_wav_names()
+    files = sorted(
+        p for p in SRC_WAV.glob("*.wav")
+        if p.name in active and SID_RE.search(p.name) and int(SID_RE.search(p.name).group(1)) == SID_FROM
+    )
+    missing = active - {p.name for p in files}
+    if missing:
+        raise RuntimeError(f"missing {len(missing)} active sid={SID_FROM} WAVs, e.g. {sorted(missing)[:5]}")
+    print(f"packing {len(files)} active sid={SID_FROM} German WAVs (vocabulary {len(active)})", flush=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     tmp = OUT.with_suffix(".tar.gz.part")
     count = 0

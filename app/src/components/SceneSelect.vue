@@ -66,7 +66,7 @@ const selectedCount = computed(() => props.modelValue.length);
             {{ t("common.selected", { n: selectedCount }) }}
           </span>
           <button
-            v-if="feature !== 'plural'"
+            v-if="feature !== 'plural' && feature !== 'gender'"
             type="button"
             class="yg-cross-btn"
             :class="crossTable ? 'yg-cross-btn--on' : ''"
@@ -81,7 +81,7 @@ const selectedCount = computed(() => props.modelValue.length);
       </div>
       <p class="yg-search-card__hint">
         {{ t("scene.selectHint") }}
-        <span v-if="crossTable && feature !== 'plural'" class="yg-cross-note">{{ t("scene.crossTableNote") }}</span>
+        <span v-if="crossTable && feature !== 'plural' && feature !== 'gender'" class="yg-cross-note">{{ t("scene.crossTableNote") }}</span>
       </p>
       <input
         v-model="keyword"

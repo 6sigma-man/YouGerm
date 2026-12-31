@@ -116,6 +116,7 @@ export const useTestStore = defineStore("test", () => {
       userAnswer: answers.value[i]?.chosenText ?? correctText(i),
       isCorrect: isCorrect(i),
       answerMs: answers.value[i]?.ms ?? 0,
+      feature: q.item.feature,
     }));
   }
 
@@ -132,6 +133,7 @@ export const useTestStore = defineStore("test", () => {
         userAnswer: x.a!.chosenText,
         isCorrect: x.a!.correct,
         answerMs: x.a!.ms ?? 0,
+        feature: x.q.item.feature,
       }));
     // 先冻结计时：点击确认的时刻即为最终用时，后续提交往返不计入
     stopTimer();
@@ -174,6 +176,9 @@ export const useTestStore = defineStore("test", () => {
     questionStartAt.value = 0;
     finishedAt.value = 0;
     result.value = null;
+    // feature/source 一并清：否则 ResultView 返回后残留旧功能上下文（审计修复·前端）
+    feature.value = "gender";
+    source.value = "db";
   }
 
   return {

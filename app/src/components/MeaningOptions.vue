@@ -23,15 +23,15 @@ function stateClass(i: number) {
     <button
       v-for="(opt, i) in options"
       :key="i"
-      class="yg-press relative rounded-xl p-3 text-left bg-white border-2 border-slate-200 shadow transition min-h-16 flex flex-col items-center justify-center gap-1"
+      class="yg-press relative h-20 overflow-hidden rounded-xl px-2 py-2 text-left bg-white border-2 border-slate-200 shadow transition flex flex-col items-center justify-center gap-1"
       :class="stateClass(i)"
       :disabled="revealed"
       :aria-pressed="selected === i"
       @click="emit('choose', opt, i)"
     >
       <kbd class="yg-kbd absolute top-1.5 left-2">{{ i + 1 }}</kbd>
-      <span class="text-base font-bold text-slate-800">{{ opt.textEn }}</span>
-      <span class="text-xs text-blue-700">{{ opt.textZh }}</span>
+      <span class="w-full text-center text-base font-bold text-slate-800 leading-tight line-clamp-2">{{ opt.textEn }}</span>
+      <span class="w-full text-center text-xs text-blue-700 line-clamp-1">{{ opt.textZh }}</span>
     </button>
   </div>
 </template>

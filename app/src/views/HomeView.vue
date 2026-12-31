@@ -41,6 +41,8 @@ interface ModuleItem {
 const allModules: ModuleItem[] = [
   { name: "test", titleKey: "nav.test", routeName: "test-config", tint: "var(--color-blue-600)", icon: "📝" },
   { name: "learning", titleKey: "nav.learning", routeName: "learning", tint: "var(--color-emerald-600)", icon: "📖" },
+  // 单词审查（阶段51）：发音/书写双错题本；阴阳/复数与名词同源不开
+  { name: "audit", titleKey: "nav.audit", routeName: "audit", tint: "var(--color-violet-500)", icon: "🔎", excludeFeatures: ["gender", "plural"] },
   // SRS 间隔复习（阶段33）：到期错题重练,卡片带红点角标
   { name: "review", titleKey: "nav.review", routeName: "review", tint: "var(--color-cyan-600)", icon: "🔁" },
   // 听力/听写（阶段33 批次3）：角色念词；阴阳识别与复数识别（名词形态题）不适用

@@ -200,6 +200,10 @@ pub struct TestDetailDto {
     pub is_correct: bool,
     #[serde(default)]
     pub answer_ms: i64,
+    /// 跨表测试时该题的原生功能（words/verbs/adjectives/special_words 各自台账）；
+    /// 缺省回退整卷 feature（单表测试不变）。审计修复·高危1。
+    #[serde(default)]
+    pub feature: Option<String>,
 }
 
 /// 提交测试后返回的结果概要。
@@ -236,6 +240,18 @@ pub struct LearningCounts {
     pub unlearned: i64,
     /// 该模式（learn）错题本词数（listen_progress mode='learn' 且 last_wrong 非空）。
     pub mistake: i64,
+}
+
+/// 单词审查（阶段51）四块词数：未审查/已审查 + 发音/书写两本错题（listen_progress mode='audit*'）。
+#[derive(Debug, Clone, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct AuditCounts {
+    pub reviewed: i64,
+    pub unreviewed: i64,
+    /// 发音错题本词数（mode='audit_voice' 且 last_wrong 非空）。
+    pub voice_wrong: i64,
+    /// 书写错题本词数（mode='audit_write' 且 last_wrong 非空）。
+    pub write_wrong: i64,
 }
 
 /// 答题历史记录（个人中心）。
@@ -301,6 +317,16 @@ pub struct WordTableCounts {
     pub adjectives: i64,
     pub special: i64,
     pub total: i64,
+}
+
+/// 词库地图模块×词表词数（合并视图 GROUP BY module；前端按 wordLevel 聚合成 A1-C1×四类矩阵）。
+#[derive(Debug, Clone, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct ModuleTypeCount {
+    /// 物理表名：words / verbs / adjectives / special_words
+    pub table: String,
+    pub module: String,
+    pub count: i64,
 }
 
 /// 词库地图真实检索命中：每词表的命中 id 集（驱动模块图标点亮与当前模块点阵高亮）。

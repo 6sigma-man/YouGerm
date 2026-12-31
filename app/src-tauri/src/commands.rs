@@ -16,10 +16,10 @@ use crate::db::{
 };
 use crate::models::{
     ContentItem, DetailItem, Example, Feature, FeatureCount, HistoryRecord, ImportHistoryRow,
-    ImportStats, LearningCounts, MistakeWordDto, SceneMainInfo, SceneSelection, WordSceneInfo,
+    ImportStats, LearningCounts, AuditCounts, MistakeWordDto, SceneMainInfo, SceneSelection, WordSceneInfo,
     Capsule, GrowthProfile, LeaderboardEntry, MemoryEntry, ModuleInfo, Question,
     QuizOption, RandomWord, Section, Entry, TestDetailDto, TestResult, UsageInfo, User, WordMapItem,
-    WordMapTableHits, WordSearchHit, WordTableCounts,
+    WordMapTableHits, WordSearchHit, WordTableCounts, ModuleTypeCount,
 };
 use crate::scene;
 
@@ -47,8 +47,10 @@ pub(crate) fn view(f: Feature) -> &'static str {
 
 /// 复数识别只能从「有复数词形的名词」视图取词：跨表统一视图含其它三表（无 plural_format）
 /// 和无复数名词，会让 assemble_plural 把单数原词当正确复数出题，故对该功能一律禁用跨表。
+/// 阴阳识别同理禁用：跨表行的 gender=''（动词/形容词/其他词），der/die/das 题无正确答案必判错，
+/// 且会把非 words 表 id 写进 gender 台账，与 words 表同号词撞 id 污染单表口径。
 fn cross_allowed(f: Feature) -> bool {
-    f != Feature::Plural
+    f != Feature::Plural && f != Feature::Gender
 }
 
 /// 跨表场景查询改用四表统一视图；关闭（或功能不支持跨表）时保持单表合并 CTE。
@@ -82,6 +84,18 @@ fn feature_key(f: Feature) -> &'static str {
         Feature::Verb => "verb",
         Feature::Adjective => "adjective",
         Feature::Special => "special",
+    }
+}
+
+/// 物理表对应的全部台账 feature 键：words 表被 gender/plural/noun 三功能共享，
+/// 删词必须清全，否则 gender/plural 的 srs_plan/listen_progress 悬空致复习红点虚高（审计修复·中危3）。
+fn feature_keys_of_table(table: &str) -> &'static [&'static str] {
+    match table {
+        "words" => &["gender", "plural", "noun"],
+        "verbs" => &["verb"],
+        "adjectives" => &["adjective"],
+        "special_words" => &["special"],
+        _ => &[],
     }
 }
 
@@ -179,19 +193,22 @@ fn scene_where(f: Feature, scenes: &[String], cross_table: bool) -> String {
     )
 }
 
-/// 可选模块过滤片段（带前导 AND）。
+/// 可选模块过滤片段（带前导 AND）。Some(空列表)=用户未选任何模块 → 恒不匹配，
+/// 与 module_where/计数路口径一致；None 才是不加过滤（审计修复·中危4）。
 fn module_filter(modules: Option<&[String]>) -> String {
     match modules {
-        Some(ms) if !ms.is_empty() => format!(" AND {}", module_where(ms)),
-        _ => String::new(),
+        Some(ms) if ms.is_empty() => " AND 0=1".to_string(),
+        Some(ms) => format!(" AND {}", module_where(ms)),
+        None => String::new(),
     }
 }
 
 /// 可选场景过滤片段（带前导 AND）；与模块过滤可叠加，前端同一时刻只启用一种。
+/// Some(空列表) 同 module_filter：恒不匹配（scene_where 内部已处理空→0=1）。
 fn scene_filter(f: Feature, scenes: Option<&[String]>, cross_table: bool) -> String {
     match scenes {
-        Some(ss) if !ss.is_empty() => format!(" AND {}", scene_where(f, ss, cross_table)),
-        _ => String::new(),
+        Some(ss) => format!(" AND {}", scene_where(f, ss, cross_table)),
+        None => String::new(),
     }
 }
 
@@ -258,7 +275,15 @@ fn build_example(row: &Row) -> rusqlite::Result<Option<Example>> {
 }
 
 pub(crate) fn build_item(f: Feature, row: &Row) -> rusqlite::Result<ContentItem> {
-    let (gender, sections): (Option<String>, Vec<Section>) = match f {
+    // 跨表统一视图行带 src_table：按其还原原生 feature——sections 取对应表的列组装，
+    // 台账/音频 key 也用原生 feature，避免四表自增 id 撞号交叉污染（审计修复·高危1）。
+    let eff = match row.get::<_, Option<String>>("src_table").ok().flatten().as_deref() {
+        Some("verbs") => Feature::Verb,
+        Some("adjectives") => Feature::Adjective,
+        Some("special_words") => Feature::Special,
+        _ => f, // words 行或单表查询（无该列）：维持当前功能（gender/plural/noun 同源）
+    };
+    let (gender, sections): (Option<String>, Vec<Section>) = match eff {
         Feature::Gender | Feature::Noun => {
             let g: String = row.get("gender")?;
             let mut sections = vec![Section {
@@ -366,7 +391,7 @@ pub(crate) fn build_item(f: Feature, row: &Row) -> rusqlite::Result<ContentItem>
     };
     Ok(ContentItem {
         id: row.get("id")?,
-        feature: f,
+        feature: eff,
         german_word: row.get("german_word")?,
         phonetic: row.get("phonetic")?,
         module: row.get("module")?,
@@ -1064,10 +1089,9 @@ fn get_word_count_core(
 ) -> Result<i64, String> {
     let cross = cross_active(feature, cross_table, scenes);
     let (v, c) = (view_of(feature, cross), cte_of(feature, cross));
-    let mods = modules.unwrap_or(&[]);
-    let scs = scenes.unwrap_or(&[]);
-    let mod_frag = module_filter(Some(mods));
-    let scene_frag = scene_filter(feature, Some(scs), cross);
+    // None=不加过滤、Some(空)=恒不匹配：直接透传，勿把 None 归一成 Some(&[])（审计修复·中危4）。
+    let mod_frag = module_filter(modules);
+    let scene_frag = scene_filter(feature, scenes, cross);
     if source == "tested" || source == "untested" {
         // 测试选块（阶段31;阶段35 对齐学习模式二屏）：按历史作答明细分区,可叠加自选模块/场景
         let uid = user_id.ok_or("tested/untested 来源需要 user_id")?;
@@ -1078,6 +1102,7 @@ fn get_word_count_core(
             .map_err(|e| e.to_string())
     } else if source == "scenes" {
         // 与 fetch_test_words(source="scenes") 口径一致：场景筛选可叠加模块筛选
+        let scs = scenes.unwrap_or(&[]);
         let sql = format!(
             "{c} SELECT COUNT(*) FROM {v} w WHERE {}{mod_frag}",
             scene_where(feature, &scs, cross)
@@ -1085,7 +1110,7 @@ fn get_word_count_core(
         conn.query_row(&sql, [], |r| r.get(0))
             .map_err(|e| e.to_string())
     } else if source == "modules" {
-        let frag = module_where(&mods);
+        let frag = module_where(modules.unwrap_or(&[]));
         let sql = format!("{c} SELECT COUNT(*) FROM {v} w WHERE {frag}{scene_frag}");
         conn.query_row(&sql, [], |r| r.get(0))
             .map_err(|e| e.to_string())
@@ -1161,7 +1186,8 @@ pub fn list_scene_words(
     cross_table: Option<bool>,
 ) -> Result<Vec<ContentItem>, String> {
     let conn = state.conn.lock().map_err(|e| e.to_string())?;
-    let cross = cross_table.unwrap_or(false);
+    // 跨表守卫与 cte_of/view_of 内部一致（plural/gender 恒不跨表），防 v_all_plural 无 src_table 列报错（审计修复·低危5）。
+    let cross = cross_allowed(feature) && cross_table.unwrap_or(false);
     let (c, v) = (cte_of(feature, cross), view_of(feature, cross));
     let subs = sub_ids.unwrap_or_default();
     let sub_frag = if subs.is_empty() {
@@ -1575,8 +1601,9 @@ pub fn fetch_test_words(
     assemble(feature, &conn, items)
 }
 
-/// 听力/听写/闪卡/学习作答后记账（选围台账）：标已练 + 更新当前错项；答对传空串清除错标记。
-/// mode 白名单 listen|dictate|flash|learn，其余归 listen；wrong_text 为用户错选文本/错误拼写。
+/// 听力/听写/闪卡/学习/单词审查作答后记账（选围台账）：标已练 + 更新当前错项；答对传空串清除错标记。
+/// mode 白名单 listen|dictate|flash|learn|audit|audit_voice|audit_write，其余归 listen；
+/// wrong_text 为用户错选文本/错误拼写（审查：错题本记该词拼写）。
 /// （测试模式错题由 submit_test 内部直接写 listen_progress mode='test'，不经此命令。）
 #[tauri::command]
 pub fn record_mode_answer(
@@ -1591,6 +1618,9 @@ pub fn record_mode_answer(
         "dictate" => "dictate",
         "flash" => "flash",
         "learn" => "learn",
+        "audit" => "audit",
+        "audit_voice" => "audit_voice",
+        "audit_write" => "audit_write",
         _ => "listen",
     };
     let conn = state.conn.lock().map_err(|e| e.to_string())?;
@@ -1694,6 +1724,109 @@ pub fn mark_word_learned(
     Ok(())
 }
 
+// ============ 单词审查（阶段51） ============
+
+/// 审查台账 mode 常量：audit=已审查台账；audit_voice/audit_write=发音/书写错题本。
+/// 三本共用 listen_progress（PK 含 word_id），错题本天然按词去重。
+fn audit_scope_frag(
+    feature: Feature,
+    scope: Option<&str>,
+    modules: Option<&[String]>,
+    scenes: Option<&[String]>,
+    cross: bool,
+) -> String {
+    match scope {
+        Some("modules") => module_filter(modules),
+        Some("scenes") => scene_filter(feature, scenes, cross),
+        _ => format!("{}{}", module_filter(modules), scene_filter(feature, scenes, cross)),
+    }
+}
+
+/// 单词审查：四块词数（未审查/已审查/发音错题/书写错题），选围口径与学习模式一致。
+/// 四条 COUNT 合并为一条语句（同 get_learning_counts 的锁竞争考量），?1 = user_id。
+#[tauri::command]
+pub fn get_audit_counts(
+    state: State<DbState>,
+    feature: Feature,
+    user_id: i64,
+    scope: Option<String>,
+    modules: Option<Vec<String>>,
+    scenes: Option<Vec<String>>,
+    cross_table: Option<bool>,
+) -> Result<AuditCounts, String> {
+    let conn = state.conn.lock().map_err(|e| e.to_string())?;
+    let cross = cross_active(feature, cross_table.unwrap_or(false), scenes.as_deref());
+    let (v, c) = (view_of(feature, cross), cte_of(feature, cross));
+    let scope_frag = audit_scope_frag(
+        feature,
+        scope.as_deref(),
+        modules.as_deref(),
+        scenes.as_deref(),
+        cross,
+    );
+    let seen = mode_seen_sub(feature, "audit", false);
+    let vsub = mode_seen_sub(feature, "audit_voice", true);
+    let wsub = mode_seen_sub(feature, "audit_write", true);
+    let sql = format!(
+        "{c} SELECT \
+         (SELECT COUNT(*) FROM {v} w WHERE 1=1{scope_frag}), \
+         (SELECT COUNT(*) FROM {v} w WHERE w.id IN ({seen}){scope_frag}), \
+         (SELECT COUNT(*) FROM {v} w WHERE w.id IN ({vsub}){scope_frag}), \
+         (SELECT COUNT(*) FROM {v} w WHERE w.id IN ({wsub}){scope_frag})"
+    );
+    let (total, reviewed, voice_wrong, write_wrong): (i64, i64, i64, i64) = conn
+        .query_row(&sql, params![user_id], |r| {
+            Ok((r.get(0)?, r.get(1)?, r.get(2)?, r.get(3)?))
+        })
+        .map_err(|e| e.to_string())?;
+    Ok(AuditCounts {
+        reviewed,
+        unreviewed: total - reviewed,
+        voice_wrong,
+        write_wrong,
+    })
+}
+
+/// 单词审查：按 status（"unreviewed"/"reviewed"）+ scope（all/modules/scenes）取词，
+/// 台账口径 = listen_progress mode='audit'（判完即已审查，重判覆盖不重复计数）。
+#[tauri::command]
+pub fn fetch_audit_words(
+    state: State<DbState>,
+    feature: Feature,
+    user_id: i64,
+    status: String,
+    book: Option<String>,
+    scope: Option<String>,
+    modules: Option<Vec<String>>,
+    scenes: Option<Vec<String>>,
+    cross_table: Option<bool>,
+) -> Result<Vec<Question>, String> {
+    let conn = state.conn.lock().map_err(|e| e.to_string())?;
+    let cross = cross_active(feature, cross_table.unwrap_or(false), scenes.as_deref());
+    let (v, c) = (view_of(feature, cross), cte_of(feature, cross));
+    // 已审查块可按子集重审：book=voice/write → 只取对应错题本内的词（last_wrong 非空）；
+    // 其余（含未审查）沿用 audit 台账口径。
+    let (op, sub) = if status == "reviewed" {
+        match book.as_deref() {
+            Some("voice") => ("IN", mode_seen_sub(feature, "audit_voice", true)),
+            Some("write") => ("IN", mode_seen_sub(feature, "audit_write", true)),
+            _ => ("IN", mode_seen_sub(feature, "audit", false)),
+        }
+    } else {
+        ("NOT IN", mode_seen_sub(feature, "audit", false))
+    };
+    let scope_frag = audit_scope_frag(
+        feature,
+        scope.as_deref(),
+        modules.as_deref(),
+        scenes.as_deref(),
+        cross,
+    );
+    let sql = format!("{c} SELECT w.* FROM {v} w WHERE w.id {op} ({sub}){scope_frag} ORDER BY RANDOM()");
+    let items = query_items(&conn, feature, &sql, Some(user_id))?;
+    assemble(feature, &conn, items)
+}
+
 // ============ 提交测试 / 结果 ============
 
 /// 提交测试：写 test_records + test_details（含 feature），并将错题按模式幂等写入 listen_progress(mode='test')。
@@ -1752,6 +1885,9 @@ fn submit_test_core(
         duration_seconds * 1000
     };
     let feat = feature.as_str();
+    let now: i64 = conn
+        .query_row("SELECT CAST(strftime('%s','now') AS INTEGER)", [], |r| r.get(0))
+        .map_err(|e| e.to_string())?;
 
     conn.execute_batch("BEGIN")
         .map_err(|e| format!("BEGIN_FAILED: {e}"))?;
@@ -1765,24 +1901,26 @@ fn submit_test_core(
         let record_id = conn.last_insert_rowid();
 
         for d in details {
+            // 跨表测试按题的原生 feature 记账（单表测试 d.feature=None 回退整卷 feat）。
+            let dfeat = d.feature.as_deref().unwrap_or(feat);
             conn.execute(
                 "INSERT INTO main.test_details(record_id, feature, word_id, user_answer, is_correct, answer_ms)
                  VALUES(?1,?2,?3,?4,?5,?6)",
-                params![record_id, feat, d.word_id, d.user_answer, d.is_correct as i64, d.answer_ms],
+                params![record_id, dfeat, d.word_id, d.user_answer, d.is_correct as i64, d.answer_ms],
             )
             .map_err(|e| e.to_string())?;
             // SRS（阶段33）：测试每题作答同步驱动复习计划
-            apply_srs(conn, user_id, feat, d.word_id, d.is_correct)?;
+            apply_srs_at(conn, user_id, dfeat, d.word_id, d.is_correct, now)?;
             if !d.is_correct {
                 conn.execute(
                     mode_answer_sql(),
-                    params![user_id, d.word_id, feat, "test", d.user_answer],
+                    params![user_id, d.word_id, dfeat, "test", d.user_answer],
                 )
                 .map_err(|e| e.to_string())?;
             } else if source == "test_mistake" {
                 conn.execute(
                     "UPDATE main.listen_progress SET last_wrong = '' WHERE user_id = ?1 AND word_id = ?2 AND feature = ?3 AND mode = 'test'",
-                    params![user_id, d.word_id, feat],
+                    params![user_id, d.word_id, dfeat],
                 )
                 .map_err(|e| e.to_string())?;
             }
@@ -1828,6 +1966,18 @@ pub(crate) fn apply_srs(
     let now: i64 = conn
         .query_row("SELECT CAST(strftime('%s','now') AS INTEGER)", [], |r| r.get(0))
         .map_err(|e| e.to_string())?;
+    apply_srs_at(conn, user_id, feat, word_id, correct, now)
+}
+
+/// SRS 推进核心；`now`（unix 秒）由调用方提供——批量提交只取一次时间，避免逐题重查（审计修复·N+1#1）。
+pub(crate) fn apply_srs_at(
+    conn: &Connection,
+    user_id: i64,
+    feat: &str,
+    word_id: i64,
+    correct: bool,
+    now: i64,
+) -> Result<(), String> {
     if !correct {
         // 答错：无行则入计划，有行则重置 stage0，明天再来
         conn.execute(
@@ -1970,7 +2120,8 @@ pub fn get_record_details(
 }
 
 /// 选围「一键重置」：清空当前功能+当前模式的选块台账，使已做完→0、未做完→全部。
-/// mode ∈ learn|listen|dictate|flash；learn 删 learned_words，其余删 listen_progress 对应 mode。
+/// mode ∈ learn|listen|dictate|flash|audit|audit_voice|audit_write；
+/// learn 删 learned_words，其余删 listen_progress 对应 mode。
 /// 仅影响选围块口径，不动 SRS/测试历史（listen/dictate/flash 该模式错题本 last_wrong 存于 listen_progress，会随之清零；learn/test 错题本靠答对毕业自然清除，不随选围重置清零）。
 #[tauri::command]
 pub fn reset_mode_progress(
@@ -1985,7 +2136,7 @@ pub fn reset_mode_progress(
             "DELETE FROM main.learned_words WHERE user_id = ?1 AND feature = ?2",
             params![user_id, feature.as_str()],
         ),
-        "listen" | "dictate" | "flash" => conn.execute(
+        "listen" | "dictate" | "flash" | "audit" | "audit_voice" | "audit_write" => conn.execute(
             "DELETE FROM main.listen_progress WHERE user_id = ?1 AND feature = ?2 AND mode = ?3",
             params![user_id, feature.as_str(), mode],
         ),
@@ -2022,14 +2173,17 @@ pub fn reset_srs_progress(
 
 /// 错题本「一键重置」核心：清空当前用户、当前功能、当前模式在错题本中的错题标记（last_wrong=''），
 /// 保留 listen_progress 的“已练/已听过”台账与 SRS/测试历史。
-/// mode ∈ learn|test|listen|dictate|flash。
+/// mode ∈ learn|test|listen|dictate|flash|audit_voice|audit_write。
 pub(crate) fn reset_mistake_book_core(
     conn: &Connection,
     feat: &str,
     mode: &str,
     user_id: i64,
 ) -> Result<(), String> {
-    if !matches!(mode, "learn" | "test" | "listen" | "dictate" | "flash") {
+    if !matches!(
+        mode,
+        "learn" | "test" | "listen" | "dictate" | "flash" | "audit_voice" | "audit_write"
+    ) {
         return Err(format!("未知错题本模式: {mode}"));
     }
     conn.execute(
@@ -2072,7 +2226,10 @@ fn list_mistake_words_core(
     mode: &str,
     user_id: i64,
 ) -> Result<Vec<MistakeWordDto>, String> {
-    if !matches!(mode, "learn" | "test" | "listen" | "dictate" | "flash") {
+    if !matches!(
+        mode,
+        "learn" | "test" | "listen" | "dictate" | "flash" | "audit_voice" | "audit_write"
+    ) {
         return Err("INVALID_MODE".into());
     }
     let (c, v) = (cte(feature), view(feature));
@@ -2410,33 +2567,83 @@ pub fn get_word_table_counts(state: State<DbState>) -> Result<WordTableCounts, S
     word_table_counts_of(&conn)
 }
 
-/// 词库地图检索 SQL（单绑定 ?1;词形/中文义/英文义任一 LIKE 命中）。抽纯函数防占位符语法回归。
-fn wms_search_sql(f: Feature) -> String {
-    format!(
-        "{} SELECT id FROM {} WHERE german_word LIKE '%' || ?1 || '%' OR meaning_zh LIKE '%' || ?1 || '%' OR meaning_en LIKE '%' || ?1 || '%' LIMIT 400",
-        cte(f),
-        view(f)
-    )
+/// 四张合并表按模块分组的词数（单条 UNION ALL 语句；等级由前端 wordLevel(module) 派生聚合）。
+/// 不含 plural——复数识别是 words 子集，等级矩阵按四类词口径与饼图一致。
+pub(crate) fn module_type_counts_of(conn: &Connection) -> Result<Vec<ModuleTypeCount>, String> {
+    let cte_body = |f: Feature| cte(f).strip_prefix("WITH ").unwrap_or_else(|| cte(f));
+    let sql = format!(
+        "WITH {g},{p},{v},{a},{s} \
+         SELECT 'words', module, COUNT(*) FROM {vg} GROUP BY module \
+         UNION ALL SELECT 'verbs', module, COUNT(*) FROM {vv} GROUP BY module \
+         UNION ALL SELECT 'adjectives', module, COUNT(*) FROM {va} GROUP BY module \
+         UNION ALL SELECT 'special_words', module, COUNT(*) FROM {vs} GROUP BY module",
+        g = cte_body(Feature::Gender),
+        p = cte_body(Feature::Plural),
+        v = cte_body(Feature::Verb),
+        a = cte_body(Feature::Adjective),
+        s = cte_body(Feature::Special),
+        vg = view(Feature::Gender),
+        vv = view(Feature::Verb),
+        va = view(Feature::Adjective),
+        vs = view(Feature::Special),
+    );
+    let mut stmt = conn.prepare_cached(&sql).map_err(|e| e.to_string())?;
+    let rows = stmt
+        .query_map([], |r| {
+            Ok(ModuleTypeCount {
+                table: r.get(0)?,
+                module: r.get(1)?,
+                count: r.get(2)?,
+            })
+        })
+        .map_err(|e| e.to_string())?
+        .filter_map(|x| x.ok())
+        .collect();
+    Ok(rows)
 }
 
-/// 四表真实检索核心（单测直接验证）：逐合并表 LIKE 命中,返回每表 id 集（gender/noun 同源只查一次）。
+/// 词库地图顶部等级矩阵数据源。
+#[tauri::command]
+pub fn get_module_type_counts(state: State<DbState>) -> Result<Vec<ModuleTypeCount>, String> {
+    let conn = state.conn.lock().map_err(|e| e.to_string())?;
+    module_type_counts_of(&conn)
+}
+
+/// 四表真实检索核心（单测直接验证）：**单条 UNION ALL** 查四张合并表（此前每表一次全量 CTE 扫描，
+/// 审计修复·N+1#5），返回每表 id 集（gender/noun 同源只查一次）。
 pub(crate) fn word_map_search_items(
     conn: &Connection,
     q: &str,
 ) -> Result<Vec<WordMapTableHits>, String> {
+    let strip = |f: Feature| cte(f).strip_prefix("WITH ").unwrap_or_else(|| cte(f));
+    let cond = "german_word LIKE '%' || ?1 || '%' OR meaning_zh LIKE '%' || ?1 || '%' OR meaning_en LIKE '%' || ?1 || '%'";
+    let sql = format!(
+        "WITH {g},{v},{a},{sp} \
+         SELECT 'words', id FROM (SELECT id FROM v_all_words WHERE {cond} LIMIT 400) \
+         UNION ALL SELECT 'verbs', id FROM (SELECT id FROM v_all_verbs WHERE {cond} LIMIT 400) \
+         UNION ALL SELECT 'adjectives', id FROM (SELECT id FROM v_all_adjectives WHERE {cond} LIMIT 400) \
+         UNION ALL SELECT 'special_words', id FROM (SELECT id FROM v_all_special_words WHERE {cond} LIMIT 400)",
+        g = strip(Feature::Gender),
+        v = strip(Feature::Verb),
+        a = strip(Feature::Adjective),
+        sp = strip(Feature::Special),
+    );
+    let mut stmt = conn.prepare_cached(&sql).map_err(|e| e.to_string())?;
+    let rows: Vec<(String, i64)> = stmt
+        .query_map(params![q], |r| Ok((r.get(0)?, r.get(1)?)))
+        .map_err(|e| e.to_string())?
+        .filter_map(|x| x.ok())
+        .collect();
     let mut out = Vec::new();
-    for f in [Feature::Gender, Feature::Verb, Feature::Adjective, Feature::Special] {
-        let sql = wms_search_sql(f);
-        let mut stmt = conn.prepare_cached(&sql).map_err(|e| e.to_string())?;
-        let ids = stmt
-            .query_map(params![q], |r| r.get::<_, i64>(0))
-            .map_err(|e| e.to_string())?
-            .filter_map(|x| x.ok())
-            .collect();
-        out.push(WordMapTableHits {
-            table: table_of_feature(f).to_string(),
-            ids,
-        });
+    for (table, feat) in [
+        ("words", Feature::Gender),
+        ("verbs", Feature::Verb),
+        ("adjectives", Feature::Adjective),
+        ("special_words", Feature::Special),
+    ] {
+        let _ = feat;
+        let ids = rows.iter().filter(|(t, _)| t == table).map(|(_, i)| *i).collect();
+        out.push(WordMapTableHits { table: table.to_string(), ids });
     }
     Ok(out)
 }
@@ -2470,16 +2677,19 @@ pub(crate) fn growth_profile_of(conn: &Connection, user_id: i64) -> Result<Growt
             |r| r.get(0),
         )
         .map_err(|e| e.to_string())?;
+    // 按「物理表:词 id」去重：gender/plural/noun 同号是同一个词应去重，
+    // 跨表同号（noun#42 vs verb#42）是两个词不能去重（审计修复·低危6）。
+    let tbl_key = "CASE feature WHEN 'verb' THEN 'v:' WHEN 'adjective' THEN 'a:' WHEN 'special' THEN 's:' ELSE 'w:' END";
     let learned_words: i64 = conn
         .query_row(
-            "SELECT COUNT(DISTINCT word_id) FROM main.learned_words WHERE user_id = ?1",
+            &format!("SELECT COUNT(DISTINCT {tbl_key} || word_id) FROM main.learned_words WHERE user_id = ?1"),
             params![user_id],
             |r| r.get(0),
         )
         .map_err(|e| e.to_string())?;
     let graduated_words: i64 = conn
         .query_row(
-            "SELECT COUNT(DISTINCT word_id) FROM main.srs_graduated WHERE user_id = ?1",
+            &format!("SELECT COUNT(DISTINCT {tbl_key} || word_id) FROM main.srs_graduated WHERE user_id = ?1"),
             params![user_id],
             |r| r.get(0),
         )
@@ -2962,6 +3172,8 @@ pub fn import_json(
 ) -> Result<ImportStats, String> {
     let dedupe = dedupe.unwrap_or(true);
     let auto_match = auto_match.unwrap_or(false);
+    // plural 不是可导入功能（v_all_plural 只是 words 的有复数子集，去重集退化会重复插词）——归并为 noun（审计修复·低危7）。
+    let feature = if feature == Feature::Plural { Feature::Noun } else { feature };
     let conn = state.conn.lock().map_err(|e| e.to_string())?;
     // 权限：仅管理员（非法调用不写历史）
     let is_admin: i64 = conn
@@ -3539,17 +3751,6 @@ fn wm_search_sql(feat: Feature, table: &str, extra_sel: &str, is_exact: bool) ->
     )
 }
 
-/// 同口径计数 SQL（仅 `?1`）：与 `wm_search_sql` 共用 CTE 与匹配符，保证 total 与 hits 一致。
-fn wm_search_count_sql(feat: Feature, is_exact: bool) -> String {
-    let op = if is_exact { "= ?1" } else { "LIKE '%' || ?1 || '%'" };
-    format!(
-        "{} SELECT COUNT(*) FROM {} WHERE german_word {}",
-        cte(feat),
-        view(feat),
-        op
-    )
-}
-
 /// 检索单词：在四张合并表（base⊕overlay，已剔除被覆盖/删除行）中按拼写检索。
 /// exact=true 精确匹配（忽略大小写），否则包含匹配；`limit` 默认 50 上限 200，按四表固定顺序跨表连续分页。
 /// 命中项额外标记该词是否已有「纠正发音」音频（阶段44：列一次 override 目录，不逐词 is_file）。
@@ -3576,23 +3777,33 @@ pub fn search_words(
     }
     let is_exact = exact.unwrap_or(false);
     let conn = state.conn.lock().map_err(|e| e.to_string())?;
-    // (table, feature, 额外展示列)，逐表走对应合并 CTE
-    const TARGETS: [(&str, Feature, Option<&str>); 4] = [
-        ("words", Feature::Gender, Some("gender")),
-        ("verbs", Feature::Verb, None),
-        ("adjectives", Feature::Adjective, None),
-        ("special_words", Feature::Special, Some("word_class")),
-    ];
-    // 1) 先算各表命中数：total 与“全局 offset 落到哪张表”都靠它
-    let mut counts: Vec<(&str, Feature, Option<&str>, i64)> = Vec::with_capacity(4);
-    for (table, feat, extra_col) in TARGETS {
-        let sql = wm_search_count_sql(feat, is_exact);
-        let mut stmt = conn.prepare_cached(&sql).map_err(|e| e.to_string())?;
-        let n: i64 = stmt
-            .query_row(params![q], |r| r.get(0))
+    // 1) 先算各表命中数：total 与“全局 offset 落到哪张表”都靠它。
+    //    单条语句 4 个标量子查询（此前 4 次独立全量 CTE 扫描，审计修复·N+1#4）。
+    let op = if is_exact { "= ?1" } else { "LIKE '%' || ?1 || '%'" };
+    let strip = |f: Feature| cte(f).strip_prefix("WITH ").unwrap_or_else(|| cte(f));
+    let counts_sql = format!(
+        "WITH {g},{v},{a},{sp} SELECT \
+         (SELECT COUNT(*) FROM v_all_words WHERE german_word {op}), \
+         (SELECT COUNT(*) FROM v_all_verbs WHERE german_word {op}), \
+         (SELECT COUNT(*) FROM v_all_adjectives WHERE german_word {op}), \
+         (SELECT COUNT(*) FROM v_all_special_words WHERE german_word {op})",
+        g = strip(Feature::Gender),
+        v = strip(Feature::Verb),
+        a = strip(Feature::Adjective),
+        sp = strip(Feature::Special),
+    );
+    let counts: Vec<(&str, Feature, Option<&str>, i64)> = {
+        let mut stmt = conn.prepare_cached(&counts_sql).map_err(|e| e.to_string())?;
+        let (nw, nv, na, ns) = stmt
+            .query_row(params![q], |r| Ok((r.get::<_, i64>(0)?, r.get(1)?, r.get(2)?, r.get(3)?)))
             .map_err(|e| e.to_string())?;
-        counts.push((table, feat, extra_col, n));
-    }
+        vec![
+            ("words", Feature::Gender, Some("gender"), nw),
+            ("verbs", Feature::Verb, None, nv),
+            ("adjectives", Feature::Adjective, None, na),
+            ("special_words", Feature::Special, Some("word_class"), ns),
+        ]
+    };
     let total: i64 = counts.iter().map(|c| c.3).sum();
     // 2) 按全局 offset/limit 跨表切窗：跳过整表；落到某表后取局部窗口，直到凑满 limit
     let mut skip = offset;
@@ -3928,18 +4139,16 @@ fn delete_word_core(
         return Err("INVALID_TABLE".into());
     }
     let _ = source; // 旧客户端可能按 id 猜层传错；实际层以物理表为准
-    let feat = match table {
-        "words" => Feature::Noun,
-        "verbs" => Feature::Verb,
-        "adjectives" => Feature::Adjective,
-        "special_words" => Feature::Special,
-        _ => return Err("INVALID_TABLE".into()),
-    };
     conn.execute_batch("BEGIN")
         .map_err(|e| format!("BEGIN_FAILED: {e}"))?;
-    // 与 batch_delete_words_core 同口径：单条删除也清理该用户对本词的进度/错题，避免悬空引用
-    let out = delete_word_tx(conn, table, id)
-        .and_then(|()| clear_word_progress(conn, feature_key(feat), user_id, &[id]).map(|_| ()));
+    // 与 batch_delete_words_core 同口径：单条删除也清理该用户对本词的进度/错题，避免悬空引用；
+    // words 表需清 gender/plural/noun 三 feature 台账（审计修复·中危3）。
+    let out = delete_word_tx(conn, table, id).and_then(|()| {
+        for fk in feature_keys_of_table(table) {
+            clear_word_progress(conn, fk, user_id, &[id])?;
+        }
+        Ok(())
+    });
     match out {
         Ok(()) => conn.execute_batch("COMMIT").map_err(|e| format!("COMMIT_FAILED: {e}")),
         Err(e) => {
@@ -4177,7 +4386,10 @@ fn batch_delete_words_core(
             ids.push(*id);
             keys.push(format!("{prefix}_{id}"));
         }
-        let progress_cleared = clear_word_progress(conn, feature_key(feature), user_id, &ids)?;
+        let mut progress_cleared = 0;
+        for fk in feature_keys_of_table(table) {
+            progress_cleared += clear_word_progress(conn, fk, user_id, &ids)?;
+        }
         Ok((
             BatchDeleteResult {
                 deleted,
@@ -6602,6 +6814,68 @@ mod tests {
         assert_eq!(wrong_count("gender", "listen"), 1);
     }
 
+    /// 单词审查（阶段51）：audit/audit_voice/audit_write 三本台账记账幂等（错题本按词去重）、
+    /// 四块计数口径（与 get_audit_counts 同 SQL）、两本错题可各自单独重置、已审查台账重置只删 audit 行。
+    #[test]
+    fn audit_ledgers_dedupe_count_and_per_book_reset() {
+        let conn = crate::db::tests::setup_layered_db();
+        conn.execute("INSERT INTO main.users(username,password_hash) VALUES('TAU','h')", []).unwrap();
+        let uid: i64 = conn
+            .query_row("SELECT id FROM main.users WHERE username='TAU'", [], |r| r.get(0))
+            .unwrap();
+        let mut ids = Vec::new();
+        for w in ["A1", "A2", "A3"] {
+            conn.execute("INSERT INTO main.words(german_word,gender) VALUES(?1,'der')", params![w]).unwrap();
+            ids.push(conn
+                .query_row("SELECT id FROM main.words WHERE german_word=?1", params![w], |r| r.get::<_, i64>(0))
+                .unwrap());
+        }
+        let sql = mode_answer_sql();
+        // A1：已审查 + 发音错；A2：已审查 + 书写错；A3：未审查
+        conn.execute(sql, params![uid, ids[0], "noun", "audit", ""]).unwrap();
+        conn.execute(sql, params![uid, ids[1], "noun", "audit", ""]).unwrap();
+        conn.execute(sql, params![uid, ids[0], "noun", "audit_voice", "A1"]).unwrap();
+        // 同词重复判错 → PK 幂等，错题本仍只 1 条
+        conn.execute(sql, params![uid, ids[0], "noun", "audit_voice", "A1"]).unwrap();
+        conn.execute(sql, params![uid, ids[1], "noun", "audit_write", "A2"]).unwrap();
+
+        // 四块计数（与 get_audit_counts 同口径）
+        let count = |sub_mode: &str, only_wrong: bool| -> i64 {
+            let extra = if only_wrong { " AND p.last_wrong <> ''" } else { "" };
+            conn.query_row(
+                &format!(
+                    "SELECT COUNT(*) FROM main.words w WHERE w.id IN \
+                     (SELECT p.word_id FROM main.listen_progress p WHERE p.user_id=?1 AND p.feature='noun' AND p.mode='{sub_mode}'{extra})"
+                ),
+                params![uid],
+                |r| r.get(0),
+            )
+            .unwrap()
+        };
+        assert_eq!((count("audit", false), count("audit_voice", true), count("audit_write", true)), (2, 1, 1));
+
+        // 发音本单独重置：只清 audit_voice 的 last_wrong，书写本与已审查台账不动
+        reset_mistake_book_core(&conn, "noun", "audit_voice", uid).unwrap();
+        assert_eq!(count("audit_voice", true), 0);
+        assert_eq!((count("audit", false), count("audit_write", true)), (2, 1));
+
+        // 已审查台账重置（与 reset_mode_progress mode='audit' 同 SQL）：只删 audit 行
+        conn.execute(
+            "DELETE FROM main.listen_progress WHERE user_id = ?1 AND feature = ?2 AND mode = ?3",
+            params![uid, "noun", "audit"],
+        )
+        .unwrap();
+        assert_eq!(count("audit", false), 0);
+        let write_rows: i64 = conn
+            .query_row(
+                "SELECT COUNT(*) FROM main.listen_progress WHERE user_id=?1 AND feature='noun' AND mode='audit_write'",
+                params![uid],
+                |r| r.get(0),
+            )
+            .unwrap();
+        assert_eq!(write_rows, 1, "audit 台账重置不误伤错题本行");
+    }
+
     #[test]
     fn tested_untested_source_overlaps_modules() {
         // 阶段35：测试选块二屏可叠加自选模块限定（与学习模式 status × scope 同构）
@@ -7482,8 +7756,10 @@ mod tests {
 
         let (empty_json, empty_count) =
             export_words_core(&conn, Feature::Special, Some(vec![]), None, false).unwrap();
-        assert_eq!(empty_count, all_count, "空数组与 None 同口径：全部导出");
-        assert_eq!(empty_json, all_json);
+        // 审计修复·中危4 统一口径：Some(空列表)=用户未选任何模块 → 恒不匹配（与计数路一致），
+        // 不再等同 None 的全量导出。
+        assert_eq!(empty_count, 0, "空数组=未选范围，恒不匹配");
+        assert!(empty_json.is_empty() || empty_json == "{}");
     }
 
     #[test]

@@ -65,7 +65,9 @@ function scheduleSpeak() {
 }
 watch(idx, () => scheduleSpeak());
 
+let loadSeq = 0;
 async function load() {
+  const seq = ++loadSeq;
   clearAdvance();
   window.clearTimeout(speakTimer);
   loading.value = true;
@@ -73,14 +75,18 @@ async function load() {
   idx.value = 0;
   results.value = [];
   try {
-    questions.value = await invoke<Question[]>("fetch_srs_words", {
+    const list = await invoke<Question[]>("fetch_srs_words", {
       feature: feature.value,
       userId: userStore.userId ?? 0,
     });
+    if (seq !== loadSeq) return; // 重置/重来连点时旧结果不得覆盖（审计修复·前端竞态）
+    questions.value = list;
     results.value = new Array(questions.value.length).fill(undefined);
   } finally {
-    loading.value = false;
-    if (questions.value.length) scheduleSpeak();
+    if (seq === loadSeq) {
+      loading.value = false;
+      if (questions.value.length) scheduleSpeak();
+    }
   }
 }
 

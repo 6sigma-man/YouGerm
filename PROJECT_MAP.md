@@ -287,6 +287,74 @@ cd app && npm run tauri dev
   ② **词数底账（只读实测）**：仓库 `base.db` **1206**（words 696 / verbs 148 / adjectives 97 / special_words 265），本机 overlay **287**（210 / 38 / 31 / 8），`word_edits` 仅 3 行、tombstone 0 个。合并烘焙后发布底包 **1490**（903 / 186 / 128 / 273）—— 比 1493 少 3 是因为 3 个名词与 base 重名，按 `german_word` 去重。
   ③ **烘焙产物与 dev 底包必须分家（重要约束）**：`ALL_WORDS_CTE` 只按 `word_edits.base_rowid` 屏蔽 base 行，被烘焙进 base 的 overlay 行（id ≥ 1,000,000）不会命中任何 edit → 若让仓库 `resources/base.db` 长期停留在 1490，本机合并视图会把那 284 个词**各数两次**（≈1774，出题范围与统计全歪）。因此流程固定为：烘焙产物另存 `app/release/base_baked_1490.db` → 构建期间临时替换 `src-tauri/resources/base.db` → `finally` 无条件还原 1206 → 只把 1490 写进 `app/release/resources/base.db`（绿色版 exe 同级底包）。仓库底包校验回退后 `cargo test --lib` **98 passed / 0 failed / 9 ignored**。
   ④ **烘焙脚本**：`app/src-tauri/tools/bake_merge_120.sql`（以 overlay 为 `main`、`ATTACH` base 后跨库 INSERT，可重复执行）。
+### 阶段51 单词卡手指提示 + 形容词/其他词去重 + 单词审查模块（2026-12-30，前后端；cargo test --lib **143 passed / 0 failed / 11 ignored** + npm build ✓ + i18n 985/985/985 零差异）
+- [x] **任务A · 单词卡「点击我」手指提示（纯前端）**：`ContentCard.vue` 在点读角色图标（WhaleSpeaker）左侧新增「点击我 👉」提示（`word.tapMe` 三语键），手指 emoji 带 `yg-tap-point` 左右摆动动画指向角色图标，提示点击角色可重听发音；`prefers-reduced-motion` 下停动。所有单词卡共用 ContentCard（学习/测试/审查/错题本等），一处改动全量同步。
+- [x] **任务B · 形容词/其他词跨表去重（数据，仅仓库 base.db）**：大小写不敏感 trim 比对，`special_words` 有 **49 行**与 `adjectives` 重复（achte/allgemein/bald/besonders…），全部删除（只保留形容词表），special 693→644、adj 1385 不变。备份 `backups/base_before_adj_special_dedup_20261230_171919.db`。⚠ 用户裁定**不动**本机 overlay（另有 42 行与合并形容词重复，其中 10 已学/74 台账/25 测试明细引用）与 1.2.3 发布产物库（37 行）；后续如需一并清理须单独确认并先关应用。
+- [x] **任务C · 单词审查模块（名词/动词/形容词/其他词四功能）**：模仿学习模式三屏架构（选块→选范围→逐词审查）。**台账**：复用 `listen_progress` 三个新 mode——`audit`（已审查）、`audit_voice`（发音错题本）、`audit_write`（书写错题本），PK 含 word_id → 错题本天然按词去重。**后端**：新命令 `get_audit_counts`（四块计数一条 SQL）/`fetch_audit_words`（status=unreviewed/reviewed × scope=all/modules/scenes，同学习模式选围口径）；`record_mode_answer`/`reset_mode_progress` 白名单 +audit 三 mode；`reset_mistake_book_core`/`list_mistake_words_core` 白名单 +audit_voice/audit_write（两本各自单独重置/查看复制复用既有链路）。models.rs 新 `AuditCounts{reviewed,unreviewed,voiceWrong,writeWrong}`。单测 `audit_ledgers_dedupe_count_and_per_book_reset`。**前端**：新视图 `AuditView.vue`——选块屏 4 卡（未审查/已审查可进审查屏，发音/书写错题本卡带 MistakeBookButton 查看+一键复制 与各自重置钮，另有「重置已审查」）；范围屏与学习模式一致（全部/自选模块/自选场景）；审查屏正常显示 ContentCard（showAll+动词分栏），底部两组胶囊（发音正确/错误、书写正确/错误），**点任意胶囊即记已审查并 0.2s 自动下一题**（用户裁定），判「错误」同时入对应错题本（只增不自动毕业，靠重置清空）；已审查块可回看并重判（覆盖判定，胶囊高亮本次选择）；最底部上一题/下一题、末题「重来」；进卡 0.8s 自动朗读（发音判定依据）；快捷键 1/2=发音对/错、3/4=书写对/错、←/→、空格、Esc。`MistakeBookButton` mode 联合类型 +audit_voice/audit_write；路由 `/f/:feature/audit`（gender/plural 直链拦截，同 export 口径）；HomeView 磁贴 🔎（学习模式之后）。i18n +20 键×3 语（`nav.audit` + `word.tapMe` + `audit.*` 18）。
+
+### 阶段52 单词卡固定分区重构（2026-12-30，纯前端；npm build ✓）
+- [x] **口径（用户裁定）**：卡片**高度严格固定**（内容超出区内滚动）、超长德语词**字号自动缩小保持单行**、卡下方 **3选1 胶囊统一固定尺寸**。所有单词卡共用 `ContentCard.vue`，一处改动全量同步（学习/测试/审查/复习/对战/词库地图/分班测）。
+- [x] **ContentCard 固定分区**：卡片 `.yg-wordcard` 固定高 540px（宽度仍随宿主 max-w-4xl/5xl 恒定）。首版用 `grid-cols-[8.5rem_1fr_8.5rem]` 三列头部导致**元素重叠**（角色图标实际基准宽 160–184px 且随成长加成放大，远超预留列），已改为 flex 双列头部：顶部控制行 h-9（左=等级+词性胶囊、右=性别说明入口）+ 头部主体（左=文本堆叠区 flex-1 min-w-0：单词行 52px 恒单行居中、音标行 h-10、含义行 h-12，未揭晓留空但高度恒定；右=点读区 shrink-0：「点击我👉」+角色图标锁进 9rem 高恒定插槽 `yg-whale-slot`，等比缩放 `width:auto!important` 覆盖成长加成）；正文区 flex-1 min-h-0 内部滚动（分组字段+例句，细滚动条）。防泄题逻辑（sectionVisible/STRUCT_ALWAYS/COLOR_GROUPS）、twoCol 变位右列、点击我提示全部保留。
+- [x] **单行自适应字号**：`fitFont()` 二分查找最大字号使元素 `scrollWidth ≤ clientWidth`（词区下限 18px、音标 12px、含义行整行 em 缩放下限 10px），watch 词条字段 + ResizeObserver 卡片宽度变化时重算；含义胶囊改 em 内边距随整行字号联动缩放。
+- [x] **3选1 选项固定尺寸**：`GenderOptions/MeaningOptions/PluralOptions` 按钮统一 `h-20`（原 py-5/min-h-16 随文字高度浮动）；MeaningOptions 英文行 `line-clamp-2`、中文行 `line-clamp-1`，超长选项文字不再撑大按钮。
+- [x] **阶段52.1 用户反馈微调**：含义行英文胶囊 `text-[0.85em]→text-[1.25em]`（与中文胶囊同字号同内边距→上下高度完全一致）；卡片固定高 `540→640px`，学习模式正文（单复数对照+性别联想+例句大胶囊）一屏完整可见不再被底缘遮挡。其余布局保持。
+
+### 阶段53 词典真人发音修复链路（2026-12-30，个人使用；5 词试点跑通）
+- [x] **链路**：词表 → 查 base/overlay 得音频 key（`<表>_<id>`，5 词均 noun_100xxxx）→ **DWDS 真人录音**（`https://www.dwds.de/wb/<词>` 页面提取 `/audio/NN/<art>_<词>.mp3`，requests 可直连，CC BY-SA）→ ffmpeg（imageio-ffmpeg 自带 exe，`tools\ffmpeg` 目录为空）裁静音+补边 80/180ms+loudnorm -16 LUFS → 48k 单声道 ogg → 落 `voice_data/voices/override/de/<key>.ogg`（阶段44 覆盖层，最高优先级，放入即生效、删文件回滚）。
+- [x] **源可用性实测**：Forvo 403（curl_cffi 也挡；浏览器子代理可过验证拿到 URL，但直链下载不稳且录音多为 0 投票、音质一般）；dict.cc 音频是 JS 动态端点 `audio.dict.cc/speak.audio.v2.php?type=mp3&id=<词条id>`（浏览器可拿 id，实测为统一合成音、效果一般）；**Duden 最优**：curl_cffi 直连页面即含 `cdn.duden.de/_media_/audio/ID*.mp3` 官方真人录音；**PONS** 页面 404 但浏览器可捕获 `api-ng.pons.com/pons-site-website/api/tts/de/<id>` 官方 TTS；DWDS 缺词（Kitesurfen/McDonalds）；leo 403、Commons 网络不通。品牌词（McDonalds）各正典词典均不收录 → edge-tts 用**德式拼写提示**（"Mekdonalds"→[mɛkˈdɔnalts]）匹配词库音标。
+- [x] **用户实测评价（最终排序）**：**DWDS ≈ dict.cc > Duden**——Duden 的 Computer/Ensemble 被用户判「德语发音有问题」换回 DWDS 后通过；dict.cc 反而是 Kitesurfen 各候选（Forvo/edge-tts/PONS/Duden缺）中最好的一版。批量策略按词多源生成、优先 DWDS，Duden 仅做补充候选。脚本在 Temp（yg_de_pipeline.py / yg_duden_batch.py 等），后续批量可提升到 tools。⚠ Forvo/CC BY-NC-SA 素材禁商用，仅个人可用。
+
+### 阶段54 错题本全量修复（2026-12-31，个人使用；发音本 341 词音频 + 书写本 26 词音标）
+- [x] **规模**：user_id=1 名下 `listen_progress` mode=`audit_voice` 有效 **341 词**（名130/动127/形72/其他12）、mode=`audit_write` 有效 **93 词**（名63/动13/形15/其他2）。有效口径 = JOIN 阶段47 合并视图（CTE 直接从 db.rs 正则提取，保证与运行时一致），过滤已删/墓碑/双份。词表 dump：Temp `yg_books/audit_voice.json`、`audit_write.json`。
+- [x] **发音本 → 音频（341/341 ok）**：批量管线 Temp `yg_batch_voice.py`，源优先级 **DWDS→Duden→edge-tts**（dwds 298 / duden 10 / edge-tts 33），统一后处理落 `voice_data/voices/override/de/<key>.ogg`，**同名旧 .wav/.mp3/.aac/.m4a 自动删除**（ogg 优先级最高但清旧防混淆）。可断点续跑（result.json 记 status/source）。重点盯防英语腔词（Single/Zoo/Chef/Chor/Computer）优先词典真人源。
+- [x] **书写本 → 音标（关键：不能盲改）**：审计脚本 `yg_ipa_audit.py`（DWDS `<span class="dwdswb-ipa">` 权威 lemma IPA）+ `yg_duden_all.py`（Duden 方括号 IPA，含变音符 slug 兜底）双源。93 词分类：完全一致4 / 真错误~26 / 仅记法差异~8 / 合理异读~8 / 无源~52。**库记法采样确认**：Nacht=[naxt]、suchen=[ˈzuːxn̩]（ach 用 x）、Geschichte=[ç]（ich 用 ç）→ 库内出现 [zuː.çə]/[faç]/[maçn̩] 属自相矛盾真错误，改 x 符合库风格、非引入异体。
+- [x] **已改（overlay 行直接 UPDATE，id 不变；89/93 在 overlay）**：26 词主音标 + 同词形内嵌(original_format/single_format) + erschrecken/abonnieren 前缀定向修 past_participle。典型：erschrecken [**f**ɛɐ̯…→[ɛɐ̯…]（四处 /f/ 赘音）、beobachten [ˌbiːəˈ→[bəˈʔoː、jeweils [ˈaɪ̯…→[ˈjeː…、vielfach [faɪ̯l→[fiːl、Mensa/Saison/Pension 词首 s→z、Befugnis g→k、Diglossie [ʈ→[d、Action [aɡˈtsi̯oːn→[ˈɛkʃn̩、Messgerät …ʁaːt→…ʁɛːt。**例句 example_phonetic 与复数/比较级等不同词形一律未动**（用户裁定）。变更日志 Temp `yg_ipa_fix_log.txt`；合并视图回查已确认生效。
+- [x] **遗留（待用户定夺）**：①合理异读词（Musical/Service/Sponsor/Geocaching/Date/Buggy/Stuntman 等外来词，词典与库各有依据）未改；②52 无源词 DWDS 无书写 IPA、Duden 命中有限，未审计；③若干 example_phonetic 仍含旧词形音标（如 erschrecken 例句 erschrak 的 [fɛɐ̯]）。批量脚本建议后续提升到 `app/src-tauri/tools/` 固化。
+
+### 阶段55 错题本并入已审查·可重审+判对毕业（2026-12-31，前后端；cargo test --lib **143 passed/0 failed/11 ignored** + npm build ✓ + i18n 987/987/987）
+- [x] **需求（用户裁定）**：错题本词要能重新审查；重审时判「发音正确/书写正确」即审查通过并把该词移出**对应**错题本（按维度分离，非任一正确全移）。入口方式选定「已审查内加子范围」。四功能（名/动/形/其他）共用同视图，一处改动全量同步。
+- [x] **后端**：`fetch_audit_words` 新增 `book: Option<String>` 参数——status=reviewed 时 book=voice/write 走 `mode_seen_sub(feature,'audit_voice'/'audit_write',only_wrong=true)` 只取该本词，其余/all 走 audit 台账；未审查分支不变。无其它调用点/测试受影响（仅 lib.rs 注册）。
+- [x] **前端 `AuditView.vue`**：新增 `bookFilter('all'|'voice'|'write')`；已审查→范围屏顶部加三键子范围切换（全部已审查/发音错题本/书写错题本，各带 scopeCounts 对应计数）；`scopeCount`/`scopeBlockLabel` 按 bookFilter 派生；`loadWords` 传 book。`judge()` 改为**总是**再记一次对应本：`wrongText = ok ? "" : 词形`——判错入本、判对把 last_wrong 置空即移本（复用 `record_mode_answer` 的 UPSERT + 计数按 `last_wrong<>''` 过滤，与 `reset_mistake_book_core` 同语义）。首页两本卡片查看/复制/重置保留。i18n +2 键×3（`audit.reviewedAll`、`audit.pickSubScope`）。
+
+### 阶段56 错题本二轮全量清（2026-12-31，用户重审后剩余）
+- [x] **规模变化**：用户重审毕业后 发音本 341→**19**、书写本 93→**91**。19 发音词均已带音频（10 DWDS 真人 + 9 edge-tts：Wetterwort/Zitroneneis/Pflanzensammlung/Pfand* 复合词与 Guangzhou，DWDS/Duden 无录音故兜底）。
+- [x] **书写本逐词核**（用户要求"一个个检查音标并修复"）：三源采集脚本 `yg_ref91.py`（DWDS span + Duden bracket；**Wiktionary 本机网络不通已剔除**）→ `yg_analyze91.py` 记法归一比对（ʀ/ʦ/χ/音节符/喉塞归一），60 词入待核清单。
+- [x] **二轮修复**（`yg_ipa_apply2.py` 23 处 + `yg_ipa_apply3.py` 6 处，overlay UPDATE、id 不变、视图已验证）：主音标 14 词——Ausbuchtung/Fachschaft/machbar/krankmachend 系统 ach 音 ç→x；ausgewechselt [vɛçs→[vɛks；satirisch/aussichtslos/Singlebörse 词首 s→z；mittäglich ɡ→k；erhalten 赘 /f/；entschieden 赘尾 t；Geocaching/Stuntman 英语腔→DWDS 德读；Computerkenntnis kəm→kɔm。例句 example_phonetic 内该词片段同步修 15 处（用户本轮起要求例句目标词音标也改）。
+- [x] **仍保留未改**（合理异读/无源且无把握，待用户点头再德语化）：Service/Date/Buggy/Refrain/Jazzfan/Zvieri、瑞士方言 Ghackets/Vorspiisä/Hauptspiisä、melancholisch n/ŋ。变更日志 Temp `yg_ipa_fix_log2.txt`。
+
+### 阶段57 错题本三轮全量重清（2026-12-31，用户反馈"部分单词连错误音标都没改"）
+- [x] **规模**：发音本剩 **6** 词（Judo/Jackett/Startchance/Pflanzensammlung/Pfandring/erstarrt），书写本 **91** 词。
+- [x] **音标源补充**：Duden 页面实测可访问时改用 `span.ipa`（上轮正则要求特殊 IPA 字符，漏掉 `[zaft]` 这类纯字母音标）；PONS（`span.phonetics` 嵌套 span 平衡截取，91 词命中 59）；DWDS；三源缓存 Temp `yg_src_cache.json`/`yg_pons_cache.json`。
+- [x] **书写本 53 词 134 处修正**（`yg_ipa_apply4.py` + `yg_ipa_apply5.py`，overlay UPDATE id 不变、合并视图已验证；备份 `Temp/yg_overlay_backup_before_round5.db`）：
+  - 上轮漏改的主音标：Saft [zapft→[zaft]、Genehmigung/genehmigen [ɡəˈnaɪ̯…→[ɡəˈneː…]、Islands/Island [aɪ̯→[iː]、Currywurst [vaʊ̯ɐst→[vʊʁst]、Ergebnis [ˈɡeːbnɪs→[ˈɡeːpnɪs]、Kaffeetasse [kafi→[kafə]、Bahamas、Industrialisierung [-zaːtsi̯oːn→[-ziːʁʊŋ]、Feuilletonist、Chemiebuch、Refrain nasal、Mechanik ç、melancholische ŋk、separat z、allmächtig ç、Hochleistungsakku x、Computerkenntnis [kɛnɪtn̩s→[kɛntnɪs]、diagnostizieren 重音 [-stiː→[-stiˈtsiː]、beamen 变位 [beːm→[biːm]。
+  - **上轮只改主音标、变体/例句没跟上** 的一并补齐：Pension 复数/例句 [sjɔ̃→[zi̯oːn]、Ferien 复数/例句、Singlebörse 复数 s→z、Computerkenntnis 复数 kəm→kɔm、Arbeitserlaubnis 复数/例句 b→p、Stuntman 复数 [stʌnt→[stant、Eidechse 复数/例句 çts→ks、Fachkraft/Fachschaft/Ausbuchtung 复数 ç→x、Messgerät 复数 aː→ɛː、Mensa/Saison 复数/例句 s→z、Chefetage 复数/例句 ʔ、Befugnis 复数/例句 ɡ→k、Beihilfe 复数/例句、Dutzend 例句补 t、Diglossie 例句 ʈ→d、abonnieren 例句 apɔn→abɔn、beobachten 过去分词/例句 [biːə→[bəˈʔoː、erhalten 过去分词去赘 f、erschrecken 例句去赘 f、beurteilen 过去分词/3sg/例句、ausmachen 例句 maç→max、entschieden/machbar/surreal/satirisch/wachsend/psychosomatisch/aussichtslos/unüblich 的比较级/最高级/例句全部同步、separat 最高级 separatesten→separatsten。
+  - 修正遗留：Hochleistungsakku、Ergebnis、Computerkenntnis 等上轮漏网词。
+- [x] **发音本 6 词音频重做**：Jackett → Duden 官方音频（ID4112975_145529183.mp3，`/rechtschreibung/Jackett` 有 IPA [ʒaˈkɛt]）；erstarrt（DWDS 只给 erstarren 不定式，词形不对）→ edge-tts Tanja；Pflanzensammlung / Pfandring（DWDS/Duden 无录音）→ edge-tts Tanja。Judo / Startchance 保留 DWDS 真人录音，另在 `Temp/yg_voice6_alts/` 备 Tanja/Christoph 版。管线同阶段54（裁静音/补边/响度归一 → override/de/*.ogg）。
+- [ ] 仍保留：Service/Date/Buggy（Duden/PONS 有异体）、Swiss Ghackets/Vorspiisä/Hauptspiisä、Ziveri、Jazzfan、Skigebiet [skiː]、Base-Only 词 Musical/Single/Mountainbiking/Starbucks 未动（避免触发 word_edits 复制迁移）。
+
+### 阶段58 定点修复（2026-12-31，用户点名 4 词；备份 Temp/yg_overlay_backup_before_round58.db）
+- [x] **initiieren**（verb_1001066，6 处）：主音标与变体重音自相矛盾 → 统一 Duden/PONS `[ɪnitsiˈiːʁən]`（重音在 -ie-，ʁ），变体/例句同步。
+- [x] **surreal**（adjective_1000943，5 处）：Duden 主读 `[ˈzʊʁeˌaːl]`（ʊ，非库内 ʏ），原形/比较/最高/例句统一。
+- [x] **wachsend**（adjective_1001068，3 处）：`[ˈvaksn̩]` 丢尾音 t（DWDS 显示的是原形 wachsen 音标）→ `[ˈvaksn̩t]`；例句顺带去音节点统一记法。
+- [x] **erstarrt**（adjective_1000913 音频）：Duden/DWDS 无该词形录音 → edge-tts Katja 重生成（override 部署 8755B，同阶段54 管线）；备选 Tanja/Christoph 在 Temp/yg_r58/alts。
+- [x] 合并视图验证 3 词新值全部生效。
+
+### 阶段59 词库地图顶部等级×词性矩阵（2026-12-31，前后端；cargo 143 ✓ + npm build ✓ + i18n 990×3）
+- [x] **后端**：`ModuleTypeCount{table,module,count}` DTO（models.rs）；`module_type_counts_of` 单条 UNION ALL（5 CTE 复用 word_table_counts_of 同款 strip-WITH 拼接，四合并表 GROUP BY module，无 N+1）+ 命令 `get_module_type_counts`（lib.rs 注册）。
+- [x] **前端 WordMapView**：总览卡饼图下方新增矩阵表——行 A1→C1（LEVEL_CLS 同色胶囊，"未标注"行仅在有词时出现），列 总数/名词/动词/形容词/其他（列头带饼图同色圆点）；`levelMatrix` computed 用 `wordLevel(module)` 前端派生聚合；`loadCounts` 并行拉取、失败静默降级不阻塞总览。i18n +3 键×3（`map.levelMatrix/colLevel/colTotal`）。
+- [x] **口径实测**：words 6698 / verbs 2304 / adjectives 1879 / special 772；A1 2316、A2 1686、B1 1922、B2 3612、C1 2117，加总=11653 与饼图 total 一致，未标注 0。
+
+### 阶段60 全项目审计修复（2026-12-31，前后端；cargo 143 ✓ + npm build ✓）
+三路并行审计（后端 N+1 / 后端逻辑传导 / 前端逻辑传导）后逐项修复：
+- [x] **高危1 跨表台账污染**：`build_item` 按 `src_table` 还原原生 feature（verbs/adjectives/special_words；words 行维持当前功能），sections 组装/音频 key/台账写入全部跟走；前端 Learning/Audit/Listen 记账与 `testStore` details 改传 `item.feature`；`TestDetailDto` 加 `feature: Option<String>`，`submit_test_core` 按题 dfeat 写 test_details/srs/mode_answer（None 回退整卷 feat）。历史已污染行无法精确识别，如需可整表清某 mode 台账。
+- [x] **高危2 gender 冠词题必错**：`cross_allowed` 增排除 Gender；SceneSelect 跨表按钮/提示对 gender 隐藏；TestView `correctGender` 空串兜底纵深防御。
+- [x] **中危3 删词漏清台账**：`feature_keys_of_table`（words→gender/plural/noun 三键），delete_word_core 与 batch_delete 循环清理，修复习红点虚高。
+- [x] **中危4 空列表语义**：`module_filter/scene_filter` Some(空)=恒不匹配（与 module_where 计数路一致）；`get_word_count_core` 不再把 None 归一成 Some(&[])；export 测试改锁新口径。
+- [x] **低危×3**：list_scene_words cross 加 cross_allowed 守卫（防 v_all_plural 无 src_table 报错）；成长档案按「物理表:词 id」去重（同表跨功能仍去重、跨表不合并）；import_json plural 归并 noun。
+- [x] **N+1×4**：`apply_srs_at`（now 由调用方传入，submit_test 整批取一次）；search_words 4 条 COUNT 合一条标量子查询（删 wm_search_count_sql/TARGETS）；word_map_search_items 一条 UNION ALL 四表（子查询形式带每表 LIMIT 400，删 wms_search_sql）；list_scenes_of 子类一次取回内存分组。
+- [x] **前端竞态/冗余**：Learning/Audit `loadWords` seq 守卫、Listen/Review `load` seq 守卫；Learning/Audit `refreshScopeCount` 200ms 防抖（卸载清定时器）；WordMapView loadCounts 容错；App.vue router-view 按 feature 键控重挂载（修切功能状态残留）；testStore.reset 清 feature/source。
+- [x] **有意保留**：地图 wrong 跨 mode 聚合（错过即红，文档化设计）；ContentCard quizType 默认 meaning（6 宿主均显式传值）；ReviewView 回看不显所选（设计如此）；导入/批量删逐词事务（事务内 PK 操作、规模可控）。
+
 ### 阶段48 · 动词编辑报「未找到该单词」修复（2026-12-04，Rust；cargo test --lib **101 passed / 0 failed / 9 ignored** + clippy 0 warning + npm build ✓）
 - [x] **根因**：`wm_fetch_row`（`get_word_fields` 的底层）用 `r.get::<Option<String>>(i)` 读全部白名单列，但 `verbs.separable` 是 **INTEGER(0/1)** —— rusqlite 拒绝把整数转成 String，抛 `InvalidColumnType` 后被统一吞成 `WORD_NOT_FOUND`。因此**所有动词**（`sich erinnern`、`aufsteigen` 等）点编辑都报「未找到该单词」；名词/形容词/少数词因无整型列不受影响。
 - [x] **修复**：`wm_fetch_row` 改为先读 `rusqlite::types::Value` 再按存储类型归一（`Null→None`、`Text→原文`、`Integer/Real→to_string()`、`Blob→None`），保证前端 `separable` 下拉的 `"1"/"0"` 与新增加默认值同源；写回时 SQLite 亲和性自动把文本转回 INTEGER。

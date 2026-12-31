@@ -982,14 +982,20 @@ pub fn list_scenes_of(
         Ok((r.get(0)?, r.get(1)?, r.get(2)?, r.get(3)?))
     }).map_err(|e| e.to_string())?.collect::<Result<_, _>>().map_err(|e| e.to_string())?;
 
+    // 一次取回全部子类按 main_id 分组（此前逐主类各查一遍，审计修复·N+1#6）。
+    let mut subs_stmt = conn.prepare_cached(
+        "SELECT main_id, id, name_zh, name_en, name_de FROM main.scene_sub ORDER BY main_id, sort_order",
+    ).map_err(|e| e.to_string())?;
+    let all_subs: Vec<(String, String, String, String, String)> = subs_stmt.query_map([], |r| {
+        Ok((r.get(0)?, r.get(1)?, r.get(2)?, r.get(3)?, r.get(4)?))
+    }).map_err(|e| e.to_string())?.collect::<Result<_, _>>().map_err(|e| e.to_string())?;
+    let mut by_main: HashMap<String, Vec<(String, String, String, String)>> = HashMap::new();
+    for (smid, sid, szh, sen, sde) in all_subs {
+        by_main.entry(smid).or_default().push((sid, szh, sen, sde));
+    }
     let mut out = Vec::new();
     for (mid, mzh, men, mde) in mains {
-        let mut subs_stmt = conn.prepare_cached(
-            "SELECT id, name_zh, name_en, name_de FROM main.scene_sub WHERE main_id=?1 ORDER BY sort_order",
-        ).map_err(|e| e.to_string())?;
-        let subs: Vec<(String, String, String, String)> = subs_stmt.query_map(params![mid], |r| {
-            Ok((r.get(0)?, r.get(1)?, r.get(2)?, r.get(3)?))
-        }).map_err(|e| e.to_string())?.collect::<Result<_, _>>().map_err(|e| e.to_string())?;
+        let subs = by_main.remove(&mid).unwrap_or_default();
         let mut main_count = 0;
         let mut sub_infos = Vec::new();
         for (sid, szh, sen, sde) in subs {

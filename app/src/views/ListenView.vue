@@ -64,7 +64,9 @@ function scheduleSpeak() {
 }
 watch(idx, scheduleSpeak);
 
+let loadSeq = 0;
 async function load() {
+  const seq = ++loadSeq;
   clearAdvance();
   window.clearTimeout(speakTimer);
   loading.value = true;
@@ -74,7 +76,7 @@ async function load() {
   picked.value = [];
   try {
     // 按所选范围组卷:随机抽 roundCount 题含义三选一（10/20/30，默认 30）
-    questions.value = await invoke<Question[]>("fetch_test_words", {
+    const list = await invoke<Question[]>("fetch_test_words", {
       feature: feature.value,
       userId: userStore.userId ?? 0,
       source: scope.value.source,
@@ -83,6 +85,8 @@ async function load() {
       scenes: scope.value.scenes,
       crossTable: crossTable.value,
     });
+    if (seq !== loadSeq) return; // 慢响应晚到不得覆盖新开局（审计修复·前端竞态）
+    questions.value = list;
     if (!questions.value.length) {
       // 范围空（如错题本无题）→ 退回选围页（重走选块）；错题本空时提示。
       if (scope.value.source.endsWith("_mistake")) message.warning(t("common.noMistakes"));
@@ -93,8 +97,10 @@ async function load() {
     results.value = new Array(questions.value.length).fill(undefined);
     picked.value = new Array(questions.value.length).fill(undefined);
   } finally {
-    loading.value = false;
-    if (questions.value.length) scheduleSpeak();
+    if (seq === loadSeq) {
+      loading.value = false;
+      if (questions.value.length) scheduleSpeak();
+    }
   }
 }
 
@@ -115,12 +121,14 @@ function record(optIndex: number, correct: boolean) {
   correct ? playCorrect() : playWrong();
   const wordId = question.value.item.id;
   const uid = userStore.userId ?? 0;
+  // 跨表模式下按题目原生 feature 记账，防四表 id 撞号串账（审计修复·高危1）
+  const itemFeat = question.value.item.feature;
   // 记录规则与学习模式一致（计划批次3）：已学标记 + 答错入错题本 + SRS 驱动
-  invoke("mark_word_learned", { feature: feature.value, userId: uid, wordId }).catch(() => {});
-  invoke("srs_on_answer", { feature: feature.value, userId: uid, wordId, correct }).catch(() => {});
+  invoke("mark_word_learned", { feature: itemFeat, userId: uid, wordId }).catch(() => {});
+  invoke("srs_on_answer", { feature: itemFeat, userId: uid, wordId, correct }).catch(() => {});
   // 选围台账（用户 2026-10-20）：标听过;答对清错标记,答错记当前错项→即本模式错题本（listen_progress mode=listen）
   invoke("record_mode_answer", {
-    feature: feature.value,
+    feature: itemFeat,
     userId: uid,
     wordId,
     mode: "listen",

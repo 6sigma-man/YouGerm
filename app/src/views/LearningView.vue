@@ -141,7 +141,7 @@ async function loadScenes() {
 
 let scopeCountSeq = 0;
 // 当前块 + 当前范围（含选中模块/场景）的词数，用于 scope 屏提示
-async function refreshScopeCount() {
+async function doRefreshScopeCount() {
   const seq = ++scopeCountSeq;
   if (
     (scope.value === "modules" && selectedModules.value.length === 0) ||
@@ -166,11 +166,22 @@ async function refreshScopeCount() {
     message.error(errText(e));
   }
 }
+// 连点勾选只发一次全量统计（审计修复·前端冗余请求）
+let scopeCountTimer: number | null = null;
+function refreshScopeCount() {
+  if (scopeCountTimer !== null) window.clearTimeout(scopeCountTimer);
+  scopeCountTimer = window.setTimeout(() => {
+    scopeCountTimer = null;
+    void doRefreshScopeCount();
+  }, 200);
+}
 
+let wordsSeq = 0;
 async function loadWords() {
+  const seq = ++wordsSeq;
   loading.value = true;
   try {
-    questions.value = await invoke<Question[]>("fetch_learning_words", {
+    const list = await invoke<Question[]>("fetch_learning_words", {
       feature: feature.value,
       userId: userStore.userId ?? 0,
       status: status.value,
@@ -179,6 +190,8 @@ async function loadWords() {
       scenes: scope.value === "scenes" ? selectedScenes.value : null,
       crossTable: crossTable.value,
     });
+    if (seq !== wordsSeq) return; // 慢响应晚到不得覆盖新范围的题集（审计修复·前端竞态）
+    questions.value = list;
     idx.value = 0;
     answersByIndex.value = questions.value.map(() => null);
     addedToBook.value = false;
@@ -197,9 +210,9 @@ async function loadWords() {
     }
     scheduleSpeak(); // 进卡 0.8s 后自动朗读（阶段32）
   } catch (e) {
-    message.error(errText(e));
+    if (seq === wordsSeq) message.error(errText(e));
   } finally {
-    loading.value = false;
+    if (seq === wordsSeq) loading.value = false;
   }
 }
 
@@ -215,6 +228,7 @@ watch(crossTable, () => {
 onUnmounted(() => {
   if (speakTimer !== null) window.clearTimeout(speakTimer);
   if (advanceTimer !== null) window.clearTimeout(advanceTimer);
+  if (scopeCountTimer !== null) window.clearTimeout(scopeCountTimer);
 });
 
 // 选块（已学/未学/错题本）→ 错题本直连学习屏（不叠模块范围），其余进入范围选择屏
@@ -340,16 +354,18 @@ async function registerAnswer(chosenText: string, correct: boolean) {
     next();
   }, 200);
   const wordId = item.value.id;
+  // 跨表模式下 item.feature 可能是其它表原生功能，记账必须按题目原生 feature，防 id 撞号串账（审计修复·高危1）
+  const itemFeat = item.value.feature;
   invoke("mark_word_learned", {
-    feature: feature.value,
+    feature: itemFeat,
     userId: userStore.userId ?? 0,
     wordId,
   }).catch((e) => message.error(errText(e)));
   // SRS（阶段33）：学习作答同步驱动复习计划（答错入档/答对推进，Rust 端自行判断）
-  invoke("srs_on_answer", { feature: feature.value, userId: userStore.userId ?? 0, wordId, correct }).catch(() => {});
+  invoke("srs_on_answer", { feature: itemFeat, userId: userStore.userId ?? 0, wordId, correct }).catch(() => {});
   // 学习错题本（listen_progress mode=learn）：答错入本、答对传空串毕业清错（与听力一致）
   invoke("record_mode_answer", {
-    feature: feature.value,
+    feature: itemFeat,
     userId: userStore.userId ?? 0,
     wordId,
     mode: "learn",

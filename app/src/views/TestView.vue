@@ -43,10 +43,14 @@ const selectedIndex = computed<number | null>(() => {
   return i >= 0 ? i : 0;
 });
 const revealed = computed(() => store.answers[store.current] !== null);
-const correctGender = computed<Gender>(() => (item.value?.gender as Gender) ?? "der");
+// 空串 gender 也兜底（后端已禁 gender 跨表，此为纵深防御，防无正确答案必判错）
+const correctGender = computed<Gender>(() => ((item.value?.gender || null) as Gender | null) ?? "der");
 
 onMounted(() => {
-  if (store.questions.length === 0) router.replace({ name: "test-config", params: { feature: feature.value } });
+  // 残留上一功能的未完成测试不得续考（feature 不一致直接回组卷页，审计修复·前端）
+  if (store.questions.length === 0 || store.feature !== feature.value) {
+    router.replace({ name: "test-config", params: { feature: feature.value } });
+  }
 });
 
 // 自动发音（阶段32）：进入/切换题目后延迟 0.8s 朗读德语单词（只读单词，不透含义）

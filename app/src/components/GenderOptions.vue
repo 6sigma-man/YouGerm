@@ -32,7 +32,7 @@ function stateClass(g: Gender) {
     <button
       v-for="(g, i) in options"
       :key="g"
-      class="yg-press rounded-xl py-5 text-white text-xl font-bold shadow transition relative"
+      class="yg-press h-20 rounded-xl text-white text-xl font-bold shadow transition relative"
       :class="[baseClass(g), stateClass(g)]"
       :disabled="revealed"
       :aria-pressed="selected === g"

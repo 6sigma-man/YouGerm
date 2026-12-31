@@ -19,6 +19,8 @@ const workspaceChildren: RouteRecordRaw[] = [
   { path: "test/run", name: "test-run", component: () => import("../views/TestView.vue") },
   { path: "test/result", name: "test-result", component: () => import("../views/ResultView.vue") },
   { path: "learning", name: "learning", component: () => import("../views/LearningView.vue") },
+  // 单词审查（阶段51）：未审查/已审查 + 发音/书写两本错题；仅四类词义功能开放（同 export 口径）
+  { path: "audit", name: "audit", component: () => import("../views/AuditView.vue") },
   // 单词导出（阶段49）：仅 noun/verb/adjective/special 四类开放，视图内再做一次守卫
   { path: "export", name: "export", component: () => import("../views/ExportView.vue") },
   // SRS 间隔复习（阶段33）：到期错题重练，不计时不计分
@@ -111,8 +113,8 @@ router.beforeEach(async (to) => {
     if (f === "plural" && to.name && PLURAL_BLOCKED_MODULES.has(String(to.name))) {
       return { name: "workspace", params: { feature: f } };
     }
-    // 单词导出仅四类词义功能开放（gender/plural 与 noun 同源，不单列）
-    if (to.name === "export" && (f === "gender" || f === "plural")) {
+    // 单词导出/单词审查仅四类词义功能开放（gender/plural 与 noun 同源，不单列）
+    if ((to.name === "export" || to.name === "audit") && (f === "gender" || f === "plural")) {
       return { name: "workspace", params: { feature: f } };
     }
     useFeatureStore().setFeature(f);

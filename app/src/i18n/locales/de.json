@@ -56,6 +56,7 @@
   "nav": {
     "home": "Start",
     "learning": "Lernen",
+    "audit": "Wortprüfung",
     "test": "Test",
     "leaderboard": "Rangliste",
     "profile": "Profil",
@@ -679,6 +680,9 @@
     "legendDue": "Heute fällig",
     "goReview": "Zur Wiederholung",
     "overview": "Wortschatz-Übersicht",
+    "levelMatrix": "Niveau × Wortart",
+    "colLevel": "Niveau",
+    "colTotal": "Gesamt",
     "dbTotal": "Gesamt",
     "typeNoun": "Nomen",
     "typeVerb": "Verben",
@@ -761,6 +765,29 @@
     "mistakeBook": "Fehlerheft",
     "changeRange": "Bereich wechseln",
     "emptyInBlock": "Keine Wörter in diesem Bereich"
+  },
+  "audit": {
+    "title": "Wortprüfung",
+    "pickBlock": "Prüfbereich wählen",
+    "unreviewed": "Ungeprüft",
+    "reviewed": "Geprüft",
+    "reviewedAll": "Alle geprüft",
+    "pickSubScope": "Prüf-Unterbereich wählen (Fehlerlisten erneut prüfbar; „richtig“ entfernt den Eintrag)",
+    "voiceBook": "Aussprachefehler",
+    "writeBook": "Schreibfehler",
+    "hint": "Karte bewerten: Ein Klick auf eine Kapsel markiert das Wort als geprüft und weiter geht’s; falsch bewertete Wörter kommen zusätzlich ins passende Fehlerheft",
+    "voiceGroup": "Aussprache",
+    "writeGroup": "Schreibweise",
+    "voiceOk": "Aussprache richtig",
+    "voiceBad": "Aussprache falsch",
+    "writeOk": "Schreibweise richtig",
+    "writeBad": "Schreibweise falsch",
+    "resetLedger": "Prüfliste zurücksetzen",
+    "resetLedgerTitle": "Prüfliste zurücksetzen",
+    "resetLedgerConfirm": "Die Prüfliste dieses Bereichs leeren (ungeprüft = alle)? Aussprache-/Schreibfehlerhefte, Lernfortschritt und Testhistorie bleiben erhalten.",
+    "resetLedgerDone": "Prüfliste geleert",
+    "resetVoiceConfirm": "Das Aussprachefehlerheft dieses Bereichs leeren? Nur Aussprachefehler werden gelöscht; Prüfliste und Schreibfehlerheft bleiben.",
+    "resetWriteConfirm": "Das Schreibfehlerheft dieses Bereichs leeren? Nur Schreibfehler werden gelöscht; Prüfliste und Aussprachefehlerheft bleiben."
   },
   "admin": {
     "title": "Admin-Datenimport",
@@ -905,6 +932,7 @@
     "noneMissing": "Alle Wörter wurden gefunden."
   },
   "word": {
+    "tapMe": "Klick mich",
     "phonetic": "Aussprache",
     "meaning": "Bedeutung",
     "single": "Einzahl",

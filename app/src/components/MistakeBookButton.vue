@@ -24,7 +24,7 @@ interface MistakeWord {
 
 const props = defineProps<{
   feature: string;
-  mode: "learn" | "test" | "listen" | "dictate" | "flash";
+  mode: "learn" | "test" | "listen" | "dictate" | "flash" | "audit_voice" | "audit_write";
   /** 错题本显示名（如「学习错题本」「听力错题本」） */
   label: string;
   /** 卡片上的当前错题数，用于弹窗标题展示 */

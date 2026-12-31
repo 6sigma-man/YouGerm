@@ -37,7 +37,8 @@ const showLangFab = computed(() => AUTH_ROUTES.includes(String(route.name)));
       <div class="yg-season-top" aria-hidden="true"><SeasonDecor /></div>
     </template>
   </template>
-  <router-view />
+  <!-- 按 feature 键控重挂载：同路由仅改 :feature 参数时 Vue 会复用实例，导致题集/答案/scope 跨功能残留（审计修复·前端） -->
+  <router-view :key="$route.params.feature ? `${String($route.name)}:${$route.params.feature}` : String($route.name)" />
 
   <LangPicker v-if="showLangFab" class="yg-lang-fab" />
 </template>

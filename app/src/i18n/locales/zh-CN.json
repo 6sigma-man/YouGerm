@@ -56,6 +56,7 @@
   "nav": {
     "home": "首页",
     "learning": "学习模式",
+    "audit": "单词审查",
     "test": "测试模式",
     "leaderboard": "排行榜",
     "profile": "个人中心",
@@ -679,6 +680,9 @@
     "legendDue": "今日复习",
     "goReview": "去复习",
     "overview": "词库总览",
+    "levelMatrix": "等级 × 词性分布",
+    "colLevel": "等级",
+    "colTotal": "总数",
     "dbTotal": "全库",
     "typeNoun": "名词",
     "typeVerb": "动词",
@@ -761,6 +765,29 @@
     "mistakeBook": "错题本",
     "changeRange": "更换范围",
     "emptyInBlock": "这个范围内没有单词"
+  },
+  "audit": {
+    "title": "单词审查",
+    "pickBlock": "选择要审查的范围",
+    "unreviewed": "未审查",
+    "reviewed": "已审查",
+    "reviewedAll": "全部已审查",
+    "pickSubScope": "选择重审子范围（错题本可逐词重审，判对即移本）",
+    "voiceBook": "发音错题本",
+    "writeBook": "书写错题本",
+    "hint": "对照单词卡判定：点任意胶囊即记为已审查并进入下一题；判「错误」的词同时进对应错题本",
+    "voiceGroup": "发音",
+    "writeGroup": "书写",
+    "voiceOk": "发音正确",
+    "voiceBad": "发音错误",
+    "writeOk": "书写正确",
+    "writeBad": "书写错误",
+    "resetLedger": "重置已审查",
+    "resetLedgerTitle": "重置已审查台账",
+    "resetLedgerConfirm": "是否将当前功能的「已审查」清零（未审查恢复为全部）？不动发音/书写两本错题、学习进度与测试历史。",
+    "resetLedgerDone": "已审查台账已清零",
+    "resetVoiceConfirm": "是否清空当前功能的发音错题本？仅清除发音错题，保留已审查台账与书写错题本。",
+    "resetWriteConfirm": "是否清空当前功能的书写错题本？仅清除书写错题，保留已审查台账与发音错题本。"
   },
   "admin": {
     "title": "管理员数据导入",
@@ -905,6 +932,7 @@
     "noneMissing": "全部找到，无缺失词。"
   },
   "word": {
+    "tapMe": "点击我",
     "phonetic": "音标",
     "meaning": "释义",
     "single": "单数",
