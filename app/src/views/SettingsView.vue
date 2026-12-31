@@ -781,6 +781,12 @@ onUnmounted(() => {
           </div>
         </div>
 
+        <!-- 随包音频保护提示：预渲染与纠正发音已内置，禁止改动随包音频目录 -->
+        <div class="yg-card p-4 mb-4 border border-amber-200 bg-amber-50/70">
+          <div class="text-sm font-semibold text-amber-900">⚠️ {{ t("settings.audioGuardTitle") }}</div>
+          <p class="text-xs text-amber-800 mt-1">{{ t("settings.audioGuardDesc") }}</p>
+        </div>
+
         <!-- 答题快捷键（阶段38）：学习/测试页 1/2/3 作答、←/→ 切题、空格发音 -->
         <div class="yg-card p-4 mb-4 flex items-center justify-between gap-3">
           <div class="min-w-0">
@@ -859,6 +865,10 @@ onUnmounted(() => {
         </div>
 
         <!-- 一键渲染：语言→发音体系→音色 三级分类树,多选 + 顺序渲染 + 每音色进度/已未渲染计数 -->
+        <div v-show="activeTab === 'render'" class="mt-6 yg-card p-4 border border-amber-200 bg-amber-50/70 mb-3">
+          <div class="text-sm font-semibold text-amber-900">⚠️ {{ t("settings.audioGuardTitle") }}</div>
+          <p class="text-xs text-amber-800 mt-1">{{ t("settings.audioGuardDesc") }}</p>
+        </div>
         <div v-show="activeTab === 'render'" class="mt-6 yg-card p-4">
           <div class="flex items-center justify-between mb-1">
             <span class="text-sm font-semibold text-slate-800">🎞️ {{ t("settings.renderTitle") }}</span>

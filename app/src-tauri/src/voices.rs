@@ -176,12 +176,23 @@ pub fn user_voices_dir(_app: &AppHandle) -> Option<PathBuf> {
     None
 }
 
+/// 是否处于一键安装版（双根：用户数据目录 + 随包只读资源）。
+/// dev / 仓库内绿色版只有单一仓库 voice_data 根，故为 false。
+fn installed_mode() -> bool {
+    VOICE_ROOTS.get().is_some_and(|roots| roots.len() > 1)
+}
+
 /// 发布包语音目录（只读预渲染资源）：dev 用项目内 `voice_data/voices`；
-/// 安装版优先随包资源 `resources/voice_data/voices`，再回落 exe 同级历史路径。
+/// 安装版只查随包资源 `resources/voice_data/voices` 与 exe 同级历史路径，
+/// 绝不能把 `voice_data_dir().join("voices")`（安装版即用户数据目录）当成随包资源——
+/// 否则 `audio_dirs()` 会退化成 `[用户目录, 用户目录]`，随包 11,653 个 @5 预渲染音频
+/// 与纠正发音全部被遮蔽，安装版只会现场合成基线音频。
 pub fn resource_voices_dir(app: &AppHandle) -> Option<PathBuf> {
     let mut candidates: Vec<PathBuf> = Vec::new();
-    if let Some(d) = voice_data_dir() {
-        candidates.push(d.join("voices")); // 项目内 voice_data（dev 主用·单一入口）
+    if !installed_mode()
+        && let Some(d) = voice_data_dir()
+    {
+        candidates.push(d.join("voices")); // 项目内 voice_data（dev/仓库内绿色版主用·单一入口）
     }
     if let Ok(p) = app
         .path()
@@ -208,13 +219,19 @@ pub fn resource_voices_dir(app: &AppHandle) -> Option<PathBuf> {
     candidates.into_iter().find(|p| p.is_dir())
 }
 
-/// 探测顺序：用户目录优先（新渲染的词），其次发布包目录（存量）。
+/// 探测顺序：用户目录优先（新渲染的词），其次发布包目录（存量，去重防止安装版两处同指用户目录）。
 pub fn audio_dirs(app: &AppHandle) -> Vec<PathBuf> {
+    audio_dirs_of(user_voices_dir(app), resource_voices_dir(app))
+}
+
+fn audio_dirs_of(user: Option<PathBuf>, bundled: Option<PathBuf>) -> Vec<PathBuf> {
     let mut dirs = Vec::new();
-    if let Some(d) = user_voices_dir(app) {
+    if let Some(d) = user {
         dirs.push(d);
     }
-    if let Some(d) = resource_voices_dir(app) {
+    if let Some(d) = bundled
+        && !dirs.contains(&d)
+    {
         dirs.push(d);
     }
     dirs
@@ -1382,6 +1399,31 @@ mod tests {
         let _ = std::fs::remove_dir_all(&res);
     }
     
+    #[test]
+    fn installed_bundled_overrides_are_not_shadowed_by_user_dir() {
+        // 安装版：用户目录只有现场合成的基线 @5 缓存，纠正发音全在随包只读资源里。
+        let user = temp_root("inst_user");
+        let bundled = temp_root("inst_res");
+        std::fs::create_dir_all(&user).unwrap();
+        std::fs::create_dir_all(bundled.join("override").join("de")).unwrap();
+        touch(&user, "supertonic", "noun_1000008@5-s1.00-hda149c9d.wav");
+        std::fs::write(
+            bundled.join("override").join("de").join("noun_1000008.wav"),
+            b"corrected-audio",
+        )
+        .unwrap();
+        let dirs = audio_dirs_of(Some(user.clone()), Some(bundled.clone()));
+        assert_eq!(dirs.len(), 2, "用户目录与随包资源必须是两个不同目录");
+        let ovr = find_word_override(&dirs, "de", "noun_1000008").unwrap();
+        assert!(ovr.starts_with(&bundled), "应命中随包纠正发音");
+        // 若 resource_voices_dir 误返回用户目录，则去重后只剩一项，纠正发音将完全丢失。
+        let broken = audio_dirs_of(Some(user.clone()), Some(user.clone()));
+        assert_eq!(broken.len(), 1);
+        assert!(find_word_override(&broken, "de", "noun_1000008").is_none());
+        let _ = std::fs::remove_dir_all(&user);
+        let _ = std::fs::remove_dir_all(&bundled);
+    }
+
     #[test]
     fn valid_key_accepts_whitelisted_tables_only() {
         assert!(valid_key("noun_42"));

@@ -469,6 +469,8 @@
     "tabEngine": "Voice Engine",
     "dePolicyTitle": "German pronunciation policy (recommended default)",
     "dePolicyDesc": "Supertonic (AI) · Voice 6 is the corpus default. Verified pronunciation overrides always take priority over any engine/voice/speed setting; all other words use Voice 6.",
+    "audioGuardTitle": "Do not modify the bundled audio",
+    "audioGuardDesc": "The installer already ships the full standard pronunciation set plus verified corrections; no batch rendering is needed. Do not delete, rename or replace bundled audio files, and do not place same-named files in the user voice folder, as they would shadow the verified clips.",
     "deUseRecommended": "Use Supertonic · Voice 6",
     "deManageOverrides": "Manage word overrides",
     "tabRender": "Batch Render",

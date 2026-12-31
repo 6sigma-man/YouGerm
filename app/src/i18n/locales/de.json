@@ -469,6 +469,8 @@
     "tabEngine": "Stimm-Engine",
     "dePolicyTitle": "Deutsche Ausspracheregelung (empfohlener Standard)",
     "dePolicyDesc": "Supertonic (AI) · Stimme 6 ist der Standard für den gesamten Wortschatz. Verifizierte Einzelkorrekturen haben immer Vorrang vor Engine-/Stimmen-/Tempo-Einstellungen; alle übrigen Wörter nutzen Stimme 6.",
+    "audioGuardTitle": "Bitte die mitgelieferten Audiodateien nicht verändern",
+    "audioGuardDesc": "Das Installationspaket enthält bereits die vollständige Standardaussprache sowie verifizierte Korrekturen; Stapel-Rendering ist nicht nötig. Löschen, benennen oder ersetzen Sie keine mitgelieferten Audiodateien und legen Sie keine gleichnamigen Dateien im Benutzer-Audioordner ab, da sonst die korrigierten Clips verdeckt werden.",
     "deUseRecommended": "Supertonic · Stimme 6 verwenden",
     "deManageOverrides": "Wortkorrekturen verwalten",
     "tabRender": "Stapel-Rendering",

@@ -469,6 +469,8 @@
     "tabEngine": "发音引擎",
     "dePolicyTitle": "德语发音方案（默认推荐）",
     "dePolicyDesc": "全库默认 Supertonic（AI）· 音色 6；已修复的纠正发音自动最优先，不受引擎/音色/语速影响，其余单词一律按音色 6 发音。",
+    "audioGuardTitle": "请勿随意改动随包音频",
+    "audioGuardDesc": "安装包已内置全库标准发音与已验证纠正音，无需一键渲染。请勿删除、重命名或替换随包音频文件，也不要在用户目录覆盖同名音频，否则可能遮蔽正确发音并导致读错。",
     "deUseRecommended": "使用 Supertonic · 音色 6",
     "deManageOverrides": "管理单词纠正发音",
     "tabRender": "一键渲染",

@@ -1,0 +1,2 @@
+﻿key,word,ipa,base_per,override_per,source,kroko_cer,whisper_cer,notes
+noun_1000112,Chef,[ʃɛf],0.333,0.000,edge-tts de-DE-AmalaNeural spelling:Schef,short-word,0.000,PER 0.333→0.000; Whisper=Chef 无回归; 16kHz mono PCM 0.587s
