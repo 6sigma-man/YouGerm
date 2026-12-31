@@ -355,6 +355,35 @@ cd app && npm run tauri dev
 - [x] **前端竞态/冗余**：Learning/Audit `loadWords` seq 守卫、Listen/Review `load` seq 守卫；Learning/Audit `refreshScopeCount` 200ms 防抖（卸载清定时器）；WordMapView loadCounts 容错；App.vue router-view 按 feature 键控重挂载（修切功能状态残留）；testStore.reset 清 feature/source。
 - [x] **有意保留**：地图 wrong 跨 mode 聚合（错过即红，文档化设计）；ContentCard quizType 默认 meaning（6 宿主均显式传值）；ReviewView 回看不显所选（设计如此）；导入/批量删逐词事务（事务内 PK 操作、规模可控）。
 
+### 阶段61 Abbild/Fonds 音频回退事件 + 音频资产全量盘点（2027-01-01）
+- [x] **触发**：用户报「Abbild、Fonds 的音频本来已修复，为啥又变回原来的」。
+- [x] **根因（非 id 变化、非撞号）**：阶段54 批量生成的 **341 个 .ogg 成品一直留在暂存目录 `Temp\yg_voice_raw\`**，但生效目录只部署了 **57 个**，其余 **284 个（含 Abbild=noun_1005096、Fonds=noun_1005842）从未落盘**——应用找不到 override 即回退内置音频，用户听到的「变回原样」实为从未被替换的那一版。两词 id 在 base/overlay 均稳定；`backups\override_de_before_ogg_resolve_20261231_224710`（291 文件）是更早的另一批，与缺失 284 个 0 重叠，与本事件无关。
+- [x] **修复**：`Temp\yg_redeploy.py` 将 341 个 ogg 全量补部署到两个 override 目录并验证（无损坏、原 57 个是 341 子集覆盖无害、Abbild/Fonds 在位），即时生效无需重启。顺带把其余 282 个词的修复音频一并找回。
+- [x] **12-31 修复总量盘点**（阶段54~58，变更日志为准）：
+  - **音频：341 词**（DWDS 真人 298 / Duden 官方 10 / edge-tts 兜底 33；阶段57 重做 4 词、阶段58 erstarrt 重生成均含在 341 内，属二次返工）。
+  - **音标：107 词次 / 236 处**——一轮 `yg_ipa_fix_log.txt` 28 词 54 处 + 二轮 `yg_ipa_fix_log2.txt` 23 词 34 处 + 三轮 `yg_ipa_fix_log4.txt` 53 词 134 处 + 阶段58 定点 3 词 14 处（initiieren 6 / surreal 5 / wachsend 3）。部分词跨轮返工（Computerkenntnis、erschrecken、surreal、wachsend 等），去重约 90+ 词。
+- [x] **覆盖层机制回顾**（阶段44）：`<voices_root>/voices/override/de/<feature>_<id>.<ext>`；扩展名优先级 **ogg > mp3 > wav > aac > m4a**（[voices.rs](file:///e:/funny_project/YouGerm/app/src-tauri/src/voices.rs) `EXTS`/`find_word_override`），放入即生效、删除即回滚，与引擎/音色/语速偏好无关。
+- **音频资产路径清单（2027-01-01 实测）**：
+
+  | 路径 | 内容 | 说明 |
+  |---|---|---|
+  | `E:\funny_project\YouGerm\voice_data\voices\override\de\` | **341 ogg + 105 wav** | **dev 版生效目录**（canonical_root=仓库根）。105 个 wav 中 81 个无同名 ogg → 是那些词唯一生效的覆盖（12-29~1-1 试点/手改批次）；24 个与 ogg 同名且 ogg 更新（旧版残留，被正确遮蔽、无害；Chef 的遮蔽 wav 已清理，保留 DWDS ogg） |
+  | `app\src-tauri\resources\voice_data\voices\override\de\` | 341 ogg + 105 wav | **打包资源目录**（随 exe 构建带出），与生效目录一致 |
+  | `app\src-tauri\target\debug\resources\voice_data\...\override\de\` | 341 ogg + 105 wav | 构建产物目录，全量体检后与生效目录逐哈希一致 |
+  | `C:\Users\87115\AppData\Local\Temp\yg_voice_raw\` | 341 ogg + 原始下载 | 阶段54 成品暂存（12-31 18:52–19:11）。⚠ Temp 可被系统清理，勿当唯一备份——全量备份即上面两个 override 目录 |
+  | `E:\funny_project\YouGerm\backups\override_de_before_ogg_resolve_20261231_224710\` | 291 文件 | 更早批次备份，与本事件无关，留档备查 |
+  | `app/release/YouGerm_1.2.1_Portable/voice_data\` | **无 override 目录** | 1.2.1 绿色版**不含**这批修复；需要时把 `override\de` 整目录拷入其 voice_data 同级位置 |
+
+- [x] **待复核已处置（Chef / noun_1000112）**：溯源确认 01-01 00:04 的 wav 是午夜 Chef 德式候选批次（`outer_tools\_models\chef_candidates\`，edge-tts 多音色×拼写 Chef/Schef/Schef2）中**被选定部署的一版**（与 `Schef__de-DE-AmalaNeural.wav` 同哈希），即意图生效却被旧 DWDS ogg 遮蔽。曾按标准管线把该 wav 转 ogg 覆盖旧版并删除三处目录的遮蔽 wav，但**用户最终裁定优先用 DWDS 真人版**（原生 48kHz、带宽全、词典官方发音；合成版 16k 源高频受限）——已从备份回滚，三目录现为 DWDS 版 ogg（9151B/0.84s，与 `backups\noun_1000112_dwds_ogg_before_chef_fix_20270101.ogg` 同哈希）。**结论：词典真人录音优先于 edge-tts 兜底，即使为规避英语腔也不轻易换合成音。**
+- [x] **全量音频终检（2027-01-01，脚本 `Temp\yg_audio_final_check.py`）**：对三个 override 目录做最终体检，确认无遗留问题——
+  - **数量**：live / resources / target\debug 均 **446 个文件（341 ogg + 105 wav）**；
+  - **完整性**：446 个文件逐个 ffmpeg 解码，**0 错误、0 超小文件（<2KB）**；
+  - **一致性**：live 与 resources 文件名+MD5 完全一致；target\debug 原多出 2 个 12-30 旧残留 wav（`noun_1002561.wav`/`verb_1002189.wav`，均被同名新 ogg 遮蔽、不影响听感），已删除，三目录现逐哈希一致；
+  - **同名遮蔽**：24 个 wav 被更新 ogg 正确遮蔽（旧版残留，无害，见上表）；
+  - **Chef 终态**：三目录均为 DWDS 真人版 ogg（9151B），哈希一致。
+  - **结论：所有音频无问题。** 唯一遗留：`app\release\YouGerm_1.2.1_Portable\` 为旧发布产物不含这批 override，下次出包自动带上（或按需手动拷 `override\de` 整目录）。
+- [x] **教训**：批量生成后必须校验「部署数 == 成品数」——本事件根因即部署步骤中断且无校验；建议后续把 `yg_batch_voice.py`/`yg_redeploy.py` 提升到 `app/src-tauri/tools/` 固化（阶段54 遗留项一并处理）。
+
 ### 阶段48 · 动词编辑报「未找到该单词」修复（2026-12-04，Rust；cargo test --lib **101 passed / 0 failed / 9 ignored** + clippy 0 warning + npm build ✓）
 - [x] **根因**：`wm_fetch_row`（`get_word_fields` 的底层）用 `r.get::<Option<String>>(i)` 读全部白名单列，但 `verbs.separable` 是 **INTEGER(0/1)** —— rusqlite 拒绝把整数转成 String，抛 `InvalidColumnType` 后被统一吞成 `WORD_NOT_FOUND`。因此**所有动词**（`sich erinnern`、`aufsteigen` 等）点编辑都报「未找到该单词」；名词/形容词/少数词因无整型列不受影响。
 - [x] **修复**：`wm_fetch_row` 改为先读 `rusqlite::types::Value` 再按存储类型归一（`Null→None`、`Text→原文`、`Integer/Real→to_string()`、`Blob→None`），保证前端 `separable` 下拉的 `"1"/"0"` 与新增加默认值同源；写回时 SQLite 亲和性自动把文本转回 INTEGER。
