@@ -1,4 +1,4 @@
-name: Build YouGerm installers (Windows + macOS)
+name: Build YouGerm installers (Windows + macOS Intel + macOS Apple Silicon)
 
 on:
   workflow_dispatch:
@@ -13,6 +13,8 @@ env:
   VOICE_TAG: voice-pack-v1.2.3
   VOICE_ASSET: voice_pack_v1.2.3.tar.gz
   RELEASE_TAG: v1.2.3-installers
+  EXPECTED_SID5: "11671"
+  EXPECTED_OVERRIDES: "107"
 
 jobs:
   windows:
@@ -33,12 +35,17 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh release download ${{ env.VOICE_TAG }} -p ${{ env.VOICE_ASSET }} --dir app/src-tauri
-      - name: Extract voice pack
+      - name: Extract and verify voice pack
         shell: pwsh
         run: |
           tar -xzf app/src-tauri/${{ env.VOICE_ASSET }} -C app/src-tauri
           Remove-Item app/src-tauri/${{ env.VOICE_ASSET }}
-          Get-ChildItem app/src-tauri/resources/voice_data/voices/de/supertonic | Measure-Object | Select-Object -ExpandProperty Count
+          $sid5 = (Get-ChildItem app/src-tauri/resources/voice_data/voices/de/supertonic -Filter "*@5-*.wav" -File | Measure-Object).Count
+          $ovr = (Get-ChildItem app/src-tauri/resources/voice_data/voices/override/de -Filter "*.wav" -File | Measure-Object).Count
+          Write-Host "sid5=$sid5 overrides=$ovr"
+          if ($sid5 -ne [int]"${{ env.EXPECTED_SID5 }}" -or $ovr -ne [int]"${{ env.EXPECTED_OVERRIDES }}") {
+            throw "Voice pack mismatch: expected ${{ env.EXPECTED_SID5 }} @5 WAVs and ${{ env.EXPECTED_OVERRIDES }} overrides"
+          }
       - name: Build NSIS installer
         working-directory: app
         run: npm ci && npm run tauri build -- --bundles nsis
@@ -54,9 +61,9 @@ jobs:
           tag_name: ${{ env.RELEASE_TAG }}
           files: app/src-tauri/target/release/bundle/nsis/*-setup.exe
 
-  macos:
-    name: macOS DMG installer
-    runs-on: macos-latest
+  macos_intel:
+    name: macOS Intel (x86_64) DMG installer
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -65,6 +72,8 @@ jobs:
           cache: npm
           cache-dependency-path: app/package-lock.json
       - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-apple-darwin
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: app/src-tauri -> target
@@ -77,14 +86,61 @@ jobs:
           tar -xzf app/src-tauri/${{ env.VOICE_ASSET }} -C app/src-tauri
           rm -f app/src-tauri/${{ env.VOICE_ASSET }}
           rm -f app/src-tauri/resources/voice_data/supertonic/bin/*.exe app/src-tauri/resources/voice_data/supertonic/bin/*.dll
-          find app/src-tauri/resources/voice_data/voices/de/supertonic -type f | wc -l
-      - name: Build DMG installer
+          sid5=$(find app/src-tauri/resources/voice_data/voices/de/supertonic -type f -name '*@5-*.wav' | wc -l | tr -d ' ')
+          ovr=$(find app/src-tauri/resources/voice_data/voices/override/de -type f -name '*.wav' | wc -l | tr -d ' ')
+          echo "sid5=$sid5 overrides=$ovr"
+          test "$sid5" = "${{ env.EXPECTED_SID5 }}" && test "$ovr" = "${{ env.EXPECTED_OVERRIDES }}"
+      - name: Build Intel DMG installer
         working-directory: app
-        run: npm ci && npm run tauri build -- --bundles dmg
+        run: npm ci && npm run tauri build -- --bundles dmg --target x86_64-apple-darwin
       - name: Upload installer
         uses: actions/upload-artifact@v4
         with:
-          name: YouGerm-macOS-dmg
+          name: YouGerm-macOS-intel-dmg
+          path: app/src-tauri/target/release/bundle/dmg/*.dmg
+          if-no-files-found: error
+      - name: Attach to release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.RELEASE_TAG }}
+          files: app/src-tauri/target/release/bundle/dmg/*.dmg
+
+  macos_arm:
+    name: macOS Apple Silicon (arm64) DMG installer
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: app/src-tauri -> target
+      - name: Download bundled voice pack
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release download ${{ env.VOICE_TAG }} -p ${{ env.VOICE_ASSET }} --dir app/src-tauri
+      - name: Extract voice pack (pre-rendered only, no Windows runtime binaries)
+        run: |
+          tar -xzf app/src-tauri/${{ env.VOICE_ASSET }} -C app/src-tauri
+          rm -f app/src-tauri/${{ env.VOICE_ASSET }}
+          rm -f app/src-tauri/resources/voice_data/supertonic/bin/*.exe app/src-tauri/resources/voice_data/supertonic/bin/*.dll
+          sid5=$(find app/src-tauri/resources/voice_data/voices/de/supertonic -type f -name '*@5-*.wav' | wc -l | tr -d ' ')
+          ovr=$(find app/src-tauri/resources/voice_data/voices/override/de -type f -name '*.wav' | wc -l | tr -d ' ')
+          echo "sid5=$sid5 overrides=$ovr"
+          test "$sid5" = "${{ env.EXPECTED_SID5 }}" && test "$ovr" = "${{ env.EXPECTED_OVERRIDES }}"
+      - name: Build arm64 DMG installer
+        working-directory: app
+        run: npm ci && npm run tauri build -- --bundles dmg --target aarch64-apple-darwin
+      - name: Upload installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: YouGerm-macOS-arm64-dmg
           path: app/src-tauri/target/release/bundle/dmg/*.dmg
           if-no-files-found: error
       - name: Attach to release
